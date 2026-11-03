@@ -1,0 +1,21 @@
+{
+  "scope": "Manually linked source lines and consecutive subtitle cues in the chorus-club dialogue; roles come from the reference transcript.",
+  "final_output": "output/jlpt-n2-shadow-exact/2024年12月N2听力.json",
+  "reference": "input/source-text1/2024年12月日语N2听力.md",
+  "annotations": [
+    {"subtitle_index": 18, "reference_line": 7, "anchor": "今日の練習"},
+    {"subtitle_index": 19, "reference_line": 7, "anchor": "早く帰らなきゃ"},
+    {"subtitle_index": 20, "reference_line": 8, "anchor": "そう"},
+    {"subtitle_index": 21, "reference_line": 8, "anchor": "当日の係"},
+    {"subtitle_index": 22, "reference_line": 8, "anchor": "アンケートの内容"},
+    {"subtitle_index": 23, "reference_line": 9, "anchor": "うん"},
+    {"subtitle_index": 24, "reference_line": 10, "anchor": "あと残っている"},
+    {"subtitle_index": 25, "reference_line": 10, "anchor": "ポスター"},
+    {"subtitle_index": 26, "reference_line": 11, "anchor": "どの曲をやるか"}
+  ],
+  "limitations": [
+    "The user previously confirmed a wording discrepancy at subtitle 25; only reference speaker labels, not its disputed wording, are used here.",
+    "No individual boundary has been manually re-listened to for this diagnostic.",
+    "The output timestamps and reference line mappings may have alignment or source errors."
+  ]
+}

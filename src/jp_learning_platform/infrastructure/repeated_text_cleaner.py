@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from statistics import median
 import unicodedata
 
 from jp_learning_platform.domain import Segment, Sentence, TimeRange, Word
@@ -135,6 +136,8 @@ def _longest_repeated_sequence(
     analyzer: JapaneseMorphologicalAnalyzer | None,
 ) -> int:
     limit = min(maximum_words, (len(words) - start) // 2)
+    if _preceding_alignment_is_an_outlier(words, start):
+        return 0
     for size in range(limit, 0, -1):
         left = words[start : start + size]
         right = words[start + size : start + (2 * size)]
@@ -149,11 +152,40 @@ def _longest_repeated_sequence(
             analysis = analyzer.analyze(repeated_text)
             if len(analysis) == 1 and analysis[0].surface == repeated_text:
                 continue
+        # Reciprocal greetings and acknowledgements can be repeated by a
+        # second speaker even when alignment leaves no silence between them.
+        # Timing alone is not evidence that the second response is an echo.
+        response = _words_text(tuple(left))
+        if response in {
+            "はい", "ええ", "うん", "そうですね", "そうですか",
+            "わかりました", "分かりました", "了解", "了解です",
+            "よろしくお願いします", "ありがとうございます",
+            "お疲れ様です", "お疲れ様でした",
+        }:
+            continue
         gap = right[0].time_range.start_seconds - left[-1].time_range.end_seconds
         if gap < 0 or gap > maximum_gap_seconds:
             continue
         return size
     return 0
+
+
+def _preceding_alignment_is_an_outlier(words: list[Word], start: int) -> bool:
+    if start == 0:
+        return False
+
+    previous_duration = words[start - 1].time_range.duration_seconds
+    nearby_words = (*words[max(0, start - 5) : start - 1], *words[start : start + 4])
+    nearby_durations = [
+        word.time_range.duration_seconds
+        for word in nearby_words
+        if word.time_range.duration_seconds > 0
+    ]
+    if not nearby_durations:
+        return False
+
+    typical_duration = median(nearby_durations)
+    return previous_duration > max(1.0, typical_duration * 8)
 
 
 def _words_text(words: tuple[Word, ...]) -> str:

@@ -6,9 +6,9 @@ project:
   release_version: "1.0.0"
 
 repository:
-  branch: master
-  working_tree: clean
-  remote_status: ahead_of_origin_by_10_commits
+  branch: feat/new-sentence-word
+  working_tree: modified
+  remote_status: not_checked
   runnable: true
 
 architecture:
@@ -25,20 +25,20 @@ architecture:
     - Infrastructure wraps external SDKs.
     - Tool registry resolves external tools.
     - Plugins provide optional capabilities through public contracts.
-    - Speaker identifiers are internal subtitle metadata and are not written as
-      SRT speaker labels.
+    - Current Word, Sentence, Segment and Subtitle models do not retain acoustic
+      speaker identifiers; WhisperX external speaker labels are ignored.
     - Local transcribe defaults to structured intensive-listening JSON, with
       SRT available only as an optional export.
     - Local infrastructure adapter defaults are centralized in typed pipeline
       configuration objects.
-    - pyannote.audio speaker diarization is an optional infrastructure wrapper
-      around the WhisperX alignment contract.
+    - Acoustic speaker diarization is not integrated into the production
+      pipeline; a bounded offline diagnostic is available under experiments.
     - Homophone resolution analyzes every sentence with Sudachi, then limits
       full contextual candidate scoring to three risk-ranked targets.
     - Local readability normalization restores commas after configured
       sentence-initial discourse markers without changing subtitle timing.
-    - Sentence boundary resolution merges contiguous same-speaker dependent
-      continuations before subtitle construction.
+    - Sentence boundary resolution uses timing and linguistic cues for dependent
+      continuations; those cues do not prove speaker identity.
     - Optional learning-word normalization uses Sudachi morphology after
       homophone correction and preserves aligned word metadata.
     - Inflectional learning units use Sudachi dictionary, part-of-speech, and
@@ -53,15 +53,12 @@ architecture:
       configuration/implementation fingerprints, with process-safe locking.
     - Incompatible audio is normalized atomically to reusable mono 16 kHz PCM
       only when an uncached audio-model stage requires it.
-    - Audio adapters declare whether they require deterministic PCM; ordinary
-      Whisper and WhisperX retain compressed source audio while pyannote
-      normalization is deferred until after cached transcription.
-    - Disabling cache reuse does not disable required media compatibility;
-      cold pyannote runs still normalize after Whisper and report the duration.
+    - Audio adapters declare whether they require deterministic PCM; the
+      standalone speaker diagnostic decodes only its bounded test excerpt.
     - Learning-word normalization locally reanalyzes short nominal windows and
       merges only standalone single-noun results recognized by Sudachi.
-    - Diarizing alignment reports forced alignment, pyannote inference, and
-      deterministic speaker assignment durations beside the aggregate stage.
+    - Experimental speaker overlap must remain diagnostic until real speaker
+      boundary and same-speaker controls demonstrate adequate reliability.
     - Question-particle boundaries require independent alignment timing and
       configured sentence-final-form evidence rather than lexical exclusions.
     - Structural learning units use Unicode character classes and Sudachi
@@ -109,24 +106,63 @@ roadmap:
     - Maintenance Structural Learning Word Units
     - Maintenance Video Input Audio Extraction
     - Maintenance Layered Video and Audio Reuse
+    - Subtitle Source Ranges and Coverage Validation
+    - Learning-word Morphology and Subtitle Mapping
+    - Cross-segment Turn-boundary Regression Handling
+    - Learning-word Lemma Candidates and Morphology-aware Cache
+    - Sudachi and GiNZA Environment-aware Cache Fingerprints
+    - GiNZA Sentence-boundary Cache Fingerprints
+    - Independent Bounded Homophone Shadow Audit
+    - Precise Homophone Shadow Target Selection and Replay
+    - Homophone Shadow Audit Failure Isolation and Coverage Reporting
+    - Candidate-level Reference Review Evaluation
+    - Bounded Acoustic Speaker-turn Shadow Investigation
 
   current: null
 
   next: null
 
 latest_commit:
-  hash: created_by_this_commit
-  message: "fix(cache): reuse extracted video audio stages"
+  hash: e8be578
+  message: "fix#同音纠正把多个 ASR 字合并为一个词后，仍保留旧的 asr_boundary_word_indexes“"
 
 tests:
-  total: 259
-  passed: 259
-  failed: 0
+  historical_full_suite:
+    date: null  # The source session log did not record a date.
+    source: "SESSION_LOG.md, Session 057"
+    scope: "Full test suite at that historical revision; not the current test inventory."
+    total: 878
+    passed: 863
+    failed: 15
+    failure_context: "Reported as missing local dataset and fixture files; not reverified here."
+  latest_focused_run:
+    date: "2026-11-03"
+    scope: "Conjunctive-turn, speaker-audit, drama-turn, raw-turn, and reference-diff tests only."
+    passed: 60
+    xfailed: 2
+    full_suite_run: false
 
 checks:
   compileall: passed
   package_entry: passed
-  pytest: passed
+  pytest: "Historical full-suite result is recorded under tests.historical_full_suite; the full suite has not been rerun since subsequent changes."
+  speaker_turn_shadow_focused: "175 related tests passed on 2026-11-03; not a full-suite result"
+  speaker_turn_local_review: "Three disputed 2024 N2 boundaries compared across original/aligned output, two diarization crop sizes and local ASR; user confirmed the male-to-male speaker change, exact timing remains uncertain"
+  cross_speaker_audit: "18 focused tests passed on 2026-11-03; same-run real artifacts traced the confirmed segment through transcription, sentence splitting and subtitle building"
+  repeated_predicate_boundary: "198 focused tests passed; replay of a drama and N2 alignment changed only the confirmed drama boundary; speaker identity remains unknown from text alone"
+  reference_diff_review: "Historical snapshot on 2026-11-03: 978 tests collected directly and 40 focused tests passed; collection is not a test run and the current inventory may differ."
+  inline_speaker_baseline: "Three schema 1.5 N2 outputs audited as historical baselines; turn and sentence-internal cut candidates need review and are not current-rule metrics"
+  conjunctive_turn_investigation: "Two reference-labelled turns remain incorrectly merged; 171 focused tests passed with 2 strict expected failures; pause and deictic onset are insufficient on recorded controls"
+  conjunctive_inventory: "Saved three N2 and one drama alignment replay inventory and four-case word traces; 48 provisional boundary groups, reference labels partial, no audio confirmation"
+  conjunctive_cross_turn_review: "Three cross-speaker candidates and three same-speaker controls reviewed; two cross-speaker cases remain merged in local final-cue replay, 2024 case split later"
+  xfail_quote_review: "Known-merge expected failures use a dedicated exception; missing Sudachi skips the module; ambiguous label reasons follow the specific enclosing quotation"
+  subtitle_subject_boundary: "Recorded 2024 N2 reported question and complete sentence retained as individual cues; contact sentence split after its complete clause in saved-word-stage display replay; 128 focused tests passed; app rendering not checked"
+  adjacent_question_boundary: "Recorded 2024 N2 question and following sentence separated in saved upstream-stage replay; 248 focused tests passed; final output not regenerated"
+  discourse_prefix_boundary: "Recorded 2024 N2 discourse prefix remains attached in saved upstream-stage replay; independent-response controls and 250 focused tests passed; final output not regenerated"
+  short_response_boundary: "Recorded 2024 N2 short response split from following sentence; full post-alignment replay to JSON and SRT passed; 264 focused tests passed; app rendering not checked"
+  clause_plan_scoring: "Recorded N2 presentation clause and enumeration controls passed; complete post-alignment replay changed one cue pair compared with prior replay; 265 focused tests passed"
+  embedded_process_cue: "Recorded N2 embedded process sentence retained as one cue; post-alignment replay changed only that cue group; 266 focused tests passed"
+  parallel_clause_cues: "Recorded N2 parallel clauses retained as three cues through merger and JSON/SRT writing; 278 focused tests passed; app rendering not checked"
 
 domain:
   models:
@@ -259,7 +295,6 @@ infrastructure:
     implemented:
       - WhisperTranscriptionConfig
       - WhisperXAlignmentConfig
-      - PyannoteDiarizationConfig
       - QwenRepairConfig
       - QwenRepairSafetyConfig
       - SubtitleMergeConfig
@@ -294,11 +329,6 @@ infrastructure:
       - WhisperXAlignerAdapter
       - WhisperXDependencyError
       - PassthroughWhisperXAligner
-      - PyannoteSpeakerDiarizer
-      - DiarizingWhisperXAligner
-      - SpeakerTurn
-      - PyannoteDependencyError
-      - PyannoteAuthTokenError
       - LlamaCppQwenRepairer
       - QwenDependencyError
       - QwenModelNotFoundError

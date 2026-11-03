@@ -1,9 +1,51 @@
 # Japanese Learning Word Normalization
 
-The optional `word-normalization` stage runs after homophone correction and
-sentence-boundary resolution. Enable it with
-`--enable-word-normalization`; enabling the homophone resolver also enables
-this stage because both use Sudachi.
+The `word-normalization` stage runs after homophone correction and
+sentence-boundary resolution. It is enabled by default;
+`--disable-word-normalization` skips it (`--enable-word-normalization` is a
+deprecated no-op). Disabling it removes learning words and, unless the
+homophone resolver is enabled, also the Sudachi analysis the boundary and
+cleanup stages receive, which is how the pipeline behaved before this was the
+default. The resolver stays optional and needs the analysis.
+
+Making the analysis the default changes what the sentence-boundary stage gets
+as input, so its stage fingerprint (and every later one) changes; only the
+Whisper and WhisperX alignment stages keep their cache entries. If Sudachi or its dictionary (`sudachipy`, `sudachidict-core`, both declared
+dependencies) is unavailable the run fails before any
+audio is processed.
+
+The learning-word stage fingerprints the morphology rule source itself. Changes
+to that file invalidate this stage and its downstream results while leaving
+earlier stage fingerprints unchanged. Candidates are lookup suggestions: a
+core verb such as `願う` does not by itself represent the full meaning of an
+honorific expression such as `お願いします`.
+
+Cached results also depend on the installed Sudachi and dictionary packages.
+Components that read Sudachi output expose `cache_fingerprint_identity`, which
+the runner adds to their stage fingerprint (see
+`infrastructure/analysis_environment.py`). User dictionaries and edited
+dictionary files that keep the same package version are not detected.
+The default transcriber uses Sudachi for retry decisions, so a Sudachi upgrade
+also invalidates transcription and downstream caches. Sentence boundary resolution
+and subtitle construction fingerprint the installed spaCy, GiNZA and Japanese
+model package versions. A GiNZA upgrade therefore invalidates sentence boundary
+resolution and later stages while retaining transcription and alignment caches.
+Editing model files without changing the package version is not detected.
+
+## Morphology fields
+
+Each learning word also records:
+
+| Field | Meaning |
+| --- | --- |
+| `lemma_candidates` | Heuristic lookup candidates, not verified dictionary entries. Several entries when the core is unclear, e.g. `木村先生` gives `木村先生, 木村, 先生` and `勉強して` gives `勉強する, 勉強`. |
+| `reading` | Sudachi-derived **surface** katakana reading (not audio-verified) (`聞こえない` gives `キコエナイ`, not the reading of the lemma `聞こえる`); never use it to constrain dictionary lookup of a lemma. Empty if any morpheme lacks a reading or the word contains a numeral or counter (`30分` would be read `サンレイフン`), meaning "unconfirmed". |
+| `part_of_speech` | POS of the head morpheme. |
+| `morphemes` | Constituents with `surface`, `start_char`, `end_char` (same whitespace-stripped coordinates as the word), `part_of_speech`, `lemma`, `reading`. |
+
+Morphology is derived after unit boundaries are decided and never changes them.
+If the sentence morphemes do not tile a unit exactly (for example after local
+reanalysis), the fields are left empty rather than guessed.
 
 It converts morphology into learning-oriented units without sentence-specific
 replacement rules. A connective `て/で` stays with the preceding inflected

@@ -8,6 +8,9 @@ from statistics import fmean
 import unicodedata
 
 from jp_learning_platform.domain import Segment, TimeRange
+from jp_learning_platform.infrastructure.analysis_environment import (
+    sudachi_environment_identity,
+)
 from jp_learning_platform.infrastructure.japanese_word_normalizer import (
     SudachiMorphologicalAnalyzer,
     morphological_particle_chain_penalty,
@@ -31,6 +34,10 @@ class ConservativeTranscriptAnomalyDetector:
     min_internal_word_gap_seconds: float = 1.0
     uncertain_internal_edge_confidence: float = 0.65
     morphological_word_confidence_threshold: float = 0.35
+
+    def cache_fingerprint_identity(self) -> str:
+        """Sudachi and dictionary versions that shape this component's output."""
+        return sudachi_environment_identity()
 
     def detect(
         self,

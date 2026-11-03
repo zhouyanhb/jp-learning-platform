@@ -481,6 +481,154 @@ def test_runner_reuses_stage_prefix_when_later_configuration_changes(
     assert len(optimizer.requests) == 1
 
 
+def test_morphology_source_change_reuses_prefix_and_recomputes_learning_words(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from jp_learning_platform.infrastructure import learning_word_morphology
+    from jp_learning_platform.infrastructure.japanese_word_normalizer import (
+        JapaneseLearningWordNormalizer,
+    )
+
+    class RecordingJapaneseNormalizer(JapaneseLearningWordNormalizer):
+        def __init__(self) -> None:
+            super().__init__()
+            self.calls = 0
+
+        def normalize(self, request: WordNormalizationRequest) -> WordNormalization:
+            self.calls += 1
+            return super().normalize(request)
+
+    rules = tmp_path / "learning_word_morphology.py"
+    rules.write_bytes(Path(learning_word_morphology.__file__).read_bytes())
+    monkeypatch.setattr(learning_word_morphology, "__file__", str(rules))
+    audio_path = tmp_path / "lesson.mp3"
+    _write_audio(audio_path)
+    output = tmp_path / "output"
+    transcriber = FakeTranscriber(requests=[])
+    aligner = RecordingAligner(requests=[])
+    normalizer = RecordingJapaneseNormalizer()
+    optimizer = RecordingOptimizer(requests=[])
+    runner = SubtitlePipelineRunner(
+        audio_loader=AudioLoader(), transcriber=transcriber, aligner=aligner,
+        word_normalizer=normalizer, builder=WordSubtitleBuilder(), optimizer=optimizer,
+        writer=SrtSubtitleWriter(output_directory=output),
+        cache=LocalPipelineContextCache(output / ".cache"),
+    )
+    request = SubtitlePipelineRequest(input_path=audio_path, output_directory=output)
+    runner.run(request)
+    runner.run(request)
+    assert (len(transcriber.requests), len(aligner.requests), normalizer.calls, len(optimizer.requests)) == (1, 1, 1, 1)
+
+    rules.write_bytes(rules.read_bytes() + b"\n# changed rules\n")
+    runner.run(request)
+    assert (len(transcriber.requests), len(aligner.requests), normalizer.calls, len(optimizer.requests)) == (1, 1, 2, 2)
+
+
+def test_sudachi_upgrade_recomputes_transcription_cache(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    from jp_learning_platform.infrastructure import analysis_environment
+    from jp_learning_platform.infrastructure.faster_whisper_transcriber import FasterWhisperTranscriber
+
+    fake = FakeTranscriber(requests=[])
+
+    class RecordingTranscriber(FasterWhisperTranscriber):
+        def transcribe(self, request: WhisperTranscriptionRequest) -> WhisperTranscript:
+            return fake.transcribe(request)
+
+    versions = ["1"]
+    monkeypatch.setattr(analysis_environment, "_distribution_versions", lambda: (("sudachidict-core", versions[0]),))
+    analysis_environment.sudachi_environment_identity.cache_clear()
+    audio = tmp_path / "lesson.mp3"
+    _write_audio(audio)
+    output = tmp_path / "output"
+    aligner = RecordingAligner(requests=[])
+    runner = SubtitlePipelineRunner(
+        audio_loader=AudioLoader(), transcriber=RecordingTranscriber(), aligner=aligner,
+        builder=WordSubtitleBuilder(), writer=SrtSubtitleWriter(output_directory=output),
+        cache=LocalPipelineContextCache(output / ".cache"),
+    )
+    request = SubtitlePipelineRequest(input_path=audio, output_directory=output)
+    try:
+        runner.run(request)
+        runner.run(request)
+        assert (len(fake.requests), len(aligner.requests)) == (1, 1)
+        versions[0] = "2"
+        analysis_environment.sudachi_environment_identity.cache_clear()
+        runner.run(request)
+        assert (len(fake.requests), len(aligner.requests)) == (2, 2)
+    finally:
+        analysis_environment.sudachi_environment_identity.cache_clear()
+
+
+def test_ginza_upgrade_reuses_transcription_and_rebuilds_subtitles(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    from jp_learning_platform.infrastructure import word_subtitle_builder
+
+    versions = ["1"]
+    monkeypatch.setattr(word_subtitle_builder, "ginza_environment_identity", lambda: versions[0])
+    built = []
+
+    class RecordingBuilder(WordSubtitleBuilder):
+        def build(self, request):
+            built.append(request)
+            return super().build(request)
+
+    audio = tmp_path / "lesson.mp3"
+    _write_audio(audio)
+    output = tmp_path / "output"
+    transcriber = FakeTranscriber(requests=[])
+    aligner = RecordingAligner(requests=[])
+    runner = SubtitlePipelineRunner(
+        audio_loader=AudioLoader(), transcriber=transcriber, aligner=aligner,
+        builder=RecordingBuilder(), writer=SrtSubtitleWriter(output_directory=output),
+        cache=LocalPipelineContextCache(output / ".cache"),
+    )
+    request = SubtitlePipelineRequest(input_path=audio, output_directory=output)
+    runner.run(request)
+    runner.run(request)
+    assert (len(transcriber.requests), len(aligner.requests), len(built)) == (1, 1, 1)
+    versions[0] = "2"
+    runner.run(request)
+    assert (len(transcriber.requests), len(aligner.requests), len(built)) == (1, 1, 2)
+
+
+def test_ginza_upgrade_reuses_transcription_and_reresolves_sentence_boundaries(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from jp_learning_platform.infrastructure import (
+        japanese_sentence_boundary_resolver as boundary_module,
+    )
+
+    versions = ["1"]
+    monkeypatch.setattr(
+        boundary_module, "ginza_environment_identity", lambda: versions[0]
+    )
+    resolved: list[object] = []
+
+    class CountingResolver(boundary_module.JapaneseSentenceBoundaryResolver):
+        def resolve(self, request):
+            resolved.append(request)
+            return super().resolve(request)
+
+    audio = tmp_path / "lesson.mp3"
+    _write_audio(audio)
+    output = tmp_path / "output"
+    transcriber = FakeTranscriber(requests=[])
+    aligner = RecordingAligner(requests=[])
+    runner = SubtitlePipelineRunner(
+        audio_loader=AudioLoader(), transcriber=transcriber, aligner=aligner,
+        sentence_boundary_resolver=CountingResolver(),
+        builder=WordSubtitleBuilder(),
+        writer=SrtSubtitleWriter(output_directory=output),
+        cache=LocalPipelineContextCache(output / ".cache"),
+    )
+    request = SubtitlePipelineRequest(input_path=audio, output_directory=output)
+    runner.run(request)
+    runner.run(request)
+    assert (len(transcriber.requests), len(aligner.requests), len(resolved)) == (1, 1, 1)
+    versions[0] = "2"
+    runner.run(request)
+    assert (len(transcriber.requests), len(aligner.requests), len(resolved)) == (1, 1, 2)
+
+
 def test_runner_normalizes_only_before_explicit_exact_sample_consumer(
     tmp_path: Path,
 ) -> None:
@@ -819,3 +967,33 @@ def test_subtitle_pipeline_runner_rejects_duplicate_output_paths(
                 output_directory=output_directory,
             )
         )
+
+
+def test_shadow_selection_failure_does_not_change_final_subtitle(tmp_path, monkeypatch, caplog):
+    from jp_learning_platform.infrastructure.homophone_shadow_audit import ShadowSelectionError
+    from jp_learning_platform.infrastructure.homophone_resolver import BertHomophoneResolver
+    from test_homophone_resolver import FakeAnalyzer, FakeCandidateGenerator
+
+    def fail(*args, **kwargs):
+        raise ShadowSelectionError('No shadow target matches the supplied selectors.')
+    monkeypatch.setattr('jp_learning_platform.infrastructure.homophone_shadow_audit.run_shadow_audit', fail)
+    audio = tmp_path / 'lesson.mp3'
+    _write_audio(audio)
+    def run(name, limit):
+        out = tmp_path / name
+        artifacts = StageArtifactStore(root_directory=out / '.work', run_name='test')
+        resolver = BertHomophoneResolver(analyzer=FakeAnalyzer({}, {}),
+            candidate_generator=FakeCandidateGenerator({}, {}), independent_shadow_limit=limit)
+        runner = SubtitlePipelineRunner(audio_loader=AudioLoader(), transcriber=FakeTranscriber(requests=[]),
+            homophone_resolver=resolver, builder=WordSubtitleBuilder(),
+            writer=SrtSubtitleWriter(output_directory=out), artifact_recorder=artifacts)
+        text = runner.run(SubtitlePipelineRequest(input_path=audio, output_directory=out)).output_paths[0].read_text()
+        stage = json.loads((artifacts.audio_directory(audio) / '04_homophone_resolution.json').read_text())
+        return text, stage['data']
+    baseline, before = run('base', 0)
+    result, after = run('audit-failed', 1)
+    assert baseline == result
+    assert after['independent_shadow_audit']['status'] == 'selection_error'
+    assert after['independent_shadow_audit']['error']['type'] == 'ShadowSelectionError'
+    assert {k: v for k, v in after.items() if k != 'independent_shadow_audit'} == before
+    assert 'selection_error' in caplog.text

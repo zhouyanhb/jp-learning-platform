@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "dataset_id": "jlpt-2024-12-n2-display-subtitle-blocks",
+  "layer": "display_subtitle_block",
+  "annotation_status": "reviewed_seed",
+  "source": "input/source-text1/2024年12月日语N2听力.md",
+  "minimum_block_characters": 2,
+  "samples": [
+    {"id": "display-dependent-001", "expectation": "forbidden", "left_text": "したいって", "right_text": "言ってましたよね", "reason": "quoted predicate must not be split between its connective and predicate"},
+    {"id": "display-dependent-002", "expectation": "forbidden", "left_text": "来るそう", "right_text": "ですから", "reason": "auxiliary and connective remain one linguistic dependency"},
+    {"id": "display-dependent-003", "expectation": "forbidden", "left_text": "まとめるときに", "right_text": "決めましょう", "reason": "subordinate phrase and main predicate remain together"},
+    {"id": "display-question-001", "expectation": "forbidden", "left_text": "言っています", "right_text": "か", "reason": "question particle must not become an orphan subtitle"},
+    {"id": "display-dependent-004", "expectation": "forbidden", "left_text": "言われます", "right_text": "が", "reason": "connective particle must not become an orphan subtitle"},
+    {"id": "display-dependent-005", "expectation": "forbidden", "left_text": "ないんです", "right_text": "よね", "reason": "sentence-final discourse suffix must remain attached"},
+    {"id": "display-dependent-006", "expectation": "forbidden", "left_text": "たまらない", "right_text": "んです", "reason": "explanatory suffix must remain attached"},
+    {"id": "display-safe-001", "expectation": "allowed", "left_text": "方法を試して", "right_text": "みましょう", "reason": "a long complete instruction may wrap at this learning-word boundary"}
+  ]
+}

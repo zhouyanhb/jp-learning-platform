@@ -64,8 +64,10 @@ exclamation marks protect that boundary from later subtitle merging.
 
 ## Connective clauses
 
-An adjacent clause ending in the connective forms `て` or `で` is joined to
-its following main clause when the gap and speaker agree. A perceptible pause
+An adjacent clause ending in the connective forms `て` or `で` may be joined to
+its following main clause when timing and linguistic evidence support it. The
+current domain model has no acoustic speaker identity, so it cannot establish
+that the speakers agree. A perceptible pause
 is represented with `、`; tightly contiguous morphology such as `話して` plus
 `います` is joined without punctuation.
 
@@ -77,12 +79,13 @@ Adjacent segments are merged when all of these conditions hold:
   `とき`, `場合`, or `ため`;
 - the gap is non-negative and no greater than the configured maximum;
 - the preceding sentence has no terminal punctuation;
-- both sentences belong to the same speaker, including the unlabeled case.
+- no configured linguistic turn-boundary veto applies.
 
 The merge combines sentence text, aligned words, and time ranges before
 subtitle construction. Remaining segment positions are reindexed from zero.
-The resolver does not merge across terminal punctuation, speaker changes, or
-long pauses.
+The resolver protects terminal punctuation, configured turn cues, and long
+pauses. These cues do not establish actual speaker identity; a real speaker
+change can still be merged when the available linguistic evidence misses it.
 
 For example:
 

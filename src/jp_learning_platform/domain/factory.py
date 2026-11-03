@@ -79,12 +79,16 @@ class DomainModelFactory:
         start_seconds: float,
         end_seconds: float,
         source_sentence_index: int | None = None,
+        start_char: int | None = None,
+        end_char: int | None = None,
     ) -> Subtitle:
         return Subtitle(
             index=index,
             text=text,
             time_range=self.create_time_range(start_seconds, end_seconds),
             source_sentence_index=source_sentence_index,
+            start_char=start_char,
+            end_char=end_char,
         )
 
     def create_document(

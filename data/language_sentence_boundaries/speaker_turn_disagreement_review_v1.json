@@ -1,0 +1,1016 @@
+{
+  "scope": "Three conflicting boundaries in one recording; compared original transcript, forced alignment, later sentence stage, two local diarization crops and a separate small ASR transcription. The assistant did not listen to audio.",
+  "source_audio": "input/source/2024年12月N2听力.mp3",
+  "source_audio_sha256": "3f5f3315f5617d6c25c7d3b461a8ba72985050b448a8a443f01aee3db4ba65bd",
+  "final_output": "output/jlpt-n2-shadow-exact/2024年12月N2听力.json",
+  "final_output_sha256": "532461fdcdf170249a9fa0f6e4cda94f34a8bf860525f142c1104ea6b6bb6255",
+  "source_stage_artifacts": {
+    "whisper": {
+      "path": "output/jlpt-n2-shadow-exact/.work/20261101_120820_740641/2024年12月N2听力/01_whisper.json",
+      "sha256": "ffe34ea6447f049f9ce15ce47446693d8f09b7872cd58802ade0a61a816e6b1b"
+    },
+    "aligned": {
+      "path": "output/jlpt-n2-shadow-exact/.work/20261101_120820_740641/2024年12月N2听力/02_align.json",
+      "sha256": "18e42ef31ddeeeb9590a4b698879113c955ed549be48e21c03a09b9b21048c11"
+    },
+    "sentence": {
+      "path": "output/jlpt-n2-shadow-exact/.work/20261101_120820_740641/2024年12月N2听力/05_sentence_boundary_resolution.json",
+      "sha256": "5fb2efad8c5eac0cbcdf933d073828f0104c6a0d25b5e5ce5a50ebc2aee60876"
+    }
+  },
+  "evaluation_files": {
+    "baseline_short": {
+      "path": "output/jlpt-n2-shadow-exact/speaker-shadow-reference-evaluation-112-v2.json",
+      "sha256": "ce410bdba1e56daee6923435295c2d093999bfe2262d269e7570299d9a53bc4b"
+    },
+    "alternate_short": {
+      "path": "output/jlpt-n2-shadow-exact/speaker-shadow-reference-evaluation-132-alternative-v1.json",
+      "sha256": "bddc669f69a1463e99748e5ae1642d015960e9a9d71d2bad97cdb2c22081990a"
+    },
+    "baseline_mixed": {
+      "path": "output/jlpt-n2-shadow-exact/speaker-shadow-reference-evaluation-2295-v2.json",
+      "sha256": "a9f9eacb1dc9e3c1986978cc525fe0171abf9ca2e8806bbe79c450972765881d"
+    },
+    "alternate_mixed": {
+      "path": "output/jlpt-n2-shadow-exact/speaker-shadow-reference-evaluation-2302-alternative-v1.json",
+      "sha256": "89eb36d6fe3daec1bfeec8cdd4d8c651b5a3eb8054d61b419b4e9c4341b04773"
+    },
+    "alternate_male": {
+      "path": "output/jlpt-n2-shadow-exact/speaker-shadow-reference-evaluation-2325-alternative-v1.json",
+      "sha256": "df2f9ea10581fc575a9287286de6eb2ec79813384c91e3f6877db4144170353e"
+    }
+  },
+  "local_asr": {
+    "path": "output/jlpt-n2-shadow-exact/speaker-audio-review/faster-whisper-small-review-v1.json",
+    "sha256": "4393c78558f77f558f800070ac2984e0543b4e13a850b664d63d133e5f060c2e",
+    "model": "Systran/faster-whisper-small",
+    "note": "Machine transcript only, not speaker or ground-truth timing."
+  },
+  "human_audio_confirmation": {
+    "status": "confirmed",
+    "case_id": "male_turn_338_339",
+    "relation": "different_speakers",
+    "scope": "user confirmed the relation between the two utterances, not the precise change timestamp or independent speaker IDs"
+  },
+  "cases": [
+    {
+      "id": "short_response_22_23_24",
+      "reference_lines": [
+        8,
+        9,
+        10
+      ],
+      "reference_speakers": [
+        "男",
+        "女",
+        "男"
+      ],
+      "source_anchor": "うん",
+      "whisper": [
+        {
+          "segment": 18,
+          "text": "うん",
+          "start_seconds": 138.58,
+          "end_seconds": 138.98
+        }
+      ],
+      "aligned": [
+        {
+          "segment": 18,
+          "text": "うん",
+          "start_seconds": 138.748,
+          "end_seconds": 138.896
+        }
+      ],
+      "sentence": [
+        {
+          "segment": 14,
+          "text": "うん",
+          "start_seconds": 138.748,
+          "end_seconds": 138.896
+        }
+      ],
+      "baseline": [
+        {
+          "left_subtitle": 22,
+          "right_subtitle": 23,
+          "reference": "different",
+          "dominant_overlap_observation": "same",
+          "agrees_with_reference": false
+        },
+        {
+          "left_subtitle": 23,
+          "right_subtitle": 24,
+          "reference": "different",
+          "dominant_overlap_observation": "same",
+          "agrees_with_reference": false
+        }
+      ],
+      "alternate": [
+        {
+          "left_subtitle": 22,
+          "right_subtitle": 23,
+          "reference": "different",
+          "dominant_overlap_observation": "same",
+          "agrees_with_reference": false
+        },
+        {
+          "left_subtitle": 23,
+          "right_subtitle": 24,
+          "reference": "different",
+          "dominant_overlap_observation": "same",
+          "agrees_with_reference": false
+        }
+      ],
+      "audio": {
+        "path": "output/jlpt-n2-shadow-exact/speaker-audio-review/short-response-136-143.wav",
+        "sha256": "7b93aaeb7867cc215f9f87f7f3d35a16dc1978d69e75dece7185e925467f3d3a",
+        "transcription": [
+          {
+            "start_seconds": 136.0,
+            "end_seconds": 140.04,
+            "text": "をみんなで見直すことになってたね うん",
+            "words": [
+              {
+                "word": "を",
+                "start_seconds": 136.0,
+                "end_seconds": 136.18,
+                "probability": 0.13129305839538574
+              },
+              {
+                "word": "み",
+                "start_seconds": 136.18,
+                "end_seconds": 136.42,
+                "probability": 0.7508867383003235
+              },
+              {
+                "word": "んな",
+                "start_seconds": 136.42,
+                "end_seconds": 136.6,
+                "probability": 0.9969167709350586
+              },
+              {
+                "word": "で",
+                "start_seconds": 136.6,
+                "end_seconds": 136.74,
+                "probability": 0.9732511043548584
+              },
+              {
+                "word": "見",
+                "start_seconds": 136.74,
+                "end_seconds": 136.88,
+                "probability": 0.9775183796882629
+              },
+              {
+                "word": "直",
+                "start_seconds": 136.88,
+                "end_seconds": 137.0,
+                "probability": 0.995469331741333
+              },
+              {
+                "word": "す",
+                "start_seconds": 137.0,
+                "end_seconds": 137.18,
+                "probability": 0.9948258996009827
+              },
+              {
+                "word": "こと",
+                "start_seconds": 137.18,
+                "end_seconds": 137.36,
+                "probability": 0.9259302020072937
+              },
+              {
+                "word": "にな",
+                "start_seconds": 137.36,
+                "end_seconds": 137.58,
+                "probability": 0.9830114841461182
+              },
+              {
+                "word": "って",
+                "start_seconds": 137.58,
+                "end_seconds": 137.8,
+                "probability": 0.9532583951950073
+              },
+              {
+                "word": "た",
+                "start_seconds": 137.8,
+                "end_seconds": 137.96,
+                "probability": 0.7176388502120972
+              },
+              {
+                "word": "ね",
+                "start_seconds": 137.96,
+                "end_seconds": 138.18,
+                "probability": 0.7937037944793701
+              },
+              {
+                "word": " う",
+                "start_seconds": 138.18,
+                "end_seconds": 138.9,
+                "probability": 0.5557053089141846
+              },
+              {
+                "word": "ん",
+                "start_seconds": 138.9,
+                "end_seconds": 140.04,
+                "probability": 0.8977835774421692
+              }
+            ]
+          },
+          {
+            "start_seconds": 140.04,
+            "end_seconds": 142.86,
+            "text": "あと残っているのは関係者に発表会の",
+            "words": [
+              {
+                "word": "あと",
+                "start_seconds": 140.04,
+                "end_seconds": 140.24,
+                "probability": 0.5033547282218933
+              },
+              {
+                "word": "残",
+                "start_seconds": 140.24,
+                "end_seconds": 140.52,
+                "probability": 0.9917275905609131
+              },
+              {
+                "word": "って",
+                "start_seconds": 140.52,
+                "end_seconds": 140.7,
+                "probability": 0.9678360819816589
+              },
+              {
+                "word": "いる",
+                "start_seconds": 140.7,
+                "end_seconds": 140.84,
+                "probability": 0.9984033703804016
+              },
+              {
+                "word": "のは",
+                "start_seconds": 140.84,
+                "end_seconds": 141.1,
+                "probability": 0.9718456268310547
+              },
+              {
+                "word": "関",
+                "start_seconds": 141.1,
+                "end_seconds": 141.64,
+                "probability": 0.9889886379241943
+              },
+              {
+                "word": "係",
+                "start_seconds": 141.64,
+                "end_seconds": 141.8,
+                "probability": 0.9980350136756897
+              },
+              {
+                "word": "者",
+                "start_seconds": 141.8,
+                "end_seconds": 141.96,
+                "probability": 0.9408444762229919
+              },
+              {
+                "word": "に",
+                "start_seconds": 141.96,
+                "end_seconds": 142.08,
+                "probability": 0.9502558708190918
+              },
+              {
+                "word": "発",
+                "start_seconds": 142.08,
+                "end_seconds": 142.32,
+                "probability": 0.9692228436470032
+              },
+              {
+                "word": "表",
+                "start_seconds": 142.32,
+                "end_seconds": 142.52,
+                "probability": 0.9849211573600769
+              },
+              {
+                "word": "会",
+                "start_seconds": 142.52,
+                "end_seconds": 142.7,
+                "probability": 0.9604119658470154
+              },
+              {
+                "word": "の",
+                "start_seconds": 142.7,
+                "end_seconds": 142.86,
+                "probability": 0.9377071261405945
+              }
+            ]
+          }
+        ]
+      },
+      "observed": "Both crops assign the cue a dominant label matching adjacent male-labelled cues; original aligned segment for うん is 138.748–138.896s while the final cue is 138.748–139.4s. Local ASR confirms the response text but its word timestamps disagree and do not identify the speaker.",
+      "conclusion": "speaker_identity_and_precise_timing_not_acoustically_confirmed"
+    },
+    {
+      "id": "mixed_labels_333_334_335",
+      "reference_lines": [
+        241,
+        242
+      ],
+      "reference_speakers": [
+        "男2",
+        "男1",
+        "男1"
+      ],
+      "source_anchor": "ああお客様も積極的に",
+      "whisper": [
+        {
+          "segment": 223,
+          "text": "ああお客様も積極的に席を空けてくれそうですね 今のスタッフの人数では対応が難しそうですが",
+          "start_seconds": 2308.41,
+          "end_seconds": 2316.45
+        }
+      ],
+      "aligned": [
+        {
+          "segment": 222,
+          "text": "ああお客様も積極的に席を空けてくれそうですね 今のスタッフの人数では対応が難しそうですが",
+          "start_seconds": 2308.41,
+          "end_seconds": 2316.33
+        }
+      ],
+      "sentence": [
+        {
+          "segment": 199,
+          "text": "ああお客様も積極的に席を空けてくれそうですね",
+          "start_seconds": 2308.41,
+          "end_seconds": 2313.443
+        }
+      ],
+      "baseline": [
+        {
+          "left_subtitle": 333,
+          "right_subtitle": 334,
+          "reference": "different",
+          "dominant_overlap_observation": "same",
+          "agrees_with_reference": false
+        },
+        {
+          "left_subtitle": 334,
+          "right_subtitle": 335,
+          "reference": "same",
+          "dominant_overlap_observation": "different",
+          "agrees_with_reference": false
+        }
+      ],
+      "alternate": [
+        {
+          "left_subtitle": 333,
+          "right_subtitle": 334,
+          "reference": "different",
+          "dominant_overlap_observation": "same",
+          "agrees_with_reference": false
+        },
+        {
+          "left_subtitle": 334,
+          "right_subtitle": 335,
+          "reference": "same",
+          "dominant_overlap_observation": "same",
+          "agrees_with_reference": true
+        }
+      ],
+      "audio": {
+        "path": "output/jlpt-n2-shadow-exact/speaker-audio-review/turn-conflict-2306-2319.wav",
+        "sha256": "34985e43300ab091642abb04c093b00845264d225d99c89c9ab1ad63ad230a0c",
+        "transcription": [
+          {
+            "start_seconds": 2306.0,
+            "end_seconds": 2312.16,
+            "text": "にするとか あお客様も積極的に席を開けてくれそうですね",
+            "words": [
+              {
+                "word": "に",
+                "start_seconds": 2306.0,
+                "end_seconds": 2306.22,
+                "probability": 0.2906533479690552
+              },
+              {
+                "word": "する",
+                "start_seconds": 2306.22,
+                "end_seconds": 2306.44,
+                "probability": 0.9707506895065308
+              },
+              {
+                "word": "とか",
+                "start_seconds": 2306.44,
+                "end_seconds": 2306.74,
+                "probability": 0.8151208758354187
+              },
+              {
+                "word": " あ",
+                "start_seconds": 2306.74,
+                "end_seconds": 2308.1,
+                "probability": 0.33011943101882935
+              },
+              {
+                "word": "お",
+                "start_seconds": 2308.1,
+                "end_seconds": 2309.16,
+                "probability": 0.42092645168304443
+              },
+              {
+                "word": "客",
+                "start_seconds": 2309.16,
+                "end_seconds": 2309.28,
+                "probability": 0.9909452199935913
+              },
+              {
+                "word": "様",
+                "start_seconds": 2309.28,
+                "end_seconds": 2309.54,
+                "probability": 0.6730659604072571
+              },
+              {
+                "word": "も",
+                "start_seconds": 2309.54,
+                "end_seconds": 2309.84,
+                "probability": 0.978966236114502
+              },
+              {
+                "word": "積",
+                "start_seconds": 2309.84,
+                "end_seconds": 2310.14,
+                "probability": 0.9945298731327057
+              },
+              {
+                "word": "極",
+                "start_seconds": 2310.14,
+                "end_seconds": 2310.34,
+                "probability": 0.9996261298656464
+              },
+              {
+                "word": "的",
+                "start_seconds": 2310.34,
+                "end_seconds": 2310.5,
+                "probability": 0.9972308278083801
+              },
+              {
+                "word": "に",
+                "start_seconds": 2310.5,
+                "end_seconds": 2310.74,
+                "probability": 0.9971344470977783
+              },
+              {
+                "word": "席",
+                "start_seconds": 2310.74,
+                "end_seconds": 2310.9,
+                "probability": 0.9410207271575928
+              },
+              {
+                "word": "を",
+                "start_seconds": 2310.9,
+                "end_seconds": 2311.16,
+                "probability": 0.9878807067871094
+              },
+              {
+                "word": "開",
+                "start_seconds": 2311.16,
+                "end_seconds": 2311.34,
+                "probability": 0.7672213315963745
+              },
+              {
+                "word": "けて",
+                "start_seconds": 2311.34,
+                "end_seconds": 2311.46,
+                "probability": 0.9872984290122986
+              },
+              {
+                "word": "く",
+                "start_seconds": 2311.46,
+                "end_seconds": 2311.62,
+                "probability": 0.983695387840271
+              },
+              {
+                "word": "れ",
+                "start_seconds": 2311.62,
+                "end_seconds": 2311.72,
+                "probability": 0.996533989906311
+              },
+              {
+                "word": "そうですね",
+                "start_seconds": 2311.72,
+                "end_seconds": 2312.16,
+                "probability": 0.922002375125885
+              }
+            ]
+          },
+          {
+            "start_seconds": 2313.08,
+            "end_seconds": 2318.92,
+            "text": "今のスタッフの人数では多様が難しそうですが やっぱり席を増やすのが",
+            "words": [
+              {
+                "word": "今",
+                "start_seconds": 2313.08,
+                "end_seconds": 2313.48,
+                "probability": 0.5819310545921326
+              },
+              {
+                "word": "の",
+                "start_seconds": 2313.48,
+                "end_seconds": 2313.66,
+                "probability": 0.9837000966072083
+              },
+              {
+                "word": "ス",
+                "start_seconds": 2313.66,
+                "end_seconds": 2313.86,
+                "probability": 0.9711573719978333
+              },
+              {
+                "word": "タ",
+                "start_seconds": 2313.86,
+                "end_seconds": 2313.96,
+                "probability": 0.9920136332511902
+              },
+              {
+                "word": "ッ",
+                "start_seconds": 2313.96,
+                "end_seconds": 2314.02,
+                "probability": 0.9910092353820801
+              },
+              {
+                "word": "フ",
+                "start_seconds": 2314.02,
+                "end_seconds": 2314.1,
+                "probability": 0.9961773157119751
+              },
+              {
+                "word": "の",
+                "start_seconds": 2314.1,
+                "end_seconds": 2314.22,
+                "probability": 0.9886416792869568
+              },
+              {
+                "word": "人",
+                "start_seconds": 2314.22,
+                "end_seconds": 2314.38,
+                "probability": 0.8829833269119263
+              },
+              {
+                "word": "数",
+                "start_seconds": 2314.38,
+                "end_seconds": 2314.56,
+                "probability": 0.987616240978241
+              },
+              {
+                "word": "では",
+                "start_seconds": 2314.56,
+                "end_seconds": 2314.8,
+                "probability": 0.9577434062957764
+              },
+              {
+                "word": "多",
+                "start_seconds": 2314.8,
+                "end_seconds": 2315.06,
+                "probability": 0.6033874750137329
+              },
+              {
+                "word": "様",
+                "start_seconds": 2315.06,
+                "end_seconds": 2315.26,
+                "probability": 0.9435450434684753
+              },
+              {
+                "word": "が",
+                "start_seconds": 2315.26,
+                "end_seconds": 2315.4,
+                "probability": 0.8914160132408142
+              },
+              {
+                "word": "難",
+                "start_seconds": 2315.4,
+                "end_seconds": 2315.6,
+                "probability": 0.8998481035232544
+              },
+              {
+                "word": "し",
+                "start_seconds": 2315.6,
+                "end_seconds": 2315.88,
+                "probability": 0.9868387579917908
+              },
+              {
+                "word": "そう",
+                "start_seconds": 2315.88,
+                "end_seconds": 2316.0,
+                "probability": 0.8335140347480774
+              },
+              {
+                "word": "です",
+                "start_seconds": 2316.0,
+                "end_seconds": 2316.2,
+                "probability": 0.9314041137695312
+              },
+              {
+                "word": "が",
+                "start_seconds": 2316.2,
+                "end_seconds": 2316.44,
+                "probability": 0.9549011588096619
+              },
+              {
+                "word": " や",
+                "start_seconds": 2316.44,
+                "end_seconds": 2317.12,
+                "probability": 0.1623731255531311
+              },
+              {
+                "word": "っぱ",
+                "start_seconds": 2317.12,
+                "end_seconds": 2317.4,
+                "probability": 0.9661383032798767
+              },
+              {
+                "word": "り",
+                "start_seconds": 2317.4,
+                "end_seconds": 2317.62,
+                "probability": 0.9997554421424866
+              },
+              {
+                "word": "席",
+                "start_seconds": 2317.62,
+                "end_seconds": 2318.08,
+                "probability": 0.934135913848877
+              },
+              {
+                "word": "を",
+                "start_seconds": 2318.08,
+                "end_seconds": 2318.32,
+                "probability": 0.9910261034965515
+              },
+              {
+                "word": "増",
+                "start_seconds": 2318.32,
+                "end_seconds": 2318.46,
+                "probability": 0.9626810550689697
+              },
+              {
+                "word": "や",
+                "start_seconds": 2318.46,
+                "end_seconds": 2318.58,
+                "probability": 0.9878865480422974
+              },
+              {
+                "word": "す",
+                "start_seconds": 2318.58,
+                "end_seconds": 2318.7,
+                "probability": 0.9836559295654297
+              },
+              {
+                "word": "の",
+                "start_seconds": 2318.7,
+                "end_seconds": 2318.82,
+                "probability": 0.9843353033065796
+              },
+              {
+                "word": "が",
+                "start_seconds": 2318.82,
+                "end_seconds": 2318.92,
+                "probability": 0.9654022455215454
+              }
+            ]
+          }
+        ]
+      },
+      "observed": "In the 40-second crop, cue 334 overlaps two local labels and the dominant-label relations disagree with reference for both boundaries. In the shorter crop, 334 and 335 share a label as reference expects, but 333 and 334 still share a label despite a reference turn. IDs are local to each crop and cannot be matched by name.",
+      "conclusion": "crop_sensitive_speaker_clustering_and_alignment_uncertain"
+    },
+    {
+      "id": "male_turn_338_339",
+      "reference_lines": [
+        244,
+        245
+      ],
+      "reference_speakers": [
+        "男2",
+        "男1"
+      ],
+      "source_anchor": "席と席の間が狭くなってしまいますよね",
+      "whisper": [
+        {
+          "segment": 225,
+          "text": "席と席の間が狭くなってしまいますよね うーんそうですね",
+          "start_seconds": 2325.81,
+          "end_seconds": 2331.15
+        }
+      ],
+      "aligned": [
+        {
+          "segment": 224,
+          "text": "席と席の間が狭くなってしまいますよね うーんそうですね",
+          "start_seconds": 2325.971,
+          "end_seconds": 2331.15
+        }
+      ],
+      "sentence": [
+        {
+          "segment": 201,
+          "text": "席と席の間が狭くなってしまいますよね",
+          "start_seconds": 2325.971,
+          "end_seconds": 2329.805
+        }
+      ],
+      "baseline": [
+        {
+          "left_subtitle": 338,
+          "right_subtitle": 339,
+          "reference": "different",
+          "dominant_overlap_observation": "same",
+          "agrees_with_reference": false
+        }
+      ],
+      "alternate": [
+        {
+          "left_subtitle": 338,
+          "right_subtitle": 339,
+          "reference": "different",
+          "dominant_overlap_observation": "same",
+          "agrees_with_reference": false
+        }
+      ],
+      "audio": {
+        "path": "output/jlpt-n2-shadow-exact/speaker-audio-review/male-transition-2324-2336.wav",
+        "sha256": "c20b1e619fb6b615699e8cccd41fc2b3a69e90735915148cff6ebdd5856bd4bd",
+        "transcription": [
+          {
+            "start_seconds": 2324.0,
+            "end_seconds": 2324.78,
+            "text": "ないでしょうか",
+            "words": [
+              {
+                "word": "ない",
+                "start_seconds": 2324.0,
+                "end_seconds": 2324.2,
+                "probability": 0.6433594226837158
+              },
+              {
+                "word": "でしょう",
+                "start_seconds": 2324.2,
+                "end_seconds": 2324.48,
+                "probability": 0.9809377789497375
+              },
+              {
+                "word": "か",
+                "start_seconds": 2324.48,
+                "end_seconds": 2324.78,
+                "probability": 0.9863690137863159
+              }
+            ]
+          },
+          {
+            "start_seconds": 2325.74,
+            "end_seconds": 2328.62,
+            "text": "席と席の間が狭くなってしまいますよね",
+            "words": [
+              {
+                "word": "席",
+                "start_seconds": 2325.74,
+                "end_seconds": 2326.14,
+                "probability": 0.5258435886353254
+              },
+              {
+                "word": "と",
+                "start_seconds": 2326.14,
+                "end_seconds": 2326.36,
+                "probability": 0.970784068107605
+              },
+              {
+                "word": "席",
+                "start_seconds": 2326.36,
+                "end_seconds": 2326.6,
+                "probability": 0.9738626778125763
+              },
+              {
+                "word": "の",
+                "start_seconds": 2326.6,
+                "end_seconds": 2326.76,
+                "probability": 0.9853353500366211
+              },
+              {
+                "word": "間",
+                "start_seconds": 2326.76,
+                "end_seconds": 2326.96,
+                "probability": 0.9900872111320496
+              },
+              {
+                "word": "が",
+                "start_seconds": 2326.96,
+                "end_seconds": 2327.22,
+                "probability": 0.6308974027633667
+              },
+              {
+                "word": "狭",
+                "start_seconds": 2327.22,
+                "end_seconds": 2327.38,
+                "probability": 0.926088809967041
+              },
+              {
+                "word": "く",
+                "start_seconds": 2327.38,
+                "end_seconds": 2327.58,
+                "probability": 0.9993270635604858
+              },
+              {
+                "word": "な",
+                "start_seconds": 2327.58,
+                "end_seconds": 2327.7,
+                "probability": 0.9896747469902039
+              },
+              {
+                "word": "って",
+                "start_seconds": 2327.7,
+                "end_seconds": 2327.84,
+                "probability": 0.9776827692985535
+              },
+              {
+                "word": "しま",
+                "start_seconds": 2327.84,
+                "end_seconds": 2328.02,
+                "probability": 0.985848069190979
+              },
+              {
+                "word": "います",
+                "start_seconds": 2328.02,
+                "end_seconds": 2328.34,
+                "probability": 0.9725659489631653
+              },
+              {
+                "word": "よね",
+                "start_seconds": 2328.34,
+                "end_seconds": 2328.62,
+                "probability": 0.9594273567199707
+              }
+            ]
+          },
+          {
+            "start_seconds": 2329.62,
+            "end_seconds": 2331.2,
+            "text": "うーんそうですね",
+            "words": [
+              {
+                "word": "う",
+                "start_seconds": 2329.62,
+                "end_seconds": 2330.02,
+                "probability": 0.2582872807979584
+              },
+              {
+                "word": "ーん",
+                "start_seconds": 2330.02,
+                "end_seconds": 2330.42,
+                "probability": 0.9183974266052246
+              },
+              {
+                "word": "そうですね",
+                "start_seconds": 2330.42,
+                "end_seconds": 2331.2,
+                "probability": 0.8678856492042542
+              }
+            ]
+          },
+          {
+            "start_seconds": 2331.86,
+            "end_seconds": 2335.98,
+            "text": "スタッフを増やすことにしてお客様に進んで席を",
+            "words": [
+              {
+                "word": "ス",
+                "start_seconds": 2331.86,
+                "end_seconds": 2332.26,
+                "probability": 0.2700985372066498
+              },
+              {
+                "word": "タ",
+                "start_seconds": 2332.26,
+                "end_seconds": 2332.42,
+                "probability": 0.9666373133659363
+              },
+              {
+                "word": "ッ",
+                "start_seconds": 2332.42,
+                "end_seconds": 2332.46,
+                "probability": 0.9591194987297058
+              },
+              {
+                "word": "フ",
+                "start_seconds": 2332.46,
+                "end_seconds": 2332.62,
+                "probability": 0.9973334074020386
+              },
+              {
+                "word": "を",
+                "start_seconds": 2332.62,
+                "end_seconds": 2332.76,
+                "probability": 0.9879149198532104
+              },
+              {
+                "word": "増",
+                "start_seconds": 2332.76,
+                "end_seconds": 2332.92,
+                "probability": 0.9842990338802338
+              },
+              {
+                "word": "や",
+                "start_seconds": 2332.92,
+                "end_seconds": 2333.04,
+                "probability": 0.9953041076660156
+              },
+              {
+                "word": "す",
+                "start_seconds": 2333.04,
+                "end_seconds": 2333.16,
+                "probability": 0.9990712404251099
+              },
+              {
+                "word": "こと",
+                "start_seconds": 2333.16,
+                "end_seconds": 2333.3,
+                "probability": 0.916808009147644
+              },
+              {
+                "word": "に",
+                "start_seconds": 2333.3,
+                "end_seconds": 2333.5,
+                "probability": 0.9969266057014465
+              },
+              {
+                "word": "して",
+                "start_seconds": 2333.5,
+                "end_seconds": 2333.7,
+                "probability": 0.9888123273849487
+              },
+              {
+                "word": "お",
+                "start_seconds": 2333.7,
+                "end_seconds": 2334.32,
+                "probability": 0.967083752155304
+              },
+              {
+                "word": "客",
+                "start_seconds": 2334.32,
+                "end_seconds": 2334.46,
+                "probability": 0.9983483552932739
+              },
+              {
+                "word": "様",
+                "start_seconds": 2334.46,
+                "end_seconds": 2334.74,
+                "probability": 0.697665810585022
+              },
+              {
+                "word": "に",
+                "start_seconds": 2334.74,
+                "end_seconds": 2334.96,
+                "probability": 0.9778414964675903
+              },
+              {
+                "word": "進",
+                "start_seconds": 2334.96,
+                "end_seconds": 2335.24,
+                "probability": 0.9782037734985352
+              },
+              {
+                "word": "んで",
+                "start_seconds": 2335.24,
+                "end_seconds": 2335.52,
+                "probability": 0.9832178354263306
+              },
+              {
+                "word": "席",
+                "start_seconds": 2335.52,
+                "end_seconds": 2335.78,
+                "probability": 0.9843823909759521
+              },
+              {
+                "word": "を",
+                "start_seconds": 2335.78,
+                "end_seconds": 2335.98,
+                "probability": 0.9607086181640625
+              }
+            ]
+          }
+        ]
+      },
+      "observed": "Original and aligned transcript combine the two utterances in one segment; sentence-boundary stage splits them, and final cues 338 and 339 remain separate. Both diarization crops assign the two cues the same local label, unlike the reference. The aligned final ね extends 2328.52–2329.80s, whereas the separate small model gives よね approximately 2328.34–2328.62s; both are estimates.",
+      "conclusion": "different_speakers_user_confirmed_exact_boundary_and_model_mismatch_unresolved",
+      "human_confirmation": "用户确认「席と席の間が狭くなってしまいますよね／うーん、そうですね」由不同的人说。",
+      "speaker_embedding_check": {
+        "path": "output/jlpt-n2-shadow-exact/speaker-audio-review/ecapa-similarity-investigation-v1.json",
+        "sha256": "2bef2817aaad5f823de5d309c0ef201bdbd1a9c13d46518100ec5641e4dea906",
+        "model": "speechbrain/spkrec-ecapa-voxceleb",
+        "conclusion": "参考稿标注的同人和不同人锚点相似度范围重叠，短回应声纹无法可靠确定身份，不设阈值。"
+      }
+    }
+  ],
+  "limitations": [
+    "Reference speaker labels are text evidence, not independent verification of audio.",
+    "Crop-local diarization IDs are not consistent across crops; compare only within-crop relationships.",
+    "The shorter crop is not an independent model; changes cannot isolate clustering versus edge effects.",
+    "Forced and ASR word times may stretch into silence or overlap; no exact boundary is confirmed.",
+    "No transcript, subtitle, speaker policy or merge rule changed."
+  ]
+}

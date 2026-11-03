@@ -16,6 +16,14 @@ receives a `SubtitleBuildRequest` containing:
 
 The builder returns a `SubtitleBuild`.
 
+## Source Ranges
+
+Every subtitle built from a sentence records where it came from:
+`source_sentence_index` plus a half-open character range `start_char` /
+`end_char` into that sentence's text. When a long sentence is split into half
+sentences, the ranges tile the sentence exactly. The domain validator enforces
+this concatenation invariant; see `docs/listening-json-schema.md`.
+
 ## Build Output
 
 `SubtitleBuild` contains the source path and built domain `Subtitle` objects.

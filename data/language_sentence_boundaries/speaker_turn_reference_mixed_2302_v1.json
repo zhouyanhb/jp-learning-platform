@@ -1,0 +1,37 @@
+{
+  "scope": "Subset of previously checked reference anchors for a second crop; not independent labels.",
+  "final_output": "output/jlpt-n2-shadow-exact/2024年12月N2听力.json",
+  "reference": "input/source-text1/2024年12月日语N2听力.md",
+  "annotations": [
+    {
+      "subtitle_index": 333,
+      "reference_line": 241,
+      "anchor": "スタッフ"
+    },
+    {
+      "subtitle_index": 334,
+      "reference_line": 242,
+      "anchor": "お客様も積極的に"
+    },
+    {
+      "subtitle_index": 335,
+      "reference_line": 242,
+      "anchor": "今のスタッフの人数"
+    },
+    {
+      "subtitle_index": 336,
+      "reference_line": 243,
+      "anchor": "やっぱり席を増やす"
+    },
+    {
+      "subtitle_index": 337,
+      "reference_line": 243,
+      "anchor": "今の広さのまま"
+    }
+  ],
+  "limitations": [
+    "Reference labels and cue text correspond but have not been independently re-listened to at every boundary.",
+    "Time ranges come from alignment and may cross speaker boundaries or silence.",
+    "One conversation only; repeated speakers and boundaries are not independent samples."
+  ]
+}

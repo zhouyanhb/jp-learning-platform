@@ -11,6 +11,7 @@ from typing import Any
 import unicodedata
 
 from jp_learning_platform.domain import Segment, Sentence, TimeRange, Word
+from jp_learning_platform.infrastructure.analysis_environment import sudachi_environment_identity
 from jp_learning_platform.infrastructure.pipeline_config import (
     DEFAULT_WHISPER_TRANSCRIPTION_CONFIG,
 )
@@ -135,6 +136,10 @@ class _ShortRetryAttempt:
 @dataclass(slots=True)
 class FasterWhisperTranscriber:
     """Transcribe Japanese audio into word-aware domain segments."""
+
+    def cache_fingerprint_identity(self) -> str:
+        """Retry decisions use Sudachi even when other morphology is disabled."""
+        return sudachi_environment_identity()
 
     model_size: str = DEFAULT_WHISPER_MODEL_SIZE
     language: str = DEFAULT_WHISPER_LANGUAGE

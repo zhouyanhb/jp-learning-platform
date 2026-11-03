@@ -25,6 +25,7 @@ from jp_learning_platform.infrastructure.homophone_resolver import (
     _context_probe_verification,
     _inflected_surface_from_lemma,
     _plausible_asr_reading_variant,
+    _reject_document_conflicts,
     _unambiguous_confirmed_replacements,
 )
 from jp_learning_platform.workflow import (
@@ -497,6 +498,189 @@ def test_document_confirmation_keeps_candidate_below_original() -> None:
 
     assert not propagated.accepted
     assert propagated.selected_text == "懲戒"
+
+
+def test_document_conflict_vetoes_replacement_when_another_context_favors_original() -> None:
+    accepted = HomophoneResolutionDecision(
+        segment_position=236,
+        sentence_index=0,
+        original_text="会場",
+        selected_text="回状",
+        reading="かいじょう",
+        accepted=True,
+        reason="accepted_same_reading_context",
+        original_score=0.00001249,
+        selected_score=0.00206558,
+        candidates=(HomophoneCandidateScore("回状", "かいじょう", 0.00206558),),
+    )
+    original_supported = HomophoneResolutionDecision(
+        segment_position=235,
+        sentence_index=0,
+        original_text="会場",
+        selected_text="会場",
+        reading="かいじょう",
+        accepted=False,
+        reason="candidate_score_too_low",
+        original_score=0.260271,
+        selected_score=0.00002041,
+        candidates=(HomophoneCandidateScore("回状", "かいじょう", 0.00002041),),
+    )
+    repeated_acceptance = HomophoneResolutionDecision(
+        segment_position=239,
+        sentence_index=0,
+        original_text="会場",
+        selected_text="回状",
+        reading="かいじょう",
+        accepted=True,
+        reason="accepted_same_reading_context",
+        original_score=0.00000415,
+        selected_score=0.00266697,
+        candidates=(HomophoneCandidateScore("回状", "かいじょう", 0.00266697),),
+    )
+
+    result = _reject_document_conflicts(
+        (accepted, repeated_acceptance, original_supported),
+        min_candidate_score=0.0001,
+        score_margin=0.0,
+    )
+
+    assert not result[0].accepted
+    assert result[0].selected_text == "会場"
+    assert result[0].reason == "conflicting_document_context_evidence"
+    assert not result[1].accepted
+    assert result[1].selected_text == "会場"
+    assert result[2] == original_supported
+
+
+def test_document_conflict_does_not_treat_candidate_supported_rejection_as_counterevidence() -> None:
+    accepted = HomophoneResolutionDecision(
+        segment_position=0,
+        sentence_index=0,
+        original_text="懲戒",
+        selected_text="聴解",
+        reading="ちょうかい",
+        accepted=True,
+        reason="accepted_same_reading_context",
+        original_score=0.001,
+        selected_score=0.8,
+        candidates=(HomophoneCandidateScore("聴解", "ちょうかい", 0.8),),
+    )
+    high_confidence_rejection = HomophoneResolutionDecision(
+        segment_position=1,
+        sentence_index=0,
+        original_text="懲戒",
+        selected_text="懲戒",
+        reading="ちょうかい",
+        accepted=False,
+        reason="high_asr_confidence_requires_stronger_context",
+        original_score=0.001,
+        selected_score=0.8,
+        candidates=(HomophoneCandidateScore("聴解", "ちょうかい", 0.8),),
+    )
+
+    result = _reject_document_conflicts(
+        (accepted, high_confidence_rejection),
+        min_candidate_score=0.0001,
+        score_margin=0.0,
+    )
+
+    assert result[0] == accepted
+    assert result[1] == high_confidence_rejection
+
+
+def test_document_conflict_does_not_veto_a_single_contextual_acceptance() -> None:
+    accepted = HomophoneResolutionDecision(
+        segment_position=0,
+        sentence_index=0,
+        original_text="呼ん",
+        selected_text="読ん",
+        reading="よん",
+        accepted=True,
+        reason="accepted_same_reading_context",
+        original_score=0.001,
+        selected_score=0.2,
+        candidates=(HomophoneCandidateScore("読ん", "よん", 0.2),),
+    )
+    original_supported = HomophoneResolutionDecision(
+        segment_position=1,
+        sentence_index=0,
+        original_text="呼ん",
+        selected_text="呼ん",
+        reading="よん",
+        accepted=False,
+        reason="candidate_score_too_low",
+        original_score=0.2,
+        selected_score=0.001,
+        candidates=(HomophoneCandidateScore("読ん", "よん", 0.001),),
+    )
+
+    result = _reject_document_conflicts(
+        (accepted, original_supported),
+        min_candidate_score=0.0001,
+        score_margin=0.0,
+    )
+
+    assert result[0] == accepted
+
+
+def test_homophone_resolver_preserves_original_when_same_mapping_conflicts_across_document() -> None:
+    strong_candidate_text = "第2会場では体操を紹介します"
+    strong_original_text = "館内には4つの会場がございます"
+
+    class ContextualCandidateGenerator:
+        def candidates_for(self, sentence_text: str, target: HomophoneTarget):
+            return (HomophoneLanguageModelCandidate("回状", 0.2),)
+
+        def score_for(
+            self,
+            sentence_text: str,
+            target: HomophoneTarget,
+            replacement_text: str,
+        ) -> float:
+            if sentence_text == strong_candidate_text:
+                return 0.001 if replacement_text == "会場" else 0.2
+            return 0.26 if replacement_text == "会場" else 0.00002
+
+    analyzer = FakeAnalyzer(
+        tokens={
+            strong_candidate_text: (("会場", "かいじょう", _GENERAL_NOUN_POS),),
+            strong_original_text: (("会場", "かいじょう", _GENERAL_NOUN_POS),),
+        },
+        single_tokens={
+            "会場": ("かいじょう", _GENERAL_NOUN_POS),
+            "回状": ("かいじょう", _GENERAL_NOUN_POS),
+        },
+    )
+
+    def make_segment(position: int, text: str) -> Segment:
+        word = Word("会場", TimeRange(position + 0.2, position + 0.6), 0.7)
+        sentence = Sentence(text, TimeRange(position, position + 1), (word,))
+        return Segment(position, text, sentence.time_range, (sentence,))
+
+    segments = (
+        make_segment(0, strong_candidate_text),
+        make_segment(1, strong_candidate_text),
+        make_segment(2, strong_original_text),
+    )
+    request = HomophoneResolutionRequest(
+        source_path=Path("lesson.mp3"),
+        working_directory=Path("work"),
+        run_id="run-001",
+        segments=segments,
+    )
+
+    result = BertHomophoneResolver(
+        candidate_generator=ContextualCandidateGenerator(),
+        analyzer=analyzer,
+    ).resolve(request)
+
+    assert tuple(segment.text for segment in result.segments) == tuple(
+        segment.text for segment in segments
+    )
+    assert result.decisions[0].reason == "conflicting_document_context_evidence"
+    assert result.decisions[1].reason == "conflicting_document_context_evidence"
+    assert not result.decisions[0].accepted
+    assert not result.decisions[1].accepted
 
 
 def test_homophone_resolver_rejects_different_reading_candidate() -> None:
@@ -1208,3 +1392,68 @@ def test_inflected_lexical_candidates_include_near_reading_lemma_in_shadow() -> 
     )
 
     assert generator.inflected_lexical_candidates_for(target) == ("描い",)
+
+
+def test_dependency_rejection_preserves_original_and_marks_review():
+    from jp_learning_platform.infrastructure.dependency_homophone_verifier import DependencyVerification
+    class Verifier:
+        def verify(self,*args):return DependencyVerification(False,'dependency_context_inconclusive',('nsubj:test',),1.02)
+    resolver=_resolver((HomophoneLanguageModelCandidate(text='聴解',score=.8),),original_score=.01)
+    resolver.syntax_verifier=Verifier()
+    resolver.dependency_audit_only=False
+    original=_segment('2021年第2回日本語能力試験 懲戒N2')
+    result=resolver.resolve(_request(original))
+    assert result.segments[0].text==original.text
+    assert result.decisions[0].review_required
+    assert result.decisions[0].dependency_context_ratio==1.02
+    assert 'homophone_review_required' in result.segments[0].sentences[0].anomaly_kinds
+    assert resolver._propagate_decision(result.decisions[0],{'懲戒':'聴解'})==result.decisions[0]
+
+
+def test_close_candidates_cannot_force_replacement():
+    class Verifier:
+        def verify(self,*args):raise AssertionError('ambiguous ranking must stop first')
+    resolver=_resolver((HomophoneLanguageModelCandidate(text='聴解',score=.8),
+                        HomophoneLanguageModelCandidate(text='懲戒',score=.79)),original_score=.01)
+    # A distinct alternative with the same reading is necessary for ambiguity.
+    resolver.analyzer.single_tokens['町会']=('ちょうかい',_NOUN_POS)
+    resolver.candidate_generator.candidates['懲戒']=(HomophoneLanguageModelCandidate('聴解',.8),HomophoneLanguageModelCandidate('町会',.79))
+    resolver.syntax_verifier=Verifier()
+    resolver.dependency_audit_only=False
+    result=resolver.resolve(_request(_segment('2021年第2回日本語能力試験 懲戒N2')))
+    assert not result.decisions[0].accepted
+    assert result.decisions[0].reason=='ambiguous_context_candidates'
+
+
+def test_inflected_candidates_enter_active_resolution_with_dependency_evidence():
+    from jp_learning_platform.infrastructure.dependency_homophone_verifier import DependencyVerification
+    class Generator(FakeCandidateGenerator):
+        def lexical_candidates_for(self,target):return ()
+        def original_scores_for(self,text,targets):return tuple(.01 for _ in targets)
+        def inflected_lexical_candidates_for(self,target):return ('聴解',)
+        def scores_for_replacements(self,requests):return tuple(tuple(.8 for _ in r.replacements) for r in requests)
+    class Verifier:
+        def verify(self,*args):return DependencyVerification(True,'dependency_context_supported',('obj:test',),2.)
+    resolver=_resolver((),original_score=.01)
+    resolver.candidate_generator=Generator(candidates={},scores={'懲戒':.01})
+    resolver.syntax_verifier=Verifier()
+    resolver.dependency_audit_only=False
+    result=resolver.resolve(_request(_segment('2021年第2回日本語能力試験 懲戒N2')))
+    assert result.decisions[0].accepted
+    assert result.decisions[0].dependency_reason=='dependency_context_supported'
+    assert '聴解' in result.segments[0].text
+
+
+def test_dependency_audit_does_not_veto_legacy_correction_or_suppress_learning():
+    from jp_learning_platform.infrastructure.dependency_homophone_verifier import DependencyVerification
+    class Audit:
+        def verify(self,*args):return DependencyVerification(False,'dependency_role_changed')
+    resolver=_resolver((HomophoneLanguageModelCandidate('聴解',.8),),original_score=.01)
+    resolver.syntax_verifier=Audit()
+    assert resolver.dependency_audit_only
+    result=resolver.resolve(_request(_segment('2021年第2回日本語能力試験 懲戒N2')))
+    assert result.decisions[0].accepted
+    assert not result.decisions[0].review_required
+    assert result.decisions[0].dependency_reason=='dependency_role_changed'
+    assert '聴解' in result.segments[0].text
+    assert 'homophone_review_required' not in result.segments[0].sentences[0].anomaly_kinds

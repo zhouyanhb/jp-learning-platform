@@ -63,8 +63,8 @@ def test_validator_accepts_consistent_document() -> None:
             factory.create_segment(1, "second", 1.0, 2.0),
         ),
         subtitles=(
-            factory.create_subtitle(1, "first", 0.0, 1.0),
-            factory.create_subtitle(2, "second", 1.0, 2.0),
+            factory.create_subtitle(1, "first", 0.0, 1.0, 0, 0, 5),
+            factory.create_subtitle(2, "second", 1.0, 2.0, 1, 0, 6),
         ),
     )
 
@@ -142,7 +142,7 @@ def test_validator_allows_punctuation_gaps_between_learning_words() -> None:
         (Segment(0, sentence.text, time_range, (sentence,)),),
     )
 
-    assert DocumentValidator().validate(document).is_valid
+    assert DocumentValidator(require_source_ranges=False).validate(document).is_valid
 
 
 def test_validator_rejects_lexical_gaps_between_learning_words() -> None:

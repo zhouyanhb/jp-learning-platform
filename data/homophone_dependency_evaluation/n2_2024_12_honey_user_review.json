@@ -1,0 +1,48 @@
+{
+  "id": "n2-2024-12-honey-124",
+  "reference_file": "input/source-text1/2024年12月日语N2听力.md",
+  "reference_line": 122,
+  "reference_text": "日本では8世紀の書物にハチミツに関する記録がありますが、ハチミツは長い間一部の人しか口にできない貴重なものでした。明治になると育てやすいとされる西洋ミツバチという種類の蜂が輸入され、ハチミツが採りやすくなったことで一般の人の間でも一気に普及したのです。",
+  "homophone_artifact": "output/jlpt-n2-shadow-exact/.work/20261101_120820_740641/2024年12月N2听力/04_homophone_resolution.json",
+  "homophone_artifact_sha256": "dd045b944ba610b684d9a3b8fbdbf9078dd811d61be4738cbaa824d60e3029d8",
+  "segment_position": 124,
+  "sentence_index": 0,
+  "target_start": 38,
+  "target_end": 40,
+  "source_sentence": "明治になると、育てやすいとされる西洋ミツバチという種類の蜂が輸入され、蜂蜜が取りやすくなったことで、一般の人の間でも一気に普及したのです。",
+  "source_surface": "取り",
+  "reference_surface": "採り",
+  "user_confirmed_constraint": "取り／採り不能互换",
+  "reference_observation": "用户确认此句正确文案是「蜂蜜が採りやすくなった」；当前输出为「取りやすく」。",
+  "formal_decision": {
+    "accepted": false,
+    "asr_confidence": 0.999,
+    "candidates": [
+      {
+        "reading": "とり",
+        "score": 0.00014167051995173097,
+        "text": "撮り"
+      }
+    ],
+    "dependency_context_ratio": null,
+    "dependency_evidence": [],
+    "dependency_reason": null,
+    "original_score": 0.08791483938694,
+    "original_text": "取り",
+    "reading": "とり",
+    "reason": "candidate_not_better_than_original",
+    "review_required": false,
+    "score_ratio": 0.0016114517291921087,
+    "segment_position": 124,
+    "selected_score": 0.00014167051995173097,
+    "selected_text": "取り",
+    "sentence_index": 0,
+    "target_end": 40,
+    "target_start": 38
+  },
+  "status": "confirmed_reference_replacement_pending_general_candidate_investigation",
+  "evidence_scope": "同音词用字差异不能靠音频确定；不得作为固定替换规则。",
+  "user_confirmed_correct_surface": "採り",
+  "user_confirmation_scope": "此句「蜂蜜が採りやすくなった」的正确文案",
+  "human_label": "应替换"
+}

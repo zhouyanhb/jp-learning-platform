@@ -29,6 +29,8 @@ from jp_learning_platform.workflow.subtitle_validator_stage import (
     SubtitleValidationRequest,
 )
 
+from jp_learning_platform.domain.subtitle_source import is_presentation_punctuation
+
 DEFAULT_MERGE_GAP_SECONDS = DEFAULT_SUBTITLE_MERGE_CONFIG.max_gap_seconds
 DEFAULT_MERGE_MAX_CHARS = DEFAULT_SUBTITLE_MERGE_CONFIG.max_chars
 DEFAULT_MERGE_MAX_DURATION_SECONDS = (
@@ -53,6 +55,8 @@ class ConservativeSubtitleMerger:
             raise TypeError("request must be a SubtitleMergeRequest.")
 
         merged: list[Subtitle] = []
+        sentences = tuple(sentence for segment in request.segments for sentence in segment.sentences)
+        protected_by_sentence: dict[int, set[int]] = {}
         index = 0
         while index < len(request.subtitles):
             current = request.subtitles[index]
@@ -61,7 +65,8 @@ class ConservativeSubtitleMerger:
                 break
 
             nxt = request.subtitles[index + 1]
-            if self._should_merge(current, nxt):
+            if (self._should_merge(current, nxt)
+                    and not _selected_clause_boundary(current, nxt, sentences, protected_by_sentence)):
                 merged.append(self._merge_pair(current, nxt))
                 index += 2
                 continue
@@ -83,6 +88,7 @@ class ConservativeSubtitleMerger:
         return (
             current.source_sentence_index is not None
             and current.source_sentence_index == nxt.source_sentence_index
+            and _source_ranges_adjacent(current, nxt)
             and
             0 <= gap <= self.max_gap_seconds
             and len(combined_text) <= self.max_chars
@@ -100,6 +106,8 @@ class ConservativeSubtitleMerger:
                 nxt.time_range.end_seconds,
             ),
             source_sentence_index=current.source_sentence_index,
+            start_char=current.start_char,
+            end_char=nxt.end_char,
         )
 
 
@@ -122,6 +130,8 @@ class LocalReadabilityOptimizer:
                 text=self._normalize_text(subtitle.text, comma, period),
                 time_range=subtitle.time_range,
                 source_sentence_index=subtitle.source_sentence_index,
+                start_char=subtitle.start_char,
+                end_char=subtitle.end_char,
             )
             for subtitle in request.subtitles
         )
@@ -132,10 +142,12 @@ class LocalReadabilityOptimizer:
 
     def _normalize_text(self, text: str, comma: str, period: str) -> str:
         normalized = text.strip()
-        normalized = normalized.replace(",", comma)
-        normalized = normalized.replace("，", comma)
-        normalized = normalized.replace(".", period)
-        normalized = normalized.replace("．", period)
+        replacements = {",": comma, "，": comma, ".": period, "．": period}
+        normalized = "".join(
+            replacements.get(character, character)
+            if is_presentation_punctuation(normalized, index) else character
+            for index, character in enumerate(normalized)
+        )
         normalized = re.sub(r"\s+", " ", normalized)
         normalized = re.sub(
             r"(?<=[\u3040-\u30ff\u3400-\u9fff]) "
@@ -201,6 +213,35 @@ class DomainSubtitleValidator:
         )
 
 
+def _selected_clause_boundary(current, nxt, sentences, protected_by_sentence):
+    """Preserve strong clause cuts selected by the display planner."""
+    index = current.source_sentence_index
+    if (index is None or index >= len(sentences) or current.end_char is None
+            or nxt.time_range.duration_seconds < .65):
+        return False
+    sentence = sentences[index]
+    if not sentence.learning_words:
+        return False
+    if index not in protected_by_sentence:
+        from jp_learning_platform.infrastructure.word_subtitle_builder import (
+            _display_boundary_priorities, _timed_boundaries,
+        )
+        boundaries = _timed_boundaries(sentence)
+        priorities = _display_boundary_priorities(sentence, boundaries, None) if boundaries else {}
+        protected_by_sentence[index] = {offset for i, (offset, _) in enumerate(boundaries)
+                                       if priorities.get(i, 0.) >= 24.}
+    return current.end_char in protected_by_sentence[index]
+
+
+def _source_ranges_adjacent(current: Subtitle, nxt: Subtitle) -> bool:
+    """Only cues that touch in the source sentence can become one cue."""
+    if current.start_char is None and nxt.start_char is None:
+        return True
+    if current.start_char is None or nxt.start_char is None:
+        return False
+    return current.end_char == nxt.start_char
+
+
 def _reindex(subtitles: list[Subtitle]) -> tuple[Subtitle, ...]:
     return tuple(
         Subtitle(
@@ -208,6 +249,8 @@ def _reindex(subtitles: list[Subtitle]) -> tuple[Subtitle, ...]:
             text=subtitle.text,
             time_range=subtitle.time_range,
             source_sentence_index=subtitle.source_sentence_index,
+            start_char=subtitle.start_char,
+            end_char=subtitle.end_char,
         )
         for index, subtitle in enumerate(subtitles, start=1)
     )

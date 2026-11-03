@@ -2,10 +2,14 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
+from functools import lru_cache
 import unicodedata
 
 from jp_learning_platform.domain import Segment, Sentence, TimeRange, Word
+from jp_learning_platform.infrastructure.analysis_environment import (
+    ginza_environment_identity,
+)
 from jp_learning_platform.infrastructure.pipeline_config import (
     DEFAULT_SENTENCE_BOUNDARY_CONFIG,
 )
@@ -62,6 +66,17 @@ class JapaneseSentenceBoundaryResolver:
     terminal_marks: tuple[str, ...] = DEFAULT_SENTENCE_BOUNDARY_TERMINAL_MARKS
     sentence_final_suffixes: tuple[str, ...] = DEFAULT_SENTENCE_BOUNDARY_FINAL_SUFFIXES
     morphological_analyzer: JapaneseMorphologicalAnalyzer | None = None
+    rule_revision: str = "contextual-clause-reconstruction-v11"
+
+    def cache_fingerprint_identity(self) -> str:
+        """Cross-segment merge decisions parse dependencies with GiNZA.
+
+        The parser is created inside module-level helpers, so its version is
+        invisible to the stage fingerprint unless it is declared here. The
+        Sudachi analyzer, when configured, is a visible field and reports its
+        own identity.
+        """
+        return ginza_environment_identity()
 
     def resolve(
         self,
@@ -107,6 +122,18 @@ class JapaneseSentenceBoundaryResolver:
             speaker_turn_candidates.extend(segment_turn_candidates)
             internal_cross_segment_merges.extend(segment_cross_merges)
 
+        # Re-evaluate within the shorter clauses produced by the first pass:
+        # a later unrelated clause can change the dependency parse of an
+        # earlier question in the original ASR segment.
+        second_pass = []
+        for segment in resolved_segments:
+            updated, new_decisions, new_turns, new_merges = self._resolve_segment(segment)
+            second_pass.append(updated)
+            decisions.extend(new_decisions)
+            speaker_turn_candidates.extend(t for t in new_turns if t not in speaker_turn_candidates)
+            internal_cross_segment_merges.extend(new_merges)
+        resolved_segments = second_pass
+
         resolved_segments, late_cross_segment_merges = (
             _merge_high_confidence_cross_segment_continuations(
                 tuple(resolved_segments),
@@ -135,6 +162,25 @@ class JapaneseSentenceBoundaryResolver:
             )
         )
         decisions.extend(cross_segment_decisions)
+
+        if self.morphological_analyzer is not None:
+            resolved_segments = _split_short_response_turns(
+                resolved_segments, self.morphological_analyzer
+            )
+            resolved_segments, discourse_decisions = _split_discourse_restarts(
+                resolved_segments, self.morphological_analyzer
+            )
+            decisions.extend(discourse_decisions)
+            flattened = [s for seg in resolved_segments for s in seg.sentences]
+            following = {id(s): flattened[i+1] if i+1 < len(flattened) else None
+                         for i, s in enumerate(flattened)}
+            resolved_segments = tuple(
+                replace(segment, sentences=tuple(
+                    replace(sentence, is_question=_classify_sentence_question(
+                        sentence, self.morphological_analyzer, following[id(sentence)]
+                    )) for sentence in segment.sentences
+                )) for segment in resolved_segments
+            )
 
         source_text = _compact_text("".join(segment.text for segment in request.segments))
         resolved_text = _compact_text("".join(segment.text for segment in resolved_segments))
@@ -429,6 +475,13 @@ class JapaneseSentenceBoundaryResolver:
             words[word_index], words[word_index + 1]
         )
         right_text = _words_text(words[word_index + 1 :])
+        if (self.morphological_analyzer is not None
+                and words[word_index].time_range.duration_seconds >= 0.4
+                and words[word_index].time_range.duration_seconds >= 2 * max(
+                    words[word_index + 1].time_range.duration_seconds, 0.1)
+                and _independent_adverbial_response(left_text, right_text,
+                                                    self.morphological_analyzer)):
+            return "independent_short_response"
         has_speaker_turn_boundary = bool(
             speaker_turn_reason is not None
             and self.morphological_analyzer is not None
@@ -442,9 +495,18 @@ class JapaneseSentenceBoundaryResolver:
         if (
             _starts_with_sentence_final_particle(right_text)
             and not has_speaker_turn_boundary
+            and not (current_text == "か" and self.morphological_analyzer is not None
+                     and _independent_polite_question_before_predicate(
+                         _compact_text(left_text), _compact_text(right_text)))
         ):
             return None
         if _starts_with_dependent_continuation(right_text):
+            return None
+
+        if (current_text == "か" and self.morphological_analyzer is not None
+                and not has_speaker_turn_boundary
+                and gap_seconds <= DEFAULT_SENTENCE_BOUNDARY_CONFIG.max_cross_segment_grammar_gap_seconds
+                and _embedded_question_dependency(_compact_text(left_text), _compact_text(right_text))):
             return None
 
         if current_text == "か" and _has_question_boundary_evidence(
@@ -453,6 +515,11 @@ class JapaneseSentenceBoundaryResolver:
             word_index,
             self.sentence_final_suffixes,
         ):
+            return "sentence_final_question_particle"
+
+        if (current_text == "か" and self.morphological_analyzer is not None
+                and _independent_polite_question_before_predicate(
+                    _compact_text(left_text), _compact_text(right_text))):
             return "sentence_final_question_particle"
 
         if right_text[:1].isdigit() and not _looks_sentence_final(
@@ -517,6 +584,7 @@ class JapaneseSentenceBoundaryResolver:
                 left
                 and right
                 and _is_question_clause(left)
+                and not _is_attached_discourse_prefix(left_text, right_text)
                 and _starts_independent_clause(right)
                 and gap_seconds
                 >= self.min_pause_seconds
@@ -556,7 +624,8 @@ class JapaneseSentenceBoundaryResolver:
             if left and right and _starts_structural_restart(right):
                 return "asr_structural_restart"
             if left and right and _is_complete_clause(left) and _starts_independent_clause(right):
-                if _is_question_clause(left) and _is_strong_independent_start(right[0]):
+                if (_is_question_clause(left) and _is_strong_independent_start(right[0])
+                        and not _is_attached_discourse_prefix(left_text, right_text)):
                     return "asr_question_answer_transition"
                 return "asr_complete_clause_independent_start"
 
@@ -2247,7 +2316,23 @@ def _cross_segment_merge_score(
         )
 
     left_last = left_analysis[-1]
-    if _is_strongly_incomplete_predicate(left_last):
+    # A following ASR segment may contain both a question and the next
+    # numbered response. Judge the earliest complete prefix in that case.
+    syntax_right_text = right_text
+    syntax_right_analysis = right_analysis
+    if left_last.part_of_speech[:2] == ("助詞", "接続助詞"):
+        prefix = _first_independent_clause_prefix(right, analyzer)
+        if 0 < prefix < len(right.words):
+            prefix_text = _compact_text(_words_text(right.words[:prefix]))
+            prefix_analysis = analyzer.analyze(prefix_text)
+            if prefix_analysis:
+                syntax_right_text = prefix_text
+                syntax_right_analysis = prefix_analysis
+    if _is_temporal_question_continuation(left_analysis, right_analysis):
+        evidence.append(CrossSegmentMergeEvidence("temporal_question_frame", 4))
+    elif _is_nominal_predicate_continuation(left_analysis, right_analysis):
+        evidence.append(CrossSegmentMergeEvidence("modified_nominal_predicate", 4))
+    elif _is_strongly_incomplete_predicate(left_last):
         evidence.append(
             CrossSegmentMergeEvidence("incomplete_predicate_chain", 4)
         )
@@ -2269,6 +2354,11 @@ def _cross_segment_merge_score(
         gap_seconds,
     ):
         evidence.append(CrossSegmentMergeEvidence("quotative_topic", 4))
+        if _repeated_predicate_with_final_response(left_analysis, right_analysis):
+            # A repeated predicate completed by a final particle can be an
+            # independent response. This is boundary uncertainty, not proof of
+            # a speaker change; do not let the quotative cue alone force a merge.
+            evidence.append(CrossSegmentMergeEvidence("possible_repeated_predicate_response", -4))
     elif _ends_with_topic_location_tail(left_analysis):
         evidence.append(CrossSegmentMergeEvidence("incomplete_topic_location", 4))
     elif _ends_with_suspended_topic(left_analysis, right_analysis, gap_seconds):
@@ -2288,6 +2378,10 @@ def _cross_segment_merge_score(
         evidence.append(CrossSegmentMergeEvidence("dependent_quotative_right", 4))
     elif _forms_coordinated_condition(left_analysis, right_analysis, right_text):
         evidence.append(CrossSegmentMergeEvidence("coordinated_condition", 4))
+
+    if (sum(item.score for item in evidence) < 4
+            and _contextual_continuation_dependency(left_text, syntax_right_text, left_analysis, syntax_right_analysis)):
+        evidence.append(CrossSegmentMergeEvidence("contextual_argument_or_question_dependency", 4))
 
     if gap_seconds > DEFAULT_SENTENCE_BOUNDARY_CONFIG.max_cross_segment_grammar_gap_seconds:
         evidence.append(CrossSegmentMergeEvidence("long_cross_segment_gap", -2))
@@ -2343,6 +2437,30 @@ def _reconstructs_cross_segment_fragment(
         _is_strongly_incomplete_predicate(separate_last)
         and following_morpheme is not None
         and _is_functional_continuation(following_morpheme)
+    ):
+        return True
+
+    # A sahen noun and its following suru predicate form one dependency,
+    # even when neither token changes under joint morphological analysis.
+    if (
+        has_boundary
+        and "サ変可能" in separate_last.part_of_speech
+        and following_morpheme is not None
+        and following_morpheme.dictionary_form == "する"
+        and following_morpheme.part_of_speech[:2] == ("動詞", "非自立可能")
+    ):
+        return True
+
+    # Joint analysis distinguishes a trailing particle from a standalone
+    # interjection (e.g. a particle followed by the next speaker's response).
+    if (
+        has_boundary
+        and following_morpheme is not None
+        and following_morpheme.part_of_speech[:2] == ("助詞", "終助詞")
+        and _is_complete_clause(left_analysis)
+        and left_analysis[-1].part_of_speech[0] == "助動詞"
+        and following_morpheme.surface in {"ね", "よ"}
+        and right_text.startswith(following_morpheme.surface)
     ):
         return True
 
@@ -2487,6 +2605,30 @@ def _ends_with_quotative_topic(
         and morpheme.dictionary_form == "って"
         and _has_early_predicate(right)
     )
+
+
+def _repeated_predicate_with_final_response(left, right):
+    """Identify a repeated predicate followed by a complete discourse ending."""
+    if len(left) < 3 or not right or right[0].part_of_speech[0] != "動詞":
+        return False
+    left_predicate = None
+    for morpheme in reversed(left[:-1]):
+        if not morpheme.part_of_speech:
+            return False
+        if morpheme.part_of_speech[0] == "動詞":
+            left_predicate = morpheme
+            break
+        if morpheme.part_of_speech[0] != "助動詞":
+            return False
+    if left_predicate is None or left_predicate.dictionary_form != right[0].dictionary_form:
+        return False
+    # Limit the candidate to the first predicate phrase, before another verb.
+    for morpheme in right[1:]:
+        if morpheme.part_of_speech[:2] == ("助詞", "終助詞"):
+            return True
+        if morpheme.part_of_speech[0] not in {"助動詞", "助詞"}:
+            return False
+    return False
 
 
 def _has_early_predicate(morphemes: tuple[JapaneseMorpheme, ...]) -> bool:
@@ -2809,6 +2951,10 @@ def _minimal_dependent_prefix_length(
                     analyzer,
                 )
             )
+            and not (
+                (contextual := _contextual_right_morpheme(combined_text, remainder_text, analyzer))
+                and _is_functional_continuation(contextual)
+            )
             and _is_valid_prefix_partition(
                 combined,
                 remainder,
@@ -3030,6 +3176,38 @@ def _is_question_clause(morphemes: tuple[JapaneseMorpheme, ...]) -> bool:
         and len(last.part_of_speech) > 1
         and last.part_of_speech[1] == "終助詞"
     )
+
+
+def _independent_adverbial_response(left_text, right_text, analyzer):
+    """Detect a short marked response preceding a separate adverb-led clause."""
+    left_text, right_text = _compact_text(left_text), _compact_text(right_text)
+    if not left_text or len(left_text) > 4 or not right_text:
+        return False
+    left, right = analyzer.analyze(left_text), analyzer.analyze(right_text)
+    if (len(left) != 2 or left[0].part_of_speech[0] != "副詞"
+            or left[1].part_of_speech[0] != "助詞"
+            or not right or right[0].part_of_speech[0] != "副詞"):
+        return False
+    tokens = _sentence_dependencies(left_text + right_text)
+    onset = next((t for t in tokens if t.start == 0 and t.end == len(left[0].surface)), None)
+    marker = next((t for t in tokens if t.end == len(left_text) and t.relation == "mark"
+                   and onset and t.head_start == onset.start), None)
+    return bool(onset and onset.relation == "advmod" and onset.head_start >= len(left_text)
+                and marker and any(t.relation == "ROOT" and t.start >= len(left_text)
+                                   for t in tokens))
+
+
+def _is_attached_discourse_prefix(left_text: str, right_text: str) -> bool:
+    """Detect a connective attached to the following clause by dependency."""
+    left_text, right_text = _compact_text(left_text), _compact_text(right_text)
+    if not left_text or not right_text:
+        return False
+    tokens = _sentence_dependencies(left_text + right_text)
+    prefix = [t for t in tokens if t.end <= len(left_text)]
+    return bool(prefix and any(
+        t.relation == "cc" and t.part_of_speech == "CCONJ"
+        and t.head_start >= len(left_text) for t in prefix
+    ) and not any(t.relation == "ROOT" for t in prefix))
 
 
 def _is_interrogative_clause(
@@ -3578,6 +3756,13 @@ def _has_cross_segment_speaker_turn_veto(
 ) -> bool:
     if not left or not right:
         return False
+    if (_ends_with_quotative_topic(left[-1], right, gap_seconds)
+            and _repeated_predicate_with_final_response(left, right)):
+        return True
+    # A reconstructed independent clause boundary must survive later merge
+    # passes, even when both clauses belong to the same speaker.
+    if _contextual_discourse_restart(_compact_text(left_text), _compact_text(right_text), left, right):
+        return True
     normalized_right = _compact_text(right_text)
     if normalized_right.startswith("すいません"):
         return True
@@ -3733,3 +3918,441 @@ __all__ = [
     "DEFAULT_SENTENCE_BOUNDARY_TERMINAL_MARKS",
     "JapaneseSentenceBoundaryResolver",
 ]
+
+
+def _classify_sentence_question(
+    sentence: Sentence, analyzer: JapaneseMorphologicalAnalyzer,
+    following: Sentence | None = None,
+) -> bool:
+    """Classify every completed sentence, including unsplit and final chunks."""
+    if _ends_with_question_mark(sentence.text):
+        return True
+    morphemes = tuple(m for m in analyzer.analyze(_compact_text(sentence.text))
+                      if m.part_of_speech[0] != "補助記号")
+    if not morphemes:
+        return False
+    text = _compact_text(sentence.text)
+    # Nominal confirmation and volitional self-talk share kana, but differ
+    # in the preceding grammatical form.
+    if text.endswith("かな") and len(morphemes) >= 3:
+        host = morphemes[-3]
+        if "意志推量形" in host.conjugation_form:
+            return False
+        if host.part_of_speech[0] == "名詞":
+            return True
+    response_follows = (following is not None
+        and following.time_range.start_seconds - sentence.time_range.end_seconds <= 2
+        and _compact_text(following.text).startswith(("そう", "うん", "はい", "ええ", "まあ", "ああ", "いや")))
+    has_predicate = any(m.part_of_speech[0] in {"動詞", "形容詞", "助動詞"}
+                        for m in morphemes)
+    if not has_predicate:
+        return False
+    last = morphemes[-1]
+    interrogative = _has_matrix_interrogative(morphemes)
+    if last.part_of_speech[:2] == ("助詞", "終助詞"):
+        if last.surface == "か":
+            return True
+        if last.surface == "の":
+            # Explanatory no is a statement unless an interrogative or an
+            # independently supported question boundary supplies evidence.
+            explanatory = any(m.dictionary_form in {"思う", "考える"} for m in morphemes)
+            surprised = any(m.part_of_speech[0] == "感動詞" for m in morphemes[:3])
+            return interrogative or (sentence.is_question and not explanatory) or (surprised and not explanatory)
+        if last.surface == "ね" and len(morphemes) >= 2 and morphemes[-2].surface == "よ":
+            return True
+    if sentence.is_question and _compact_text(sentence.text).endswith("かな"):
+        return True
+    if (last.dictionary_form == "です" and "意志推量形" in last.conjugation_form):
+        return True
+    if (text.endswith("んじゃない") and (response_follows
+            or (morphemes[0].part_of_speech[0] == "感動詞"
+                and morphemes[0].dictionary_form in {"うん", "はい", "ええ"}))):
+        return True
+    if (last.dictionary_form == "た" and "仮定形" in last.conjugation_form
+            and len(morphemes) >= 3 and morphemes[-2].dictionary_form == "みる"
+            and response_follows):
+        return True
+    embedded = any(m.dictionary_form in {"思う", "考える", "知る", "分かる", "わかる"}
+                   for m in morphemes[-3:])
+    if interrogative and not embedded and _is_complete_clause(morphemes):
+        return True
+    predicates = [m for m in morphemes if m.part_of_speech[0] == "動詞"]
+    negative = (last.dictionary_form in {"ない", "ぬ"}
+                or (last.dictionary_form == "た" and len(morphemes) > 1
+                    and morphemes[-2].dictionary_form in {"ない", "ぬ"}))
+    if negative and predicates:
+        # Listener-directed requests and invitations without a question particle.
+        if predicates[-1].dictionary_form in {"もらえる", "くれる", "くださる", "行く"}:
+            return True
+        if predicates[-1].dictionary_form == "言う" and any(m.surface == "って" for m in morphemes):
+            return True
+    if last.dictionary_form in {"良い", "いい", "よい"} and not any(
+        m.dictionary_form in {"思う", "考える"} for m in morphemes
+    ):
+        return any(m.surface in {"で", "でも"} for m in morphemes[-4:-1])
+    return False
+
+
+def _has_matrix_interrogative(morphemes: tuple[JapaneseMorpheme, ...]) -> bool:
+    """Keep indefinite pronouns and embedded questions out of matrix evidence."""
+    forms = {"何", "どう", "どこ", "誰", "どちら", "いつ", "なぜ", "いかが"}
+    for index, item in enumerate(morphemes):
+        if item.dictionary_form not in forms and item.surface not in forms:
+            continue
+        following = morphemes[index + 1:]
+        # Indefinite/free-choice forms: nani-ka, nani-mo, itsu-de-mo, etc.
+        if following and following[0].part_of_speech[0] == "助詞":
+            if following[0].surface in {"か", "も", "でも"}:
+                continue
+            if (len(following) > 1 and following[0].surface == "で"
+                    and following[1].surface == "も"):
+                continue
+        # A non-final interrogative/complementizer closes the local question;
+        # its content cannot make the following matrix statement a question.
+        if any(m.surface == "か" and m.part_of_speech[0] == "助詞"
+               for m in following[:-1]):
+            continue
+        return True
+    return False
+
+
+def _independent_response_at(text, start, response, analyzer):
+    """Validate both response edges and its grammatical role in full context."""
+    cursor = 0
+    at_start = None
+    edges = {0}
+    for item in analyzer.analyze(text):
+        if cursor == start:
+            at_start = item
+        cursor += len(item.surface)
+        edges.add(cursor)
+    if start not in edges or start + len(response) not in edges or at_start is None:
+        return False
+    # A topic/case particle or a hearsay/modal stem belongs to the preceding
+    # construction even if its spelling begins like an acknowledgement.
+    return (at_start.part_of_speech[0] not in {"助詞", "助動詞"}
+            and at_start.part_of_speech[:2] != ("名詞", "助動詞語幹"))
+
+
+def _split_short_response_turns(segments, analyzer):
+    """Keep retained short responses separate when a preceding turn is complete.
+
+    This changes boundaries only; words, order and audio times are preserved.
+    """
+    responses = ("よろしくお願いします", "わかりました", "分かりました",
+                 "確かに", "なるほど", "そうですね", "そうだね", "了解",
+                 "はい", "ええ", "うん")
+    result = []
+    for segment in segments:
+        sentences = []
+        for sentence in segment.sentences:
+            words = sentence.words
+            if len(words) < 2:
+                sentences.append(sentence)
+                continue
+            boundaries = {0, len(words)}
+            for index in range(1, len(words)):
+                left = _words_text(words[:index])
+                right = _compact_text(_words_text(words[index:]))
+                response = next((r for r in responses if right.startswith(r)), None)
+                if response is None:
+                    continue
+                if not _independent_response_at(
+                    _compact_text(_words_text(words)), len(_compact_text(left)),
+                    response, analyzer,
+                ):
+                    continue
+                analysis = analyzer.analyze(_compact_text(left))
+                if not analysis:
+                    continue
+                complete = _is_complete_clause(analysis)
+                # A causal explanation may be followed by another person's
+                # acknowledgement; quoted responses remain inside the clause.
+                if not complete and not (response == "確かに" and left.endswith("から")):
+                    continue
+                if analysis[-1].surface in {"と", "って"}:
+                    continue
+                boundaries.add(index)
+                if response == "確かに":
+                    consumed = 0
+                    for end in range(index, len(words)):
+                        consumed += len(_word_text(words[end]))
+                        if consumed == len(response):
+                            boundaries.add(end + 1)
+                            break
+                        if consumed > len(response):
+                            break
+            if len(boundaries) == 2:
+                sentences.append(sentence)
+                continue
+            positions = sorted(boundaries)
+            for lo, hi in zip(positions, positions[1:]):
+                part = _sentence_from_words(words[lo:hi],
+                    asr_boundary_word_indexes=_slice_asr_boundaries(
+                        sentence.asr_boundary_word_indexes, lo, hi))
+                sentences.append(replace(part, anomaly_kinds=sentence.anomaly_kinds,
+                    excluded_from_language_evaluation=sentence.excluded_from_language_evaluation))
+        result.append(replace(segment, sentences=tuple(sentences),
+                              text="".join(s.text for s in sentences)))
+    return tuple(result)
+
+
+def _is_temporal_question_continuation(left, right):
+    """A temporal noun frame is incomplete when its following clause asks what to do."""
+    return bool(len(left) >= 2 and right
+        and left[-1].part_of_speech[0] == "名詞"
+        and left[-1].dictionary_form in {"とき", "時", "場合", "際"}
+        and "連体形" in left[-2].conjugation_form
+        and _is_interrogative_clause(right)
+        and any(m.dictionary_form in {"何", "どう", "どんな", "どの", "いつ"}
+                for m in right))
+
+
+def _discourse_restart_reason(left, right):
+    """Identify completed turns and conversational restarts, not speaker identities."""
+    if not left or not right:
+        return None
+    complete = _is_complete_clause(left)
+    conjunctive = left[-1].part_of_speech[:2] == ("助詞", "接続助詞")
+    # Sentence-final particles close the matrix clause before a new temporal
+    # adjunct; the adjunct's predicate remains with its own following clause.
+    if (left[-1].part_of_speech[:2] == ("助詞", "終助詞")
+            and len(right) >= 2 and right[0].part_of_speech[0] == "動詞"
+            and "連体形" in right[0].conjugation_form
+            and right[1].dictionary_form in {"とき", "時", "場合", "際"}):
+        return "final_particle_temporal_clause_restart"
+    # An acknowledgement plus negative confirmation is complete before the
+    # next independent explanation, even without an ASR pause.
+    if (complete and left[0].part_of_speech[0] == "感動詞"
+            and "".join(m.surface for m in left).endswith("んじゃない")
+            and _starts_independent_clause(right) and _is_complete_clause(right)):
+        return "acknowledgement_confirmation_explanation"
+
+    label = _leading_number_and_body("".join(m.surface for m in right))
+    if complete and label is not None and label[1] == "番":
+        return "completed_clause_next_question_label"
+    # A deictic subject introducing an explanation starts its own clause.
+    if (complete and len(right) > 1
+            and right[0].part_of_speech[0] == "代名詞"
+            and right[0].dictionary_form in {"これ", "それ", "あれ"}
+            and right[1].part_of_speech[0] == "名詞"
+            and any(m.part_of_speech[0] in {"動詞", "形容詞", "助動詞"} for m in right[1:])):
+        return "completed_clause_deictic_restart"
+    # A contrastive first-person topic after a suspended clause is a new turn
+    # candidate, even when ASR failed to leave a pause.
+    if (conjunctive and left[-1].dictionary_form == "し" and len(right) > 1
+            and right[0].part_of_speech[0] == "代名詞"
+            and right[0].dictionary_form in {"私", "わたし", "僕", "俺", "私たち"}
+            and right[1].part_of_speech[:2] == ("助詞", "係助詞")):
+        return "suspended_clause_contrastive_topic"
+    # A short acknowledgement followed by a listener-directed te-final phrase.
+    if (conjunctive and right[0].dictionary_form == "そう"
+            and right[0].part_of_speech[0] in {"副詞", "感動詞"}
+            and len(right) >= 3 and right[-1].part_of_speech[:2] == ("助詞", "終助詞")
+            and right[-2].part_of_speech[:2] == ("助詞", "接続助詞")
+            and right[-2].dictionary_form == "て"):
+        return "suspended_clause_acknowledgement_request"
+    if (conjunctive and right[0].part_of_speech[0] == "連体詞"
+            and right[0].dictionary_form in {"そんな", "そういう"}
+            and any(m.dictionary_form in {"ない", "ぬ"} for m in right[:5])
+            and _is_complete_clause(right)):
+        return "suspended_clause_negative_response"
+    # Elliptical refusal followed by an additive independent explanation.
+    if (left[-1].part_of_speech[0] == "副詞" and left[-1].dictionary_form == "ちょっと"
+            and len(right) > 2 and right[0].dictionary_form == "それ"
+            and right[1].dictionary_form == "に"
+            and right[2].part_of_speech[0] in {"名詞", "代名詞"}):
+        return "elliptical_refusal_additive_restart"
+    return None
+
+
+def _split_discourse_restarts(segments, analyzer):
+    result = []
+    decisions = []
+    for segment in segments:
+        sentences = []
+        for sentence_index, sentence in enumerate(segment.sentences):
+            words = sentence.words
+            if len(words) < 2:
+                sentences.append(sentence)
+                continue
+            full_text = _compact_text(_words_text(words))
+            edges = {0}; cursor = 0
+            for m in analyzer.analyze(full_text):
+                cursor += len(m.surface); edges.add(cursor)
+            cuts = [0]
+            for index in range(1, len(words)):
+                left_text = _compact_text(_words_text(words[cuts[-1]:index]))
+                offset = len(_compact_text(_words_text(words[:index])))
+                if offset not in edges:
+                    continue
+                right_text = _compact_text(_words_text(words[index:]))
+                left_analysis = analyzer.analyze(left_text)
+                right_analysis = analyzer.analyze(right_text)
+                reason = _discourse_restart_reason(left_analysis, right_analysis)
+                if reason is None and _contextual_discourse_restart(left_text, right_text, left_analysis, right_analysis):
+                    reason = "contextual_independent_discourse_clause"
+                if reason is None:
+                    continue
+                # A quoted response is content within the surrounding clause.
+                if right_text.endswith(("と言った", "って言った")):
+                    continue
+                cuts.append(index)
+                decisions.append(SentenceBoundaryDecision(
+                    segment_position=segment.position, sentence_index=sentence_index,
+                    word_index=index-1, gap_seconds=max(0., _word_gap_seconds(words[index-1], words[index])),
+                    reason=reason, left_text=left_text, right_text=right_text))
+            if len(cuts) == 1:
+                sentences.append(sentence)
+                continue
+            cuts.append(len(words))
+            for lo, hi in zip(cuts, cuts[1:]):
+                part = _sentence_from_words(words[lo:hi],
+                    asr_boundary_word_indexes=_slice_asr_boundaries(sentence.asr_boundary_word_indexes, lo, hi))
+                sentences.append(replace(part, anomaly_kinds=sentence.anomaly_kinds,
+                    excluded_from_language_evaluation=sentence.excluded_from_language_evaluation,
+                    learning_words_suppressed=sentence.learning_words_suppressed))
+        result.append(replace(segment, text="".join(s.text for s in sentences), sentences=tuple(sentences)))
+    return tuple(result), tuple(decisions)
+
+
+def _is_nominal_predicate_continuation(left, right):
+    """A modified nominal topic can finish in a following bare predicate."""
+    return bool(len(left) >= 3 and right
+        and left[-1].part_of_speech[:2] == ("名詞", "普通名詞")
+        and any("連体形" in m.conjugation_form
+                and m.part_of_speech[0] in {"動詞", "助動詞"} for m in left[:-1])
+        and right[0].part_of_speech[:2] == ("動詞", "一般")
+        and not any(m.part_of_speech[0] in {"感動詞", "接続詞"} for m in right[:2]))
+
+
+@lru_cache(maxsize=512)
+def _sentence_dependencies(text):
+    from jp_learning_platform.infrastructure.japanese_display_syntax import GinzaDisplaySyntaxAnalyzer
+    return GinzaDisplaySyntaxAnalyzer().analyze_dependencies(text)
+
+
+def _first_independent_clause_prefix(sentence, analyzer):
+    """Find the first completed clause when an ASR segment contains several."""
+    words = sentence.words
+    for count in range(1, len(words)):
+        prefix_text = _compact_text(_words_text(words[:count]))
+        suffix_text = _compact_text(_words_text(words[count:]))
+        prefix = analyzer.analyze(prefix_text)
+        suffix = analyzer.analyze(suffix_text)
+        if (prefix and suffix and _is_complete_clause(prefix)
+                and _starts_independent_clause(suffix)
+                and not (
+                    (contextual := _contextual_right_morpheme(prefix_text, suffix_text, analyzer))
+                    and _is_functional_continuation(contextual)
+                )
+                and _is_valid_prefix_partition(
+                    prefix, suffix,
+                    has_morpheme_boundary=_has_morpheme_boundary_at(
+                        prefix_text + suffix_text, len(prefix_text), analyzer),
+                )
+                and not _next_single_character_extends_inflection(
+                    prefix_text, words[count], analyzer)):
+            return count
+    return len(words)
+
+
+def _contextual_continuation_dependency(left_text, right_text, left, right):
+    """Require an unresolved grammatical frame and a head across the ASR edge."""
+    if not left or not right:
+        return False
+    argument_tail = left[-1].part_of_speech[:2] == ("助詞", "格助詞")
+    question_tail = (left[-1].part_of_speech[:2] == ("助詞", "接続助詞")
+                     and _is_interrogative_clause(right))
+    if not (argument_tail or question_tail):
+        return False
+    offset = len(left_text)
+    tokens = _sentence_dependencies(left_text + right_text)
+    by_start = {t.start: t for t in tokens}
+    # The boundary marker itself must attach to the cross-boundary head;
+    # unrelated earlier dependencies do not establish continuation.
+    marker = next((t for t in tokens if t.end == offset), None)
+    if marker is None:
+        return False
+    governor = by_start.get(marker.head_start)
+    if governor is None:
+        return False
+    head = by_start.get(governor.head_start)
+    if not head or head.start < offset:
+        return False
+    if argument_tail:
+        return (marker.relation == "case" and governor.relation in {"obj", "obl", "nsubj"}
+                and head.part_of_speech in {"VERB", "ADJ"})
+    return marker.relation == "mark" and governor.relation == "advcl" and head.relation == "ROOT"
+
+
+def _contextual_discourse_restart(left_text, right_text, left, right):
+    """Distinguish an independent discourse onset from an attached connective.
+
+    Only POS/dependency roles supply candidates; no surface phrase is a rule.
+    A fresh parse of the following clause distinguishes discourse pronouns
+    from instrumental arguments and copular connectives from auxiliaries.
+    """
+    if not left or len(right) < 3 or not _is_complete_clause(right):
+        return False
+    if any(left_text.count(a) > left_text.count(b) for a, b in (("「", "」"), ("『", "』"))):
+        return False
+    complete = _is_complete_clause(left)
+    elliptical = (left[-1].part_of_speech[:2] == ("助詞", "接続助詞")
+                  and any(m.part_of_speech[0] in {"動詞", "形容詞"} for m in left[:-1]))
+    if not (complete or elliptical):
+        return False
+    first = right[0].part_of_speech[0]
+    conjunction = first == "接続詞"
+    copular_onset = (first == "助動詞" and right[0].conjugation_type == "助動詞-ダ"
+                     and right[1].part_of_speech[:2] == ("助詞", "接続助詞"))
+    deictic_onset = first == "代名詞" and right[1].part_of_speech[:2] == ("助詞", "格助詞")
+    if not (conjunction or copular_onset or deictic_onset):
+        return False
+    if conjunction or deictic_onset:
+        full = _sentence_dependencies(left_text + right_text)
+        onset = next((t for t in full if t.start == len(left_text)), None)
+        if deictic_onset and onset is not None and onset.relation in {"obl", "obj", "nsubj"}:
+            return False
+        if onset is None or (onset.relation in {"mark", "aux", "case", "fixed"}
+                             and onset.head_start < len(left_text)):
+            return False
+    tokens = _sentence_dependencies(right_text)
+    if not tokens or tokens[0].relation not in {"cc", "discourse", "dep"}:
+        return False
+    return any(t.relation == "ROOT" and t.start >= len(right[0].surface) + len(right[1].surface)
+               for t in tokens)
+
+
+def _embedded_question_dependency(left_text, right_text):
+    """Keep a marked subordinate predicate with its governing matrix clause."""
+    tokens = _sentence_dependencies(left_text + right_text)
+    offset = len(left_text)
+    hosts = {t.head_start for t in tokens if t.end == offset and t.relation == "mark"}
+    return any(t.start in hosts and t.relation in {"advcl", "ccomp", "obj", "csubj"}
+               and t.head_start >= offset for t in tokens)
+
+
+def _independent_polite_question_before_predicate(left_text, right_text):
+    """Use independent parses only when the joint parse does not embed the question."""
+    if not left_text or not right_text or _embedded_question_dependency(left_text, right_text):
+        return False
+    left = _sentence_dependencies(left_text)
+    right = _sentence_dependencies(right_text)
+    joined = _sentence_dependencies(left_text + right_text)
+    roots = [t for t in left if t.relation == "ROOT" and t.part_of_speech in {"VERB", "ADJ"}]
+    if len(roots) != 1:
+        return False
+    root = roots[0]
+    marker = next((t for t in left if t.end == len(left_text) and t.relation == "mark"
+                   and t.head_start == root.start), None)
+    finite = any(t.part_of_speech == "AUX" and t.end <= marker.start
+                 for t in left) if marker else False
+    if not marker or not finite:
+        return False
+    if not any(t.relation == "ROOT" and t.part_of_speech in {"VERB", "ADJ"} for t in right):
+        return False
+    if not any(t.part_of_speech == "AUX" for t in right):
+        return False
+    joint_root = next((t for t in joined if t.start == root.start and t.end == root.end), None)
+    return bool(joint_root and joint_root.relation in {"ROOT", "dep", "parataxis"})

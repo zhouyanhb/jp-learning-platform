@@ -246,7 +246,7 @@ def test_domain_subtitle_validator_accepts_valid_subtitles() -> None:
             working_directory=Path("work"),
             run_id="run-001",
             segments=(_segment(),),
-            subtitles=(_subtitle(1, "日本語です。", 0.0, 1.0),),
+            subtitles=(Subtitle(1, "日本語です。", TimeRange(0.0, 1.0), 0, 0, 5),),
         )
     )
 

@@ -1,0 +1,76 @@
+{
+  "scope": "对四目标审计中三个具体上下文的人工拆分判断；不写入替换或禁拆规则。",
+  "source_report": "output/jlpt-n2-shadow-exact/shadow-compound-four-review.json",
+  "source_report_sha256": "deba83998c237be8ad24d8562b649a80e652a66a3f6f1aa6bd8619e6b8442026",
+  "cases": [
+    {
+      "target_id": "all-67-0-6",
+      "source_sentence": "男の人は何がきっかけでこの商品が話題になったと言っていますか 佐藤さん佐藤さんのチームが担当した携帯電話サイズのプロジェクター",
+      "surface": "きっかけ",
+      "start": 6,
+      "end": 10,
+      "human_label": "不应按当前词典组合拆分",
+      "human_note": "用户明确确认「きっかけ」和「こんだて」不应该拆开；仅用于评估，不作为固定词表规则。",
+      "candidate_generation_status": "no_candidates_after_reading_filter",
+      "generation_evidence": {
+        "status": "completed",
+        "generation_scope": "dictionary_predicate_nominal_suffix_vocabulary_stems",
+        "decomposition_count": 1,
+        "filter_counts": {},
+        "filtered_examples": {},
+        "source_lemma": "きっかけ",
+        "source_readings": [
+          "きっかけ"
+        ],
+        "reading_source": "sudachi_dictionary_and_context",
+        "coverage_limitation": "only vocabulary-stem substitutions with dictionary-supported suffix decomposition"
+      }
+    },
+    {
+      "target_id": "all-239-0-3",
+      "source_sentence": "毎日のこんだてや調理法を講師が紹介します",
+      "surface": "こんだて",
+      "start": 3,
+      "end": 7,
+      "human_label": "不应按当前词典组合拆分",
+      "human_note": "用户明确确认「きっかけ」和「こんだて」不应该拆开；仅用于评估，不作为固定词表规则。",
+      "candidate_generation_status": "no_candidates_after_reading_filter",
+      "generation_evidence": {
+        "status": "completed",
+        "generation_scope": "dictionary_predicate_nominal_suffix_vocabulary_stems",
+        "decomposition_count": 3,
+        "filter_counts": {},
+        "filtered_examples": {},
+        "source_lemma": "こんだて",
+        "source_readings": [
+          "こんだて"
+        ],
+        "reading_source": "sudachi_dictionary_and_context",
+        "coverage_limitation": "only vocabulary-stem substitutions with dictionary-supported suffix decomposition"
+      }
+    },
+    {
+      "target_id": "all-248-0-24",
+      "source_sentence": "頑張らなきゃって気になれるし 私はやっぱり毎日のこんだてかな",
+      "surface": "こんだて",
+      "start": 24,
+      "end": 28,
+      "human_label": "不应按当前词典组合拆分",
+      "human_note": "用户明确确认「きっかけ」和「こんだて」不应该拆开；仅用于评估，不作为固定词表规则。",
+      "candidate_generation_status": "no_candidates_after_reading_filter",
+      "generation_evidence": {
+        "status": "completed",
+        "generation_scope": "dictionary_predicate_nominal_suffix_vocabulary_stems",
+        "decomposition_count": 3,
+        "filter_counts": {},
+        "filtered_examples": {},
+        "source_lemma": "こんだて",
+        "source_readings": [
+          "こんだて"
+        ],
+        "reading_source": "sudachi_dictionary_and_context",
+        "coverage_limitation": "only vocabulary-stem substitutions with dictionary-supported suffix decomposition"
+      }
+    }
+  ]
+}

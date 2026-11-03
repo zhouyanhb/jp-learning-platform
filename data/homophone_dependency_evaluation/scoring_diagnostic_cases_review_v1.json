@@ -1,0 +1,566 @@
+{
+  "scope": "Review all 26 exploratory examples against saved input, reference, formal decisions and available shadow evidence. Manually selected shadow audit is not the formal candidate selection path.",
+  "cohort": "data/homophone_dependency_evaluation/scoring_diagnostic_cases_v1.json",
+  "cohort_sha256": "a27fefc73c0931ea7eeeaa890fddb10582f2fa5b8eff240cace3ea7845b2a182",
+  "prior_inventory": "output/jlpt-n2-shadow-exact/scoring-diagnostic-candidate-inventory-v1.json",
+  "prior_inventory_sha256": "c0d34acad5df7ea2672ba4867caffa74f8b55b7c6a786508fa053dd8122c0594",
+  "supplemental_coverage": "output/jlpt-n2-shadow-exact/scoring-diagnostic-missing-coverage-v1.json",
+  "supplemental_coverage_sha256": "b3e4523bbe49289a9a5f766b48da8a089a75b5137f5203fc35fa9bc81ea195f4",
+  "input_sha256": "18e42ef31ddeeeb9590a4b698879113c955ed549be48e21c03a09b9b21048c11",
+  "homophone_sha256": "dd045b944ba610b684d9a3b8fbdbf9078dd811d61be4738cbaa824d60e3029d8",
+  "reference_sha256": "307d07f4aa8e494e4444c24bf06f4d717f457c93fe89e4bbbb6a89bd1166443f",
+  "counts": {
+    "cases": 26,
+    "labels": {
+      "replace": 15,
+      "keep": 11
+    },
+    "human_confirmed_case_labels": 19,
+    "reference_or_supplied_text_labels_without_individual_confirmation": 7,
+    "unique_sentence_locations": 22,
+    "unique_target_locations": 23,
+    "unique_target_candidate_label_pairs": 22,
+    "coverage": {
+      "observed_formal": 6,
+      "observed_saved_shadow": 16,
+      "lexical_pool_not_observed_full_model_unknown": 1,
+      "observed_explicit_shadow": 3
+    }
+  },
+  "limitations": [
+    "One recording and non-independent repetitions; no held-out set and no accuracy/recall estimate.",
+    "Candidate presence means it appeared in the named saved formal or shadow evidence, not that a future model or production configuration will generate it.",
+    "For lexical-pool-only checks, absence does not rule out a masked-model candidate.",
+    "No new audio evidence, model scoring, or automatic replacement."
+  ],
+  "cases": [
+    {
+      "case_id": "diag-93-0-39-2-1",
+      "segment": 93,
+      "start_char": 39,
+      "target_surface": "坂井",
+      "candidate": "酒井",
+      "label": "replace",
+      "human_label": "应替换",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "90",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "坂井",
+          "reason": "person_name_requires_external_evidence",
+          "candidate_in_record": true,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_formal",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-102-0-17-2-2",
+      "segment": 102,
+      "start_char": 17,
+      "target_surface": "読ん",
+      "candidate": "呼ん",
+      "label": "replace",
+      "human_label": null,
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "98",
+      "formal_decisions": [
+        {
+          "accepted": true,
+          "selected_text": "呼ん",
+          "reason": "accepted_same_reading_context",
+          "candidate_in_record": true,
+          "candidate_selected": true
+        }
+      ],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_formal",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-104-0-40-2-3",
+      "segment": 104,
+      "start_char": 40,
+      "target_surface": "伸び",
+      "candidate": "延び",
+      "label": "replace",
+      "human_label": "应替换",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "101",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "伸び",
+          "reason": "no_same_reading_candidate",
+          "candidate_in_record": false,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-113-0-46-2-4",
+      "segment": 113,
+      "start_char": 46,
+      "target_surface": "先行",
+      "candidate": "選考",
+      "label": "replace",
+      "human_label": null,
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "111",
+      "formal_decisions": [
+        {
+          "accepted": true,
+          "selected_text": "選考",
+          "reason": "accepted_high_asr_confidence_with_strong_context",
+          "candidate_in_record": true,
+          "candidate_selected": true
+        }
+      ],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_formal",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-124-0-38-2-5",
+      "segment": 124,
+      "start_char": 38,
+      "target_surface": "取り",
+      "candidate": "採り",
+      "label": "replace",
+      "human_label": "应替换",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "122",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "取り",
+          "reason": "candidate_not_better_than_original",
+          "candidate_in_record": false,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-128-0-5-3-6",
+      "segment": 128,
+      "start_char": 5,
+      "target_surface": "取り方",
+      "candidate": "採り方",
+      "label": "replace",
+      "human_label": null,
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "126",
+      "formal_decisions": [],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-134-0-10-2-7",
+      "segment": 134,
+      "start_char": 10,
+      "target_surface": "温か",
+      "candidate": "暖か",
+      "label": "replace",
+      "human_label": "应替换",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "132",
+      "formal_decisions": [],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": "diag-134-0-10-2-7",
+      "coverage": "lexical_pool_not_observed_full_model_unknown",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-143-0-12-2-8",
+      "segment": 143,
+      "start_char": 12,
+      "target_surface": "制作",
+      "candidate": "製作",
+      "label": "replace",
+      "human_label": "应替换",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "143",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "制作",
+          "reason": "candidate_score_ratio_too_low",
+          "candidate_in_record": true,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_formal",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-151-0-4-2-9",
+      "segment": 151,
+      "start_char": 4,
+      "target_surface": "制作",
+      "candidate": "製作",
+      "label": "replace",
+      "human_label": "应替换",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "149",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "制作",
+          "reason": "candidate_score_ratio_too_low",
+          "candidate_in_record": true,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_formal",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-154-0-24-2-10",
+      "segment": 154,
+      "start_char": 24,
+      "target_surface": "変え",
+      "candidate": "替え",
+      "label": "replace",
+      "human_label": "应替换",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "154",
+      "formal_decisions": [],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": "diag-154-0-24-2-10",
+      "coverage": "observed_explicit_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-215-0-52-2-11",
+      "segment": 215,
+      "start_char": 52,
+      "target_surface": "開く",
+      "candidate": "空く",
+      "label": "replace",
+      "human_label": null,
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "235",
+      "formal_decisions": [],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-218-0-56-2-12",
+      "segment": 218,
+      "start_char": 56,
+      "target_surface": "開け",
+      "candidate": "空け",
+      "label": "replace",
+      "human_label": null,
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "238",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "開け",
+          "reason": "no_same_reading_candidate",
+          "candidate_in_record": false,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-3-0-7-2-13",
+      "segment": 3,
+      "start_char": 7,
+      "target_surface": "懲戒",
+      "candidate": "聴解",
+      "label": "replace",
+      "human_label": null,
+      "reference_source": "user_provided_transcript_in_conversation",
+      "reference_line": null,
+      "formal_decisions": [
+        {
+          "accepted": true,
+          "selected_text": "聴解",
+          "reason": "accepted_document_consistency",
+          "candidate_in_record": true,
+          "candidate_selected": true
+        }
+      ],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_formal",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-4-0-24-2-14",
+      "segment": 4,
+      "start_char": 24,
+      "target_surface": "開け",
+      "candidate": "空け",
+      "label": "keep",
+      "human_label": null,
+      "reference_source": "user_provided_transcript_in_conversation",
+      "reference_line": null,
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "開け",
+          "reason": "no_same_reading_candidate",
+          "candidate_in_record": false,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-5-0-16-2-15",
+      "segment": 5,
+      "start_char": 16,
+      "target_surface": "挙げ",
+      "candidate": "上げ",
+      "label": "replace",
+      "human_label": "应替换",
+      "reference_source": "user_provided_transcript_in_conversation",
+      "reference_line": null,
+      "formal_decisions": [],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": "diag-5-0-16-2-15",
+      "coverage": "observed_explicit_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-5-0-38-2-16",
+      "segment": 5,
+      "start_char": 38,
+      "target_surface": "挙げ",
+      "candidate": "上げ",
+      "label": "replace",
+      "human_label": "应替换",
+      "reference_source": "user_provided_transcript_in_conversation",
+      "reference_line": null,
+      "formal_decisions": [],
+      "prior_shadow_status": "not_searched_or_not_audited",
+      "supplemental_coverage_case": "diag-5-0-38-2-16",
+      "coverage": "observed_explicit_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-88-0-18-2-17",
+      "segment": 88,
+      "start_char": 18,
+      "target_surface": "作れ",
+      "candidate": "創れ",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "85",
+      "formal_decisions": [],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-139-0-4-2-18",
+      "segment": 139,
+      "start_char": 4,
+      "target_surface": "選ば",
+      "candidate": "撰ば",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "137",
+      "formal_decisions": [],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-206-0-11-2-19",
+      "segment": 206,
+      "start_char": 11,
+      "target_surface": "行く",
+      "candidate": "往く",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "226",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "行く",
+          "reason": "no_same_reading_candidate",
+          "candidate_in_record": false,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-206-0-11-2-20",
+      "segment": 206,
+      "start_char": 11,
+      "target_surface": "行く",
+      "candidate": "征く",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "226",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "行く",
+          "reason": "no_same_reading_candidate",
+          "candidate_in_record": false,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-254-0-11-2-21",
+      "segment": 254,
+      "start_char": 11,
+      "target_surface": "行く",
+      "candidate": "往く",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "262",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "行く",
+          "reason": "no_same_reading_candidate",
+          "candidate_in_record": false,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-254-0-11-2-22",
+      "segment": 254,
+      "start_char": 11,
+      "target_surface": "行く",
+      "candidate": "征く",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "262",
+      "formal_decisions": [
+        {
+          "accepted": false,
+          "selected_text": "行く",
+          "reason": "no_same_reading_candidate",
+          "candidate_in_record": false,
+          "candidate_selected": false
+        }
+      ],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-19-0-2-2-23",
+      "segment": 19,
+      "start_char": 2,
+      "target_surface": "残っ",
+      "candidate": "殘っ",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "10",
+      "formal_decisions": [],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-40-0-26-3-24",
+      "segment": 40,
+      "start_char": 26,
+      "target_surface": "聞ける",
+      "candidate": "聴ける",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "36",
+      "formal_decisions": [],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-40-0-26-3-25",
+      "segment": 40,
+      "start_char": 26,
+      "target_surface": "聞ける",
+      "candidate": "訊ける",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "36",
+      "formal_decisions": [],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    },
+    {
+      "case_id": "diag-90-0-53-3-26",
+      "segment": 90,
+      "start_char": 53,
+      "target_surface": "楽しい",
+      "candidate": "愉しい",
+      "label": "keep",
+      "human_label": "不采用该候选",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": "85",
+      "formal_decisions": [],
+      "prior_shadow_status": "observed_in_saved_shadow",
+      "supplemental_coverage_case": null,
+      "coverage": "observed_saved_shadow",
+      "split": "exploratory"
+    }
+  ]
+}

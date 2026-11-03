@@ -14,6 +14,7 @@ from typing import Protocol
 
 from jp_learning_platform.domain import (
     Document,
+    LearningMorpheme,
     LearningWord,
     PipelineContext,
     Segment,
@@ -304,6 +305,20 @@ def _learning_word_payload(value: LearningWord) -> Mapping[str, object]:
         "time_range": _time_range_payload(value.time_range),
         "timing_estimated": value.timing_estimated,
         "is_structure": value.is_structure,
+        "reading": value.reading,
+        "part_of_speech": list(value.part_of_speech),
+        "lemma_candidates": list(value.lemma_candidates),
+        "morphemes": [
+            {
+                "surface": item.surface,
+                "start_char": item.start_char,
+                "end_char": item.end_char,
+                "part_of_speech": list(item.part_of_speech),
+                "lemma": item.lemma,
+                "reading": item.reading,
+            }
+            for item in value.morphemes
+        ],
     }
 
 
@@ -318,6 +333,20 @@ def _learning_word_from_payload(value: Mapping[str, object]) -> LearningWord:
         time_range=_time_range_from_payload(value["time_range"]),
         timing_estimated=bool(value.get("timing_estimated", False)),
         is_structure=bool(value.get("is_structure", False)),
+        reading=str(value.get("reading", "")),
+        part_of_speech=tuple(str(i) for i in value.get("part_of_speech", ())),
+        lemma_candidates=tuple(str(i) for i in value.get("lemma_candidates", ())),
+        morphemes=tuple(
+            LearningMorpheme(
+                surface=str(item["surface"]),
+                start_char=int(item["start_char"]),
+                end_char=int(item["end_char"]),
+                part_of_speech=tuple(str(i) for i in item.get("part_of_speech", ())),
+                lemma=str(item.get("lemma", "")),
+                reading=str(item.get("reading", "")),
+            )
+            for item in value.get("morphemes", ())
+        ),
     )
 
 
@@ -388,6 +417,8 @@ def _subtitle_payload(value: Subtitle) -> Mapping[str, object]:
         "text": value.text,
         "time_range": _time_range_payload(value.time_range),
         "source_sentence_index": value.source_sentence_index,
+        "start_char": value.start_char,
+        "end_char": value.end_char,
     }
 
 
@@ -401,6 +432,9 @@ def _subtitle_from_payload(value: Mapping[str, object]) -> Subtitle:
             if value.get("source_sentence_index") is not None
             else None
         ),
+        # Cache entries written before source ranges existed lack these keys.
+        start_char=value.get("start_char"),
+        end_char=value.get("end_char"),
     )
 
 

@@ -187,11 +187,18 @@ WhisperX alignment adapter implementation lives in:
 src/jp_learning_platform/infrastructure/whisperx_aligner.py
 ```
 
-pyannote.audio speaker diarization adapter implementation lives in:
+Acoustic speaker diarization is not part of the production pipeline. An earlier
+pyannote.audio adapter existed (see the historical session log) but is no longer in
+the source tree, and the current Word, Sentence, Segment and Subtitle models carry no
+speaker identity. A bounded, offline diagnostic probe lives in:
 
 ```
-src/jp_learning_platform/infrastructure/pyannote_diarizer.py
+experiments/speaker_turn_shadow.py
+experiments/evaluate_speaker_shadow.py
 ```
+
+It writes raw crop-local diarization intervals and never changes subtitles, caches or
+merge decisions; see docs/speaker-turn-shadow-evaluation.md.
 
 Qwen repair adapter implementation lives in:
 

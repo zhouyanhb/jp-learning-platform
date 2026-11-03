@@ -1,0 +1,1565 @@
+{
+  "scope": "Confirmed context-specific shape-word evaluation instances from 2024 N2 and drama; one distinct reference-supported case reported separately. No scores, thresholds, audio judgments or production changes.",
+  "sources": [
+    {
+      "name": "n2_2024",
+      "review": "data/homophone_dependency_evaluation/shape_word_context_review_v1.json",
+      "review_sha256": "e6f9769db28b46bac7e6325015537112302067bd9dc773069604d835c32f3646",
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-word-shadow-coverage-v1.json",
+      "generation_report_sha256": "81497b0552d92c63213b1688b69c48c985019a680395b9e61de23c31e1d30e8a",
+      "data_stage": "pre_homophone_input"
+    },
+    {
+      "name": "drama_ep1",
+      "review": "data/homophone_dependency_evaluation/shape_word_drama_episode1_assistant_review_v2.json",
+      "review_sha256": "8ceb8bcb7958de389d39a555442b800746aaad5ae2bab5fd81991a3148968391",
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_report_sha256": "4b4aaca2fb102bfc408e11c660dc12501a08d0b09ae89c5aa4d0de5b24118bc5",
+      "data_stage": "final_export_with_sampled_video_match_not_full_identity"
+    }
+  ],
+  "separate_reference_case_source": "data/homophone_dependency_evaluation/shape_word_expanded_n2_review_v1.json",
+  "separate_reference_case_source_sha256": "a4ce180e4438e01e35f9ef60668c55f2ee6799034a5c357d0a6c56ad68d3727a",
+  "counts": {
+    "confirmed_instances": 16,
+    "confirmed_positive_instances": 1,
+    "confirmed_keep_instances": 15,
+    "unique_confirmed_pairs": 8,
+    "unique_positive_pairs": 1,
+    "unique_keep_pairs": 7,
+    "unique_corpus_sentence_locations": 14,
+    "generated_confirmed_positive_instances": 1,
+    "generated_confirmed_keep_instances": 15,
+    "reference_supported_unconfirmed_cross_pos_cases": 1
+  },
+  "pair_summary": [
+    {
+      "target": "早め",
+      "candidate": "速め",
+      "instances": 2,
+      "corpora": [
+        "n2_2024"
+      ],
+      "labels": [
+        "应保留"
+      ]
+    },
+    {
+      "target": "明らか",
+      "candidate": "彰らか",
+      "instances": 1,
+      "corpora": [
+        "drama_ep1"
+      ],
+      "labels": [
+        "应保留"
+      ]
+    },
+    {
+      "target": "明らか",
+      "candidate": "闡らか",
+      "instances": 1,
+      "corpora": [
+        "drama_ep1"
+      ],
+      "labels": [
+        "应保留"
+      ]
+    },
+    {
+      "target": "明らか",
+      "candidate": "顕らか",
+      "instances": 1,
+      "corpora": [
+        "drama_ep1"
+      ],
+      "labels": [
+        "应保留"
+      ]
+    },
+    {
+      "target": "温か",
+      "candidate": "暖か",
+      "instances": 1,
+      "corpora": [
+        "n2_2024"
+      ],
+      "labels": [
+        "应替换"
+      ]
+    },
+    {
+      "target": "確か",
+      "candidate": "慥か",
+      "instances": 6,
+      "corpora": [
+        "drama_ep1"
+      ],
+      "labels": [
+        "应保留"
+      ]
+    },
+    {
+      "target": "簡単",
+      "candidate": "簡短",
+      "instances": 2,
+      "corpora": [
+        "n2_2024"
+      ],
+      "labels": [
+        "应保留"
+      ]
+    },
+    {
+      "target": "綺麗",
+      "candidate": "奇麗",
+      "instances": 2,
+      "corpora": [
+        "drama_ep1"
+      ],
+      "labels": [
+        "应保留"
+      ]
+    }
+  ],
+  "confirmed_cases": [
+    {
+      "case_id": "shape-97-0-6",
+      "corpus": "n2_2024",
+      "segment": 97,
+      "sentence_index": 0,
+      "start_char": 6,
+      "end_char": 8,
+      "source_sentence": "次の試合では早めに先頭を取りに行きたいです選手はどうして今日勝つことができたと言っていますか",
+      "target_surface": "早め",
+      "candidate": "速め",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-word-shadow-coverage-v1.json",
+      "generation_evidence": {
+        "text": "速め",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "速め"
+          ],
+          "dictionary_readings": [
+            "はやめ"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "早め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 6,
+          "end": 8
+        },
+        "candidate_context": {
+          "surface": "速め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 6,
+          "end": 8,
+          "dictionary_form": "速め"
+        },
+        "model_tokens": [
+          "速",
+          "##め"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 91,
+      "reference_text": "女：そうですね。最後はきつかったんですけど、思い切ってスピードを上げて、それが効いたんだと思います。もっと早い段階で前に出て自分のペースを維持できればよかったんですけど、今回の試合は風が強かったのでスピードを落とさずにいる自信がなくて・・・。それで途中まではほかの選手についていきました。次の試合は早めに先頭を取りに行きたいです。",
+      "subtitle_cues": null,
+      "audio_source_verification": "reference_and_original_input",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "shape-134-0-10",
+      "corpus": "n2_2024",
+      "segment": 134,
+      "sentence_index": 0,
+      "start_char": 10,
+      "end_char": 12,
+      "source_sentence": "ものがあるようです 温かなイラストや心にまっすぐ届く言葉で描かれた絵本は疲れた心をリラックス",
+      "target_surface": "温か",
+      "candidate": "暖か",
+      "human_label": "应替换",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-word-shadow-coverage-v1.json",
+      "generation_evidence": {
+        "text": "暖か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "暖か"
+          ],
+          "dictionary_readings": [
+            "あたたか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "温か",
+          "reading": "あたたか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 10,
+          "end": 12
+        },
+        "candidate_context": {
+          "surface": "暖か",
+          "reading": "あたたか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 10,
+          "end": 12,
+          "dictionary_form": "暖か"
+        },
+        "model_tokens": [
+          "暖",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 132,
+      "reference_text": "女：はい。絵本は子供でもわかるシンプルな言葉で書かれていますが、大人が読んでも心に響くものがあるようです。暖かなイラストと心にまっすぐ届く言葉で描かれた絵本は疲れた心をリラックスさせる効果があるという声が聞かれます。",
+      "subtitle_cues": null,
+      "audio_source_verification": "reference_and_original_input",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "shape-188-0-8",
+      "corpus": "n2_2024",
+      "segment": 188,
+      "sentence_index": 0,
+      "start_char": 8,
+      "end_char": 10,
+      "source_sentence": "2 いけないなら早めに返事するんだね",
+      "target_surface": "早め",
+      "candidate": "速め",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-word-shadow-coverage-v1.json",
+      "generation_evidence": {
+        "text": "速め",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "速め"
+          ],
+          "dictionary_readings": [
+            "はやめ"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "早め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 8,
+          "end": 10
+        },
+        "candidate_context": {
+          "surface": "速め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 8,
+          "end": 10,
+          "dictionary_form": "速め"
+        },
+        "model_tokens": [
+          "速",
+          "##め"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 198,
+      "reference_text": "２．行けないなら早めに返事するんだね",
+      "subtitle_cues": null,
+      "audio_source_verification": "reference_and_original_input",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "shape-235-0-9",
+      "corpus": "n2_2024",
+      "segment": 235,
+      "sentence_index": 0,
+      "start_char": 9,
+      "end_char": 11,
+      "source_sentence": "どなたにでもできる簡単なテストでご自分の体力年齢を測定することができます 第2会場では健康づくりに役立つ体操を紹介しております",
+      "target_surface": "簡単",
+      "candidate": "簡短",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-word-shadow-coverage-v1.json",
+      "generation_evidence": {
+        "text": "簡短",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "簡短"
+          ],
+          "dictionary_readings": [
+            "かんたん"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "簡単",
+          "reading": "かんたん",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 9,
+          "end": 11
+        },
+        "candidate_context": {
+          "surface": "簡短",
+          "reading": "かんたん",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 9,
+          "end": 11,
+          "dictionary_form": "簡短"
+        },
+        "model_tokens": [
+          "簡",
+          "##短"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 254,
+      "reference_text": "女１：市民健康イベントにお越しいただきありがとうございます。館内には４つの会場がございます。第１会場では体力測定を実施しております。どなたにもできる簡単なテストでご自分の体力年齢を測定することができます。",
+      "subtitle_cues": null,
+      "audio_source_verification": "reference_and_original_input",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "shape-236-0-6",
+      "corpus": "n2_2024",
+      "segment": 236,
+      "sentence_index": 0,
+      "start_char": 6,
+      "end_char": 8,
+      "source_sentence": "職場や家庭で簡単にできるものからちょっと難しめのものまでご自分の体力に合わせて 運動していただけます",
+      "target_surface": "簡単",
+      "candidate": "簡短",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-word-shadow-coverage-v1.json",
+      "generation_evidence": {
+        "text": "簡短",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "簡短"
+          ],
+          "dictionary_readings": [
+            "かんたん"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "簡単",
+          "reading": "かんたん",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 6,
+          "end": 8
+        },
+        "candidate_context": {
+          "surface": "簡短",
+          "reading": "かんたん",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 6,
+          "end": 8,
+          "dictionary_form": "簡短"
+        },
+        "model_tokens": [
+          "簡",
+          "##短"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 255,
+      "reference_text": "第２会場では健康づくりに役立つ体操を紹介しております。職場や家庭で簡単にできるものからちょっと難しめのものまでご自分の体力に合わせて運動していただけます。ぜひ体験してみてください。第３会場では健康な食生活をテーマに毎日の献立や調理法を講師が紹介します。栄養が偏りがちな方におすすめです。第４会場では健康に関する悩みや相談に個別にお答えします。１時から４時まで医師がおりますのでこの機会をご利用ください。",
+      "subtitle_cues": null,
+      "audio_source_verification": "reference_and_original_input",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-11-0-慥か",
+      "corpus": "drama_ep1",
+      "segment": 11,
+      "sentence_index": 0,
+      "start_char": 0,
+      "end_char": 2,
+      "source_sentence": "確かに",
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 32,
+          "timecode": "00:02:12,633 --> 00:02:14,068",
+          "text": "確かに｡"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-134-0-慥か",
+      "corpus": "drama_ep1",
+      "segment": 134,
+      "sentence_index": 0,
+      "start_char": 0,
+      "end_char": 2,
+      "source_sentence": "確かにもう褒めるしかできないもんね",
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 185,
+          "timecode": "00:10:13,146 --> 00:10:17,084",
+          "text": "(麻美) だってほら うちらに妬むことすら させてくれないんだよ｡ (夏希) 確かに｡"
+        },
+        {
+          "index": 186,
+          "timecode": "00:10:17,150 --> 00:10:19,086",
+          "text": "褒めるしかできないもんね｡ (麻美) そうなのよ｡"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-160-9-奇麗",
+      "corpus": "drama_ep1",
+      "segment": 160,
+      "sentence_index": 0,
+      "start_char": 9,
+      "end_char": 11,
+      "source_sentence": "これさ、これぐらい綺麗に撮れますよってこと?",
+      "target_surface": "綺麗",
+      "candidate": "奇麗",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "奇麗",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "奇麗"
+          ],
+          "dictionary_readings": [
+            "きれい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "綺麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 9,
+          "end": 11
+        },
+        "candidate_context": {
+          "surface": "奇麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 9,
+          "end": 11,
+          "dictionary_form": "奇麗"
+        },
+        "model_tokens": [
+          "奇",
+          "##麗"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 207,
+          "timecode": "00:11:18,645 --> 00:11:21,581",
+          "text": "これさ これぐらいキレイに 撮れますよってこと？"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-162-15-奇麗",
+      "corpus": "drama_ep1",
+      "segment": 162,
+      "sentence_index": 0,
+      "start_char": 15,
+      "end_char": 17,
+      "source_sentence": "お前らみたいな顔でもこのくらい綺麗に映るぞってことだよ",
+      "target_surface": "綺麗",
+      "candidate": "奇麗",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "奇麗",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "奇麗"
+          ],
+          "dictionary_readings": [
+            "きれい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "綺麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 15,
+          "end": 17
+        },
+        "candidate_context": {
+          "surface": "奇麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 15,
+          "end": 17,
+          "dictionary_form": "奇麗"
+        },
+        "model_tokens": [
+          "奇",
+          "##麗"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 208,
+          "timecode": "00:11:21,648 --> 00:11:24,584",
+          "text": "(麻美) そうだよ ｢お前らみたいな顔でも こんぐらいキレイに写るぞ｣→"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-306-0-慥か",
+      "corpus": "drama_ep1",
+      "segment": 306,
+      "sentence_index": 0,
+      "start_char": 0,
+      "end_char": 2,
+      "source_sentence": "確かに",
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 327,
+          "timecode": "00:17:29,616 --> 00:17:31,050",
+          "text": "(夏希) 確かに｡"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-343-0-慥か",
+      "corpus": "drama_ep1",
+      "segment": 343,
+      "sentence_index": 0,
+      "start_char": 0,
+      "end_char": 2,
+      "source_sentence": "確かにめんどくさいからだ",
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 368,
+          "timecode": "00:19:39,612 --> 00:19:42,549",
+          "text": "(麻美) そりゃ ポケベル鳴らないわ｡ (夏希) 確かに めんどくさいからだ｡"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-408-0-慥か",
+      "corpus": "drama_ep1",
+      "segment": 408,
+      "sentence_index": 0,
+      "start_char": 0,
+      "end_char": 2,
+      "source_sentence": "確かにそのくらい早いよねてか",
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 423,
+          "timecode": "00:22:29,148 --> 00:22:33,586",
+          "text": "早く感じるようになるんだって｡ (麻美) 確かに そのくらい早いよね｡"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-421-0-慥か",
+      "corpus": "drama_ep1",
+      "segment": 421,
+      "sentence_index": 0,
+      "start_char": 0,
+      "end_char": 2,
+      "source_sentence": "確かに基本同じことの繰り返しだもんね",
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 435,
+          "timecode": "00:23:11,124 --> 00:23:13,059",
+          "text": "…っていうのもあるよね｡ (美穂) 確かに｡"
+        },
+        {
+          "index": 436,
+          "timecode": "00:23:13,126 --> 00:23:15,561",
+          "text": "基本 同じことの 繰り返しだもんね｡"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-550-23-彰らか",
+      "corpus": "drama_ep1",
+      "segment": 550,
+      "sentence_index": 0,
+      "start_char": 23,
+      "end_char": 26,
+      "source_sentence": "1周目では気づかなかったけど大人の目線で見ると明らかにお互い意識している",
+      "target_surface": "明らか",
+      "candidate": "彰らか",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "彰らか",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "彰らか"
+          ],
+          "dictionary_readings": [
+            "あきらか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "明らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26
+        },
+        "candidate_context": {
+          "surface": "彰らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26,
+          "dictionary_form": "彰らか"
+        },
+        "model_tokens": [
+          "彰",
+          "##らか"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 589,
+          "timecode": "00:33:09,321 --> 00:33:13,759",
+          "text": "大人の目線で見ると 明らかにお互い意識している⟩"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-550-23-闡らか",
+      "corpus": "drama_ep1",
+      "segment": 550,
+      "sentence_index": 0,
+      "start_char": 23,
+      "end_char": 26,
+      "source_sentence": "1周目では気づかなかったけど大人の目線で見ると明らかにお互い意識している",
+      "target_surface": "明らか",
+      "candidate": "闡らか",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "闡らか",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "闡らか"
+          ],
+          "dictionary_readings": [
+            "あきらか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "明らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26
+        },
+        "candidate_context": {
+          "surface": "闡らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26,
+          "dictionary_form": "闡らか"
+        },
+        "model_tokens": [
+          "闡",
+          "##らか"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 589,
+          "timecode": "00:33:09,321 --> 00:33:13,759",
+          "text": "大人の目線で見ると 明らかにお互い意識している⟩"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "drama-1-550-23-顕らか",
+      "corpus": "drama_ep1",
+      "segment": 550,
+      "sentence_index": 0,
+      "start_char": 23,
+      "end_char": 26,
+      "source_sentence": "1周目では気づかなかったけど大人の目線で見ると明らかにお互い意識している",
+      "target_surface": "明らか",
+      "candidate": "顕らか",
+      "human_label": "应保留",
+      "label_scope": "specific_context_user_confirmed",
+      "generated_by_shadow_experiment": true,
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+      "generation_evidence": {
+        "text": "顕らか",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "顕らか"
+          ],
+          "dictionary_readings": [
+            "あきらか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "明らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26
+        },
+        "candidate_context": {
+          "surface": "顕らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26,
+          "dictionary_form": "顕らか"
+        },
+        "model_tokens": [
+          "顕",
+          "##らか"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "reference_source": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+      "reference_line": null,
+      "reference_text": null,
+      "subtitle_cues": [
+        {
+          "index": 589,
+          "timecode": "00:33:09,321 --> 00:33:13,759",
+          "text": "大人の目線で見ると 明らかにお互い意識している⟩"
+        }
+      ],
+      "audio_source_verification": "three_machine_transcribed_spot_checks_only_original_path_missing",
+      "scoring_status": "not_scored_by_this_experiment",
+      "dependency_status": "not_checked",
+      "automatic_replacement_allowed": false
+    }
+  ],
+  "separate_reference_supported_cases": [
+    {
+      "case_id": "2025年12月N2听力-242-0-0-十代",
+      "corpus": "n2_2025_12",
+      "segment": 242,
+      "source_sentence": "重大がターゲットの新発売のゲーム、予想に反して、各年代に受けていますね。",
+      "target_surface": "重大",
+      "candidate": "十代",
+      "human_label": null,
+      "reference_label": "reference_supported_replace_unconfirmed",
+      "reference_source": "input/source-text1/2025年12月日语N2听力.md",
+      "reference_line": 312,
+      "reference_text": "十代がターゲットの新発売のゲーム、予想に反して各年代に受けていますね。",
+      "source_time_seconds": [
+        1997.681,
+        2003.4
+      ],
+      "generated_by_shadow_experiment": false,
+      "coverage_exclusions": [
+        "requires_two_character_changes",
+        "reference_candidate_changes_pos_and_morpheme_count"
+      ],
+      "generation_report": "output/jlpt-n2-shadow-exact/shape-expand-2025年12月N2听力.json",
+      "generation_report_sha256": "eb462cf1f0f672361905311e3bf9cb0a5531370e2ada9e713b918ed75840ad0e",
+      "automatic_replacement_allowed": false
+    }
+  ],
+  "limitations": [
+    "All confirmed cases are conditional on prior shadow candidate generation and human review: counts cannot estimate full population false-recall or generation recall.",
+    "Duplicates and related instances share source and topics; this is not an independent test set.",
+    "Drama video has only three machine-transcribed spot checks and subtitle timing drift; historical exact source identity is not proven.",
+    "2025 example is final export, no formal stage records, and is not individually confirmed by the user.",
+    "Scoring and dependency evidence are not measured here; presence is not acceptance."
+  ]
+}

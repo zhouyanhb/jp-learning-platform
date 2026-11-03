@@ -1,4 +1,5 @@
 import unicodedata
+from dataclasses import replace
 from pathlib import Path
 
 import pytest
@@ -550,7 +551,15 @@ def test_local_nominal_reanalysis_preserves_merged_word_metadata() -> None:
     assert normalized_sentence.words == words
     normalized = normalized_sentence.learning_words
     assert tuple(word.text for word in normalized) == ("回答", "用紙")
-    assert normalized[1] == LearningWord(
+    assert normalized[1].morphemes
+    assert "".join(m.surface for m in normalized[1].morphemes) == "用紙"
+    assert replace(
+        normalized[1],
+        reading="",
+        part_of_speech=(),
+        lemma_candidates=(),
+        morphemes=(),
+    ) == LearningWord(
         text="用紙",
         start_char=2,
         end_char=4,

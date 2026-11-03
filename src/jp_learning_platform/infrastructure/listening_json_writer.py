@@ -15,14 +15,23 @@ from jp_learning_platform.domain import (
     TimeRange,
     Word,
 )
+from jp_learning_platform.domain.learning_word_mapping import (
+    SubtitleLearningWords,
+    learning_word_source_range,
+    subtitle_learning_words,
+)
 from jp_learning_platform.workflow.subtitle_writer_stage import (
     SubtitleWrite,
     SubtitleWriteRequest,
     SubtitleWriter,
 )
 
-LISTENING_JSON_SCHEMA_VERSION = "1.5"
+LISTENING_JSON_SCHEMA_VERSION = "1.8"
 DEFAULT_LISTENING_JSON_EXTENSION = ".json"
+# ``start_char``/``end_char`` on subtitles count Unicode code points (Python
+# ``str`` indexes). JavaScript clients must not index UTF-16 code units
+# directly; ``Array.from(text)`` yields the matching units.
+CHAR_OFFSET_UNIT = "unicode_code_point"
 
 
 def _time_range_payload(time_range: TimeRange) -> Mapping[str, float]:
@@ -41,20 +50,43 @@ def _word_payload(word: Word) -> Mapping[str, object]:
     }
 
 
-def _learning_word_payload(word: LearningWord) -> Mapping[str, object]:
+def _learning_word_payload(
+    word: LearningWord,
+    source_range: tuple[int, int] | None = None,
+) -> Mapping[str, object]:
     return {
         "text": word.text,
         "start_char": word.start_char,
         "end_char": word.end_char,
+        "source_start_char": None if source_range is None else source_range[0],
+        "source_end_char": None if source_range is None else source_range[1],
         "aligned_word_indexes": list(word.aligned_word_indexes),
         "timing_estimated": word.timing_estimated,
+        "reading": word.reading,
+        "part_of_speech": list(word.part_of_speech),
+        "lemma_candidates": list(word.lemma_candidates),
+        "morphemes": [
+            {
+                "surface": item.surface,
+                "start_char": item.start_char,
+                "end_char": item.end_char,
+                "part_of_speech": list(item.part_of_speech),
+                "lemma": item.lemma,
+                "reading": item.reading,
+            }
+            for item in word.morphemes
+        ],
         **({"is_structure": True} if word.is_structure else {}),
         **_time_range_payload(word.time_range),
     }
 
 
-def _sentence_payload(sentence: Sentence) -> Mapping[str, object]:
+def _sentence_payload(
+    sentence: Sentence,
+    index: int | None = None,
+) -> Mapping[str, object]:
     return {
+        **({"index": index} if index is not None else {}),
         "text": sentence.text,
         "is_question": sentence.is_question,
         "asr_boundary_word_indexes": list(sentence.asr_boundary_word_indexes),
@@ -66,27 +98,85 @@ def _sentence_payload(sentence: Sentence) -> Mapping[str, object]:
         **_time_range_payload(sentence.time_range),
         "words": [_word_payload(word) for word in sentence.words],
         "learning_words": [
-            _learning_word_payload(word) for word in sentence.learning_words
+            _learning_word_payload(
+                word, learning_word_source_range(sentence.text, word)
+            )
+            for word in sentence.learning_words
         ],
     }
 
 
-def _segment_payload(segment: Segment) -> Mapping[str, object]:
+def _segment_payload(
+    segment: Segment,
+    first_sentence_index: int | None = None,
+) -> Mapping[str, object]:
     return {
         "position": segment.position,
         "text": segment.text,
         **_time_range_payload(segment.time_range),
         "sentences": [
-            _sentence_payload(sentence) for sentence in segment.sentences
+            _sentence_payload(
+                sentence,
+                None if first_sentence_index is None else first_sentence_index + offset,
+            )
+            for offset, sentence in enumerate(segment.sentences or (
+                Sentence(text=segment.text, time_range=segment.time_range),
+            ))
         ],
     }
 
 
-def _subtitle_payload(subtitle: Subtitle) -> Mapping[str, object]:
+def _segments_payload(segments: Iterable[Segment]) -> list[Mapping[str, object]]:
+    """Serialize segments, numbering sentences across the whole document.
+
+    The numbering is the one ``subtitles[].source_sentence_index`` refers to. A
+    segment without sentences is exported with its synthetic source sentence,
+    so every consumed number is represented in the JSON.
+    """
+    payloads: list[Mapping[str, object]] = []
+    next_sentence_index = 0
+    for segment in segments:
+        payloads.append(_segment_payload(segment, next_sentence_index))
+        next_sentence_index += len(segment.sentences) or 1
+    return payloads
+
+
+def _sentences_by_index(segments: Iterable[Segment]) -> tuple[Sentence | None, ...]:
+    """Sentences in ``source_sentence_index`` order; ``None`` for a synthetic one."""
+    sentences: list[Sentence | None] = []
+    for segment in segments:
+        if segment.sentences:
+            sentences.extend(segment.sentences)
+        else:
+            sentences.append(None)
+    return tuple(sentences)
+
+
+def _subtitle_payload(
+    subtitle: Subtitle,
+    sentences: tuple[Sentence | None, ...] = (),
+) -> Mapping[str, object]:
+    index = subtitle.source_sentence_index
+    sentence = (
+        sentences[index]
+        if index is not None and 0 <= index < len(sentences)
+        else None
+    )
+    shown = (
+        subtitle_learning_words(subtitle, sentence.text, sentence.learning_words)
+        if sentence is not None
+        else SubtitleLearningWords()
+    )
     return {
         "index": subtitle.index,
         "text": subtitle.text,
         **_time_range_payload(subtitle.time_range),
+        "source_sentence_index": subtitle.source_sentence_index,
+        "start_char": subtitle.start_char,
+        "end_char": subtitle.end_char,
+        "learning_word_indexes": list(shown.indexes),
+        "partial_learning_word_indexes": list(shown.partial),
+        "clickable_learning_word_indexes": list(shown.clickable),
     }
 
 
@@ -142,14 +232,17 @@ class ListeningJsonWriter:
         request: SubtitleWriteRequest,
         output_path: Path,
     ) -> Mapping[str, object]:
+        sentences = _sentences_by_index(request.segments)
         return {
             "schema_version": LISTENING_JSON_SCHEMA_VERSION,
             "source_path": str(request.source_path),
             "output_path": str(output_path),
             "run_id": request.run_id,
-            "segments": [_segment_payload(segment) for segment in request.segments],
+            "char_offset_unit": CHAR_OFFSET_UNIT,
+            "segments": _segments_payload(request.segments),
             "subtitles": [
-                _subtitle_payload(subtitle) for subtitle in request.subtitles
+                _subtitle_payload(subtitle, sentences)
+                for subtitle in request.subtitles
             ],
         }
 
@@ -199,6 +292,7 @@ class CompositeSubtitleWriter:
 
 
 __all__ = [
+    "CHAR_OFFSET_UNIT",
     "CompositeSubtitleWriter",
     "DEFAULT_LISTENING_JSON_EXTENSION",
     "LISTENING_JSON_SCHEMA_VERSION",

@@ -141,7 +141,47 @@ class Word:
 
 
 @dataclass(frozen=True, slots=True)
+class LearningMorpheme:
+    """One morphological analysis unit inside a learning word.
+
+    ``start_char``/``end_char`` use the same whitespace-stripped sentence
+    coordinates as ``LearningWord``. ``reading`` is the katakana reading
+    reported by the analyzer, or an empty string when it is unknown.
+    """
+
+    surface: str
+    start_char: int
+    end_char: int
+    part_of_speech: tuple[str, ...] = ()
+    lemma: str = ""
+    reading: str = ""
+
+    def __post_init__(self) -> None:
+        start_char = _normalize_position(self.start_char, "start_char", 0)
+        end_char = _normalize_position(self.end_char, "end_char", 1)
+        if end_char <= start_char:
+            raise ValueError("end_char must be greater than start_char.")
+        if not isinstance(self.lemma, str) or not isinstance(self.reading, str):
+            raise TypeError("lemma and reading must be strings.")
+        part_of_speech = tuple(self.part_of_speech)
+        if any(not isinstance(item, str) for item in part_of_speech):
+            raise TypeError("part_of_speech must contain strings.")
+        object.__setattr__(self, "surface", _normalize_text(self.surface, "surface"))
+        object.__setattr__(self, "start_char", start_char)
+        object.__setattr__(self, "end_char", end_char)
+        object.__setattr__(self, "part_of_speech", part_of_speech)
+
+
+@dataclass(frozen=True, slots=True)
 class LearningWord:
+    """A clickable learning unit.
+
+    ``lemma_candidates`` is ordered best first and may hold several entries
+    when the core of a compound is unclear; consumers must not assume a single
+    lemma. All morphology fields are empty for words built without analysis
+    (for example entries cached by older versions).
+    """
+
     text: str
     start_char: int
     end_char: int
@@ -149,6 +189,10 @@ class LearningWord:
     time_range: TimeRange
     timing_estimated: bool = False
     is_structure: bool = False
+    reading: str = ""
+    part_of_speech: tuple[str, ...] = ()
+    lemma_candidates: tuple[str, ...] = ()
+    morphemes: tuple[LearningMorpheme, ...] = ()
 
     def __post_init__(self) -> None:
         if not isinstance(self.time_range, TimeRange):
@@ -178,10 +222,28 @@ class LearningWord:
         if indexes and indexes != tuple(range(indexes[0], indexes[-1] + 1)):
             raise ValueError("aligned_word_indexes must be contiguous.")
 
+        if not isinstance(self.reading, str):
+            raise TypeError("reading must be a string.")
+        part_of_speech = tuple(self.part_of_speech)
+        if any(not isinstance(item, str) for item in part_of_speech):
+            raise TypeError("part_of_speech must contain strings.")
+        lemma_candidates = tuple(self.lemma_candidates)
+        if any(not isinstance(item, str) or not item for item in lemma_candidates):
+            raise TypeError("lemma_candidates must contain non-empty strings.")
+        if tuple(dict.fromkeys(lemma_candidates)) != lemma_candidates:
+            raise ValueError("lemma_candidates must be unique.")
+        morphemes = _tuple_of_type(self.morphemes, LearningMorpheme, "morphemes")
+        for morpheme in morphemes:
+            if morpheme.start_char < start_char or morpheme.end_char > end_char:
+                raise ValueError("morphemes must fall within the learning word.")
+
         object.__setattr__(self, "text", _normalize_text(self.text, "text"))
         object.__setattr__(self, "start_char", start_char)
         object.__setattr__(self, "end_char", end_char)
         object.__setattr__(self, "aligned_word_indexes", indexes)
+        object.__setattr__(self, "part_of_speech", part_of_speech)
+        object.__setattr__(self, "lemma_candidates", lemma_candidates)
+        object.__setattr__(self, "morphemes", morphemes)
 
 
 @dataclass(frozen=True, slots=True)
@@ -271,10 +333,23 @@ class Segment:
 
 @dataclass(frozen=True, slots=True)
 class Subtitle:
+    """A timed display cue cut from one linguistic sentence.
+
+    ``start_char`` and ``end_char`` locate the cue inside the text of its
+    source sentence (``source_sentence_index``) as a half-open interval of
+    Unicode code points, counted over the sentence text exactly as stored,
+    including whitespace and punctuation. They are either both set or both
+    ``None`` (legacy cues built without source tracking). ``text`` is the
+    display text and may differ from the source slice in punctuation and
+    whitespace only; see ``domain.subtitle_source``.
+    """
+
     index: int
     text: str
     time_range: TimeRange
     source_sentence_index: int | None = None
+    start_char: int | None = None
+    end_char: int | None = None
 
     def __post_init__(self) -> None:
         if not isinstance(self.time_range, TimeRange):
@@ -296,6 +371,24 @@ class Subtitle:
                     0,
                 ),
             )
+
+        if (self.start_char is None) != (self.end_char is None):
+            raise ValueError("start_char and end_char must be set together.")
+        if self.start_char is not None:
+            if self.source_sentence_index is None:
+                raise ValueError(
+                    "start_char and end_char require source_sentence_index."
+                )
+            start_char = _normalize_position(self.start_char, "start_char", 0)
+            end_char = _normalize_position(self.end_char, "end_char", 1)
+            if end_char <= start_char:
+                raise ValueError("end_char must be greater than start_char.")
+            object.__setattr__(self, "start_char", start_char)
+            object.__setattr__(self, "end_char", end_char)
+
+    @property
+    def has_source_range(self) -> bool:
+        return self.start_char is not None
 
 
 @dataclass(frozen=True, slots=True)
@@ -330,6 +423,7 @@ class PipelineContext:
 
 __all__ = [
     "Document",
+    "LearningMorpheme",
     "LearningWord",
     "PipelineContext",
     "Segment",

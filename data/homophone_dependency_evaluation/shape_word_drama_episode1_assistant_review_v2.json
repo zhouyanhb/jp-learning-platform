@@ -1,0 +1,1125 @@
+{
+  "scope": "Assistant review of 11 drama candidate occurrences against subtitles, dialogue, and dictionaries; reference-preserve recommendation is not a claim all variants are wrong.",
+  "video": "input/source1/第1集 看完去搜了“大食蚁兽”.mp4",
+  "video_sha256": "e7c0872a783152f98623f477476e6947db398c94dc22f9886d4cda04d5d055bb",
+  "video_duration_seconds": 2715.211667,
+  "declared_original_video_path": "input/source/第1集 看完去搜了“大食蚁兽”.mp4",
+  "declared_original_video_exists": false,
+  "source_output": "output/blog/第1集 看完去搜了“大食蚁兽”.json",
+  "source_output_sha256": "c347787039b6a4e1690d16096cfc5c236974bdd9618615029ed0cb31b3a6dd03",
+  "subtitle": "input/source-text1/第1集 看完去搜了“大食蚁兽”.srt",
+  "subtitle_sha256": "92f21c209886bcd2cef4dcb1b78b348690e87170df4f39833fc9bdc4fb8827da",
+  "source_experiment": "output/jlpt-n2-shadow-exact/shape-expand-drama-ep1.json",
+  "source_experiment_sha256": "4b4aaca2fb102bfc408e11c660dc12501a08d0b09ae89c5aa4d0de5b24118bc5",
+  "audio_spot_check": {
+    "method": "local faster-whisper-small model on three extracted source1 video clips; machine transcription, no human listening",
+    "clips": [
+      {
+        "start_seconds": 128,
+        "duration_seconds": 9,
+        "transcribed": "これも自由に使えるじゃん。確かに。お父さんみたいに、へそくりしなくていいもんね。",
+        "matches_output_and_subtitle": "dialogue at shape position 11"
+      },
+      {
+        "start_seconds": 1176,
+        "duration_seconds": 10,
+        "transcribed": "それはポケビルにならないわ たしかにめんどくさいからだ ちなみにたくさん歌ったらちゃんとお腹が空いて",
+        "matches_output_and_subtitle": "dialogue at shape position 343; automatic ASR has spelling errors"
+      },
+      {
+        "start_seconds": 1978,
+        "duration_seconds": 15,
+        "transcribed": "最近やけにした仕下だということ 一周目では気づかなかったけど 大人の目線で見ると 明らかにお互い意識している 思い出した",
+        "matches_output_and_subtitle": "dialogue at shape position 550; automatic ASR has spelling errors"
+      }
+    ]
+  },
+  "limitations": [
+    "Three sampled clips cannot prove full bitwise identity with historical source; recorded original path no longer exists.",
+    "Subtitle timing offsets vary; match each cue by dialogue and nearby time, not a single global shift.",
+    "Subtitles and transcription may contain errors; no inference of ground-truth kanji or formal candidate history.",
+    "All candidate labels remain pending, including character variants and UNK tokens."
+  ],
+  "counts": {
+    "keep_user_confirmed": 11
+  },
+  "cases": [
+    {
+      "case_id": "drama-1-11-0-慥か",
+      "episode": 1,
+      "segment": 11,
+      "sentence_index": 0,
+      "source_sentence": "確かに",
+      "source_time_seconds": [
+        129.421,
+        129.707
+      ],
+      "start_char": 0,
+      "end_char": 2,
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "subtitle_cues": [
+        {
+          "index": 32,
+          "timecode": "00:02:12,633 --> 00:02:14,068",
+          "text": "確かに｡"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留確か",
+      "linguistic_assessment": "dictionary_attested_alternative",
+      "assessment_note": "字幕六处均写確か；辞典亦收录慥か，不能仅凭不同汉字断言是错字。是否允许此处互换或仅按字幕用字评价，尚无用户确认。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/kanji/0004323100",
+        "https://kokugo.jitenon.jp/word/p31115"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-134-0-慥か",
+      "episode": 1,
+      "segment": 134,
+      "sentence_index": 0,
+      "source_sentence": "確かにもう褒めるしかできないもんね",
+      "source_time_seconds": [
+        613.01,
+        614.91
+      ],
+      "start_char": 0,
+      "end_char": 2,
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "subtitle_cues": [
+        {
+          "index": 185,
+          "timecode": "00:10:13,146 --> 00:10:17,084",
+          "text": "(麻美) だってほら うちらに妬むことすら させてくれないんだよ｡ (夏希) 確かに｡"
+        },
+        {
+          "index": 186,
+          "timecode": "00:10:17,150 --> 00:10:19,086",
+          "text": "褒めるしかできないもんね｡ (麻美) そうなのよ｡"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留確か",
+      "linguistic_assessment": "dictionary_attested_alternative",
+      "assessment_note": "字幕六处均写確か；辞典亦收录慥か，不能仅凭不同汉字断言是错字。是否允许此处互换或仅按字幕用字评价，尚无用户确认。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/kanji/0004323100",
+        "https://kokugo.jitenon.jp/word/p31115"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-160-9-奇麗",
+      "episode": 1,
+      "segment": 160,
+      "sentence_index": 0,
+      "source_sentence": "これさ、これぐらい綺麗に撮れますよってこと?",
+      "source_time_seconds": [
+        675.181,
+        678.38
+      ],
+      "start_char": 9,
+      "end_char": 11,
+      "target_surface": "綺麗",
+      "candidate": "奇麗",
+      "subtitle_cues": [
+        {
+          "index": 207,
+          "timecode": "00:11:18,645 --> 00:11:21,581",
+          "text": "これさ これぐらいキレイに 撮れますよってこと？"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "奇麗",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "奇麗"
+          ],
+          "dictionary_readings": [
+            "きれい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "綺麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 9,
+          "end": 11
+        },
+        "candidate_context": {
+          "surface": "奇麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 9,
+          "end": 11,
+          "dictionary_form": "奇麗"
+        },
+        "model_tokens": [
+          "奇",
+          "##麗"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留綺麗",
+      "linguistic_assessment": "dictionary_attested_alternative",
+      "assessment_note": "字幕写キレイ，按用户假名与汉字互换约定可对应綺麗；辞书将奇麗与綺麗列为写法，不能直接标为误词，用户尚未确认汉字之间能否互换。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/kotoba/0001271300",
+        "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&dtltbs=1&fi=2_8+8_21&id=1000179199&ldtl=1&mcmd=25&ndc1=810&ndc_lk=1&page=ref_view&pg=4&st=update&type=reference"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-162-15-奇麗",
+      "episode": 1,
+      "segment": 162,
+      "sentence_index": 0,
+      "source_sentence": "お前らみたいな顔でもこのくらい綺麗に映るぞってことだよ",
+      "source_time_seconds": [
+        679.342,
+        682.119
+      ],
+      "start_char": 15,
+      "end_char": 17,
+      "target_surface": "綺麗",
+      "candidate": "奇麗",
+      "subtitle_cues": [
+        {
+          "index": 208,
+          "timecode": "00:11:21,648 --> 00:11:24,584",
+          "text": "(麻美) そうだよ ｢お前らみたいな顔でも こんぐらいキレイに写るぞ｣→"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "奇麗",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "奇麗"
+          ],
+          "dictionary_readings": [
+            "きれい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "綺麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 15,
+          "end": 17
+        },
+        "candidate_context": {
+          "surface": "奇麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 15,
+          "end": 17,
+          "dictionary_form": "奇麗"
+        },
+        "model_tokens": [
+          "奇",
+          "##麗"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留綺麗",
+      "linguistic_assessment": "dictionary_attested_alternative",
+      "assessment_note": "字幕写キレイ，按用户假名与汉字互换约定可对应綺麗；辞书将奇麗与綺麗列为写法，不能直接标为误词，用户尚未确认汉字之间能否互换。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/kotoba/0001271300",
+        "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&dtltbs=1&fi=2_8+8_21&id=1000179199&ldtl=1&mcmd=25&ndc1=810&ndc_lk=1&page=ref_view&pg=4&st=update&type=reference"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-306-0-慥か",
+      "episode": 1,
+      "segment": 306,
+      "sentence_index": 0,
+      "source_sentence": "確かに",
+      "source_time_seconds": [
+        1046.334,
+        1046.888
+      ],
+      "start_char": 0,
+      "end_char": 2,
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "subtitle_cues": [
+        {
+          "index": 327,
+          "timecode": "00:17:29,616 --> 00:17:31,050",
+          "text": "(夏希) 確かに｡"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留確か",
+      "linguistic_assessment": "dictionary_attested_alternative",
+      "assessment_note": "字幕六处均写確か；辞典亦收录慥か，不能仅凭不同汉字断言是错字。是否允许此处互换或仅按字幕用字评价，尚无用户确认。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/kanji/0004323100",
+        "https://kokugo.jitenon.jp/word/p31115"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-343-0-慥か",
+      "episode": 1,
+      "segment": 343,
+      "sentence_index": 0,
+      "source_sentence": "確かにめんどくさいからだ",
+      "source_time_seconds": [
+        1177.551,
+        1179.09
+      ],
+      "start_char": 0,
+      "end_char": 2,
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "subtitle_cues": [
+        {
+          "index": 368,
+          "timecode": "00:19:39,612 --> 00:19:42,549",
+          "text": "(麻美) そりゃ ポケベル鳴らないわ｡ (夏希) 確かに めんどくさいからだ｡"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留確か",
+      "linguistic_assessment": "dictionary_attested_alternative",
+      "assessment_note": "字幕六处均写確か；辞典亦收录慥か，不能仅凭不同汉字断言是错字。是否允许此处互换或仅按字幕用字评价，尚无用户确认。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/kanji/0004323100",
+        "https://kokugo.jitenon.jp/word/p31115"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-408-0-慥か",
+      "episode": 1,
+      "segment": 408,
+      "sentence_index": 0,
+      "source_sentence": "確かにそのくらい早いよねてか",
+      "source_time_seconds": [
+        1348.372,
+        1351.017
+      ],
+      "start_char": 0,
+      "end_char": 2,
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "subtitle_cues": [
+        {
+          "index": 423,
+          "timecode": "00:22:29,148 --> 00:22:33,586",
+          "text": "早く感じるようになるんだって｡ (麻美) 確かに そのくらい早いよね｡"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留確か",
+      "linguistic_assessment": "dictionary_attested_alternative",
+      "assessment_note": "字幕六处均写確か；辞典亦收录慥か，不能仅凭不同汉字断言是错字。是否允许此处互换或仅按字幕用字评价，尚无用户确认。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/kanji/0004323100",
+        "https://kokugo.jitenon.jp/word/p31115"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-421-0-慥か",
+      "episode": 1,
+      "segment": 421,
+      "sentence_index": 0,
+      "source_sentence": "確かに基本同じことの繰り返しだもんね",
+      "source_time_seconds": [
+        1389.501,
+        1391.759
+      ],
+      "start_char": 0,
+      "end_char": 2,
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "subtitle_cues": [
+        {
+          "index": 435,
+          "timecode": "00:23:11,124 --> 00:23:13,059",
+          "text": "…っていうのもあるよね｡ (美穂) 確かに｡"
+        },
+        {
+          "index": 436,
+          "timecode": "00:23:13,126 --> 00:23:15,561",
+          "text": "基本 同じことの 繰り返しだもんね｡"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "慥か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "慥か"
+          ],
+          "dictionary_readings": [
+            "たしか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "確か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "慥か",
+          "reading": "たしか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "慥か"
+        },
+        "model_tokens": [
+          "慥",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留確か",
+      "linguistic_assessment": "dictionary_attested_alternative",
+      "assessment_note": "字幕六处均写確か；辞典亦收录慥か，不能仅凭不同汉字断言是错字。是否允许此处互换或仅按字幕用字评价，尚无用户确认。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/kanji/0004323100",
+        "https://kokugo.jitenon.jp/word/p31115"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-550-23-彰らか",
+      "episode": 1,
+      "segment": 550,
+      "sentence_index": 0,
+      "source_sentence": "1周目では気づかなかったけど大人の目線で見ると明らかにお互い意識している",
+      "source_time_seconds": [
+        1981.591,
+        1987.53
+      ],
+      "start_char": 23,
+      "end_char": 26,
+      "target_surface": "明らか",
+      "candidate": "彰らか",
+      "subtitle_cues": [
+        {
+          "index": 589,
+          "timecode": "00:33:09,321 --> 00:33:13,759",
+          "text": "大人の目線で見ると 明らかにお互い意識している⟩"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "彰らか",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "彰らか"
+          ],
+          "dictionary_readings": [
+            "あきらか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "明らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26
+        },
+        "candidate_context": {
+          "surface": "彰らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26,
+          "dictionary_form": "彰らか"
+        },
+        "model_tokens": [
+          "彰",
+          "##らか"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留明らか",
+      "linguistic_assessment": "same_reading_usage_distinctions_unresolved",
+      "assessment_note": "字幕写明らか。不同同训字可能有细微用法或文体区别，不能仅凭读音和词典命中证明在此语境可互换，也不能一概断言为错；保留待复核。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/sakuin/doukunigi/items/0000039800"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-550-23-闡らか",
+      "episode": 1,
+      "segment": 550,
+      "sentence_index": 0,
+      "source_sentence": "1周目では気づかなかったけど大人の目線で見ると明らかにお互い意識している",
+      "source_time_seconds": [
+        1981.591,
+        1987.53
+      ],
+      "start_char": 23,
+      "end_char": 26,
+      "target_surface": "明らか",
+      "candidate": "闡らか",
+      "subtitle_cues": [
+        {
+          "index": 589,
+          "timecode": "00:33:09,321 --> 00:33:13,759",
+          "text": "大人の目線で見ると 明らかにお互い意識している⟩"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "闡らか",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "闡らか"
+          ],
+          "dictionary_readings": [
+            "あきらか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "明らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26
+        },
+        "candidate_context": {
+          "surface": "闡らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26,
+          "dictionary_form": "闡らか"
+        },
+        "model_tokens": [
+          "闡",
+          "##らか"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留明らか",
+      "linguistic_assessment": "same_reading_usage_distinctions_unresolved",
+      "assessment_note": "字幕写明らか。不同同训字可能有细微用法或文体区别，不能仅凭读音和词典命中证明在此语境可互换，也不能一概断言为错；保留待复核。",
+      "evidence_links": [
+        "https://kotobank.jp/word/%E9%97%A1%E5%B9%BD-2840966"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    },
+    {
+      "case_id": "drama-1-550-23-顕らか",
+      "episode": 1,
+      "segment": 550,
+      "sentence_index": 0,
+      "source_sentence": "1周目では気づかなかったけど大人の目線で見ると明らかにお互い意識している",
+      "source_time_seconds": [
+        1981.591,
+        1987.53
+      ],
+      "start_char": 23,
+      "end_char": 26,
+      "target_surface": "明らか",
+      "candidate": "顕らか",
+      "subtitle_cues": [
+        {
+          "index": 589,
+          "timecode": "00:33:09,321 --> 00:33:13,759",
+          "text": "大人の目線で見ると 明らかにお互い意識している⟩"
+        }
+      ],
+      "reference_correspondence": "dialogue_and_approximate_time_match; full_media_identity_unverified",
+      "assistant_label": "keep_user_confirmed",
+      "human_label": "应保留",
+      "review_note": "字幕支持原词或对应假名，不能仅凭字形不同判定候选不可接受；需上下文和写法判断。",
+      "generation_evidence": {
+        "text": "顕らか",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "顕らか"
+          ],
+          "dictionary_readings": [
+            "あきらか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "明らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26
+        },
+        "candidate_context": {
+          "surface": "顕らか",
+          "reading": "あきらか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 23,
+          "end": 26,
+          "dictionary_form": "顕らか"
+        },
+        "model_tokens": [
+          "顕",
+          "##らか"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only",
+      "assistant_reference_preference": "保留明らか",
+      "linguistic_assessment": "same_reading_usage_distinctions_unresolved",
+      "assessment_note": "字幕写明らか。不同同训字可能有细微用法或文体区别，不能仅凭读音和词典命中证明在此语境可互换，也不能一概断言为错；保留待复核。",
+      "evidence_links": [
+        "https://www.kanjipedia.jp/sakuin/doukunigi/items/0000039800"
+      ],
+      "binary_evaluation_eligible": true,
+      "label_source": "user_confirmed_specific_drama_context",
+      "user_confirmation_note": "用户明确要求这些句子以確か、綺麗、明らか为准，不接受列出的其他写法；仅适用于本审核范围。"
+    }
+  ],
+  "source_review": "data/homophone_dependency_evaluation/shape_word_drama_episode1_review_v1.json",
+  "source_review_sha256": "47bfdd284702c9290385bad944b358c9942d5cd14c614dacdaecf0893aadc8e1",
+  "review_caveat": "用户已确认本批具体句子的用字要求；这不是对其他上下文或其他汉字写法的普遍判断。"
+}

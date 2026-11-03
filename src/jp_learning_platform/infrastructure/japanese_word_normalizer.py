@@ -5,6 +5,8 @@ from __future__ import annotations
 import re
 import unicodedata
 from dataclasses import dataclass, replace
+from hashlib import sha256
+from pathlib import Path
 from typing import Protocol
 
 from jp_learning_platform.domain import (
@@ -17,6 +19,14 @@ from jp_learning_platform.domain import (
 from jp_learning_platform.workflow.word_normalization_stage import (
     WordNormalization,
     WordNormalizationRequest,
+)
+from jp_learning_platform.infrastructure.learning_word_morphology import (
+    PositionedMorpheme,
+    describe_learning_word,
+)
+from jp_learning_platform.infrastructure import learning_word_morphology
+from jp_learning_platform.infrastructure.analysis_environment import (
+    sudachi_environment_identity,
 )
 from jp_learning_platform.infrastructure.pipeline_config import (
     DEFAULT_SENTENCE_BOUNDARY_CONFIG,
@@ -41,6 +51,7 @@ class JapaneseMorpheme:
     normalized_form: str = ""
     conjugation_type: str = ""
     conjugation_form: str = ""
+    reading: str = ""
 
 
 class JapaneseMorphologicalAnalyzer(Protocol):
@@ -55,8 +66,18 @@ class SudachiMorphologicalAnalyzer:
             raise WordNormalizerDependencyError(
                 "Word normalization requires sudachipy and sudachidict-core."
             ) from error
-        self._tokenizer = dictionary.Dictionary().create()
+        try:
+            self._tokenizer = dictionary.Dictionary().create()
+        except Exception as error:  # sudachipy raises plain Exception subclasses
+            raise WordNormalizerDependencyError(
+                "Sudachi dictionary could not be loaded; install "
+                f"sudachidict-core ({error})."
+            ) from error
         self._mode = tokenizer.Tokenizer.SplitMode.C
+
+    def cache_fingerprint_identity(self) -> str:
+        """Sudachi and dictionary versions that shape this component's output."""
+        return sudachi_environment_identity()
 
     def analyze(self, text: str) -> tuple[JapaneseMorpheme, ...]:
         return tuple(
@@ -67,6 +88,7 @@ class SudachiMorphologicalAnalyzer:
                 normalized_form=item.normalized_form(),
                 conjugation_type=item.part_of_speech()[4],
                 conjugation_form=item.part_of_speech()[5],
+                reading=item.reading_form(),
             )
             for item in self._tokenizer.tokenize(text, self._mode)
             if item.surface().strip()
@@ -125,6 +147,12 @@ class JapaneseLearningWordNormalizer:
     def __init__(self, analyzer: JapaneseMorphologicalAnalyzer | None = None) -> None:
         self._analyzer = analyzer or SudachiMorphologicalAnalyzer()
 
+    def cache_fingerprint_dependencies(self) -> str:
+        """Include the morphology rules and the analyzer that feed them."""
+        rules = sha256(Path(learning_word_morphology.__file__).read_bytes()).hexdigest()
+        identity = getattr(self._analyzer, "cache_fingerprint_identity", None)
+        return f"{rules}:{identity() if callable(identity) else 'analyzer-unversioned'}"
+
     def normalize(self, request: WordNormalizationRequest) -> WordNormalization:
         structure_context = self._structure_context(request.segments)
         return WordNormalization(
@@ -171,8 +199,23 @@ class JapaneseLearningWordNormalizer:
         if not units:
             return sentence
         total_chars = max(sum(len(item.surface) for item in morphemes), 1)
+        positioned: list[PositionedMorpheme] = []
+        cursor = 0
+        for item in morphemes:
+            positioned.append(
+                PositionedMorpheme(
+                    surface=item.surface,
+                    start=cursor,
+                    end=cursor + len(item.surface),
+                    part_of_speech=item.part_of_speech,
+                    dictionary_form=_compact_learning_text(item.dictionary_form),
+                    reading=_compact_learning_text(item.reading),
+                )
+            )
+            cursor += len(item.surface)
         learning_words = tuple(
-            self._make_learning_word(unit, sentence, total_chars) for unit in units
+            self._make_learning_word(unit, sentence, total_chars, tuple(positioned))
+            for unit in units
         )
         return Sentence(
             text=sentence.text,
@@ -863,6 +906,7 @@ class JapaneseLearningWordNormalizer:
         unit: _LearningUnit,
         sentence: Sentence,
         total_chars: int,
+        positioned: tuple[PositionedMorpheme, ...] = (),
     ) -> LearningWord:
         source_words = sentence.words
         if source_words:
@@ -885,6 +929,9 @@ class JapaneseLearningWordNormalizer:
             end = sentence.time_range.start_seconds + duration * unit.end / total_chars
             aligned_indexes = ()
             timing_estimated = True
+        morphology = describe_learning_word(
+            unit.text, unit.start, unit.end, positioned
+        )
         return LearningWord(
             text=unit.text,
             start_char=unit.start,
@@ -893,6 +940,10 @@ class JapaneseLearningWordNormalizer:
             time_range=TimeRange(start, end),
             timing_estimated=timing_estimated,
             is_structure=unit.is_structure,
+            reading=morphology.reading,
+            part_of_speech=morphology.part_of_speech,
+            lemma_candidates=morphology.lemma_candidates,
+            morphemes=morphology.morphemes,
         )
 
     @staticmethod

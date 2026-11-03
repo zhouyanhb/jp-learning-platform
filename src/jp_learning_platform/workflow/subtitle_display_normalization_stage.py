@@ -54,6 +54,8 @@ class SubtitleDisplayNormalizationStage:
                     text=display_text,
                     time_range=subtitle.time_range,
                     source_sentence_index=subtitle.source_sentence_index,
+                    start_char=subtitle.start_char,
+                    end_char=subtitle.end_char,
                 )
             )
             if display_text != subtitle.text:

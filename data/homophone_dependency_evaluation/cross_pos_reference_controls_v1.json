@@ -1,0 +1,163 @@
+{
+  "scope": "Reference-supported opposite-direction controls for cross-POS homophones; no user confirmation or new audio review; no new model generation.",
+  "limitations": [
+    "三个上下文只有一个词对的两个方向；并非三个独立词对。",
+    "候选为人工对照，尚未证明正式或影子生成器会生成。",
+    "最终输出不是已确认的转写原始阶段；未检查原始正式决策。"
+  ],
+  "cases": [
+    {
+      "id": "2025年07月N2听力-134-53",
+      "source": "output/jlpt-n2/2025年07月N2听力.json",
+      "source_sha256": "ccbc29bc5b27c966b271bb6103076173470b2a8cee5ab68c38b1c6677dcbc06b",
+      "data_stage": "final_export",
+      "segment": 134,
+      "sentence_index": 0,
+      "text": "ああこの人は地図を読むのが上手で頼りになるとか、授業中はおとなしいけど、クイズは得意だとか、クラスメイトの意外な一面を知ることができたんだよね",
+      "start": 53,
+      "end": 55,
+      "time_seconds": [
+        928.95,
+        939.189
+      ],
+      "target": {
+        "surface": "意外",
+        "reading": "いがい",
+        "pos": [
+          "形状詞",
+          "一般",
+          "*",
+          "*",
+          "*",
+          "*"
+        ]
+      },
+      "candidate": {
+        "surface": "以外",
+        "reading": "いがい",
+        "pos": [
+          "名詞",
+          "普通名詞",
+          "副詞可能",
+          "*",
+          "*",
+          "*"
+        ]
+      },
+      "reference": "input/source-text1/2025年07月N2听力.md",
+      "reference_sha256": "44edd543ad43e7c8a2b5e80bd1528030fd9f6f6e623b9c5ccaadc9e89ad19813",
+      "reference_line": 97,
+      "reference_text": "男：そうだね。スタンプを集めるレクリエーションとか、農業に関するクイズに応えるグループワークがあったんだけど、あーこの人は地図を読むのが上手で頼りになるとか、授業中はおとなしいけど、クイズは得意だとか、クラスメイトの意外な一面を知ることができたんだよね。",
+      "assistant_label": "keep_reference_supported",
+      "human_label": null,
+      "reason": "参考稿和上下文支持原词；替换候选是为反向对照人工构造，并非已经由系统生成。",
+      "candidate_origin": "manually_constructed_control",
+      "candidate_generated_by_formal_system": "unknown",
+      "current_target_gate": false,
+      "current_single_token_pos_compatible": false,
+      "audio_verified": false
+    },
+    {
+      "id": "2025年12月N2听力-111-8",
+      "source": "output/jlpt-n2/2025年12月N2听力.json",
+      "source_sha256": "e67d2188e5e362a36116e7baaa5cfe258cfcd8d858c3a48e10060e32a1c14e8d",
+      "data_stage": "final_export",
+      "segment": 111,
+      "sentence_index": 0,
+      "text": "あと趣味とか仕事以外の生活を充実させたいからって 休みが柔軟に取れるかどうかを基準にしていた人もいたよ",
+      "start": 8,
+      "end": 10,
+      "time_seconds": [
+        887.82,
+        895.88
+      ],
+      "target": {
+        "surface": "以外",
+        "reading": "いがい",
+        "pos": [
+          "名詞",
+          "普通名詞",
+          "副詞可能",
+          "*",
+          "*",
+          "*"
+        ]
+      },
+      "candidate": {
+        "surface": "意外",
+        "reading": "いがい",
+        "pos": [
+          "形状詞",
+          "一般",
+          "*",
+          "*",
+          "*",
+          "*"
+        ]
+      },
+      "reference": "input/source-text1/2025年12月日语N2听力.md",
+      "reference_sha256": "3da59a38a686c83444bed0f3b83dacfbfbad38aa66096ce0e7d66e0e58122806",
+      "reference_line": 114,
+      "reference_text": "女：私の友達は海外で働くチャンスをもらえるかで選んでたな。あと、趣味とか仕事以外の生活を充実させたいからって、休みが柔軟に取れるかどうかを基準にしていた人もいたよ。",
+      "assistant_label": "keep_reference_supported",
+      "human_label": null,
+      "reason": "参考稿和上下文支持原词；替换候选是为反向对照人工构造，并非已经由系统生成。",
+      "candidate_origin": "manually_constructed_control",
+      "candidate_generated_by_formal_system": "unknown",
+      "current_target_gate": true,
+      "current_single_token_pos_compatible": false,
+      "audio_verified": false
+    },
+    {
+      "id": "2025年12月N2听力-243-1",
+      "source": "output/jlpt-n2/2025年12月N2听力.json",
+      "source_sha256": "e67d2188e5e362a36116e7baaa5cfe258cfcd8d858c3a48e10060e32a1c14e8d",
+      "data_stage": "final_export",
+      "segment": 243,
+      "sentence_index": 0,
+      "text": "1意外ですね。",
+      "start": 1,
+      "end": 3,
+      "time_seconds": [
+        2005.396,
+        2007.904
+      ],
+      "target": {
+        "surface": "意外",
+        "reading": "いがい",
+        "pos": [
+          "形状詞",
+          "一般",
+          "*",
+          "*",
+          "*",
+          "*"
+        ]
+      },
+      "candidate": {
+        "surface": "以外",
+        "reading": "いがい",
+        "pos": [
+          "名詞",
+          "普通名詞",
+          "副詞可能",
+          "*",
+          "*",
+          "*"
+        ]
+      },
+      "reference": "input/source-text1/2025年12月日语N2听力.md",
+      "reference_sha256": "3da59a38a686c83444bed0f3b83dacfbfbad38aa66096ce0e7d66e0e58122806",
+      "reference_line": 313,
+      "reference_text": "1.意外ですね。なんででしょう。",
+      "assistant_label": "keep_reference_supported",
+      "human_label": null,
+      "reason": "参考稿和上下文支持原词；替换候选是为反向对照人工构造，并非已经由系统生成。",
+      "candidate_origin": "manually_constructed_control",
+      "candidate_generated_by_formal_system": "unknown",
+      "current_target_gate": false,
+      "current_single_token_pos_compatible": false,
+      "audio_verified": false
+    }
+  ]
+}

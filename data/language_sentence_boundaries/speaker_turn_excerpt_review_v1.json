@@ -1,0 +1,200 @@
+{
+  "scope": "Single 40-second excerpt, nine reference-labelled subtitle cues, eight boundaries. Labels manually read from reference; turn-to-cue overlap is exploratory, not a calibrated classifier.",
+  "probe": "output/jlpt-n2-shadow-exact/speaker-shadow-2295-2335-v1.json",
+  "probe_sha256": "fa7584507e0212c64f513404f90d9dac607b237e9c09a9f950e760bdbcc7b534",
+  "final_output": "output/jlpt-n2-shadow-exact/2024年12月N2听力.json",
+  "final_output_sha256": "532461fdcdf170249a9fa0f6e4cda94f34a8bf860525f142c1104ea6b6bb6255",
+  "reference": "input/source-text1/2024年12月日语N2听力.md",
+  "reference_sha256": "307d07f4aa8e494e4444c24bf06f4d717f457c93fe89e4bbbb6a89bd1166443f",
+  "subtitle_labels": [
+    {
+      "subtitle_index": 332,
+      "text": "食事は前払いだからレシートに買った時間が書いてありますよね？",
+      "start_seconds": 2297.98,
+      "end_seconds": 2302.886,
+      "reference_line": 241,
+      "reference_speaker": "男2",
+      "reference_anchor": "食事は前払い",
+      "speaker_overlap_seconds": {
+        "SPEAKER_00": 4.26475
+      },
+      "dominant_speaker": "SPEAKER_00"
+    },
+    {
+      "subtitle_index": 333,
+      "text": "出るときスタッフにそれを見せて券を受け取ってもらうようにするとか",
+      "start_seconds": 2302.886,
+      "end_seconds": 2306.67,
+      "reference_line": 241,
+      "reference_speaker": "男2",
+      "reference_anchor": "スタッフ",
+      "speaker_overlap_seconds": {
+        "SPEAKER_00": 3.784
+      },
+      "dominant_speaker": "SPEAKER_00"
+    },
+    {
+      "subtitle_index": 334,
+      "text": "ああお客様も積極的に席を空けてくれそうですね",
+      "start_seconds": 2308.41,
+      "end_seconds": 2313.443,
+      "reference_line": 242,
+      "reference_speaker": "男1",
+      "reference_anchor": "お客様も積極的に",
+      "speaker_overlap_seconds": {
+        "SPEAKER_00": 2.162844,
+        "SPEAKER_01": 1.756406
+      },
+      "dominant_speaker": "SPEAKER_00"
+    },
+    {
+      "subtitle_index": 335,
+      "text": "今のスタッフの人数では対応が難しそうですが",
+      "start_seconds": 2313.443,
+      "end_seconds": 2316.33,
+      "reference_line": 242,
+      "reference_speaker": "男1",
+      "reference_anchor": "今のスタッフの人数",
+      "speaker_overlap_seconds": {
+        "SPEAKER_01": 2.887
+      },
+      "dominant_speaker": "SPEAKER_01"
+    },
+    {
+      "subtitle_index": 336,
+      "text": "やっぱり席を増やすのが優先だと思います",
+      "start_seconds": 2317.031,
+      "end_seconds": 2320.961,
+      "reference_line": 243,
+      "reference_speaker": "女",
+      "reference_anchor": "やっぱり席を増やす",
+      "speaker_overlap_seconds": {
+        "SPEAKER_02": 3.609375
+      },
+      "dominant_speaker": "SPEAKER_02"
+    },
+    {
+      "subtitle_index": 337,
+      "text": "今の広さのままでももう少し席を追加できるんじゃないでしょうか？",
+      "start_seconds": 2320.961,
+      "end_seconds": 2324.63,
+      "reference_line": 243,
+      "reference_speaker": "女",
+      "reference_anchor": "今の広さのまま",
+      "speaker_overlap_seconds": {
+        "SPEAKER_02": 3.669
+      },
+      "dominant_speaker": "SPEAKER_02"
+    },
+    {
+      "subtitle_index": 338,
+      "text": "席と席の間が狭くなってしまいますよね？",
+      "start_seconds": 2325.971,
+      "end_seconds": 2329.805,
+      "reference_line": 244,
+      "reference_speaker": "男2",
+      "reference_anchor": "席と席の間",
+      "speaker_overlap_seconds": {
+        "SPEAKER_01": 3.142125
+      },
+      "dominant_speaker": "SPEAKER_01"
+    },
+    {
+      "subtitle_index": 339,
+      "text": "うーんそうですね",
+      "start_seconds": 2329.805,
+      "end_seconds": 2331.15,
+      "reference_line": 245,
+      "reference_speaker": "男1",
+      "reference_anchor": "そうですね",
+      "speaker_overlap_seconds": {
+        "SPEAKER_01": 1.345
+      },
+      "dominant_speaker": "SPEAKER_01"
+    },
+    {
+      "subtitle_index": 340,
+      "text": "スタッフを増やすことにして",
+      "start_seconds": 2332.17,
+      "end_seconds": 2334.214,
+      "reference_line": 245,
+      "reference_speaker": "男1",
+      "reference_anchor": "スタッフを増やす",
+      "speaker_overlap_seconds": {
+        "SPEAKER_01": 2.044
+      },
+      "dominant_speaker": "SPEAKER_01"
+    }
+  ],
+  "boundaries": [
+    {
+      "left_subtitle": 332,
+      "right_subtitle": 333,
+      "reference": "same",
+      "dominant_overlap_observation": "same",
+      "agrees_with_reference": true
+    },
+    {
+      "left_subtitle": 333,
+      "right_subtitle": 334,
+      "reference": "different",
+      "dominant_overlap_observation": "same",
+      "agrees_with_reference": false
+    },
+    {
+      "left_subtitle": 334,
+      "right_subtitle": 335,
+      "reference": "same",
+      "dominant_overlap_observation": "different",
+      "agrees_with_reference": false
+    },
+    {
+      "left_subtitle": 335,
+      "right_subtitle": 336,
+      "reference": "different",
+      "dominant_overlap_observation": "different",
+      "agrees_with_reference": true
+    },
+    {
+      "left_subtitle": 336,
+      "right_subtitle": 337,
+      "reference": "same",
+      "dominant_overlap_observation": "same",
+      "agrees_with_reference": true
+    },
+    {
+      "left_subtitle": 337,
+      "right_subtitle": 338,
+      "reference": "different",
+      "dominant_overlap_observation": "different",
+      "agrees_with_reference": true
+    },
+    {
+      "left_subtitle": 338,
+      "right_subtitle": 339,
+      "reference": "different",
+      "dominant_overlap_observation": "same",
+      "agrees_with_reference": false
+    },
+    {
+      "left_subtitle": 339,
+      "right_subtitle": 340,
+      "reference": "same",
+      "dominant_overlap_observation": "same",
+      "agrees_with_reference": true
+    }
+  ],
+  "counts": {
+    "boundaries": 8,
+    "agree": 5,
+    "disagree": 3,
+    "unknown": 0
+  },
+  "limitations": [
+    "One short excerpt only; speaker labels local to crop and not stable people identities.",
+    "Speaker attribution uses subtitle time spans, which themselves may contain alignment errors or silence.",
+    "Dominant overlap is not a confidence score; multiple labels inside a cue or overlap can be ambiguous.",
+    "Reference transcription has not been separately verified against every audio sample.",
+    "No production decisions or subtitle changes."
+  ]
+}

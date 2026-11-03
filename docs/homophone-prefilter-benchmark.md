@@ -113,3 +113,18 @@ exam corrections.
 
 End-to-end results include normal run-to-run Whisper variation. The homophone
 stage comparison is the primary measurement for this optimization.
+
+## Dependency-aware verification (experimental, rolled back from CLI)
+
+Automatic CLI integration was rolled back after it blocked valid corrections and
+its review markers inadvertently suppressed learning words. The CLI again uses
+the previously validated homophone resolver without a dependency verifier.
+Sentence boundaries, colloquial questions, alignment-tail repair and brief cue
+handling remain enabled.
+
+The experimental verifier remains available to low-level callers. When supplied,
+`dependency_audit_only=True` is the default: it may record dependency evidence but
+cannot veto existing corrections, add active inflected candidates, disable normal
+document consistency handling, or attach review markers that trigger isolation.
+Only explicit experimental callers can select active verification; no CLI option
+currently enables it. No word-specific replacement rules were added.

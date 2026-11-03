@@ -1,0 +1,419 @@
+{
+  "scope": "formal homophone-stage sentences; Sudachi noun morphemes of at least two codepoints; each occurrence; sentence-context coverage-only replay, no scoring",
+  "source": "output/jlpt-n2-shadow-exact/.work/20261101_120820_740641/2024年12月N2听力/04_homophone_resolution.json",
+  "source_sha256": "dd045b944ba610b684d9a3b8fbdbf9078dd811d61be4738cbaa824d60e3029d8",
+  "reference": "input/source-text1/2024年12月日语N2听力.md",
+  "reference_sha256": "307d07f4aa8e494e4444c24bf06f4d717f457c93fe89e4bbbb6a89bd1166443f",
+  "sampling": "All 1002 eligible noun occurrences screened for current predicate-stem plus nominal-suffix dictionary hypotheses; not an exhaustive annotation of compounds. Three no-hypothesis cases were subsequently selected manually, not randomly.",
+  "screening": {
+    "noun_occurrences": 1002,
+    "unique_surface_reading_pairs": 479,
+    "no_hypothesis": 993,
+    "eligible_for_shadow_generation": 5,
+    "needs_review": 4
+  },
+  "limitations": [
+    "Correct decomposition labels are not independent of source morphology or grammar; original text only establishes wording.",
+    "Coverage of unsupported cases and false-negative rate cannot be estimated from the screened-in cases.",
+    "Full-context candidate generation only; no LM scoring or dependency judgment.",
+    "Repeated occurrences are reported separately and are not independent lexical examples.",
+    "User-confirmed whole-word cases are not false negatives for decomposition; no evaluation of subtitle or learning-word segmentation is implied."
+  ],
+  "cases": [
+    {
+      "segment": 57,
+      "sentence": 0,
+      "start": 33,
+      "surface": "飾り付け",
+      "text": "あそうですかよかったです それで次はホテルのロビーで行うイベントと飾り付けなんですけど",
+      "reading": "かざりつけ",
+      "status": "eligible_for_shadow_generation",
+      "hypotheses": [
+        [
+          "飾り",
+          "付け",
+          "飾る"
+        ]
+      ],
+      "generation_status": "completed",
+      "candidates": [],
+      "generation_filter_counts": {
+        "constructed": 633,
+        "stem_morphology_or_reading_mismatch": 633
+      },
+      "decomposition_reasons": [],
+      "reference_line": 48,
+      "reference_excerpt": "それで次はホテルのロビーで行うイベントと飾りつけなんですけど・・・。",
+      "evaluation_label": "needs_structural_review",
+      "label_source": "assistant",
+      "assessment": "decomposition_eligible_no_candidates",
+      "note": "存在复合动词或固定化表达可能，尚无充分标注证据判断此拆分是否适合替换。"
+    },
+    {
+      "segment": 67,
+      "sentence": 0,
+      "start": 6,
+      "surface": "きっかけ",
+      "text": "男の人は何がきっかけでこの商品が話題になったと言っていますか 佐藤さん佐藤さんのチームが担当した携帯電話サイズのプロジェクター",
+      "reading": "きっかけ",
+      "status": "needs_review",
+      "hypotheses": [
+        [
+          "きっ",
+          "かけ",
+          "きる"
+        ]
+      ],
+      "generation_status": "compound_decomposition_needs_review",
+      "candidates": [],
+      "generation_filter_counts": {},
+      "decomposition_reasons": [
+        "written_stem_not_reconstructable"
+      ],
+      "reference_line": 59,
+      "reference_excerpt": "男の人は何がきっかけでこの商品が話題になったと言っていますか。",
+      "evaluation_label": "do_not_decompose",
+      "label_source": "user_confirmed_word_interpretation",
+      "assessment": "abstained_needs_review"
+    },
+    {
+      "segment": 72,
+      "sentence": 0,
+      "start": 38,
+      "surface": "きっかけ",
+      "text": "そのうちドラマとかでも使ってもらえたら嬉しいなって思っています 男の人は何がきっかけでこの商品が話題になったと言っていますか",
+      "reading": "きっかけ",
+      "status": "needs_review",
+      "hypotheses": [
+        [
+          "きっ",
+          "かけ",
+          "きる"
+        ]
+      ],
+      "generation_status": "compound_decomposition_needs_review",
+      "candidates": [],
+      "generation_filter_counts": {},
+      "decomposition_reasons": [
+        "written_stem_not_reconstructable"
+      ],
+      "reference_line": 66,
+      "reference_excerpt": "男の人は何がきっかけでこの商品が話題になったと言っていますか。",
+      "evaluation_label": "do_not_decompose",
+      "label_source": "user_confirmed_word_interpretation",
+      "assessment": "abstained_needs_review"
+    },
+    {
+      "segment": 122,
+      "sentence": 0,
+      "start": 58,
+      "surface": "作り方",
+      "text": "西洋では2000年以上前の書物に当時の人が蜂蜜を食べていた記録を見ることができます また西洋のある神話の中にも蜂蜜の作り方を教えたとされる神様が登場します",
+      "reading": "つくりかた",
+      "status": "eligible_for_shadow_generation",
+      "hypotheses": [
+        [
+          "作り",
+          "方",
+          "作る"
+        ]
+      ],
+      "generation_status": "completed",
+      "candidates": [
+        "創り方",
+        "粧り方",
+        "製り方",
+        "造り方"
+      ],
+      "generation_filter_counts": {
+        "constructed": 633,
+        "stem_morphology_or_reading_mismatch": 629,
+        "eligible": 4
+      },
+      "decomposition_reasons": [],
+      "reference_line": 121,
+      "reference_excerpt": "西洋のある神話の中にもハチミツの作り方を教えたとされる神様が登場します。",
+      "evaluation_label": "compound_reference_preserve",
+      "label_source": "reference",
+      "assessment": "decomposition_eligible",
+      "note": "仅针对原文此处的参考写法进行审核；生成候选不代表已评分、获得依存支持或已替换。",
+      "candidate_review": [
+        {
+          "candidate": "創り方",
+          "generated": true,
+          "assistant_reference_label": "保留原文",
+          "human_label": null,
+          "reference_match": false,
+          "reason": "原文写作「作り方」；没有证据表明此处应改为「創り方」，不推断其他语境。",
+          "score_status": "not_scored_coverage_only",
+          "dependency_status": "not_checked",
+          "automatic_replacement_allowed": false
+        },
+        {
+          "candidate": "粧り方",
+          "generated": true,
+          "assistant_reference_label": "保留原文",
+          "human_label": null,
+          "reference_match": false,
+          "reason": "原文写作「作り方」；候选表达与这里的制作方法不符，保留原文。",
+          "score_status": "not_scored_coverage_only",
+          "dependency_status": "not_checked",
+          "automatic_replacement_allowed": false
+        },
+        {
+          "candidate": "製り方",
+          "generated": true,
+          "assistant_reference_label": "保留原文",
+          "human_label": null,
+          "reference_match": false,
+          "reason": "原文写作「作り方」；没有证据支持改字，不断言其他语境的用法。",
+          "score_status": "not_scored_coverage_only",
+          "dependency_status": "not_checked",
+          "automatic_replacement_allowed": false
+        },
+        {
+          "candidate": "造り方",
+          "generated": true,
+          "assistant_reference_label": "保留原文",
+          "human_label": "不接受",
+          "reference_match": false,
+          "reason": "原文写作「作り方」；用户明确要求「作る／造る」不可互换。",
+          "score_status": "not_scored_coverage_only",
+          "dependency_status": "not_checked",
+          "automatic_replacement_allowed": false
+        }
+      ]
+    },
+    {
+      "segment": 128,
+      "sentence": 0,
+      "start": 5,
+      "surface": "取り方",
+      "text": "3.蜂蜜の取り方",
+      "reading": "とりかた",
+      "status": "eligible_for_shadow_generation",
+      "hypotheses": [
+        [
+          "取り",
+          "方",
+          "取る"
+        ]
+      ],
+      "generation_status": "completed",
+      "candidates": [
+        "執り方",
+        "奪り方",
+        "征り方",
+        "捕り方",
+        "採り方",
+        "摂り方",
+        "撮り方",
+        "獲り方",
+        "盗り方",
+        "録り方"
+      ],
+      "generation_filter_counts": {
+        "constructed": 633,
+        "stem_morphology_or_reading_mismatch": 623,
+        "eligible": 10
+      },
+      "decomposition_reasons": [],
+      "reference_line": 126,
+      "reference_excerpt": "３．ハチミツの採り方",
+      "evaluation_label": "compound_with_reference_candidate",
+      "label_source": "reference",
+      "reference_candidate": "採り方",
+      "assessment": "candidate_generated"
+    },
+    {
+      "segment": 170,
+      "sentence": 0,
+      "start": 16,
+      "surface": "打ち合わせ",
+      "text": "2番 伊藤さん2時から予定してた打ち合わせだけど時間ずらしてもらえない",
+      "reading": "うちあわせ",
+      "status": "eligible_for_shadow_generation",
+      "hypotheses": [
+        [
+          "打ち",
+          "合わせ",
+          "打つ"
+        ]
+      ],
+      "generation_status": "completed",
+      "candidates": [],
+      "generation_filter_counts": {
+        "constructed": 76,
+        "stem_morphology_or_reading_mismatch": 69,
+        "component_boundary_or_pos_mismatch": 7
+      },
+      "decomposition_reasons": [],
+      "reference_line": 172,
+      "reference_excerpt": "２時から予定してた打ち合わせだけど、時間ずらしてもらえない？",
+      "evaluation_label": "needs_structural_review",
+      "label_source": "assistant",
+      "assessment": "decomposition_eligible_no_candidates",
+      "note": "存在复合动词或固定化表达可能，尚无充分标注证据判断此拆分是否适合替换。"
+    },
+    {
+      "segment": 172,
+      "sentence": 0,
+      "start": 2,
+      "surface": "打ち合わせ",
+      "text": "2 打ち合わせの時間を長くするんですか",
+      "reading": "うちあわせ",
+      "status": "eligible_for_shadow_generation",
+      "hypotheses": [
+        [
+          "打ち",
+          "合わせ",
+          "打つ"
+        ]
+      ],
+      "generation_status": "completed",
+      "candidates": [],
+      "generation_filter_counts": {
+        "constructed": 76,
+        "stem_morphology_or_reading_mismatch": 69,
+        "component_boundary_or_pos_mismatch": 7
+      },
+      "decomposition_reasons": [],
+      "reference_line": 174,
+      "reference_excerpt": "２．打ち合わせの時間を長くするんですか？",
+      "evaluation_label": "needs_structural_review",
+      "label_source": "assistant",
+      "assessment": "decomposition_eligible_no_candidates",
+      "note": "存在复合动词或固定化表达可能，尚无充分标注证据判断此拆分是否适合替换。"
+    },
+    {
+      "segment": 239,
+      "sentence": 0,
+      "start": 3,
+      "surface": "こんだて",
+      "text": "毎日のこんだてや調理法を講師が紹介します",
+      "reading": "こんだて",
+      "status": "needs_review",
+      "hypotheses": [
+        [
+          "こん",
+          "だて",
+          "こむ"
+        ],
+        [
+          "こん",
+          "だて",
+          "こる"
+        ],
+        [
+          "こん",
+          "だて",
+          "こむ"
+        ]
+      ],
+      "generation_status": "compound_decomposition_needs_review",
+      "candidates": [],
+      "generation_filter_counts": {},
+      "decomposition_reasons": [
+        "multiple_decomposition_hypotheses",
+        "written_stem_not_reconstructable"
+      ],
+      "reference_line": 255,
+      "reference_excerpt": "毎日の献立や調理法を講師が紹介します。",
+      "evaluation_label": "do_not_decompose",
+      "label_source": "user_confirmed_word_interpretation",
+      "assessment": "abstained_needs_review"
+    },
+    {
+      "segment": 248,
+      "sentence": 0,
+      "start": 24,
+      "surface": "こんだて",
+      "text": "頑張らなきゃって気になれるし 私はやっぱり毎日のこんだてかな",
+      "reading": "こんだて",
+      "status": "needs_review",
+      "hypotheses": [
+        [
+          "こん",
+          "だて",
+          "こむ"
+        ],
+        [
+          "こん",
+          "だて",
+          "こる"
+        ],
+        [
+          "こん",
+          "だて",
+          "こむ"
+        ]
+      ],
+      "generation_status": "compound_decomposition_needs_review",
+      "candidates": [],
+      "generation_filter_counts": {},
+      "decomposition_reasons": [
+        "multiple_decomposition_hypotheses",
+        "written_stem_not_reconstructable"
+      ],
+      "reference_line": 259,
+      "reference_excerpt": "私はやっぱり毎日の献立かな？",
+      "evaluation_label": "do_not_decompose",
+      "label_source": "user_confirmed_word_interpretation",
+      "assessment": "abstained_needs_review"
+    },
+    {
+      "segment": 58,
+      "sentence": 0,
+      "start": 43,
+      "surface": "置物",
+      "text": "来月の会議までにイベントの企画案を3つぐらい出してもらえますか 去年は秋の植物を使った置物を作る体験を企画しましたよね",
+      "reading": "おきもの",
+      "status": "unavailable",
+      "hypotheses": [],
+      "reference_line": 50,
+      "reference_excerpt": "置き物",
+      "evaluation_label": "preserve_whole_word",
+      "label_source": "user_confirmed",
+      "assessment": "whole_word_preserved_no_hypothesis",
+      "candidates": [],
+      "generation_status": "not_run_no_decomposition",
+      "note": "用户确认此处「置物／置き物」作为整体，不应将没有拆分假设计为漏检；两种用字按用户允许的假名与汉字形式处理。"
+    },
+    {
+      "segment": 58,
+      "sentence": 0,
+      "start": 37,
+      "surface": "植物",
+      "text": "来月の会議までにイベントの企画案を3つぐらい出してもらえますか 去年は秋の植物を使った置物を作る体験を企画しましたよね",
+      "reading": "しょくぶつ",
+      "status": "unavailable",
+      "hypotheses": [],
+      "reference_line": 50,
+      "reference_excerpt": "植物",
+      "evaluation_label": "outside_predicate_suffix_scope",
+      "label_source": "assistant_linguistic_analysis_and_reference",
+      "assessment": "no_hypothesis",
+      "candidates": [],
+      "generation_status": "not_run_no_decomposition",
+      "note": "在全量筛选的无假设项目中，按结构类型人工补抽；不是随机抽样。"
+    },
+    {
+      "segment": 153,
+      "sentence": 0,
+      "start": 40,
+      "surface": "一方",
+      "text": "本田さんここ数年会社の規模が大きくなったわけでもないのに電気代の支払いが 増える一方なんですよね",
+      "reading": "いっぽう",
+      "status": "unavailable",
+      "hypotheses": [],
+      "reference_line": 153,
+      "reference_excerpt": "電気代の支払いが増える一方なんですね。",
+      "evaluation_label": "outside_predicate_suffix_scope",
+      "label_source": "assistant_linguistic_analysis_and_reference",
+      "assessment": "no_hypothesis",
+      "candidates": [],
+      "generation_status": "not_run_no_decomposition",
+      "note": "在全量筛选的无假设项目中，按结构类型人工补抽；不是随机抽样。"
+    }
+  ]
+}

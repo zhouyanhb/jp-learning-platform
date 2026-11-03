@@ -2347,3 +2347,451 @@ created by this commit
 ```
 fix(cache): reuse extracted video audio stages
 ```
+
+# Session 047
+
+Integrated learning-word lemma candidate fixes and source-based cache invalidation.
+The morphology source digest is included only in the learning-word stage;
+upstream stage caches remain reusable. Added an actual cache reuse regression
+and recorded the subtitle source ranges, mapping, and syntactic turn-boundary
+work in the roadmap. No commit was created; the working tree already contains
+other ongoing changes.
+
+Validation: 820 passed, 2 failed because local dataset evidence files are absent;
+compileall, package entry and git diff --check passed. Whole-audio inference was
+not repeated. Candidate meanings and speaker identity remain context-dependent.
+
+# Session 048
+
+Added Sudachi package identities to the transcriber and morphology consumers,
+and GiNZA/spaCy/model package identities to subtitle syntax processing. Actual
+cache reuse tests check that a Sudachi version change reruns transcription and
+alignment, while a GiNZA-only change reuses them and rebuilds subtitles.
+Version identities do not detect user dictionaries or modified files with
+unchanged package versions; no full audio transcription was run.
+
+Validation: 815 passed, 16 failed because dataset files are missing from the
+current workspace; targeted cache, morphology and parser tests passed. Compileall,
+the package entry point and git diff --check passed. No commit was created.
+
+# Session 049
+
+Included the GiNZA environment identity in the sentence-boundary resolver's
+cache fingerprint. Simulated model-version changes now preserve transcription
+and alignment cache entries while rerunning boundary resolution and later stages.
+The parsing and sentence-boundary algorithms are unchanged.
+
+Validation: 189 targeted boundary and cache tests passed; the full test suite
+and a complete audio transcription were not rerun. No commit was created.
+
+# Session 050
+
+Integrated opt-in homophone dependency modes and a labelled evaluator. The CLI
+evaluator compares the homophone stage input with its output, reconstructing
+sentences from accepted decisions. Added a separate opt-in, bounded shadow audit
+that runs after formal document decisions using a separate model and restores RNG
+state. It records generator filtering limits, scoring-call budget and dependency
+evidence without editing official decisions. Candidate selection is capped in
+generator order; alternate readings are not yet handled.
+
+Validation: 107 focused tests passed. Full-suite run before the final additional
+argument test: 841 passed, 15 failed due to absent dataset files. A real offline
+Sudachi/BERT/GiNZA probe on segment 218 returned eight generated candidates,
+scored two within the configured budget, and did not modify transcript output.
+No full audio run or commit was made.
+
+# Session 051
+
+Added exact segment, sentence, Unicode offset and surface selectors for the
+independent homophone shadow audit; selectors that are missing or exceed the
+target limit fail rather than silently picking the first match. Added offline
+saved-stage replay that verifies all input/output sentence texts against accepted
+decisions and records input hashes and installed environment identities.
+
+Replayed segment 218 sentence 0 offset 56 (開け) using the saved 2026-11-01
+alignment and homophone artifacts: 8 candidates, 73 scoring calls. 空け scored
+0.242254 against 開け 0.007534 and received dependency_context_supported; this
+is shadow evidence, not an automatic transcript change or accuracy estimate.
+Validation: 109 focused tests passed; full suite 844 passed, 15 failed due to
+existing missing dataset files. No audio retranscription or commit was made.
+
+# Session 052
+
+Replayed eight reference-context homophone targets from saved 2026-11-01 stages,
+using real Sudachi, BERT and GiNZA without modifying the official output. Added
+three reference-preservation cases to the evaluation dataset. The shadow verifier
+supported 空け for 席を開け and rejected it for 問題用紙を開け, but also supported
+other alternatives in several contexts; 空く was absent for 席が開く. Reference
+spelling differences such as 作る/造る are not necessarily semantic mistakes.
+Complete exploratory results are recorded in output/jlpt-n2-shadow-exact/
+homophone-shadow-reference-evaluation.md and .json.
+
+Validation: 29 targeted tests passed; no full suite or new transcription ran.
+
+# Session 053
+
+Isolated optional shadow-audit failures from formal subtitle output and logged
+selection/execution errors. Added per-target and global scoring budgets, explicit
+candidate truncation and dependency states, selected-target counts, and shadow
+coverage in the evaluator. Kept formal reference agreement separate from shadow
+coverage and did not count unscored, unavailable, or structure-stopped cases as
+fully evaluated. `enforce` remains off by default.
+
+Measured batched candidate scores on eight saved-stage cases; one generated
+positive moved from seventh to first while a known reading gap remained absent.
+The small non-random sample and incomplete accounting of model forward batches
+are insufficient to deploy a pre-ranking policy. See
+output/jlpt-n2-shadow-exact/shadow-prerank-benchmark.md and .json.
+
+Validation: 122 targeted tests passed; full suite 857 passed and 15 failed due
+to existing missing dataset files. One real offline shadow replay used 73 calls;
+formal output artifacts were not changed. No full audio rerun or commit was made.
+
+# Session 054
+
+Selected 24 non-random targets from the saved 2026-11-01 alignment and homophone
+stages, verified stage inputs and outputs, and replayed shadow audit offline with
+real Sudachi, BERT and GiNZA. Added a 148-row candidate review worksheet,
+including 146 generated candidates and two reference spellings not generated.
+Reference comparisons are provisional; all human labels remain pending. Two
+targets were candidate-truncated. Summary and full evidence are in
+output/jlpt-n2-shadow-exact/shadow-sample-24-summary.md and shadow-sample-24.json.
+
+Validation: 24 target offsets and reference snippets checked, saved input hashes
+verified, 41 related tests passed. No audio retranscription, threshold changes,
+formal transcript changes or commit.
+
+# Session 055
+
+Checked all 148 candidate worksheet rows against the provided reference text,
+respecting the user's rule that 作る/造る are distinct while kanji and kana
+spellings of the same word can be accepted. Added separate assistant reference
+labels: 123 keep the original reference spelling, 3 reference replacements,
+14 reject the candidate while the original also differs from the reference, and
+8 unknown because the provided reference omits the exam instructions. Kept the
+human-label fields untouched and retained unscored status for truncated rows.
+Verified reference line contents and source offsets for all rows. No model,
+threshold, transcription, or formal subtitle changes were made.
+
+# Session 056
+
+The user supplied the missing exam instructions, including 問題用紙を開けてください。
+Updated the eight segment 4 worksheet rows to preserve 開け and identify the
+supplemental user-provided reference; updated the summary while preserving the
+original audit JSON as a historical snapshot. No transcript, model or code was
+changed. Worksheet reference labels now cover 148 rows (131 keep, 3 replace,
+14 reject that candidate while the original also differs); human fields remain
+untouched.
+Saved the five supplied Japanese instruction sentences in
+input/source-text1/2024年12月日语N2听力-考试说明补充.md and added an explicit
+reference_source column to the worksheet; all 148 file-and-line links verified.
+
+# Session 057
+
+Added candidate-level review evaluation using the review CSV, original source and
+homophone artifacts, and the saved 24-target shadow sample. It verifies artifact
+hashes, reconstructs stage output, matches source coordinates and reference file
+lines, and separates candidate coverage from dependency evidence and reference
+comparison. Assistant reference labels remain distinct from human labels;
+inconclusive, structure-stopped, ungenerated, unscored and unavailable candidates
+are not counted as passes. No correction thresholds or transcript output changed.
+
+Actual 148-row result: 140 scored, six candidate-limited, two not generated;
+one supported reference replacement, five supports disagree with reference,
+102 inconclusive, 32 structure-stopped and eight unassessable. The exploratory
+sample is not a measure of overall accuracy. Full report:
+output/jlpt-n2-shadow-exact/shadow-review-24-evaluation.json.
+Validation: 107 related tests passed; full suite 863 passed and 15 failed due to
+existing missing dataset files. No full audio rerun or commit.
+
+# Session 058
+
+Validated user-produced offline replay reports for segment 101/offset 54 and
+segment 102/offset 49 against the saved original stage hashes and target
+positions. Each of the 11 candidates completed scoring and dependency checks;
+the six previously truncated candidates all yielded inconclusive evidence.
+Created a new merged 24-target sample and review CSV, preserving the original
+reference labels and human fields, then reran candidate-level evaluation.
+Result: 146 scored, two reference candidates ungenerated, 108 inconclusive,
+32 structure-stopped, six supported. Formal transcript and source artifacts
+remain unchanged. No full audio rerun, model rule change or commit.
+
+# Session 059
+
+Date: 2026-11-03
+
+Investigated the requested cross-speaker subtitle issue. The current domain
+models and WhisperX adapter do not retain acoustic speaker IDs; existing turn
+candidates are linguistic/timing heuristics. Corrected outdated documentation
+that implied production speaker attribution was already active.
+
+Added an independent bounded pyannote shadow probe, two reference-anchor
+manifests and a descriptive speaker-overlap evaluator. Compared two 2024 N2
+conversation excerpts with reference roles: dominant overlap agreed on 11 of
+16 adjacent cue boundaries. These are not independent samples or a general
+model accuracy estimate. Short acknowledgements, mixed-label cues and a
+cross-male-speaker boundary illustrate that diarization cannot be used as an
+unconditional split/merge signal. No audio was manually re-listened to, no
+production speaker labels or subtitle rules were added, and output transcripts
+were not changed. A local multiprocess resource-tracker warning occurred on
+shutdown after successful probe output.
+
+Focused validation: 175 tests passed covering the diagnostic, existing turn
+reconstruction, sentence boundary resolver and WhisperX adapter. The full
+suite was not rerun. No commit was created.
+
+# Session 060
+
+Date: 2026-11-03
+
+Followed up the cross-speaker shadow disagreements using three locally extracted
+2024 N2 audio excerpts, the original Whisper and aligned artifacts, later
+sentence-boundary output, alternate same-model diarization crop sizes and a
+separate faster-whisper-small local transcription. The short acknowledgement
+is missed by speaker clustering in both crops; a mixed-label cue changes its
+within-crop relation when crop size changes; two male-labelled reference turns
+remain clustered together. The latter also has a possible alignment-held final
+syllable, so neither alignment nor the model is treated as ground truth.
+
+Saved three audio clips and a provenance-checked disagreement report; requested
+human audio confirmation for the two-male-speaker transition. No full audio
+rerun, production rule, cache, subtitle output or automatic threshold changed.
+No new production code or tests; full suite not rerun. No commit created.
+
+# Session 061
+
+Date: 2026-11-03
+
+The user listened to the 38:44–38:56 excerpt and confirmed that the utterance
+ending in 「席と席の間が狭くなってしまいますよね」 and the response
+「うーん、そうですね」 are spoken by different people. Recorded this as a
+human-confirmed turn relation, not as an exact transition time or a verified
+speaker identity. Both pyannote crops had assigned the corresponding subtitle
+intervals the same local label.
+
+Compared local SpeechBrain ECAPA cosine similarities with several reference-
+labelled speech windows. Same-speaker and different-speaker anchor scores
+partly overlap; the short response is especially uncertain, so no threshold or
+production decision was derived. Saved model, window and hash provenance and
+updated the diagnostic summary. No production code, subtitle output or model
+policy was changed. No new tests; full suite not rerun. No commit created.
+
+# Session 062
+
+Date: 2026-11-03
+
+Integrated a reference-based cross-speaker audit, retaining ambiguous repeated
+text for review, including single-line matches with another speaker's exact
+wording. Added same-run time-overlap stage traces; overlapping time does not
+prove provenance. On the saved 2024 N2 run, the confirmed male-to-male turn was
+joined in Whisper and alignment, then separated in sentence resolution and
+subtitle construction. Focused audit and turn-boundary tests passed (18 tests);
+full suite not rerun. No production boundary rules changed. No commit created.
+
+# Session 063
+
+Date: 2026-11-03
+
+The user confirmed the drama 04:37 comparison as the same speaker and the
+22:24 comparison as different speakers. Recorded both with original alignment
+and preserved surrounding context for the latter. The former's ASR text differs
+from reference, so speaker identity does not prove one sentence is required.
+When a quotative-looking tail is followed by the same verb in a predicate ending
+with a final particle, preserve the potentially independent boundary across
+merge passes, without claiming speaker identity. Bumped the boundary rule
+revision; upstream transcription and alignment caches do not need invalidation.
+Replayed the full saved drama alignment: one old sentence became two at the
+confirmed turn, with no other changes. Replayed the N2 alignment: no sentence
+changes. End-to-end recorded subtitle test and 198 focused tests passed; full
+suite and full audio retranscription not run. No commit created.
+
+# Session 064
+
+Date: 2026-11-03
+
+Integrated test-collection and reference-diff reporting improvements. Speaker
+labels are masked for comparisons without shifting original coordinates; skipped
+differences include original text and line-specific endpoints, or explicitly
+report that they cannot be located. The five remaining N2 labelled/unlabelled
+audit candidates were checked against the saved final subtitles and reference;
+unlabelled text does not establish speaker identity. The saved N2 02/04 artifacts
+were replayed without retranscribing audio. Direct pytest collection found 978
+tests and 40 focused tests passed; the full suite was not run. No commit created.
+
+# Session 065
+
+Date: 2026-11-03
+
+Extended the reference speaker audit to parse inline labels with original line
+and character ranges, retain unknown unlabelled text, and report label-like text
+in quotations as ambiguous. Added an optional exact-match extractor for adjacent
+subtitle cuts inside a labelled reference sentence; candidates require review,
+and unmatched or ambiguous pairs are not treated as correct. Generated baseline
+reports for 2021-12, 2025-07 and 2025-12 N2 schema 1.5 outputs. These are old
+outputs and do not measure current boundary quality. Full audio transcription
+and the full test suite were not run. No commit created.
+
+# Session 066
+
+Date: 2026-11-03
+
+Replayed two reference-labelled turn errors on saved 2021-12 and 2025-07 N2
+alignment data. Both were merged by conjunctive-tail evidence. Recorded two
+reference-labelled same-speaker controls, including one with essentially the
+same pause and one with a deictic onset. Audio was not independently listened to.
+Added four recorded regression fixtures; the two unresolved turn cases are
+strict expected failures. Focused tests: 171 passed and 2 expected failures.
+No production boundary rule changed; full suite not run. No commit created.
+
+# Session 067
+
+Date: 2026-11-03
+
+Traced four reference-labelled turn cases through saved same-run Whisper and
+alignment artifacts and current boundary reconstruction, including explicit
+per-word decision observations for the two internally mixed cases. Inventoried
+conjunctive_clause_tail decisions emitted before decision deduplication during
+replay of three N2 alignments and one drama alignment. Preserved phase-specific
+evidence and conservative reference labels; grouped time boundaries remain
+provisional, unknown is not a negative, and emitted decisions may be undone by
+later splitting. Saved reports under output/jlpt-n2-speaker-baseline/
+conjunctive-audit. No rule or turn_uncertain contract changed, no audio was
+retranscribed or independently listened to, and no full suite was run.
+
+# Session 068
+
+Date: 2026-11-03
+
+Reviewed three reference-labelled cross-speaker conjunctive decisions and
+three same-speaker controls. Replayed complete saved alignments to sentence
+resolution, then passed only the overlapping reconstructed segments through
+subtitle construction, merging, readability, validation and writing after
+renumbering the extracted segments. Two cross-speaker cases still share a
+local subtitle; the 2024 case is separated by a later pass. A same-speaker
+control has the same 0.642-second model gap as one cross-speaker example.
+Reference labels were not independently audio-confirmed; local subtitle replay
+is not a full-audio run. No production rule changed and no full suite was run.
+
+# Session 069
+
+Date: 2026-11-03
+
+Integrated the xfail and quotation audit patch with two refinements: strict
+expected failures only accept a dedicated known-merge exception, and quotation
+tracking identifies whether each label is inside a specifically unclosed quote.
+Confirmed the regression module skips when Sudachi is unavailable (pytest exits
+with no-tests-collected status when this is the only skipped module); 60 focused
+tests passed and 2 expected failures remain. Full suite not run. No commit created.
+
+# Session 070
+
+Date: 2026-11-03
+
+Investigated a reported 2024 N2 display cut between a subject and its predicate.
+The source sentence was intact, but subject dependencies were underweighted in
+display-plan selection. Increased the subject-dependency crossing penalty and
+the whole-plan length-balance cost, retaining scored alternatives rather than
+forbidding cuts after particular particles. Bumped the subtitle display revision.
+Replayed all saved word-normalization output through subtitle building, merging,
+validation and JSON/SRT writing into a separate output directory: three groups
+of cuts changed, including the reported one. Display-builder-only dry runs on
+three older datasets found 1, 1 and 3 changed plans; not a substitute for audio
+or UI validation. 125 focused tests passed; full suite not run. No commit created.
+
+# Session 071
+
+Date: 2026-11-03
+
+The user clarified that the reported N2 sentence should remain one subtitle.
+Allow a bounded length overrun for a marked embedded subject clause when no
+internal cut has positive support and the cue meets the duration limit; do not
+match particular words. Bumped the display revision and replayed the saved
+word-normalization stage through validation and JSON/SRT writing. Compared with
+the prior replay, the two reported cues became one and other cue texts were
+unchanged. 126 focused tests passed; full suite and app rendering not checked.
+
+# Session 072
+
+Date: 2026-11-03
+
+Replayed the recorded N2 contact sentence and kept a marked subordinate clause
+intact before its short main clause, with bounded length and duration. The full
+saved-stage display replay changed only this sentence's two cue texts relative
+to the prior replay, and retained the previously requested complete sentence.
+127 focused tests passed; full suite and app rendering not checked.
+
+# Session 073
+
+Date: 2026-11-03
+
+Kept a bounded reported question as one cue when its only preferred internal
+cut separates its quoted clause from the reporting predicate. Replayed the
+saved word-normalization stage: only the reported question changed relative to
+the prior replay, and both previously reviewed examples retained their cuts.
+128 focused tests passed; full suite and app rendering not checked.
+
+# Session 074
+
+Date: 2026-11-03
+
+Re-evaluated candidate sentence boundaries after initial segmentation and used
+independent and joint syntax parses to identify an adjacent polite question and
+complete following predicate without requiring a pause. A continuation example
+was retained as a negative regression. Replaying the saved 2024 N2 pre-boundary
+stage changed exactly the reported sentence boundary relative to its recorded
+boundary-stage output. 248 focused tests passed; the final output was not
+regenerated and the full suite was not run.
+
+# Session 075
+
+Date: 2026-11-03
+
+Prevented a proposed question-response boundary when the complete dependency
+parse attaches a connective prefix to the following clause. Added a recorded
+N2 regression and independent-response controls. The saved N2 pre-boundary
+stage replay differed from the original boundary output only at this prefix and
+the previously fixed adjacent question. 250 focused tests passed; final output
+was not regenerated and the full suite was not run.
+
+# Session 076
+
+Date: 2026-11-03
+
+Added a bounded structural and timing check for a short adverbial response
+before a new clause, with embedded-expression controls. Retained a bounded
+conditional question as one cue when internal boundary evidence is weak.
+Replayed the saved N2 post-alignment stage through JSON/SRT validation and
+writing. Both requested sentences appeared as separate complete cues, and the
+prior discourse-prefix correction remained intact. 264 focused tests passed;
+full suite and app rendering were not checked.
+
+# Session 077
+
+Date: 2026-11-03
+
+Reduced the preference for an enumerated example inside a marked subordinate
+clause and allowed a bounded, penalized length overrun at a complete clause
+boundary. Replayed the saved N2 post-alignment stage through JSON/SRT writing:
+only the reported presentation cue pair changed relative to the prior replay;
+the enumeration control remained unchanged. 265 focused tests passed; full
+suite and app rendering were not checked.
+
+# Session 078
+
+Date: 2026-11-03
+
+Retained a bounded embedded-subject construction as one subtitle when no safe
+internal cut has positive support. Full saved N2 post-alignment replay changed
+only the reported cue group compared with the preceding output. Added the
+recorded regression; 266 focused tests passed. Full suite and app rendering
+were not checked.
+
+# Session 079
+
+Date: 2026-11-03
+
+Compared local and whole-sentence parses when a complete clause's subject was
+attached to a later predicate; protected strong selected clause boundaries in
+the subtitle merger. Full saved N2 post-alignment replay changed only the
+reported cue group to three parts. Added a regression through the JSON writer;
+278 focused tests passed. Full suite and app rendering were not checked.

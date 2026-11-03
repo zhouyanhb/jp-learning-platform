@@ -209,3 +209,72 @@ and pass it through the existing subtitle pipeline with cache and timing support
 
 Resolve video-result identity first, then reuse subtitle stages by the
 deterministically extracted audio identity before starting new model work.
+
+- [x] Subtitle source ranges and strict coverage validation
+
+- [x] Learning-word morphology and subtitle mappings
+
+- [x] Cross-segment turn-boundary regression handling (syntactic evidence;
+  speaker diarization remains separate work).
+
+- [x] Learning-word lemma candidate repair and morphology-aware cache invalidation
+
+- [x] Sudachi and GiNZA package-version-aware cache fingerprints
+
+- [x] Include GiNZA identity in sentence-boundary cache fingerprints
+
+- [x] Bounded independent homophone shadow audit and input/output evaluator
+
+- [x] Precise shadow-audit target selection and saved-stage replay
+
+- [x] Exploratory positive and negative homophone dependency shadow review
+
+- [x] Bounded acoustic speaker-turn shadow probe and reference-anchor
+  evaluation on two excerpts; diagnostic only, not production attribution.
+
+- [x] Re-examine three disputed speaker boundaries with original alignment,
+  alternate crop sizes and local ASR; retain unresolved audio evidence as unknown.
+
+- [x] Add a reference-based cross-speaker audit with repeated-text uncertainty
+  and same-run stage comparisons; retain uncertain matches for manual review.
+
+- [x] Protect an ambiguous repeated-predicate boundary in recorded dialogue;
+  compare with confirmed same-speaker and different-speaker examples.
+
+- [x] Fix direct pytest collection and report unpaired reference differences
+  with original coordinates and speaker-label masking.
+
+- [x] Parse inline reference labels and extract sentence-internal subtitle cuts;
+  generate version-labelled baselines for three historical N2 outputs.
+
+- [x] Investigate two conjunctive-tail merge errors against recorded same-speaker
+  continuations; preserve unresolved cases and controls as regression fixtures.
+
+- [x] Narrow expected-failure handling and unify quotation tracking in speaker
+  reference audits; preserve unresolved cross-speaker cases as known limitations.
+
+- [x] Repair the recorded N2 subtitle cut that separated a subject from its
+  predicate, and verify the source-range-preserving display replay.
+  The reported complete sentence is now kept as one duration-bounded cue.
+
+- [x] Shadow audit failure isolation, per-target budgets and coverage reporting
+
+- [x] Evaluate candidate-level reference labels separately from audit coverage
+
+- [x] Small-scale exploratory measurement of candidate pre-ranking
+
+- [x] Prepare a 24-target shadow-audit sample and candidate review worksheet
+
+- [ ] Obtain human labels for the sample and measure coverage, disagreements,
+  and error rates before selecting candidate ranking or acceptance thresholds.
+
+- [ ] Validate candidate pre-ranking coverage and real inference budgets on a
+  broader labelled set before implementing or enabling a ranking change.
+
+- [ ] Expand independently labelled homophone cases and assess the complete
+  decision chain before enabling automatic dependency-based replacements.
+
+- [ ] Validate naturally occurring cross-cue learning words and improve
+  evidence-backed speaker attribution and dictionary lookup. Speaker evidence
+  needs reviewed same-speaker, short-response, overlap and unknown cases before
+  use in sentence reconstruction or subtitle merging.

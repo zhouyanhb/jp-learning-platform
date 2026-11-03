@@ -51,6 +51,27 @@ def test_repeated_cleaner_removes_adjacent_aligned_sequence_with_audit() -> None
     assert decision.repetition_gap_seconds == 0.0
 
 
+def test_repeated_cleaner_preserves_repetition_after_misaligned_long_pause() -> None:
+    request = _request(
+        (
+            _word("か", 0.0, 24.3),
+            _word("佐", 24.3, 24.5),
+            _word("藤", 24.5, 24.7),
+            _word("さ", 24.7, 24.8),
+            _word("ん", 24.8, 25.0),
+            _word("佐", 25.0, 25.2),
+            _word("藤", 25.2, 25.4),
+            _word("さ", 25.4, 25.5),
+            _word("ん", 25.5, 25.7),
+        )
+    )
+
+    result = AuditableRepeatedTextCleaner().clean(request)
+
+    assert result.segments == request.segments
+    assert not result.decisions
+
+
 def test_repeated_cleaner_preserves_delayed_repetition() -> None:
     request = _request(
         (
@@ -93,4 +114,12 @@ def test_repeated_cleaner_preserves_lexicalized_reduplication() -> None:
     ).clean(request)
 
     assert result.segments == request.segments
+    assert not result.decisions
+
+
+def test_reciprocal_greeting_is_not_deleted_without_pause():
+    words = tuple(_word(c, i * .1, (i + 1) * .1)
+                  for i, c in enumerate('今日もよろしくお願いしますよろしくお願いします'))
+    result = AuditableRepeatedTextCleaner().clean(_request(words))
+    assert result.segments[0].text == '今日もよろしくお願いしますよろしくお願いします'
     assert not result.decisions

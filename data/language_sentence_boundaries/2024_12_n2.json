@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "dataset_id": "jlpt-2024-12-n2-language-sentence-boundaries",
+  "layer": "language_sentence",
+  "annotation_status": "reviewed_seed",
+  "source": "input/source-text1/2024年12月日语N2听力.md",
+  "normalization": {
+    "unicode": "NFKC",
+    "whitespace_removed": true,
+    "punctuation_and_symbols_removed": true
+  },
+  "samples": [
+    {
+      "id": "n2-2024-structure-001",
+      "sentences": [
+        {"text": "1番", "role": "instruction"},
+        {"text": "大学の合唱サークルで女の学生と男の学生が発表会の準備について話しています", "role": "instruction"}
+      ],
+      "boundaries": [{"after_char": 2, "types": ["exam_structure"], "dimensions": ["content_structure"]}]
+    },
+    {
+      "id": "n2-2024-dependent-001",
+      "sentences": [
+        {"text": "そのうちドラマとかでも使ってもらえたら嬉しいなって思っています", "role": "dialogue"}
+      ],
+      "boundaries": []
+    },
+    {
+      "id": "n2-2024-speaker-001",
+      "sentences": [
+        {"text": "それに教えることが決まったら今活動している人から話が聞けるとのことです", "role": "dialogue"},
+        {"text": "わかりました", "role": "dialogue"}
+      ],
+      "boundaries": [{"after_char": 35, "types": ["speaker_turn", "short_response"], "dimensions": ["language_sentence", "speaker_turn"]}]
+    },
+    {
+      "id": "n2-2024-dependent-002",
+      "sentences": [
+        {"text": "ここに連絡すれば履歴書の提出とかボランティア活動の日時の調整について返信が来るそうですから連絡してください", "role": "dialogue"}
+      ],
+      "boundaries": []
+    },
+    {
+      "id": "n2-2024-dependent-003",
+      "sentences": [
+        {"text": "発表ではグループで担当を決めて全員が話すようにしますがこれは原稿をまとめるときに決めましょう", "role": "dialogue"}
+      ],
+      "boundaries": []
+    },
+    {
+      "id": "n2-2024-dependent-004",
+      "sentences": [
+        {"text": "資料を作るときは大きめの文字にするとか内容は簡潔な言葉で示すべきだとよく言われますがまずは聞き手の立場に意識を向けましょう", "role": "dialogue"}
+      ],
+      "boundaries": []
+    },
+    {
+      "id": "n2-2024-speaker-002",
+      "sentences": [
+        {"text": "借りた教室が広すぎて意見交換がしにくくなるかなって心配だったんだけど", "role": "dialogue"},
+        {"text": "そんなことなかったよ", "role": "dialogue"}
+      ],
+      "boundaries": [{"after_char": 34, "types": ["speaker_turn", "response"], "dimensions": ["language_sentence", "speaker_turn"]}]
+    },
+    {
+      "id": "n2-2024-speaker-003",
+      "sentences": [
+        {"text": "授業が伸びたとかで遅れてくる人もいたから", "role": "dialogue"},
+        {"text": "確かに", "role": "dialogue"},
+        {"text": "いつもは事前に論文に目を通さなきゃいけないけど", "role": "dialogue"}
+      ],
+      "boundaries": [
+        {"after_char": 20, "types": ["speaker_turn", "short_response"], "dimensions": ["language_sentence", "speaker_turn"]},
+        {"after_char": 23, "types": ["speaker_turn"], "dimensions": ["language_sentence", "speaker_turn"]}
+      ]
+    },
+    {
+      "id": "n2-2024-clause-001",
+      "sentences": [
+        {"text": "応募者数がかなり多いのでしっかり選考してください", "role": "dialogue"}
+      ],
+      "boundaries": []
+    },
+    {
+      "id": "n2-2024-clause-002",
+      "sentences": [
+        {"text": "いろいろな環境に柔軟に対応できる力があるかを見てください", "role": "dialogue"}
+      ],
+      "boundaries": []
+    }
+  ]
+}

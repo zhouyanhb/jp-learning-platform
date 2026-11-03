@@ -78,6 +78,9 @@ _PIPELINE_STAGES = (
 )
 
 
+HOMOPHONE_DEPENDENCY_MODES = ("off", "audit", "enforce")
+
+
 def build_parser() -> ArgumentParser:
     parser = ArgumentParser(
         prog="jp-learning-platform",
@@ -173,8 +176,56 @@ def build_parser() -> ArgumentParser:
     transcribe_parser.add_argument(
         "--enable-word-normalization",
         action="store_true",
-        help="Normalize aligned Japanese tokens into learning words with Sudachi.",
+        help=(
+            "Deprecated no-op: learning-word normalization with Sudachi is "
+            "enabled by default."
+        ),
     )
+    transcribe_parser.add_argument(
+        "--disable-word-normalization",
+        action="store_true",
+        help=(
+            "Skip learning-word generation and, unless the homophone resolver "
+            "is enabled, Sudachi analysis in the other stages. Output then "
+            "contains no learning words."
+        ),
+    )
+    transcribe_parser.add_argument(
+        "--homophone-dependency-mode",
+        choices=HOMOPHONE_DEPENDENCY_MODES,
+        default="off",
+        help=(
+            "Experimental dependency-parse check for homophone candidates; "
+            "requires --enable-homophone-resolver. off (default): not used. "
+            "audit: record evidence for corrections that were already "
+            "accepted, never changing the result. enforce: also generate "
+            "inflected-form candidates, require dependency support before "
+            "replacing text, and tag sentences left unresolved with "
+            "homophone_review_required. Compare against a run without it "
+            "in a separate output directory."
+        ),
+    )
+    transcribe_parser.add_argument("--homophone-shadow-audit-limit", type=int, default=0,
+                                   help="Maximum independent shadow-audit targets; 0 disables it.")
+    transcribe_parser.add_argument("--homophone-shadow-audit-segment", type=int, action="append", default=[],
+                                   help="Limit independent shadow audit to this segment position; repeatable.")
+    transcribe_parser.add_argument("--homophone-shadow-audit-sentence", type=int,
+                                   help="Zero-based sentence index within the selected segment.")
+    transcribe_parser.add_argument("--homophone-shadow-audit-offset", type=int,
+                                   help="Zero-based Unicode code-point offset in the input sentence.")
+    transcribe_parser.add_argument("--homophone-shadow-audit-surface",
+                                   help="Match the exact original target surface.")
+    transcribe_parser.add_argument("--homophone-shadow-audit-include-rejected-decisions", action="store_true",
+                                   help="Also audit rejected inflected formal decisions.")
+    transcribe_parser.add_argument("--homophone-shadow-audit-include-compound-nouns", action="store_true",
+                                   help="Also audit dictionary-decomposable nominal compounds.")
+    transcribe_parser.add_argument("--homophone-shadow-audit-candidates", type=int, default=3,
+                                   help="Maximum scored candidates per audited target.")
+    transcribe_parser.add_argument("--homophone-shadow-audit-model-calls", type=int, default=30,
+                                   help="Maximum independent shadow model score calls.")
+    transcribe_parser.add_argument("--homophone-shadow-audit-target-model-calls", type=int, default=None,
+                                   help="Maximum score calls per independent shadow target "
+                                        "(default: estimated 1+N*(1+2K), capped by the global limit).")
     transcribe_parser.add_argument(
         "--homophone-model-id",
         default=DEFAULT_HOMOPHONE_MODEL_ID,
@@ -203,6 +254,10 @@ def build_parser() -> ArgumentParser:
         ),
     )
 
+    transcribe_parser.add_argument(
+        "--reviewed-corrections", type=Path,
+        help="Reviewed source-scoped correction catalog, applied before forced alignment.",
+    )
     return parser
 
 
@@ -222,12 +277,48 @@ def _write_status(output: TextIO) -> None:
 
 
 def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> int:
+    selectors = (args.homophone_shadow_audit_sentence, args.homophone_shadow_audit_offset,
+                 args.homophone_shadow_audit_surface)
+    if any(x is not None and x < 0 for x in selectors[:2]) or args.homophone_shadow_audit_surface == "":
+        error_output.write("Shadow audit indexes must be non-negative and surface cannot be empty.\n")
+        return 1
+    if any(x is not None for x in selectors) and not args.homophone_shadow_audit_limit:
+        error_output.write("Shadow audit selectors require a positive target limit.\n")
+        return 1
+    if args.homophone_shadow_audit_include_rejected_decisions and not args.homophone_shadow_audit_limit:
+        error_output.write("Shadow audit rejected-decision selection requires a positive target limit.\n")
+        return 1
+    if args.homophone_shadow_audit_include_compound_nouns and not args.homophone_shadow_audit_limit:
+        error_output.write("Shadow audit compound-noun selection requires a positive target limit.\n")
+        return 1
+    if any(x is not None for x in selectors[:2]) and len(args.homophone_shadow_audit_segment) != 1:
+        error_output.write("Shadow audit sentence/offset selectors require exactly one segment.\n")
+        return 1
+    if args.homophone_shadow_audit_limit < 0 or args.homophone_shadow_audit_candidates < 1 or args.homophone_shadow_audit_model_calls < 1 or (args.homophone_shadow_audit_target_model_calls is not None and args.homophone_shadow_audit_target_model_calls < 1) or any(x < 0 for x in args.homophone_shadow_audit_segment):
+        error_output.write("Shadow audit limits must be non-negative and candidate/model-call limits positive.\n")
+        return 1
+    if (args.homophone_shadow_audit_limit or args.homophone_shadow_audit_segment) and not args.enable_homophone_resolver:
+        error_output.write("Shadow audit requires --enable-homophone-resolver.\n")
+        return 1
+    if args.homophone_shadow_audit_segment and not args.homophone_shadow_audit_limit:
+        error_output.write("Shadow audit segment selection requires a positive target limit.\n")
+        return 1
+    if args.homophone_dependency_mode != "off" and not args.enable_homophone_resolver:
+        error_output.write(
+            "--homophone-dependency-mode requires --enable-homophone-resolver.\n"
+        )
+        return 1
+    from jp_learning_platform.infrastructure.alignment_tail_repairer import AudioAlignmentTailRepairer
     writer = _build_writer(args)
-    morphological_analyzer = (
-        SudachiMorphologicalAnalyzer()
-        if args.enable_word_normalization or args.enable_homophone_resolver
-        else None
-    )
+    try:
+        morphological_analyzer = (
+            SudachiMorphologicalAnalyzer()
+            if _morphological_analysis_enabled(args)
+            else None
+        )
+    except WordNormalizerDependencyError as error:
+        error_output.write(f"{error}\n")
+        return 1
     runner = SubtitlePipelineRunner(
         audio_loader=AudioLoader(),
         transcriber=FasterWhisperTranscriber(
@@ -235,10 +326,13 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
             device=args.device,
             compute_type=args.compute_type,
         ),
-        builder=WordSubtitleBuilder(),
+        builder=WordSubtitleBuilder(analyzer=morphological_analyzer),
+        alignment_tail_repairer=AudioAlignmentTailRepairer(),
         writer=writer,
         output_extension=DEFAULT_LISTENING_JSON_EXTENSION,
         aligner=_build_aligner(args),
+        reviewed_corrections_json=(args.reviewed_corrections.read_text(encoding="utf-8")
+                                   if args.reviewed_corrections else None),
         homophone_resolver=_build_homophone_resolver(args),
         overlap_text_cleaner=AuditableOverlapTextCleaner(
             morphological_analyzer=morphological_analyzer
@@ -247,7 +341,7 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
             morphological_analyzer=morphological_analyzer
         ),
         transcript_anomaly_detector=ConservativeTranscriptAnomalyDetector(),
-        word_normalizer=_build_word_normalizer(args),
+        word_normalizer=_build_word_normalizer(args, morphological_analyzer),
         sentence_boundary_resolver=JapaneseSentenceBoundaryResolver(
             morphological_analyzer=morphological_analyzer
         ),
@@ -280,6 +374,8 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
     )
 
     try:
+        from jp_learning_platform.infrastructure.japanese_display_syntax import check_display_syntax_dependencies
+        check_display_syntax_dependencies()
         result = runner.run(
             SubtitlePipelineRequest(
                 input_path=args.input_path,
@@ -335,19 +431,52 @@ def _build_homophone_resolver(args: Namespace) -> BertHomophoneResolver | None:
     if not args.enable_homophone_resolver:
         return None
 
+    dependency_mode = getattr(args, "homophone_dependency_mode", "off")
+    syntax_verifier = None
+    if dependency_mode != "off":
+        from jp_learning_platform.infrastructure.dependency_homophone_verifier import (
+            DependencyHomophoneVerifier,
+        )
+
+        syntax_verifier = DependencyHomophoneVerifier()
     return BertHomophoneResolver(
         model_id=args.homophone_model_id,
         device=args.device,
         top_k=args.homophone_top_k,
         score_margin=args.homophone_score_margin,
         enable_context_probe_audit=args.enable_homophone_context_probe_audit,
+        independent_shadow_limit=args.homophone_shadow_audit_limit,
+        independent_shadow_positions=tuple(args.homophone_shadow_audit_segment),
+        independent_shadow_sentence=args.homophone_shadow_audit_sentence,
+        independent_shadow_offset=args.homophone_shadow_audit_offset,
+        independent_shadow_surface=args.homophone_shadow_audit_surface,
+        independent_shadow_include_rejected_decisions=args.homophone_shadow_audit_include_rejected_decisions,
+        independent_shadow_include_compound_nouns=args.homophone_shadow_audit_include_compound_nouns,
+        independent_shadow_candidates=args.homophone_shadow_audit_candidates,
+        independent_shadow_model_calls=args.homophone_shadow_audit_model_calls,
+        independent_shadow_target_model_calls=args.homophone_shadow_audit_target_model_calls,
+        syntax_verifier=syntax_verifier,
+        dependency_audit_only=dependency_mode != "enforce",
     )
 
 
-def _build_word_normalizer(args: Namespace) -> JapaneseLearningWordNormalizer | None:
-    if not (args.enable_word_normalization or args.enable_homophone_resolver):
+def _build_word_normalizer(
+    args: Namespace, analyzer: SudachiMorphologicalAnalyzer | None = None,
+) -> JapaneseLearningWordNormalizer | None:
+    if args.disable_word_normalization:
         return None
-    return JapaneseLearningWordNormalizer()
+    return JapaneseLearningWordNormalizer(analyzer=analyzer)
+
+
+def _morphological_analysis_enabled(args: Namespace) -> bool:
+    """Whether Sudachi analysis feeds the pipeline stages.
+
+    It is on by default. ``--disable-word-normalization`` restores the
+    behaviour from before it became the default (no learning words and no
+    Sudachi analysis in the boundary and cleanup stages), unless the homophone
+    resolver, which needs the analysis, is enabled.
+    """
+    return not args.disable_word_normalization or args.enable_homophone_resolver
 
 
 def _run_command(args: Namespace, output: TextIO, error_output: TextIO) -> int:

@@ -623,6 +623,103 @@ def test_sentence_boundary_resolver_splits_polite_question_with_held_pause() -> 
     assert result.decisions[0].reason == "sentence_final_question_particle"
 
 
+def test_recorded_adjacent_sentences_are_reconstructed_without_pause():
+    import json
+    from jp_learning_platform.infrastructure.pipeline_cache import _segment_from_payload
+    fixture = Path(__file__).parents[1] / 'data/subtitle_display_regressions/n2_2024_adjacent_sentences.json'
+    segment = _segment_from_payload(json.loads(fixture.read_text())['segment'])
+    result = JapaneseSentenceBoundaryResolver(
+        morphological_analyzer=SudachiMorphologicalAnalyzer()).resolve(_request(segment))
+    sentences = [s for segment in result.segments for s in segment.sentences]
+    assert [s.text for s in sentences[:2]] == ['あそうですか', 'よかったです']
+    assert sentences[0].time_range.end_seconds == sentences[1].time_range.start_seconds
+
+
+def test_incomplete_continuation_is_not_an_independent_question_response():
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _independent_polite_question_before_predicate
+    assert not _independent_polite_question_before_predicate('たまにはそれもいいか', 'なって')
+    assert not _independent_polite_question_before_predicate('就職できるか', 'どうか不安です')
+
+
+def test_recorded_discourse_prefix_stays_with_following_sentence():
+    import json
+    from jp_learning_platform.infrastructure.pipeline_cache import _segment_from_payload
+    fixture = Path(__file__).parents[1] / 'data/subtitle_display_regressions/n2_2024_discourse_prefix.json'
+    segment = _segment_from_payload(json.loads(fixture.read_text())['segment'])
+    result = JapaneseSentenceBoundaryResolver(
+        morphological_analyzer=SudachiMorphologicalAnalyzer()).resolve(_request(segment))
+    sentences = [s.text for segment in result.segments for s in segment.sentences]
+    assert 'ただね今回は初めての実習だから職場でのコミュニケーションとかいろいろ心配' in sentences
+    assert 'ただね' not in sentences
+
+
+def test_recorded_short_response_is_separate_from_following_sentence():
+    import json
+    from jp_learning_platform.infrastructure.pipeline_cache import _segment_from_payload
+    fixture = Path(__file__).parents[1] / 'data/subtitle_display_regressions/n2_2024_short_response.json'
+    segment = _segment_from_payload(json.loads(fixture.read_text())['segment'])
+    result = JapaneseSentenceBoundaryResolver(
+        morphological_analyzer=SudachiMorphologicalAnalyzer()).resolve(_request(segment))
+    sentences = [s for segment in result.segments for s in segment.sentences]
+    assert [s.text for s in sentences] == [
+        'そっか', 'まあ初めての実習ならそれよりも会社員の生活ってどんなものか具体的にわかればいいんじゃない']
+    assert sentences[0].time_range.end_seconds == sentences[1].time_range.start_seconds
+
+
+def test_recorded_short_response_remains_separate_through_json_writer(tmp_path):
+    import json
+    from dataclasses import replace
+    from jp_learning_platform.domain import Document, PipelineContext
+    from jp_learning_platform.infrastructure.pipeline_cache import _segment_from_payload
+    from jp_learning_platform.infrastructure.japanese_word_normalizer import JapaneseLearningWordNormalizer
+    from jp_learning_platform.infrastructure.japanese_punctuation_restorer import PauseAwareJapaneseCommaRestorer
+    from jp_learning_platform.infrastructure.japanese_question_punctuation_candidate_detector import ConservativeJapaneseQuestionCandidateDetector
+    from jp_learning_platform.infrastructure.word_subtitle_builder import WordSubtitleBuilder
+    from jp_learning_platform.infrastructure.listening_json_writer import ListeningJsonWriter
+    from jp_learning_platform.infrastructure.subtitle_quality import ConservativeSubtitleMerger, LocalReadabilityOptimizer, DomainSubtitleValidator
+    from jp_learning_platform.workflow.sentence_boundary_stage import SentenceBoundaryResolutionStage
+    from jp_learning_platform.workflow.punctuation_attribution_stage import PunctuationAttributionStage
+    from jp_learning_platform.workflow.question_punctuation_candidate_stage import QuestionPunctuationCandidateStage
+    from jp_learning_platform.workflow.word_normalization_stage import WordNormalizationStage
+    from jp_learning_platform.workflow.subtitle_builder_stage import SubtitleBuilderStage
+    from jp_learning_platform.workflow.subtitle_display_normalization_stage import SubtitleDisplayNormalizationStage
+    from jp_learning_platform.workflow.subtitle_merger_stage import SubtitleMergerStage
+    from jp_learning_platform.workflow.readability_optimizer_stage import ReadabilityOptimizerStage
+    from jp_learning_platform.workflow.subtitle_validator_stage import SubtitleValidatorStage
+    from jp_learning_platform.workflow.subtitle_writer_stage import SubtitleWriterStage
+    fixture = Path(__file__).parents[1] / 'data/subtitle_display_regressions/n2_2024_short_response.json'
+    segment = replace(_segment_from_payload(json.loads(fixture.read_text())['segment']), position=0)
+    analyzer = SudachiMorphologicalAnalyzer()
+    context = PipelineContext(run_id='response', working_directory=tmp_path,
+                              document=Document(Path('audio.mp3'), (segment,)))
+    stages = (SentenceBoundaryResolutionStage(JapaneseSentenceBoundaryResolver(morphological_analyzer=analyzer)),
+              PunctuationAttributionStage(PauseAwareJapaneseCommaRestorer(analyzer)),
+              QuestionPunctuationCandidateStage(ConservativeJapaneseQuestionCandidateDetector(analyzer)),
+              WordNormalizationStage(JapaneseLearningWordNormalizer(analyzer)),
+              SubtitleBuilderStage(WordSubtitleBuilder(analyzer=analyzer)), SubtitleDisplayNormalizationStage(),
+              SubtitleMergerStage(ConservativeSubtitleMerger()), ReadabilityOptimizerStage(LocalReadabilityOptimizer()),
+              SubtitleValidatorStage(DomainSubtitleValidator()), SubtitleWriterStage(ListeningJsonWriter(tmp_path)))
+    for stage in stages:
+        context = stage.run(context).context
+    cues = json.loads((tmp_path / 'audio.json').read_text())['subtitles']
+    assert cues[0]['text'] == 'そっか'
+    assert ''.join(cue['text'] for cue in cues[1:]).startswith('まあ初めての実習ならそれよりも会社員の生活')
+
+
+def test_short_response_detection_rejects_embedded_and_modal_expressions():
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _independent_adverbial_response
+    analyzer = SudachiMorphologicalAnalyzer()
+    assert not _independent_adverbial_response('そうか', 'もしれない', analyzer)
+    assert not _independent_adverbial_response('分かるか', 'どうか考える', analyzer)
+
+
+def test_connective_prefix_is_distinguished_from_independent_response():
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _is_attached_discourse_prefix
+    assert _is_attached_discourse_prefix('ただね', '今回は初めての実習だから心配')
+    assert not _is_attached_discourse_prefix('そうですね', '次に進みます')
+    assert not _is_attached_discourse_prefix('そうですか', 'よかったです')
+
+
 def test_sentence_boundary_resolver_requires_timing_evidence_for_question_particle() -> None:
     continuous_constructions = (
         ("誰", "か", "伝えておいてください"),
@@ -2302,3 +2399,233 @@ def test_sentence_boundary_resolver_keeps_guarded_dependent_segments_separate() 
         )
         result = JapaneseSentenceBoundaryResolver().resolve(request)
         assert len(result.segments) == 2
+
+
+@pytest.mark.parametrize(
+    ('left', 'right', 'expected'),
+    [
+        ('疲れた心をリラックス', 'させる効果があるという声が聞かれます', True),
+        ('資料を整理', 'しました', True),
+        ('理由の一つなのかもしれません', 'ねええ以前は絵本というと', True),
+        ('今日は終わりました。', 'ええ以前はそうでした', False),
+        ('私の趣味は旅行', 'そうですね', False),
+    ],
+)
+def test_cross_segment_predicate_and_particle_dependencies(left, right, expected):
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
+        _reconstructs_cross_segment_fragment,
+    )
+    analyzer = SudachiMorphologicalAnalyzer()
+    assert _reconstructs_cross_segment_fragment(
+        left, right, analyzer.analyze(left), analyzer
+    ) is expected
+
+
+@pytest.mark.parametrize(
+    ('left', 'right', 'expected'),
+    [
+        ('疲れた心をリラックス', 'させる効果があるという声が聞かれます',
+         '疲れた心をリラックスさせる効果があるという声が聞かれます'),
+        ('理由の一つなのかもしれません', 'ねええ以前は絵本でした',
+         '理由の一つなのかもしれませんね'),
+    ],
+)
+def test_resolver_rejoins_cross_segment_dependencies_without_losing_response(left, right, expected):
+    segments = []
+    cursor = 0.0
+    for position, text in enumerate((left, right)):
+        words = tuple(_word(c, cursor + i * .1, cursor + (i + 1) * .1)
+                      for i, c in enumerate(text))
+        segment = _segment(words)
+        segments.append(Segment(position=position, text=segment.text,
+                                time_range=segment.time_range, sentences=segment.sentences))
+        cursor = words[-1].time_range.end_seconds + .05
+    result = JapaneseSentenceBoundaryResolver(
+        morphological_analyzer=SudachiMorphologicalAnalyzer()
+    ).resolve(SentenceBoundaryResolutionRequest(
+        source_path=Path('input.mp3'), working_directory=Path('work'),
+        run_id='cross-segment', segments=tuple(segments)))
+    sentences = [s.text for seg in result.segments for s in seg.sentences]
+    assert expected in sentences
+    assert ''.join(sentences) == left + right
+    if right.startswith('ねええ'):
+        assert any(s.startswith('ええ以前') for s in sentences)
+
+
+@pytest.mark.parametrize(('text', 'expected'), [
+    ('出版社の人は何について話していますか', True),
+    ('どうしたの', True),
+    ('どの曲をやるかポスターに入れるよね', True),
+    ('ただね', False), ('ね', False),
+    ('私はまだそこまでは考えてないよ', False),
+    ('ポスターに入れるかどうか考えます', False),
+])
+def test_completed_sentence_question_classification(text, expected):
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _classify_sentence_question
+    sentence = Sentence(text=text, time_range=TimeRange(0, 1), is_question=not expected)
+    assert _classify_sentence_question(sentence, SudachiMorphologicalAnalyzer()) is expected
+
+
+@pytest.mark.parametrize(('text', 'expected'), [
+    ('進行役どうだった', True), ('時間ずらしてもらえない', True),
+    ('今度の土日に限り半額だけど行かない', True), ('土曜でもいい', True),
+    ('曲の順番はこの間決めた通りでいい', True),
+    ('最近ぐっすり眠れないって言ってなかった', True),
+    ('一度食事を見直したいと思ってたの', False),
+    ('どうするか考えます', False), ('今日は行かないつもりです', False),
+])
+def test_colloquial_questions_and_explanations(text, expected):
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _classify_sentence_question
+    assert _classify_sentence_question(Sentence(text, TimeRange(0,1)), SudachiMorphologicalAnalyzer()) is expected
+
+
+def test_short_response_turns_keep_both_greetings_and_causal_acknowledgement():
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _split_short_response_turns
+    for text, response in [
+        ('今日もよろしくお願いしますよろしくお願いします', 'よろしくお願いします'),
+        ('今活動している人から話が聞けるとのことですわかりました', 'わかりました'),
+        ('遅れてくる人もいたから確かにいつもは事前に論文を読みます', '確かに'),
+    ]:
+        words = tuple(_word(c, i*.1, (i+1)*.1) for i,c in enumerate(text))
+        segment = _segment(words)
+        result = _split_short_response_turns((segment,), SudachiMorphologicalAnalyzer())
+        assert ''.join(s.text for s in result[0].sentences) == text
+        assert response in [s.text for s in result[0].sentences]
+
+
+@pytest.mark.parametrize('text', [
+    '問題用紙に何も印刷されていません',
+    '説明会は特にないそうですが何か知りたければ個別に対応してくれるそうですよ',
+    'まず最初に問題の提示つまり何か困ったことが起きたりして解決すべきことを示します',
+    'あ私はいつでも構いません',
+    '自分が仕事でどう力を発揮できるかそこを知りたいんだ',
+    '直せるかどうかまだわからないんですね',
+    'どこに行くか教えてください',
+    '誰も来ません',
+])
+def test_indefinite_and_embedded_interrogatives_are_not_matrix_questions(text):
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _classify_sentence_question
+    assert not _classify_sentence_question(Sentence(text, TimeRange(0,1)), SudachiMorphologicalAnalyzer())
+
+
+@pytest.mark.parametrize('text', [
+    'ロビーを飾るのはいつもの会社にお願いするけどその前にイベントの内容を決めないといけないですからね',
+    '最近自分のために絵本を購入する大人が増えているそうですね',
+    '先生は明日来るそうですね',
+])
+def test_response_substrings_do_not_split_grammatical_constructions(text):
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _split_short_response_turns
+    words = tuple(_word(c, i*.1, (i+1)*.1) for i,c in enumerate(text))
+    segment = _segment(words)
+    result = _split_short_response_turns((segment,), SudachiMorphologicalAnalyzer())
+    assert [s.text for s in result[0].sentences] == [text]
+
+
+@pytest.mark.parametrize('text', [
+    '何も印刷されていませんか', 'いつでも構いませんか',
+    'どこに行くか教えてもらえますか', '進行役どうだった',
+])
+def test_matrix_question_survives_indefinite_or_embedded_content(text):
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _classify_sentence_question
+    assert _classify_sentence_question(Sentence(text, TimeRange(0,1)), SudachiMorphologicalAnalyzer())
+
+
+@pytest.mark.parametrize(('text', 'expected'), [
+    ('はいぜひやりたいですこれ国際課のメールアドレスです',
+     ('はいぜひやりたいです', 'これ国際課のメールアドレスです')),
+    ('就職の活動につなげようと思ってそう頑張ってね',
+     ('就職の活動につなげようと思って', 'そう頑張ってね')),
+    ('教室が広すぎるか心配だったんだけどそんなことなかったよ',
+     ('教室が広すぎるか心配だったんだけど', 'そんなことなかったよ')),
+    ('お客様を追い出すというのはちょっとそれにお客様が多い中無理がありますね',
+     ('お客様を追い出すというのはちょっと', 'それにお客様が多い中無理がありますね')),
+    ('頑張らなきゃって気になれるし私はやっぱり毎日の献立かな',
+     ('頑張らなきゃって気になれるし', '私はやっぱり毎日の献立かな')),
+    ('4フードコートの中の座席を増やす2番',
+     ('4フードコートの中の座席を増やす', '2番')),
+    ('ロビーを飾るのはいつもの会社にお願いする',
+     ('ロビーを飾るのはいつもの会社にお願いする',)),
+    ('大人が増えているそうですね', ('大人が増えているそうですね',)),
+    ('私はそう考えた', ('私はそう考えた',)),
+    ('探している人もいるけど私は考えてない', ('探している人もいるけど私は考えてない',)),
+    ('あの人が言うには私は悪くない', ('あの人が言うには私は悪くない',)),
+])
+def test_discourse_restart_boundaries_preserve_text_and_word_timing(text, expected):
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _split_discourse_restarts
+    words = tuple(_word(c, i*.1, (i+1)*.1) for i,c in enumerate(text))
+    result, decisions = _split_discourse_restarts((_segment(words),), SudachiMorphologicalAnalyzer())
+    assert tuple(s.text for s in result[0].sentences) == expected
+    assert tuple(w for s in result[0].sentences for w in s.words) == words
+    assert len(decisions) == len(expected)-1
+
+
+def test_cross_segment_temporal_question_is_complete_and_preserves_next_label():
+    left = '女の人はプレゼンテーションの資料を作るとき'
+    right = 'どんなことに気をつけてほしいと言っていますか'
+    segments = []
+    cursor = 0.
+    for index, text in enumerate((left, right)):
+        words = tuple(_word(c, cursor+i*.1, cursor+(i+1)*.1) for i,c in enumerate(text))
+        seg = _segment(words)
+        segments.append(Segment(index, seg.text, seg.time_range, seg.sentences))
+        cursor = seg.time_range.end_seconds + .05
+    result = JapaneseSentenceBoundaryResolver(morphological_analyzer=SudachiMorphologicalAnalyzer()).resolve(
+        SentenceBoundaryResolutionRequest(Path('audio.mp3'), Path('work'), 'test', tuple(segments)))
+    assert left+right in [s.text for seg in result.segments for s in seg.sentences]
+    assert any(e.name == 'temporal_question_frame' for d in result.cross_segment_merges for e in d.evidence)
+
+
+@pytest.mark.parametrize(('text','following','expected'), [
+    ('ポスターの作成かな','案内のメールは僕らから送ります',True),
+    ('具体的にわかればいいんじゃない','まあそうだけど',True),
+    ('うまくいったんじゃない','そうだね',True),
+    ('考えた通りのデザインで作れるでしょ','頭に浮かんだアイデアを形にします',True),
+    ('えっまだ時間あるのにもういっぱいなの','じゃあ来月にしよう',True),
+    ('お医者さんに相談してみたら','ああそうだね',True),
+    ('運動を教えてもらおうかな','最近運動してないし',False),
+    ('これを使ってみたら便利だった','そうだね',False),
+    ('私じゃない','そうですね',False),
+])
+def test_colloquial_question_forms_use_following_context(text, following, expected):
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _classify_sentence_question
+    assert _classify_sentence_question(Sentence(text,TimeRange(0,1)), SudachiMorphologicalAnalyzer(),
+        Sentence(following,TimeRange(1.5,2.5))) is expected
+
+
+def test_modified_nominal_topic_joins_following_predicate_but_not_response():
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _merge_high_confidence_cross_segment_continuations
+    analyzer=SudachiMorphologicalAnalyzer()
+    def seg(position,text,start):
+        words=tuple(_word(c,start+i*.1,start+(i+1)*.1) for i,c in enumerate(text))
+        s=_segment(words)
+        return Segment(position,s.text,s.time_range,s.sentences)
+    left=seg(0,'佐藤さんのチームが担当した携帯電話サイズのプロジェクター',0.)
+    right=seg(1,'売れてますね',left.time_range.end_seconds+.5)
+    merged,decisions=_merge_high_confidence_cross_segment_continuations((left,right),analyzer)
+    assert len(merged)==1
+    assert merged[0].sentences[0].text==left.text+right.text
+    assert any(e.name=='modified_nominal_predicate' for d in decisions for e in d.evidence)
+    response=seg(1,'はいそうですね',left.time_range.end_seconds+.5)
+    assert len(_merge_high_confidence_cross_segment_continuations((left,response),analyzer)[0])==2
+    complete_noun=seg(0,'私の趣味は旅行',0.)
+    unrelated=seg(1,'行きました',complete_noun.time_range.end_seconds+.5)
+    assert len(_merge_high_confidence_cross_segment_continuations((complete_noun,unrelated),analyzer)[0])==2
+
+
+@pytest.mark.parametrize(('text','expected'), [
+    ('食事は前払いだからレシートに買った時間が書いてありますよね出るときスタッフにそれを見せて券を受け取ってもらうようにするとか',
+     ('食事は前払いだからレシートに買った時間が書いてありますよね','出るときスタッフにそれを見せて券を受け取ってもらうようにするとか')),
+    ('うんいいんじゃないスポーツジムに行く時間も取れないもんね',
+     ('うんいいんじゃない','スポーツジムに行く時間も取れないもんね')),
+    ('出るときスタッフにそれを見せてください',('出るときスタッフにそれを見せてください',)),
+    ('うん私が決めるわけじゃない',('うん私が決めるわけじゃない',)),
+])
+def test_confirmation_and_temporal_clause_boundaries(text,expected):
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _split_discourse_restarts,_classify_sentence_question
+    analyzer=SudachiMorphologicalAnalyzer()
+    words=tuple(_word(c,i*.1,(i+1)*.1) for i,c in enumerate(text))
+    result,_=_split_discourse_restarts((_segment(words),),analyzer)
+    assert tuple(s.text for s in result[0].sentences)==expected
+    assert tuple(w for s in result[0].sentences for w in s.words)==words
+    if text.startswith('うんいいんじゃない'):
+        assert _classify_sentence_question(result[0].sentences[0],analyzer)

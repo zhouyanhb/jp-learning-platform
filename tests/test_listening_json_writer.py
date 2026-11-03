@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from jp_learning_platform.domain import (
+    LearningMorpheme,
     LearningWord,
     Segment,
     Sentence,
@@ -37,6 +38,14 @@ def _write_request(tmp_path: Path) -> SubtitleWriteRequest:
                 3,
                 (0,),
                 TimeRange(0.0, 0.4),
+                reading="ニホンゴ",
+                part_of_speech=("名詞", "普通名詞"),
+                lemma_candidates=("日本語",),
+                morphemes=(
+                    LearningMorpheme(
+                        "日本語", 0, 3, ("名詞", "普通名詞"), "日本語", "ニホンゴ"
+                    ),
+                ),
             ),
         ),
     )
@@ -50,6 +59,9 @@ def _write_request(tmp_path: Path) -> SubtitleWriteRequest:
         index=1,
         text="日本語です。",
         time_range=TimeRange(0.0, 1.0),
+        source_sentence_index=0,
+        start_char=0,
+        end_char=6,
     )
     return SubtitleWriteRequest(
         source_path=source_path,
@@ -70,7 +82,8 @@ def test_listening_json_writer_writes_structured_transcript_json(
 
     assert result.output_path == output_directory / "lesson.json"
     payload = json.loads(result.output_path.read_text(encoding="utf-8"))
-    assert payload["schema_version"] == "1.5"
+    assert payload["schema_version"] == "1.8"
+    assert payload["char_offset_unit"] == "unicode_code_point"
     assert payload["source_path"] == str(tmp_path / "lesson.mp3")
     assert payload["run_id"] == "run-001"
     assert payload["segments"][0]["sentences"][0]["words"][0] == {
@@ -91,13 +104,34 @@ def test_listening_json_writer_writes_structured_transcript_json(
         "text": "日本語",
         "start_char": 0,
         "end_char": 3,
+        "source_start_char": 0,
+        "source_end_char": 3,
         "aligned_word_indexes": [0],
         "timing_estimated": False,
+        "reading": "ニホンゴ",
+        "part_of_speech": ["名詞", "普通名詞"],
+        "lemma_candidates": ["日本語"],
+        "morphemes": [
+            {
+                "surface": "日本語",
+                "start_char": 0,
+                "end_char": 3,
+                "part_of_speech": ["名詞", "普通名詞"],
+                "lemma": "日本語",
+                "reading": "ニホンゴ",
+            }
+        ],
         "start_seconds": 0.0,
         "end_seconds": 0.4,
         "duration_seconds": 0.4,
     }
+    assert payload["segments"][0]["sentences"][0]["index"] == 0
     assert payload["subtitles"][0]["text"] == "日本語です。"
+    assert payload["subtitles"][0]["source_sentence_index"] == 0
+    assert (
+        payload["subtitles"][0]["start_char"],
+        payload["subtitles"][0]["end_char"],
+    ) == (0, 6)
     assert "speaker_id" not in payload["segments"][0]
     assert "speaker_id" not in payload["subtitles"][0]
 

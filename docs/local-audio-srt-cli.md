@@ -176,8 +176,8 @@ AudioLoader
 
 The generated subtitles preserve aligned-word timing through the domain
 `Sentence` and `Word` objects. Sudachi writes separate `learning_words` after
-sentence boundaries are resolved. The structured JSON schema is version 1.4
-and contains both collections so study views never need to reinterpret the
+sentence boundaries are resolved. The structured JSON schema is version 1.8
+(see `docs/listening-json-schema.md`) and contains both collections so study views never need to reinterpret the
 authoritative audio timeline.
 
 Optional SRT export writes the same text and timing without additional metadata.

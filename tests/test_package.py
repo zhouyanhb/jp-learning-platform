@@ -165,3 +165,12 @@ def test_transcribe_command_can_enable_homophone_resolver() -> None:
     assert resolver.top_k == 40
     assert resolver.score_margin == 0.05
     assert resolver.enable_context_probe_audit
+
+
+def test_cli_homophone_resolver_does_not_enable_experimental_dependency_gate():
+    from jp_learning_platform.__main__ import build_parser, _build_homophone_resolver
+    args=build_parser().parse_args(['transcribe','audio.mp3','--enable-homophone-resolver'])
+    resolver=_build_homophone_resolver(args)
+    assert resolver is not None
+    assert resolver.syntax_verifier is None
+    assert resolver.dependency_audit_only is True

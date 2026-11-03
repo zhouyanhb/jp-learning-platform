@@ -298,6 +298,8 @@ class SubtitlePipelineRunner:
     writer: SubtitleWriter
     aligner: WhisperXAligner | None = None
     repairer: QwenRepairer | None = None
+    reviewed_corrections_json: str | None = None
+    alignment_tail_repairer: object | None = None
     homophone_resolver: HomophoneResolver | None = None
     word_normalizer: WordNormalizer | None = None
     sentence_boundary_resolver: SentenceBoundaryResolver | None = None
@@ -815,6 +817,11 @@ class SubtitlePipelineRunner:
     def _stages(self) -> tuple[Stage, ...]:
         stages: list[Stage] = [WhisperStage(self.transcriber)]
 
+        if self.reviewed_corrections_json is not None:
+            from jp_learning_platform.workflow.reviewed_transcript_stage import ReviewedTranscriptStage
+            if self.aligner is None:
+                raise ValueError("Reviewed transcript corrections require forced audio alignment.")
+            stages.append(ReviewedTranscriptStage(self.reviewed_corrections_json))
         if self.aligner is not None:
             stages.append(WhisperXAlignmentStage(self.aligner))
 
@@ -853,6 +860,10 @@ class SubtitlePipelineRunner:
                         self.question_punctuation_candidate_detector
                     )
                 )
+
+        if self.alignment_tail_repairer is not None:
+            from jp_learning_platform.workflow.alignment_tail_stage import AlignmentTailRepairStage
+            stages.append(AlignmentTailRepairStage(self.alignment_tail_repairer))
 
         if self.word_normalizer is not None:
             if self.transcript_anomaly_detector is not None:
@@ -965,6 +976,13 @@ def _cumulative_stage_fingerprints(
         ).hexdigest()
     for stage in stages:
         stage_configuration = _stable_configuration(stage)
+        if isinstance(stage, WordNormalizationStage):
+            dependencies = getattr(stage.normalizer, "cache_fingerprint_dependencies", None)
+            if callable(dependencies):
+                stage_configuration = {
+                    "stage": stage_configuration,
+                    "dependencies": dependencies(),
+                }
         if _stage_requires_normalized_audio(stage):
             stage_configuration = {
                 "stage": stage_configuration,
@@ -1019,11 +1037,29 @@ def _stable_configuration(value: object) -> object:
             if isinstance(field_value, list | dict | set):
                 continue
             configuration[item.name] = _stable_configuration(field_value)
+        _add_environment_identity(configuration, value)
         return configuration
-    return {
+    configuration = {
         "type": f"{type(value).__module__}.{type(value).__qualname__}",
         "implementation": _implementation_digest(type(value)),
     }
+    _add_environment_identity(configuration, value)
+    return configuration
+
+
+def _add_environment_identity(
+    configuration: dict[str, object],
+    value: object,
+) -> None:
+    """Record external analysis versions (for example the Sudachi dictionary).
+
+    Components whose output depends on installed analysis packages expose
+    ``cache_fingerprint_identity``; hashing class source alone cannot see a
+    package or dictionary upgrade.
+    """
+    identity = getattr(value, "cache_fingerprint_identity", None)
+    if callable(identity):
+        configuration["environment"] = identity()
 
 
 def _implementation_digest(value_type: type[object]) -> str | None:

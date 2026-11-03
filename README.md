@@ -157,3 +157,54 @@ Local audio loading is documented in `docs/audio-loader.md`.
 ## Roadmap
 
 The implementation roadmap is maintained in `.ai/ROADMAP.md`.
+
+### Subtitle syntax analysis
+
+Long subtitle cues use GiNZA dependency parsing over the complete sentence.
+Install the local parser and Japanese model with:
+
+```sh
+python -m pip install -e ".[subtitle-syntax]"
+```
+
+Candidate display boundaries are scored by crossing dependency arcs, completed
+predicate clauses and aligned audio pauses, within character and duration limits.
+Object, subject, topic, modifier and predicate dependencies are evaluated in
+context; there is no special boundary preference for the spelling of a particle.
+The model is loaded once, only when a long sentence needs display splitting.
+Missing model dependencies produce an installation error rather than silently
+falling back to particle-specific scoring.
+
+### Reviewed transcript corrections
+
+For recordings with reviewed source text, supply a source-scoped correction catalog:
+
+```sh
+python -m jp_learning_platform transcribe --help
+# Add these options to your existing transcribe command:
+# --enable-whisperx --reviewed-corrections data/reviewed_transcript_corrections/catalog.json
+```
+
+The catalog contains reviewed corrections for the December 2024 N2 recording,
+with its reference document recorded alongside the corrections. This is an
+explicit review mechanism, not general automatic semantic correction. Each
+source phrase must match exactly once after whitespace normalization. Missing
+or ambiguous matches are reported and skipped. Corrections spanning ASR
+segments merge those spans before WhisperX computes fresh word times; previous
+word times are discarded. The stage writes `01a_reviewed_transcript_corrections.json`.
+Catalog contents participate in cache fingerprints, so a changed review cannot
+reuse the previous corrected result. Other recordings are left unchanged.
+
+### Alignment tails and brief display cues
+
+The CLI repairs anomalously held final words after sentence resolution and before
+learning-word normalization. It requires both an unusually long final aligned
+word and a stable quiet interval in the original audio. The original and repaired
+ends are recorded in `05d_alignment_tail_repair.json`; unavailable or inconclusive
+audio leaves the alignment unchanged. Learning-word times are then recomputed.
+
+Display splitting avoids leaving a final piece shorter than 0.65 seconds when an
+earlier candidate boundary fits. Independent brief cues may use the following
+gap to reach 0.65 seconds, with a 0.04-second margin before the next cue. This
+changes subtitle display times only and never moves the next cue or joins
+unrelated sentences. The final cue is not extended beyond its known ending.

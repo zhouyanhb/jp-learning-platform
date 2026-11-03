@@ -4,9 +4,13 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field, replace
 from typing import Any, Protocol
+from math import isfinite
 import unicodedata
 
 from jp_learning_platform.domain import Segment, Sentence, TimeRange, Word
+from jp_learning_platform.infrastructure.analysis_environment import (
+    sudachi_environment_identity,
+)
 from jp_learning_platform.infrastructure.pipeline_config import (
     DEFAULT_HOMOPHONE_CONFIDENCE_POLICY_CONFIG,
     DEFAULT_HOMOPHONE_PREFILTER_CONFIG,
@@ -215,6 +219,10 @@ class SudachiReadingAnalyzer:
     split_mode: str = _DEFAULT_SUDACHI_SPLIT_MODE
     _tokenizer: Any | None = field(default=None, init=False, repr=False)
     _mode: Any | None = field(default=None, init=False, repr=False)
+
+    def cache_fingerprint_identity(self) -> str:
+        """Sudachi and dictionary versions that shape this component's output."""
+        return sudachi_environment_identity()
 
     def analyze(self, text: str) -> tuple[_AnalyzedMorpheme, ...]:
         tokenizer, mode = self._load_tokenizer()
@@ -1012,6 +1020,32 @@ class BertHomophoneResolver:
     max_targets_per_sentence: int = DEFAULT_HOMOPHONE_MAX_TARGETS_PER_SENTENCE
     require_original_score: bool = True
     enable_context_probe_audit: bool = False
+    independent_shadow_limit: int = 0
+    independent_shadow_positions: tuple[int, ...] = ()
+    independent_shadow_sentence: int | None = None
+    independent_shadow_offset: int | None = None
+    independent_shadow_surface: str | None = None
+    independent_shadow_include_rejected_decisions: bool = False
+    independent_shadow_include_compound_nouns: bool = False
+    independent_shadow_candidates: int = 3
+    independent_shadow_model_calls: int = 30
+    independent_shadow_target_model_calls: int | None = None
+    syntax_verifier: object | None = None
+    dependency_audit_only: bool = True
+    minimum_candidate_separation: float = 1.5
+
+    def cache_fingerprint_identity(self) -> str:
+        if not self.independent_shadow_limit:
+            return "independent-shadow-disabled"
+        from hashlib import sha256
+        from pathlib import Path
+        from jp_learning_platform.infrastructure import dependency_homophone_verifier, homophone_compound_candidates, homophone_context_candidates, homophone_shadow_audit
+        from jp_learning_platform.infrastructure.analysis_environment import ginza_environment_identity
+        source = (Path(homophone_shadow_audit.__file__).read_bytes()
+                  + Path(homophone_context_candidates.__file__).read_bytes()
+                  + Path(homophone_compound_candidates.__file__).read_bytes()
+                  + Path(dependency_homophone_verifier.__file__).read_bytes())
+        return f"{sha256(source).hexdigest()}:{ginza_environment_identity()}"
 
     def __post_init__(self) -> None:
         if self.candidate_generator is None:
@@ -1023,6 +1057,9 @@ class BertHomophoneResolver:
         if self.analyzer is None:
             self.analyzer = SudachiReadingAnalyzer()
 
+        self.minimum_candidate_separation = float(self.minimum_candidate_separation)
+        if not isfinite(self.minimum_candidate_separation) or self.minimum_candidate_separation <= 1:
+            raise ValueError("minimum_candidate_separation must exceed 1.0.")
         self.score_margin = float(self.score_margin)
         self.min_candidate_score = float(self.min_candidate_score)
         self.min_score_ratio = float(self.min_score_ratio)
@@ -1081,6 +1118,14 @@ class BertHomophoneResolver:
             )
         )
 
+        original_decisions = tuple(decisions)
+        decisions = list(
+            _reject_document_conflicts(
+                original_decisions,
+                min_candidate_score=self.min_candidate_score,
+                score_margin=self.score_margin,
+            )
+        )
         confirmed = _unambiguous_confirmed_replacements(
             tuple(decisions),
             min_score_ratio=self.high_confidence_min_score_ratio,
@@ -1089,7 +1134,7 @@ class BertHomophoneResolver:
             self._propagate_decision(decision, confirmed)
             for decision in decisions
         )
-        if propagated_decisions != tuple(decisions):
+        if propagated_decisions != original_decisions:
             resolved_segments = list(
                 _apply_accepted_decisions(
                     request.segments,
@@ -1097,12 +1142,84 @@ class BertHomophoneResolver:
                 )
             )
 
+        if self.syntax_verifier is not None and not self.dependency_audit_only:
+            pending = {(d.segment_position,d.sentence_index) for d in propagated_decisions
+                       if d.review_required or (not d.accepted and d.candidates)}
+            resolved_segments = [replace(seg, sentences=tuple(
+                replace(sentence,anomaly_kinds=tuple(dict.fromkeys((
+                    *sentence.anomaly_kinds,"homophone_review_required"))))
+                if (seg.position,index) in pending else sentence
+                for index,sentence in enumerate(seg.sentences))) for seg in resolved_segments]
+        independent_audit = None
+        if self.independent_shadow_limit:
+            import random
+            import logging
+            from jp_learning_platform.infrastructure.homophone_shadow_audit import ShadowSelectionError, expand_compound_noun_targets, expand_rejected_decision_targets, failure_report, resolve_target_call_limit, run_shadow_audit
+            python_state = random.getstate()
+            numpy_state = None
+            try:
+                import numpy as np
+                import torch
+                numpy_state = np.random.get_state()
+                devices = list(range(torch.cuda.device_count())) if torch.cuda.is_available() else []
+                with torch.random.fork_rng(devices=devices):
+                    selection_audits = tuple(generation_audits)
+                    selection_diagnostics = None
+                    if self.independent_shadow_include_rejected_decisions:
+                        selection_audits, selection_diagnostics = expand_rejected_decision_targets(
+                            request.segments, selection_audits, propagated_decisions, self.analyzer)
+                    compound_diagnostics = None
+                    if self.independent_shadow_include_compound_nouns:
+                        selection_audits, compound_diagnostics = expand_compound_noun_targets(
+                            request.segments, selection_audits, self.analyzer)
+                    independent_audit = run_shadow_audit(
+                        request.segments, selection_audits,
+                        model_id=self.model_id, device=self.device, top_k=self.top_k,
+                        limit=self.independent_shadow_limit, positions=self.independent_shadow_positions,
+                        sentence_index=self.independent_shadow_sentence,
+                        target_offset=self.independent_shadow_offset,
+                        target_surface=self.independent_shadow_surface,
+                        candidate_limit=self.independent_shadow_candidates,
+                        model_call_limit=self.independent_shadow_model_calls,
+                        target_model_call_limit=self.independent_shadow_target_model_calls,
+                        resolved_segments=tuple(resolved_segments), decisions=propagated_decisions,
+                    )
+                    independent_audit['target_selection'] = {
+                        'include_rejected_decisions': self.independent_shadow_include_rejected_decisions,
+                        'rejected_decision_diagnostics': selection_diagnostics,
+                        'include_compound_nouns': self.independent_shadow_include_compound_nouns,
+                        'compound_noun_diagnostics': compound_diagnostics}
+            except Exception as error:
+                kind = 'selection_error' if isinstance(error, ShadowSelectionError) else 'execution_error'
+                message = str(error) if kind == 'selection_error' else 'Independent shadow audit failed; formal output was preserved.'
+                target_budget, target_budget_source = resolve_target_call_limit(
+                    self.independent_shadow_target_model_calls,
+                    self.independent_shadow_candidates, self.independent_shadow_model_calls)
+                independent_audit = failure_report(
+                    kind, type(error).__name__, message,
+                    {'target_limit': self.independent_shadow_limit,
+                     'segment_positions': list(self.independent_shadow_positions),
+                     'candidates_per_target': self.independent_shadow_candidates,
+                     'model_call_limit': self.independent_shadow_model_calls,
+                     'target_model_call_limit': target_budget,
+                     'target_model_call_limit_source': target_budget_source,
+                     'coverage_only': False,
+                     'scoring_context': 'formal_output',
+                     'model_id': self.model_id, 'sentence_index': self.independent_shadow_sentence,
+                     'target_offset': self.independent_shadow_offset,
+                     'target_surface': self.independent_shadow_surface})
+                logging.getLogger(__name__).warning('Independent homophone shadow audit: %s (%s)', kind, type(error).__name__)
+            finally:
+                random.setstate(python_state)
+                if numpy_state is not None:
+                    np.random.set_state(numpy_state)
         return HomophoneResolution(
             source_path=request.source_path,
             segments=tuple(resolved_segments),
             decisions=propagated_decisions,
             candidate_generation_audits=tuple(generation_audits),
             shadow_candidates=tuple(shadow_candidates),
+            independent_shadow_audit=independent_audit,
         )
 
     def _score_shadow_candidates(
@@ -1396,6 +1513,9 @@ class BertHomophoneResolver:
         decision: HomophoneResolutionDecision,
         confirmed: dict[str, str],
     ) -> HomophoneResolutionDecision:
+        # Every occurrence needs its own syntactic/contextual evidence.
+        if self.syntax_verifier is not None and not self.dependency_audit_only:
+            return decision
         selected_text = confirmed.get(decision.original_text)
         if (
             selected_text is None
@@ -1633,6 +1753,9 @@ class BertHomophoneResolver:
                 end=morpheme.end,
             )
             candidates = tuple(lexical_lookup(target))
+            inflected_lookup = getattr(self.candidate_generator, "inflected_lexical_candidates_for", None)
+            if self.syntax_verifier is not None and not self.dependency_audit_only and callable(inflected_lookup):
+                candidates = tuple(dict.fromkeys((*candidates, *inflected_lookup(target))))
             if not candidates:
                 if (
                     _is_inflected_content_morpheme(morpheme)
@@ -1749,6 +1872,19 @@ class BertHomophoneResolver:
             target,
         )
 
+        if self.syntax_verifier is not None and not self.dependency_audit_only:
+            lookup = getattr(self.candidate_generator, "inflected_lexical_candidates_for", None)
+            batch = getattr(self.candidate_generator, "scores_for_replacements", None)
+            if callable(lookup) and callable(batch):
+                seen = {c.text for c in language_model_candidates}
+                extra = tuple(c for c in lookup(target) if c not in seen)[:self.top_k]
+                if extra:
+                    rows = batch((HomophoneReplacementScoringRequest(sentence_text, target, extra),))
+                    language_model_candidates = (*language_model_candidates, *(
+                        HomophoneLanguageModelCandidate(text, score)
+                        for text, score in zip(extra, rows[0], strict=True) if score is not None
+                    ))
+
         scored_candidates: list[HomophoneCandidateScore] = []
         candidate_part_of_speech: dict[str, tuple[str, ...]] = {}
         different_reading_candidates: list[str] = []
@@ -1823,6 +1959,7 @@ class BertHomophoneResolver:
                     reading=morpheme.reading,
                     accepted=False,
                     reason="no_same_reading_candidate",
+                    review_required=self.syntax_verifier is not None and not self.dependency_audit_only,
                     original_score=original_score,
                     selected_score=None,
                     candidates=(),
@@ -1853,6 +1990,16 @@ class BertHomophoneResolver:
                 selected_score=selected_score,
                 asr_confidence=asr_confidence,
             )
+        verification = None
+        if self.syntax_verifier is not None and accepted:
+            runners = [c.score for c in scored_candidates if c.text != selected.text and c.score is not None]
+            if (not self.dependency_audit_only and runners
+                    and (selected_score or 0) / max(max(runners), 1e-12) < self.minimum_candidate_separation):
+                accepted, reason = False, "ambiguous_context_candidates"
+            else:
+                verification = self.syntax_verifier.verify(sentence_text,target,selected.text,self.candidate_generator)
+                if not verification.accepted and not self.dependency_audit_only:
+                    accepted, reason = False, verification.reason
         return (
             HomophoneResolutionDecision(
                 segment_position=segment_position,
@@ -1869,6 +2016,10 @@ class BertHomophoneResolver:
                 target_end=morpheme.end,
                 asr_confidence=asr_confidence,
                 score_ratio=_score_ratio(selected_score, original_score),
+                review_required=self.syntax_verifier is not None and not self.dependency_audit_only and not accepted,
+                dependency_reason=verification.reason if verification else None,
+                dependency_evidence=verification.evidence if verification else (),
+                dependency_context_ratio=verification.context_ratio if verification else None,
             ),
             (),
         )
@@ -1897,6 +2048,8 @@ class BertHomophoneResolver:
     ) -> tuple[bool, str]:
         if selected_score is None:
             return False, "missing_candidate_score"
+        if not isfinite(selected_score) or (original_score is not None and not isfinite(original_score)):
+            return False, "nonfinite_context_score"
 
         if selected_score < self.min_candidate_score:
             return False, "candidate_score_too_low"
@@ -2077,6 +2230,60 @@ def _unambiguous_confirmed_replacements(
         for original, replacements in candidates.items()
         if len(replacements) == 1
     }
+
+
+def _reject_document_conflicts(
+    decisions: tuple[HomophoneResolutionDecision, ...],
+    *,
+    min_candidate_score: float,
+    score_margin: float,
+) -> tuple[HomophoneResolutionDecision, ...]:
+    conflicting_mappings: set[tuple[str, str]] = set()
+    accepted_mapping_counts: dict[tuple[str, str], int] = {}
+    for decision in decisions:
+        if decision.accepted and decision.selected_text != decision.original_text:
+            mapping = (decision.original_text, decision.selected_text)
+            accepted_mapping_counts[mapping] = (
+                accepted_mapping_counts.get(mapping, 0) + 1
+            )
+            continue
+        if decision.accepted or decision.original_score is None:
+            continue
+        if decision.original_score < min_candidate_score:
+            continue
+        for candidate in decision.candidates:
+            if (
+                candidate.score is not None
+                and decision.original_score > candidate.score + score_margin
+            ):
+                conflicting_mappings.add(
+                    (decision.original_text, candidate.text)
+                )
+
+    if not conflicting_mappings:
+        return decisions
+
+    conflicting_mappings = {
+        mapping
+        for mapping in conflicting_mappings
+        if accepted_mapping_counts.get(mapping, 0) >= 2
+    }
+    if not conflicting_mappings:
+        return decisions
+
+    return tuple(
+        replace(
+            decision,
+            selected_text=decision.original_text,
+            accepted=False,
+            reason="conflicting_document_context_evidence",
+            review_required=decision.review_required,
+        )
+        if decision.accepted
+        and (decision.original_text, decision.selected_text) in conflicting_mappings
+        else decision
+        for decision in decisions
+    )
 
 
 def _is_person_name(part_of_speech: tuple[str, ...]) -> bool:

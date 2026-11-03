@@ -1,0 +1,249 @@
+{
+  "provenance": "Recorded 2024-12 N2 aligned sentence and words; cue boundary intentionally placed at recorded ASR word boundary for partial-word test, not a claim of a historical subtitle cut.",
+  "sentence": {
+    "text": "これから音を聞いてください。",
+    "time_range": {
+      "start_seconds": 4.241,
+      "end_seconds": 7.671
+    },
+    "words": [
+      {
+        "text": "こ",
+        "time_range": {
+          "start_seconds": 4.241,
+          "end_seconds": 4.361
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "れ",
+        "time_range": {
+          "start_seconds": 4.361,
+          "end_seconds": 4.522
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "か",
+        "time_range": {
+          "start_seconds": 4.522,
+          "end_seconds": 4.642
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "ら",
+        "time_range": {
+          "start_seconds": 4.642,
+          "end_seconds": 5.164
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "音",
+        "time_range": {
+          "start_seconds": 5.164,
+          "end_seconds": 5.444
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "を",
+        "time_range": {
+          "start_seconds": 5.444,
+          "end_seconds": 5.645
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "聞",
+        "time_range": {
+          "start_seconds": 5.645,
+          "end_seconds": 5.745
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "い",
+        "time_range": {
+          "start_seconds": 5.745,
+          "end_seconds": 5.845
+        },
+        "confidence": 0.999
+      },
+      {
+        "text": "て",
+        "time_range": {
+          "start_seconds": 5.845,
+          "end_seconds": 5.966
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "く",
+        "time_range": {
+          "start_seconds": 5.966,
+          "end_seconds": 6.046
+        },
+        "confidence": 0.983
+      },
+      {
+        "text": "だ",
+        "time_range": {
+          "start_seconds": 6.046,
+          "end_seconds": 6.287
+        },
+        "confidence": 0.988
+      },
+      {
+        "text": "さ",
+        "time_range": {
+          "start_seconds": 6.287,
+          "end_seconds": 6.407
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "い",
+        "time_range": {
+          "start_seconds": 6.407,
+          "end_seconds": 6.427
+        },
+        "confidence": 1.0
+      },
+      {
+        "text": "。",
+        "time_range": {
+          "start_seconds": 6.427,
+          "end_seconds": 7.671
+        },
+        "confidence": 0.985
+      }
+    ],
+    "learning_words": [
+      {
+        "text": "これ",
+        "start_char": 0,
+        "end_char": 2,
+        "aligned_word_indexes": [
+          0,
+          1
+        ],
+        "time_range": {
+          "start_seconds": 4.241,
+          "end_seconds": 4.522
+        },
+        "timing_estimated": false,
+        "is_structure": false,
+        "reading": "",
+        "part_of_speech": [],
+        "lemma_candidates": [],
+        "morphemes": []
+      },
+      {
+        "text": "から",
+        "start_char": 2,
+        "end_char": 4,
+        "aligned_word_indexes": [
+          2,
+          3
+        ],
+        "time_range": {
+          "start_seconds": 4.522,
+          "end_seconds": 5.164
+        },
+        "timing_estimated": false,
+        "is_structure": false,
+        "reading": "",
+        "part_of_speech": [],
+        "lemma_candidates": [],
+        "morphemes": []
+      },
+      {
+        "text": "音",
+        "start_char": 4,
+        "end_char": 5,
+        "aligned_word_indexes": [
+          4
+        ],
+        "time_range": {
+          "start_seconds": 5.164,
+          "end_seconds": 5.444
+        },
+        "timing_estimated": false,
+        "is_structure": false,
+        "reading": "",
+        "part_of_speech": [],
+        "lemma_candidates": [],
+        "morphemes": []
+      },
+      {
+        "text": "を",
+        "start_char": 5,
+        "end_char": 6,
+        "aligned_word_indexes": [
+          5
+        ],
+        "time_range": {
+          "start_seconds": 5.444,
+          "end_seconds": 5.645
+        },
+        "timing_estimated": false,
+        "is_structure": false,
+        "reading": "",
+        "part_of_speech": [],
+        "lemma_candidates": [],
+        "morphemes": []
+      },
+      {
+        "text": "聞いて",
+        "start_char": 6,
+        "end_char": 9,
+        "aligned_word_indexes": [
+          6,
+          7,
+          8
+        ],
+        "time_range": {
+          "start_seconds": 5.645,
+          "end_seconds": 5.966
+        },
+        "timing_estimated": false,
+        "is_structure": false,
+        "reading": "",
+        "part_of_speech": [],
+        "lemma_candidates": [],
+        "morphemes": []
+      },
+      {
+        "text": "ください",
+        "start_char": 9,
+        "end_char": 13,
+        "aligned_word_indexes": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "time_range": {
+          "start_seconds": 5.966,
+          "end_seconds": 6.427
+        },
+        "timing_estimated": false,
+        "is_structure": false,
+        "reading": "",
+        "part_of_speech": [],
+        "lemma_candidates": [],
+        "morphemes": []
+      }
+    ],
+    "is_question": false,
+    "asr_boundary_word_indexes": [],
+    "anomaly_kinds": [],
+    "excluded_from_language_evaluation": false,
+    "learning_words_suppressed": false
+  },
+  "split_char": 7,
+  "split_seconds": 5.745,
+  "word": "聞いて"
+}

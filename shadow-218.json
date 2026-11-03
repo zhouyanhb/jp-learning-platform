@@ -1,0 +1,3621 @@
+{
+  "config": {
+    "target_limit": 1,
+    "segment_positions": [
+      218
+    ],
+    "candidates_per_target": 8,
+    "model_call_limit": 80,
+    "model_id": "tohoku-nlp/bert-base-japanese-v3",
+    "sentence_index": 0,
+    "target_offset": 56,
+    "target_surface": "開け"
+  },
+  "selected_targets": 1,
+  "model_calls": 73,
+  "elapsed_seconds": 6.384265583008528,
+  "targets": [
+    {
+      "segment_position": 0,
+      "sentence_index": 0,
+      "start": 18,
+      "end": 21,
+      "surface": "聞こえ",
+      "reading": "きこえ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 1,
+      "sentence_index": 0,
+      "start": 3,
+      "end": 5,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 3,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "始め",
+      "reading": "はじめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 4,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 15,
+      "surface": "かまい",
+      "reading": "かまい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 4,
+      "sentence_index": 0,
+      "start": 24,
+      "end": 26,
+      "surface": "開け",
+      "reading": "あけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 4,
+      "sentence_index": 0,
+      "start": 27,
+      "end": 31,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 6,
+      "sentence_index": 0,
+      "start": 4,
+      "end": 6,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 7,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 17,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 8,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 11,
+      "surface": "選ん",
+      "reading": "えらん",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 8,
+      "sentence_index": 0,
+      "start": 19,
+      "end": 21,
+      "surface": "始め",
+      "reading": "はじめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 8,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 16,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 12,
+      "sentence_index": 0,
+      "start": 0,
+      "end": 2,
+      "surface": "悪い",
+      "reading": "わるい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 12,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 9,
+      "surface": "帰ら",
+      "reading": "かえら",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 12,
+      "sentence_index": 0,
+      "start": 16,
+      "end": 18,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 12,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "いけ",
+      "reading": "いけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 13,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 12,
+      "surface": "やる",
+      "reading": "やる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 13,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 5,
+      "surface": "できる",
+      "reading": "できる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 13,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 9,
+      "surface": "あれ",
+      "reading": "あれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 15,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 17,
+      "surface": "決める",
+      "reading": "きめる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 16,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 9,
+      "surface": "配る",
+      "reading": "くばる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 17,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 12,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 19,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 4,
+      "surface": "残っ",
+      "reading": "のこっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 20,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 16,
+      "surface": "送る",
+      "reading": "おくる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 22,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 12,
+      "surface": "送る",
+      "reading": "おくる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 22,
+      "sentence_index": 0,
+      "start": 15,
+      "end": 17,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 22,
+      "sentence_index": 0,
+      "start": 26,
+      "end": 28,
+      "surface": "頼む",
+      "reading": "たのむ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 22,
+      "sentence_index": 0,
+      "start": 34,
+      "end": 36,
+      "surface": "やる",
+      "reading": "やる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 23,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 10,
+      "surface": "決め",
+      "reading": "きめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 23,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 16,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 27,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 10,
+      "surface": "願い",
+      "reading": "ねがい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 27,
+      "sentence_index": 0,
+      "start": 19,
+      "end": 21,
+      "surface": "願い",
+      "reading": "ねがい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 28,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 17,
+      "surface": "もらい",
+      "reading": "もらい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 29,
+      "sentence_index": 0,
+      "start": 3,
+      "end": 6,
+      "surface": "始まる",
+      "reading": "はじまる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 29,
+      "sentence_index": 0,
+      "start": 22,
+      "end": 26,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 30,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 12,
+      "surface": "入っ",
+      "reading": "はいっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 30,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 16,
+      "surface": "もらい",
+      "reading": "もらい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 30,
+      "sentence_index": 0,
+      "start": 52,
+      "end": 54,
+      "surface": "願い",
+      "reading": "ねがい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 31,
+      "sentence_index": 0,
+      "start": 26,
+      "end": 28,
+      "surface": "願い",
+      "reading": "ねがい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 32,
+      "sentence_index": 0,
+      "start": 51,
+      "end": 53,
+      "surface": "願い",
+      "reading": "ねがい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 32,
+      "sentence_index": 0,
+      "start": 20,
+      "end": 22,
+      "surface": "始め",
+      "reading": "はじめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 33,
+      "sentence_index": 0,
+      "start": 0,
+      "end": 3,
+      "surface": "わかり",
+      "reading": "わかり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 34,
+      "sentence_index": 0,
+      "start": 43,
+      "end": 46,
+      "surface": "教える",
+      "reading": "おしえる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 36,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 33,
+      "surface": "教え",
+      "reading": "おしえ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 36,
+      "sentence_index": 0,
+      "start": 34,
+      "end": 37,
+      "surface": "くれる",
+      "reading": "くれる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 37,
+      "sentence_index": 0,
+      "start": 4,
+      "end": 6,
+      "surface": "やり",
+      "reading": "やり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 39,
+      "sentence_index": 0,
+      "start": 50,
+      "end": 53,
+      "surface": "くれる",
+      "reading": "くれる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 39,
+      "sentence_index": 0,
+      "start": 37,
+      "end": 39,
+      "surface": "知り",
+      "reading": "しり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 40,
+      "sentence_index": 0,
+      "start": 3,
+      "end": 6,
+      "surface": "教える",
+      "reading": "おしえる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 40,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 12,
+      "surface": "決まっ",
+      "reading": "きまっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 40,
+      "sentence_index": 0,
+      "start": 26,
+      "end": 29,
+      "surface": "聞ける",
+      "reading": "きける",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 40,
+      "sentence_index": 0,
+      "start": 36,
+      "end": 39,
+      "surface": "わかり",
+      "reading": "わかり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 44,
+      "sentence_index": 0,
+      "start": 28,
+      "end": 30,
+      "surface": "決め",
+      "reading": "きめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 45,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 12,
+      "surface": "調べ",
+      "reading": "しらべ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 46,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "決め",
+      "reading": "きめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 46,
+      "sentence_index": 0,
+      "start": 18,
+      "end": 20,
+      "surface": "話す",
+      "reading": "はなす",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 47,
+      "sentence_index": 0,
+      "start": 6,
+      "end": 10,
+      "surface": "まとめる",
+      "reading": "まとめる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 47,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 15,
+      "surface": "決め",
+      "reading": "きめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 49,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 15,
+      "surface": "決め",
+      "reading": "きめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 50,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 14,
+      "surface": "終わら",
+      "reading": "おわら",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 50,
+      "sentence_index": 0,
+      "start": 16,
+      "end": 18,
+      "surface": "おき",
+      "reading": "おき",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 51,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 15,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 55,
+      "sentence_index": 0,
+      "start": 15,
+      "end": 17,
+      "surface": "なり",
+      "reading": "なり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 56,
+      "sentence_index": 0,
+      "start": 50,
+      "end": 53,
+      "surface": "決まり",
+      "reading": "きまり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 56,
+      "sentence_index": 0,
+      "start": 25,
+      "end": 27,
+      "surface": "渡し",
+      "reading": "わたし",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 58,
+      "sentence_index": 0,
+      "start": 40,
+      "end": 42,
+      "surface": "使っ",
+      "reading": "つかっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 58,
+      "sentence_index": 0,
+      "start": 25,
+      "end": 28,
+      "surface": "もらえ",
+      "reading": "もらえ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 59,
+      "sentence_index": 0,
+      "start": 4,
+      "end": 6,
+      "surface": "違う",
+      "reading": "ちがう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 59,
+      "sentence_index": 0,
+      "start": 21,
+      "end": 23,
+      "surface": "飾る",
+      "reading": "かざる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 59,
+      "sentence_index": 0,
+      "start": 33,
+      "end": 35,
+      "surface": "願い",
+      "reading": "ねがい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 59,
+      "sentence_index": 0,
+      "start": 51,
+      "end": 53,
+      "surface": "決め",
+      "reading": "きめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 59,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 16,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 60,
+      "sentence_index": 0,
+      "start": 0,
+      "end": 2,
+      "surface": "いけ",
+      "reading": "いけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 61,
+      "sentence_index": 0,
+      "start": 55,
+      "end": 57,
+      "surface": "願い",
+      "reading": "ねがい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 61,
+      "sentence_index": 0,
+      "start": 45,
+      "end": 48,
+      "surface": "できる",
+      "reading": "できる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 62,
+      "sentence_index": 0,
+      "start": 0,
+      "end": 3,
+      "surface": "わかり",
+      "reading": "わかり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 62,
+      "sentence_index": 0,
+      "start": 22,
+      "end": 24,
+      "surface": "なり",
+      "reading": "なり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 63,
+      "sentence_index": 0,
+      "start": 17,
+      "end": 21,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 64,
+      "sentence_index": 0,
+      "start": 20,
+      "end": 22,
+      "surface": "読む",
+      "reading": "よむ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 64,
+      "sentence_index": 0,
+      "start": 15,
+      "end": 19,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 65,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 33,
+      "surface": "選ん",
+      "reading": "えらん",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 65,
+      "sentence_index": 0,
+      "start": 41,
+      "end": 43,
+      "surface": "始め",
+      "reading": "はじめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 65,
+      "sentence_index": 0,
+      "start": 34,
+      "end": 38,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 67,
+      "sentence_index": 0,
+      "start": 19,
+      "end": 21,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 68,
+      "sentence_index": 0,
+      "start": 0,
+      "end": 2,
+      "surface": "売れ",
+      "reading": "うれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 68,
+      "sentence_index": 0,
+      "start": 26,
+      "end": 28,
+      "surface": "驚い",
+      "reading": "おどろい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 68,
+      "sentence_index": 0,
+      "start": 16,
+      "end": 18,
+      "surface": "なる",
+      "reading": "なる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 69,
+      "sentence_index": 0,
+      "start": 20,
+      "end": 22,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 69,
+      "sentence_index": 0,
+      "start": 38,
+      "end": 40,
+      "surface": "使っ",
+      "reading": "つかっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 69,
+      "sentence_index": 0,
+      "start": 41,
+      "end": 44,
+      "surface": "大きく",
+      "reading": "おおきく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 69,
+      "sentence_index": 0,
+      "start": 57,
+      "end": 60,
+      "surface": "すごい",
+      "reading": "すごい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 71,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 17,
+      "surface": "広がっ",
+      "reading": "ひろがっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 71,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "くれ",
+      "reading": "くれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 71,
+      "sentence_index": 0,
+      "start": 18,
+      "end": 20,
+      "surface": "いっ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 72,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "使っ",
+      "reading": "つかっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 72,
+      "sentence_index": 0,
+      "start": 25,
+      "end": 27,
+      "surface": "思っ",
+      "reading": "おもっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 72,
+      "sentence_index": 0,
+      "start": 51,
+      "end": 53,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 72,
+      "sentence_index": 0,
+      "start": 55,
+      "end": 57,
+      "surface": "言っ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 74,
+      "sentence_index": 0,
+      "start": 57,
+      "end": 59,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 75,
+      "sentence_index": 0,
+      "start": 46,
+      "end": 48,
+      "surface": "探し",
+      "reading": "さがし",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 76,
+      "sentence_index": 0,
+      "start": 46,
+      "end": 48,
+      "surface": "ない",
+      "reading": "ない",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 77,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 12,
+      "surface": "向け",
+      "reading": "むけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 78,
+      "sentence_index": 0,
+      "start": 25,
+      "end": 30,
+      "surface": "つなげよう",
+      "reading": "つなげよう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 78,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 33,
+      "surface": "思っ",
+      "reading": "おもっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 79,
+      "sentence_index": 0,
+      "start": 25,
+      "end": 27,
+      "surface": "言っ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 80,
+      "sentence_index": 0,
+      "start": 47,
+      "end": 50,
+      "surface": "欲しい",
+      "reading": "ほしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 80,
+      "sentence_index": 0,
+      "start": 32,
+      "end": 34,
+      "surface": "作る",
+      "reading": "つくる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 81,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 34,
+      "surface": "難しい",
+      "reading": "むずかしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 82,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 11,
+      "surface": "示す",
+      "reading": "しめす",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 82,
+      "sentence_index": 0,
+      "start": 37,
+      "end": 39,
+      "surface": "向け",
+      "reading": "むけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 83,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 34,
+      "surface": "異なる",
+      "reading": "ことなる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 83,
+      "sentence_index": 0,
+      "start": 39,
+      "end": 41,
+      "surface": "話す",
+      "reading": "はなす",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 83,
+      "sentence_index": 0,
+      "start": 65,
+      "end": 67,
+      "surface": "おく",
+      "reading": "おく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 85,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 14,
+      "surface": "ほしい",
+      "reading": "ほしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 85,
+      "sentence_index": 0,
+      "start": 15,
+      "end": 17,
+      "surface": "言っ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 86,
+      "sentence_index": 0,
+      "start": 35,
+      "end": 38,
+      "surface": "感じる",
+      "reading": "かんじる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 86,
+      "sentence_index": 0,
+      "start": 39,
+      "end": 41,
+      "surface": "言っ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 87,
+      "sentence_index": 0,
+      "start": 54,
+      "end": 57,
+      "surface": "欲しい",
+      "reading": "ほしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 88,
+      "sentence_index": 0,
+      "start": 18,
+      "end": 20,
+      "surface": "作れ",
+      "reading": "つくれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 88,
+      "sentence_index": 0,
+      "start": 32,
+      "end": 35,
+      "surface": "作れる",
+      "reading": "つくれる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 88,
+      "sentence_index": 0,
+      "start": 4,
+      "end": 6,
+      "surface": "ない",
+      "reading": "ない",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 88,
+      "sentence_index": 0,
+      "start": 21,
+      "end": 23,
+      "surface": "考え",
+      "reading": "かんがえ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 89,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 5,
+      "surface": "浮かん",
+      "reading": "うかん",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 89,
+      "sentence_index": 0,
+      "start": 30,
+      "end": 32,
+      "surface": "いう",
+      "reading": "いう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 89,
+      "sentence_index": 0,
+      "start": 36,
+      "end": 39,
+      "surface": "たまら",
+      "reading": "たまら",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 89,
+      "sentence_index": 0,
+      "start": 26,
+      "end": 28,
+      "surface": "いく",
+      "reading": "いく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 90,
+      "sentence_index": 0,
+      "start": 19,
+      "end": 22,
+      "surface": "難しい",
+      "reading": "むずかしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 90,
+      "sentence_index": 0,
+      "start": 53,
+      "end": 56,
+      "surface": "楽しい",
+      "reading": "たのしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 90,
+      "sentence_index": 0,
+      "start": 24,
+      "end": 27,
+      "surface": "うまく",
+      "reading": "うまく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 90,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 16,
+      "surface": "作る",
+      "reading": "つくる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 90,
+      "sentence_index": 0,
+      "start": 27,
+      "end": 29,
+      "surface": "でき",
+      "reading": "でき",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 91,
+      "sentence_index": 0,
+      "start": 21,
+      "end": 24,
+      "surface": "感じる",
+      "reading": "かんじる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 91,
+      "sentence_index": 0,
+      "start": 25,
+      "end": 27,
+      "surface": "言っ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 93,
+      "sentence_index": 0,
+      "start": 50,
+      "end": 53,
+      "surface": "ござい",
+      "reading": "ござい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 94,
+      "sentence_index": 0,
+      "start": 30,
+      "end": 34,
+      "surface": "きつかっ",
+      "reading": "きつかっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 95,
+      "sentence_index": 0,
+      "start": 27,
+      "end": 30,
+      "surface": "できれ",
+      "reading": "できれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 95,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 34,
+      "surface": "よかっ",
+      "reading": "よかっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 96,
+      "sentence_index": 0,
+      "start": 19,
+      "end": 22,
+      "surface": "落とさ",
+      "reading": "おとさ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 96,
+      "sentence_index": 0,
+      "start": 46,
+      "end": 48,
+      "surface": "つい",
+      "reading": "つい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 96,
+      "sentence_index": 0,
+      "start": 29,
+      "end": 31,
+      "surface": "なく",
+      "reading": "なく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 101,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 11,
+      "surface": "読み合う",
+      "reading": "よみあう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 101,
+      "sentence_index": 0,
+      "start": 26,
+      "end": 28,
+      "surface": "呼ぶ",
+      "reading": "よぶ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 101,
+      "sentence_index": 0,
+      "start": 54,
+      "end": 56,
+      "surface": "聞け",
+      "reading": "きけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 101,
+      "sentence_index": 0,
+      "start": 67,
+      "end": 69,
+      "surface": "ない",
+      "reading": "ない",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 102,
+      "sentence_index": 0,
+      "start": 49,
+      "end": 51,
+      "surface": "聞け",
+      "reading": "きけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 103,
+      "sentence_index": 0,
+      "start": 0,
+      "end": 2,
+      "surface": "借り",
+      "reading": "かり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 104,
+      "sentence_index": 0,
+      "start": 0,
+      "end": 3,
+      "surface": "始まる",
+      "reading": "はじまる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 104,
+      "sentence_index": 0,
+      "start": 46,
+      "end": 48,
+      "surface": "遅れ",
+      "reading": "おくれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 104,
+      "sentence_index": 0,
+      "start": 40,
+      "end": 42,
+      "surface": "伸び",
+      "reading": "のび",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 105,
+      "sentence_index": 0,
+      "start": 16,
+      "end": 18,
+      "surface": "通さ",
+      "reading": "とおさ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 105,
+      "sentence_index": 0,
+      "start": 37,
+      "end": 39,
+      "surface": "なく",
+      "reading": "なく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 105,
+      "sentence_index": 0,
+      "start": 47,
+      "end": 49,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 106,
+      "sentence_index": 0,
+      "start": 40,
+      "end": 42,
+      "surface": "休み",
+      "reading": "やすみ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 106,
+      "sentence_index": 0,
+      "start": 15,
+      "end": 18,
+      "surface": "なかっ",
+      "reading": "なかっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 106,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 15,
+      "surface": "良く",
+      "reading": "よく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 107,
+      "sentence_index": 0,
+      "start": 4,
+      "end": 6,
+      "surface": "続け",
+      "reading": "つづけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 109,
+      "sentence_index": 0,
+      "start": 20,
+      "end": 24,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 109,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 9,
+      "surface": "あり",
+      "reading": "あり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 110,
+      "sentence_index": 0,
+      "start": 32,
+      "end": 34,
+      "surface": "選ん",
+      "reading": "えらん",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 110,
+      "sentence_index": 0,
+      "start": 35,
+      "end": 39,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 111,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 4,
+      "surface": "始め",
+      "reading": "はじめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 113,
+      "sentence_index": 0,
+      "start": 21,
+      "end": 24,
+      "surface": "増やす",
+      "reading": "ふやす",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 113,
+      "sentence_index": 0,
+      "start": 50,
+      "end": 54,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 114,
+      "sentence_index": 0,
+      "start": 49,
+      "end": 53,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 114,
+      "sentence_index": 0,
+      "start": 38,
+      "end": 41,
+      "surface": "できる",
+      "reading": "できる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 115,
+      "sentence_index": 0,
+      "start": 32,
+      "end": 34,
+      "surface": "いう",
+      "reading": "いう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 115,
+      "sentence_index": 0,
+      "start": 25,
+      "end": 27,
+      "surface": "でき",
+      "reading": "でき",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 118,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 10,
+      "surface": "増やし",
+      "reading": "ふやし",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 121,
+      "sentence_index": 0,
+      "start": 22,
+      "end": 24,
+      "surface": "愛さ",
+      "reading": "あいさ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 121,
+      "sentence_index": 0,
+      "start": 6,
+      "end": 8,
+      "surface": "言わ",
+      "reading": "いわ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 122,
+      "sentence_index": 0,
+      "start": 24,
+      "end": 26,
+      "surface": "食べ",
+      "reading": "たべ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 122,
+      "sentence_index": 0,
+      "start": 62,
+      "end": 64,
+      "surface": "教え",
+      "reading": "おしえ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 123,
+      "sentence_index": 0,
+      "start": 40,
+      "end": 42,
+      "surface": "でき",
+      "reading": "でき",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 124,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 9,
+      "surface": "育て",
+      "reading": "そだて",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 124,
+      "sentence_index": 0,
+      "start": 23,
+      "end": 25,
+      "surface": "いう",
+      "reading": "いう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 124,
+      "sentence_index": 0,
+      "start": 43,
+      "end": 45,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 125,
+      "sentence_index": 0,
+      "start": 6,
+      "end": 8,
+      "surface": "つい",
+      "reading": "つい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 127,
+      "sentence_index": 0,
+      "start": 5,
+      "end": 7,
+      "surface": "含ま",
+      "reading": "ふくま",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 131,
+      "sentence_index": 0,
+      "start": 26,
+      "end": 28,
+      "surface": "伺い",
+      "reading": "うかがい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 133,
+      "sentence_index": 0,
+      "start": 39,
+      "end": 41,
+      "surface": "響く",
+      "reading": "ひびく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 133,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 14,
+      "surface": "わかる",
+      "reading": "わかる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 134,
+      "sentence_index": 0,
+      "start": 24,
+      "end": 26,
+      "surface": "届く",
+      "reading": "とどく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 134,
+      "sentence_index": 0,
+      "start": 29,
+      "end": 31,
+      "surface": "描か",
+      "reading": "えがか",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 134,
+      "sentence_index": 0,
+      "start": 36,
+      "end": 38,
+      "surface": "疲れ",
+      "reading": "つかれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 135,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 11,
+      "surface": "いう",
+      "reading": "いう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 135,
+      "sentence_index": 0,
+      "start": 35,
+      "end": 38,
+      "surface": "読める",
+      "reading": "よめる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 135,
+      "sentence_index": 0,
+      "start": 39,
+      "end": 41,
+      "surface": "いう",
+      "reading": "いう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 135,
+      "sentence_index": 0,
+      "start": 43,
+      "end": 46,
+      "surface": "忙しい",
+      "reading": "いそがしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 136,
+      "sentence_index": 0,
+      "start": 24,
+      "end": 26,
+      "surface": "いう",
+      "reading": "いう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 136,
+      "sentence_index": 0,
+      "start": 40,
+      "end": 42,
+      "surface": "思わ",
+      "reading": "おもわ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 137,
+      "sentence_index": 0,
+      "start": 0,
+      "end": 4,
+      "surface": "楽しめる",
+      "reading": "たのしめる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 137,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 11,
+      "surface": "感じ",
+      "reading": "かんじ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 137,
+      "sentence_index": 0,
+      "start": 24,
+      "end": 26,
+      "surface": "つい",
+      "reading": "つい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 138,
+      "sentence_index": 0,
+      "start": 5,
+      "end": 7,
+      "surface": "とっ",
+      "reading": "とっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 139,
+      "sentence_index": 0,
+      "start": 4,
+      "end": 6,
+      "surface": "選ば",
+      "reading": "えらば",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 140,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 10,
+      "surface": "読む",
+      "reading": "よむ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 141,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 11,
+      "surface": "与える",
+      "reading": "あたえる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 144,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 17,
+      "surface": "考える",
+      "reading": "かんがえる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 145,
+      "sentence_index": 0,
+      "start": 16,
+      "end": 18,
+      "surface": "困っ",
+      "reading": "こまっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 145,
+      "sentence_index": 0,
+      "start": 36,
+      "end": 38,
+      "surface": "示し",
+      "reading": "しめし",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 145,
+      "sentence_index": 0,
+      "start": 22,
+      "end": 24,
+      "surface": "起き",
+      "reading": "おき",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 146,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 15,
+      "surface": "向かう",
+      "reading": "むかう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 149,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 10,
+      "surface": "おけ",
+      "reading": "おけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 153,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 17,
+      "surface": "大きく",
+      "reading": "おおきく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 153,
+      "sentence_index": 0,
+      "start": 17,
+      "end": 19,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 153,
+      "sentence_index": 0,
+      "start": 37,
+      "end": 40,
+      "surface": "増える",
+      "reading": "ふえる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 155,
+      "sentence_index": 0,
+      "start": 18,
+      "end": 21,
+      "surface": "なくす",
+      "reading": "なくす",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 155,
+      "sentence_index": 0,
+      "start": 27,
+      "end": 30,
+      "surface": "もらい",
+      "reading": "もらい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 155,
+      "sentence_index": 0,
+      "start": 42,
+      "end": 44,
+      "surface": "つけ",
+      "reading": "つけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 156,
+      "sentence_index": 0,
+      "start": 20,
+      "end": 22,
+      "surface": "使う",
+      "reading": "つかう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 157,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 10,
+      "surface": "やっ",
+      "reading": "やっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 158,
+      "sentence_index": 0,
+      "start": 3,
+      "end": 5,
+      "surface": "言い",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 159,
+      "sentence_index": 0,
+      "start": 16,
+      "end": 19,
+      "surface": "ほしい",
+      "reading": "ほしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 161,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "使い",
+      "reading": "つかい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 162,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 10,
+      "surface": "長く",
+      "reading": "ながく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 162,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 15,
+      "surface": "使っ",
+      "reading": "つかっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 162,
+      "sentence_index": 0,
+      "start": 16,
+      "end": 19,
+      "surface": "ほしい",
+      "reading": "ほしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 164,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 11,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 165,
+      "sentence_index": 0,
+      "start": 17,
+      "end": 19,
+      "surface": "選ん",
+      "reading": "えらん",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 165,
+      "sentence_index": 0,
+      "start": 27,
+      "end": 29,
+      "surface": "始め",
+      "reading": "はじめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 165,
+      "sentence_index": 0,
+      "start": 20,
+      "end": 24,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 166,
+      "sentence_index": 0,
+      "start": 17,
+      "end": 20,
+      "surface": "欠かせ",
+      "reading": "かかせ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 166,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 11,
+      "surface": "続く",
+      "reading": "つづく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 167,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 9,
+      "surface": "なく",
+      "reading": "なく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 167,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 168,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "使わ",
+      "reading": "つかわ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 169,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 15,
+      "surface": "寝れ",
+      "reading": "ねれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 169,
+      "sentence_index": 0,
+      "start": 6,
+      "end": 8,
+      "surface": "つけ",
+      "reading": "つけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 170,
+      "sentence_index": 0,
+      "start": 26,
+      "end": 29,
+      "surface": "ずらし",
+      "reading": "ずらし",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 170,
+      "sentence_index": 0,
+      "start": 30,
+      "end": 33,
+      "surface": "もらえ",
+      "reading": "もらえ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 171,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 11,
+      "surface": "構い",
+      "reading": "かまい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 172,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "長く",
+      "reading": "ながく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 174,
+      "sentence_index": 0,
+      "start": 18,
+      "end": 20,
+      "surface": "休み",
+      "reading": "やすみ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 175,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 16,
+      "surface": "休み",
+      "reading": "やすみ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 175,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 12,
+      "surface": "近い",
+      "reading": "ちかい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 175,
+      "sentence_index": 0,
+      "start": 18,
+      "end": 20,
+      "surface": "ない",
+      "reading": "ない",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 176,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 16,
+      "surface": "忙しく",
+      "reading": "いそがしく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 177,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "やっ",
+      "reading": "やっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 177,
+      "sentence_index": 0,
+      "start": 5,
+      "end": 7,
+      "surface": "ない",
+      "reading": "ない",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 178,
+      "sentence_index": 0,
+      "start": 23,
+      "end": 25,
+      "surface": "食べ",
+      "reading": "たべ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 179,
+      "sentence_index": 0,
+      "start": 4,
+      "end": 6,
+      "surface": "戻ら",
+      "reading": "もどら",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 182,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 10,
+      "surface": "頼ん",
+      "reading": "たのん",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 183,
+      "sentence_index": 0,
+      "start": 4,
+      "end": 6,
+      "surface": "直せ",
+      "reading": "なおせ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 184,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 5,
+      "surface": "直せる",
+      "reading": "なおせる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 184,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 12,
+      "surface": "よかっ",
+      "reading": "よかっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 185,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 5,
+      "surface": "直せる",
+      "reading": "なおせる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 185,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 14,
+      "surface": "わから",
+      "reading": "わから",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 187,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 4,
+      "surface": "出る",
+      "reading": "でる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 187,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 187,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 11,
+      "surface": "すれ",
+      "reading": "すれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 188,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 4,
+      "surface": "いけ",
+      "reading": "いけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 189,
+      "sentence_index": 0,
+      "start": 18,
+      "end": 20,
+      "surface": "思っ",
+      "reading": "おもっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 189,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "いら",
+      "reading": "いら",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 189,
+      "sentence_index": 0,
+      "start": 4,
+      "end": 6,
+      "surface": "でき",
+      "reading": "でき",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 190,
+      "sentence_index": 0,
+      "start": 23,
+      "end": 25,
+      "surface": "含め",
+      "reading": "ふくめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 190,
+      "sentence_index": 0,
+      "start": 33,
+      "end": 35,
+      "surface": "願い",
+      "reading": "ねがい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 194,
+      "sentence_index": 0,
+      "start": 25,
+      "end": 27,
+      "surface": "やっ",
+      "reading": "やっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 194,
+      "sentence_index": 0,
+      "start": 28,
+      "end": 30,
+      "surface": "くれ",
+      "reading": "くれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 195,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 16,
+      "surface": "始めよう",
+      "reading": "はじめよう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 198,
+      "sentence_index": 0,
+      "start": 30,
+      "end": 32,
+      "surface": "行か",
+      "reading": "いか",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 199,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 16,
+      "surface": "行こう",
+      "reading": "いこう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 200,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 10,
+      "surface": "なる",
+      "reading": "なる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 201,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 15,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 203,
+      "sentence_index": 0,
+      "start": 15,
+      "end": 19,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 205,
+      "sentence_index": 0,
+      "start": 5,
+      "end": 8,
+      "surface": "もらえ",
+      "reading": "もらえ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 206,
+      "sentence_index": 0,
+      "start": 29,
+      "end": 31,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 206,
+      "sentence_index": 0,
+      "start": 38,
+      "end": 42,
+      "surface": "申し込み",
+      "reading": "もうしこみ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 206,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "行く",
+      "reading": "いく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 206,
+      "sentence_index": 0,
+      "start": 42,
+      "end": 44,
+      "surface": "でき",
+      "reading": "でき",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 206,
+      "sentence_index": 0,
+      "start": 35,
+      "end": 37,
+      "surface": "ない",
+      "reading": "ない",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 208,
+      "sentence_index": 0,
+      "start": 16,
+      "end": 18,
+      "surface": "いけ",
+      "reading": "いけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 209,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 12,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 209,
+      "sentence_index": 0,
+      "start": 18,
+      "end": 21,
+      "surface": "しよう",
+      "reading": "しよう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 211,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "構い",
+      "reading": "かまい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 212,
+      "sentence_index": 0,
+      "start": 24,
+      "end": 28,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 213,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 33,
+      "surface": "選ん",
+      "reading": "えらん",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 213,
+      "sentence_index": 0,
+      "start": 41,
+      "end": 43,
+      "surface": "始め",
+      "reading": "はじめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 213,
+      "sentence_index": 0,
+      "start": 34,
+      "end": 38,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 215,
+      "sentence_index": 0,
+      "start": 52,
+      "end": 54,
+      "surface": "開く",
+      "reading": "ひらく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 216,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 4,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 216,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 33,
+      "surface": "あり",
+      "reading": "あり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 216,
+      "sentence_index": 0,
+      "start": 6,
+      "end": 8,
+      "surface": "あり",
+      "reading": "あり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 217,
+      "sentence_index": 0,
+      "start": 17,
+      "end": 19,
+      "surface": "作れ",
+      "reading": "つくれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 217,
+      "sentence_index": 0,
+      "start": 46,
+      "end": 48,
+      "surface": "入っ",
+      "reading": "はいっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 217,
+      "sentence_index": 0,
+      "start": 57,
+      "end": 60,
+      "surface": "難しい",
+      "reading": "むずかしい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 217,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 4,
+      "surface": "置い",
+      "reading": "おい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 218,
+      "sentence_index": 0,
+      "start": 3,
+      "end": 6,
+      "surface": "終わっ",
+      "reading": "おわっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_offset"
+    },
+    {
+      "segment_position": 218,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "座っ",
+      "reading": "すわっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_offset"
+    },
+    {
+      "segment_position": 218,
+      "sentence_index": 0,
+      "start": 19,
+      "end": 21,
+      "surface": "多く",
+      "reading": "おおく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_offset"
+    },
+    {
+      "segment_position": 218,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 33,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_offset"
+    },
+    {
+      "segment_position": 218,
+      "sentence_index": 0,
+      "start": 41,
+      "end": 43,
+      "surface": "食べ",
+      "reading": "たべ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_offset"
+    },
+    {
+      "segment_position": 218,
+      "sentence_index": 0,
+      "start": 43,
+      "end": 46,
+      "surface": "終わっ",
+      "reading": "おわっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_offset"
+    },
+    {
+      "segment_position": 218,
+      "sentence_index": 0,
+      "start": 59,
+      "end": 62,
+      "surface": "もらう",
+      "reading": "もらう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_offset"
+    },
+    {
+      "segment_position": 218,
+      "sentence_index": 0,
+      "start": 63,
+      "end": 65,
+      "surface": "いう",
+      "reading": "いう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_offset"
+    },
+    {
+      "segment_position": 218,
+      "sentence_index": 0,
+      "start": 56,
+      "end": 58,
+      "surface": "開け",
+      "reading": "あけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "candidate_generation": {
+        "status": "completed",
+        "count": 8,
+        "reading_filter": "inside_generator",
+        "unscored_due_to_candidate_limit": 0,
+        "selection_order": "generator_order"
+      },
+      "candidates": [
+        {
+          "text": "受け",
+          "score": 2.8400059818523005e-05,
+          "dependency_status": "checked",
+          "dependency_accepted": false,
+          "dependency_reason": "dependency_context_inconclusive",
+          "dependency_evidence": [
+            "obj:席:0.0980748->4.78157e-05",
+            "advcl:かけ:0.874605->0.797222",
+            "ROOT:どう:0.690387->0.703497",
+            "advcl:なっ:0.99858->0.998484"
+          ],
+          "dependency_ratio": 0.14587364446411955
+        },
+        {
+          "text": "避け",
+          "score": 0.0001504716055933386,
+          "dependency_status": "checked",
+          "dependency_accepted": false,
+          "dependency_reason": "dependency_context_inconclusive",
+          "dependency_evidence": [
+            "obj:席:0.0980748->3.04988e-05",
+            "advcl:かけ:0.874605->0.834062",
+            "ROOT:どう:0.690387->0.658578",
+            "advcl:なっ:0.99858->0.99846"
+          ],
+          "dependency_ratio": 0.1296860688735872
+        },
+        {
+          "text": "分け",
+          "score": 0.0021777325309813023,
+          "dependency_status": "checked",
+          "dependency_accepted": false,
+          "dependency_reason": "dependency_context_inconclusive",
+          "dependency_evidence": [
+            "obj:席:0.0980748->0.00264188",
+            "advcl:かけ:0.874605->0.895022",
+            "ROOT:どう:0.690387->0.739366",
+            "advcl:なっ:0.99858->0.998578"
+          ],
+          "dependency_ratio": 0.41451066798509484
+        },
+        {
+          "text": "向け",
+          "score": 0.00010506244143471122,
+          "dependency_status": "checked",
+          "dependency_accepted": false,
+          "dependency_reason": "dependency_context_inconclusive",
+          "dependency_evidence": [
+            "obj:席:0.0980748->4.76542e-05",
+            "advcl:かけ:0.874605->0.751826",
+            "ROOT:どう:0.690387->0.644693",
+            "advcl:なっ:0.99858->0.998521"
+          ],
+          "dependency_ratio": 0.1405306131361753
+        },
+        {
+          "text": "欠け",
+          "score": 3.4942331694765016e-07,
+          "dependency_status": "checked",
+          "dependency_accepted": false,
+          "dependency_reason": "dependency_context_inconclusive",
+          "dependency_evidence": [
+            "obj:席:0.0980748->0.0355894",
+            "advcl:かけ:0.874605->0.824233",
+            "ROOT:どう:0.690387->0.672398",
+            "advcl:なっ:0.99858->0.998596"
+          ],
+          "dependency_ratio": 0.7596879671684299
+        },
+        {
+          "text": "厭け",
+          "score": 0.0002855817729141563,
+          "dependency_status": "checked",
+          "dependency_accepted": false,
+          "dependency_reason": "dependency_context_inconclusive",
+          "dependency_evidence": [
+            "obj:席:0.0980748->0.0126354",
+            "advcl:かけ:0.874605->0.845384",
+            "ROOT:どう:0.690387->0.716475",
+            "advcl:なっ:0.99858->0.998546"
+          ],
+          "dependency_ratio": 0.5995727311622298
+        },
+        {
+          "text": "空け",
+          "score": 0.2422543615102768,
+          "dependency_status": "checked",
+          "dependency_accepted": true,
+          "dependency_reason": "dependency_context_supported",
+          "dependency_evidence": [
+            "obj:席:0.0980748->0.720865",
+            "advcl:かけ:0.874605->0.851422",
+            "ROOT:どう:0.690387->0.636625",
+            "advcl:なっ:0.99858->0.998588"
+          ],
+          "dependency_ratio": 1.6027133655745929
+        },
+        {
+          "text": "飽け",
+          "score": 0.0010555568151175976,
+          "dependency_status": "checked",
+          "dependency_accepted": false,
+          "dependency_reason": "dependency_context_inconclusive",
+          "dependency_evidence": [
+            "obj:席:0.0980748->0.00559302",
+            "advcl:かけ:0.874605->0.751336",
+            "ROOT:どう:0.690387->0.651605",
+            "advcl:なっ:0.99858->0.998409"
+          ],
+          "dependency_ratio": 0.46369455876486076
+        }
+      ],
+      "original_score": 0.00753369415178895,
+      "status": "completed"
+    },
+    {
+      "segment_position": 219,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 16,
+      "surface": "いう",
+      "reading": "いう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 219,
+      "sentence_index": 0,
+      "start": 43,
+      "end": 45,
+      "surface": "回る",
+      "reading": "まわる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 221,
+      "sentence_index": 0,
+      "start": 52,
+      "end": 55,
+      "surface": "もらう",
+      "reading": "もらう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 221,
+      "sentence_index": 0,
+      "start": 30,
+      "end": 32,
+      "surface": "出る",
+      "reading": "でる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 222,
+      "sentence_index": 0,
+      "start": 37,
+      "end": 39,
+      "surface": "難し",
+      "reading": "むずかし",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 222,
+      "sentence_index": 0,
+      "start": 15,
+      "end": 17,
+      "surface": "くれ",
+      "reading": "くれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 223,
+      "sentence_index": 0,
+      "start": 6,
+      "end": 9,
+      "surface": "増やす",
+      "reading": "ふやす",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 223,
+      "sentence_index": 0,
+      "start": 37,
+      "end": 40,
+      "surface": "できる",
+      "reading": "できる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 224,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 10,
+      "surface": "なっ",
+      "reading": "なっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 224,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 14,
+      "surface": "しまい",
+      "reading": "しまい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 225,
+      "sentence_index": 0,
+      "start": 5,
+      "end": 8,
+      "surface": "増やす",
+      "reading": "ふやす",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 225,
+      "sentence_index": 0,
+      "start": 17,
+      "end": 19,
+      "surface": "進ん",
+      "reading": "すすん",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 225,
+      "sentence_index": 0,
+      "start": 25,
+      "end": 29,
+      "surface": "いただけ",
+      "reading": "いただけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 225,
+      "sentence_index": 0,
+      "start": 35,
+      "end": 37,
+      "surface": "試し",
+      "reading": "ためし",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 225,
+      "sentence_index": 0,
+      "start": 53,
+      "end": 56,
+      "surface": "増やし",
+      "reading": "ふやし",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 227,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "作る",
+      "reading": "つくる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 228,
+      "sentence_index": 0,
+      "start": 0,
+      "end": 2,
+      "surface": "食べ",
+      "reading": "たべ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 228,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 5,
+      "surface": "終わっ",
+      "reading": "おわっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 228,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 16,
+      "surface": "もらう",
+      "reading": "もらう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 228,
+      "sentence_index": 0,
+      "start": 20,
+      "end": 23,
+      "surface": "かける",
+      "reading": "かける",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 229,
+      "sentence_index": 0,
+      "start": 13,
+      "end": 15,
+      "surface": "配る",
+      "reading": "くばる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 230,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 15,
+      "surface": "増やす",
+      "reading": "ふやす",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 231,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 11,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 232,
+      "sentence_index": 0,
+      "start": 26,
+      "end": 28,
+      "surface": "選ん",
+      "reading": "えらん",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 232,
+      "sentence_index": 0,
+      "start": 36,
+      "end": 38,
+      "surface": "始め",
+      "reading": "はじめ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 232,
+      "sentence_index": 0,
+      "start": 29,
+      "end": 33,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 233,
+      "sentence_index": 0,
+      "start": 42,
+      "end": 45,
+      "surface": "ござい",
+      "reading": "ござい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 233,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 33,
+      "surface": "越し",
+      "reading": "こし",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 234,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 13,
+      "surface": "ござい",
+      "reading": "ござい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 234,
+      "sentence_index": 0,
+      "start": 31,
+      "end": 33,
+      "surface": "おり",
+      "reading": "おり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 236,
+      "sentence_index": 0,
+      "start": 44,
+      "end": 48,
+      "surface": "いただけ",
+      "reading": "いただけ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 236,
+      "sentence_index": 0,
+      "start": 9,
+      "end": 12,
+      "surface": "できる",
+      "reading": "できる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 237,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 12,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 242,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "おり",
+      "reading": "おり",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 243,
+      "sentence_index": 0,
+      "start": 8,
+      "end": 12,
+      "surface": "ください",
+      "reading": "ください",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 245,
+      "sentence_index": 0,
+      "start": 17,
+      "end": 19,
+      "surface": "教え",
+      "reading": "おしえ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 245,
+      "sentence_index": 0,
+      "start": 20,
+      "end": 24,
+      "surface": "もらおう",
+      "reading": "もらおう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 245,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 14,
+      "surface": "できる",
+      "reading": "できる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 246,
+      "sentence_index": 0,
+      "start": 2,
+      "end": 4,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 246,
+      "sentence_index": 0,
+      "start": 22,
+      "end": 24,
+      "surface": "取れ",
+      "reading": "とれ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 246,
+      "sentence_index": 0,
+      "start": 7,
+      "end": 9,
+      "surface": "ない",
+      "reading": "ない",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 247,
+      "sentence_index": 0,
+      "start": 12,
+      "end": 14,
+      "surface": "動か",
+      "reading": "うごか",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 247,
+      "sentence_index": 0,
+      "start": 39,
+      "end": 43,
+      "surface": "もらおう",
+      "reading": "もらおう",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 247,
+      "sentence_index": 0,
+      "start": 17,
+      "end": 19,
+      "surface": "いい",
+      "reading": "いい",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 248,
+      "sentence_index": 0,
+      "start": 10,
+      "end": 13,
+      "surface": "なれる",
+      "reading": "なれる",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 249,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "思っ",
+      "reading": "おもっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 250,
+      "sentence_index": 0,
+      "start": 16,
+      "end": 18,
+      "surface": "言っ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 252,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 16,
+      "surface": "こよ",
+      "reading": "こよ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 252,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "行っ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 254,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 16,
+      "surface": "言っ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 254,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "行く",
+      "reading": "いく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 256,
+      "sentence_index": 0,
+      "start": 14,
+      "end": 16,
+      "surface": "言っ",
+      "reading": "いっ",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    },
+    {
+      "segment_position": 256,
+      "sentence_index": 0,
+      "start": 11,
+      "end": 13,
+      "surface": "行く",
+      "reading": "いく",
+      "formal_reason": "inflected_candidate_not_generated",
+      "status": "not_selected_position"
+    }
+  ],
+  "provenance": {
+    "run_name": "20261101_120820_740641",
+    "source_path": "input/source/2024年12月N2听力.mp3",
+    "input_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-shadow-exact/.work/20261101_120820_740641/2024年12月N2听力/02_align.json",
+    "input_sha256": "18e42ef31ddeeeb9590a4b698879113c955ed549be48e21c03a09b9b21048c11",
+    "homophone_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-shadow-exact/.work/20261101_120820_740641/2024年12月N2听力/04_homophone_resolution.json",
+    "homophone_sha256": "dd045b944ba610b684d9a3b8fbdbf9078dd811d61be4738cbaa824d60e3029d8",
+    "sudachi_environment": "sudachi:sudachidict-core=20260428;sudachipy=0.6.11",
+    "ginza_environment": "ginza:spacy=3.8.18;ginza=5.3.0;ja-ginza=5.3.0"
+  }
+}

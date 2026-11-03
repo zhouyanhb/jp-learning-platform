@@ -1,0 +1,1983 @@
+{
+  "scope": "Three additional N2 recordings with final exported transcripts and reference documents; 22 candidate instances plus one manually verified reference-difference example, no new audio listening.",
+  "corpora": [
+    {
+      "name": "2021年12月N2听力",
+      "input_artifact": "output/jlpt-n2/2021年12月N2听力.json",
+      "input_sha256": "fe50aa3b946bdd547028a69799f593f866aa1476fe1f70d9afa3a4b22014027f",
+      "audio_path_exists": true,
+      "reference": "input/source-text1/2021年12月N2听力.md",
+      "reference_sha256": "74fc73936bc1f2b5bf6a0e183faaf1bbf900c0d2baf7445562a8eb429d22965b",
+      "data_stage": "final_export_schema_1.5",
+      "scan_counts": {
+        "shape_morpheme_occurrences": 52,
+        "dictionary_lookups": 154152,
+        "unique_surface_reading_pairs": 21,
+        "unique_pairs_with_dictionary_candidates": 4,
+        "occurrences_with_contextual_candidates": 6,
+        "contextual_candidate_occurrences": 6
+      },
+      "alignment_counts": {
+        "sentences": 453,
+        "unaligned_sentences": 81,
+        "aligned_sentences": 372,
+        "difference_spans": 112,
+        "different_reading": 51,
+        "same_reading": 54,
+        "same_reading:kana_vs_kanji": 32,
+        "same_reading:no_formal_record": 54,
+        "same_reading:mixed_or_numeric": 15,
+        "dictionary_alternative_reading": 7,
+        "dictionary_alternative_reading:kana_vs_kanji": 7,
+        "dictionary_alternative_reading:no_formal_record": 7,
+        "same_reading:kanji_vs_kanji": 5,
+        "same_reading:kana_vs_kana": 2
+      }
+    },
+    {
+      "name": "2025年07月N2听力",
+      "input_artifact": "output/jlpt-n2/2025年07月N2听力.json",
+      "input_sha256": "ccbc29bc5b27c966b271bb6103076173470b2a8cee5ab68c38b1c6677dcbc06b",
+      "audio_path_exists": true,
+      "reference": "input/source-text1/2025年07月N2听力.md",
+      "reference_sha256": "44edd543ad43e7c8a2b5e80bd1528030fd9f6f6e623b9c5ccaadc9e89ad19813",
+      "data_stage": "final_export_schema_1.5",
+      "scan_counts": {
+        "shape_morpheme_occurrences": 44,
+        "dictionary_lookups": 179844,
+        "unique_surface_reading_pairs": 23,
+        "unique_pairs_with_dictionary_candidates": 5,
+        "occurrences_with_contextual_candidates": 8,
+        "contextual_candidate_occurrences": 13
+      },
+      "alignment_counts": {
+        "sentences": 428,
+        "aligned_sentences": 333,
+        "difference_spans": 106,
+        "different_reading": 62,
+        "unaligned_sentences": 95,
+        "dictionary_alternative_reading": 2,
+        "dictionary_alternative_reading:kana_vs_kanji": 2,
+        "dictionary_alternative_reading:no_formal_record": 2,
+        "same_reading": 42,
+        "same_reading:kana_vs_kanji": 22,
+        "same_reading:no_formal_record": 42,
+        "same_reading:kanji_vs_kanji": 8,
+        "same_reading:mixed_or_numeric": 11,
+        "same_reading:kana_vs_kana": 1
+      }
+    },
+    {
+      "name": "2025年12月N2听力",
+      "input_artifact": "output/jlpt-n2/2025年12月N2听力.json",
+      "input_sha256": "e67d2188e5e362a36116e7baaa5cfe258cfcd8d858c3a48e10060e32a1c14e8d",
+      "audio_path_exists": true,
+      "reference": "input/source-text1/2025年12月日语N2听力.md",
+      "reference_sha256": "3da59a38a686c83444bed0f3b83dacfbfbad38aa66096ce0e7d66e0e58122806",
+      "data_stage": "final_export_schema_1.5",
+      "scan_counts": {
+        "shape_morpheme_occurrences": 41,
+        "dictionary_lookups": 154152,
+        "unique_surface_reading_pairs": 21,
+        "unique_pairs_with_dictionary_candidates": 2,
+        "occurrences_with_contextual_candidates": 2,
+        "contextual_candidate_occurrences": 3
+      },
+      "alignment_counts": {
+        "sentences": 381,
+        "aligned_sentences": 346,
+        "difference_spans": 97,
+        "different_reading": 61,
+        "unaligned_sentences": 35,
+        "same_reading": 35,
+        "same_reading:kanji_vs_kanji": 7,
+        "same_reading:no_formal_record": 35,
+        "same_reading:kana_vs_kanji": 21,
+        "same_reading:mixed_or_numeric": 7,
+        "dictionary_alternative_reading": 1,
+        "dictionary_alternative_reading:kanji_vs_kanji": 1,
+        "dictionary_alternative_reading:no_formal_record": 1
+      }
+    }
+  ],
+  "counts": {
+    "pending_variant_or_semantics": 20,
+    "keep_tentative": 2,
+    "replace_reference_supported": 1
+  },
+  "cases": [
+    {
+      "case_id": "2021年12月N2听力-31-0-10-仝じ",
+      "corpus": "2021年12月N2听力",
+      "segment": 31,
+      "sentence_index": 0,
+      "start_char": 10,
+      "end_char": 12,
+      "source_sentence": "ただテキストと先生が同じでもクラスによって進む速さが違う場合もあるでしょ",
+      "source_time_seconds": [
+        231.762,
+        237.16
+      ],
+      "target_surface": "同じ",
+      "candidate": "仝じ",
+      "reference_line": 1,
+      "reference_text": "音楽教室の事務室で女の社員と男の社員が話しています。男の社員はこの後まず何をしますか。女：あの、ちょっと頼みたいことがあるんだけど。男：何でしょうか。女：初級ギターのグループレッスンを受講している山田さんから電話があって、次のレッスンから曜日を日曜から土曜日のクラスに変更したいって、土曜も初級クラスは同じ木村先生が担当なんだけどね。男：じゃ、まず希望するクラスが空いているか確認しましょうか。女：あ、それは大丈夫だった。ただ、テキストと先生が同じでも、クラスによって、進む速さが違う場合もあるでしょう。山田さんに次何をやるのかって聞かれて。男：はい。女：それで、先生に電話して確かめてもらえないかな。で、それを山田さんに伝えてくれる？今日、私早退するので。男：わかりました。女：山田さんへの連絡が済んだら、受講生の名簿の修正もしといてもらえると助かるんだけど。男：はい。男の社員はこの後、まず何をしますか。",
+      "reference_surface": "同じ",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "仝じ",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "仝じ"
+          ],
+          "dictionary_readings": [
+            "おなじ"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 10,
+          "end": 12
+        },
+        "candidate_context": {
+          "surface": "仝じ",
+          "reading": "おなじ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 10,
+          "end": 12,
+          "dictionary_form": "仝じ"
+        },
+        "model_tokens": [
+          "仝",
+          "##じ"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2021年12月N2听力-138-1-14-曖眛",
+      "corpus": "2021年12月N2听力",
+      "segment": 138,
+      "sentence_index": 1,
+      "start_char": 14,
+      "end_char": 16,
+      "source_sentence": "資料にある文を引用したのかが曖昧なレポートが多く見られたので次からはこの点に気をつけましょう",
+      "source_time_seconds": [
+        1096.736,
+        1104.15
+      ],
+      "target_surface": "曖昧",
+      "candidate": "曖眛",
+      "reference_line": 22,
+      "reference_text": "この間書いてもらったレポートを返します。環境問題について自分の考察を書きましたね。引用した資料は、みなさん信頼できるものを使って書けていました。ただ、考察が自分の考えなのか、資料にある文を引用したのかが、曖昧なレポートが多く見られたので、次からはこの点に気をつけましょう。授業で注意した文体の統一については、話し言葉がまざることはなく、書けていました。前回は決められた文字数を超える人がいましたが、今回はみなさん決められた文字数の中でうまくまとめられていました。",
+      "reference_surface": "曖昧",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "曖眛",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "曖眛"
+          ],
+          "dictionary_readings": [
+            "あいまい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "曖昧",
+          "reading": "あいまい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 14,
+          "end": 16
+        },
+        "candidate_context": {
+          "surface": "曖眛",
+          "reading": "あいまい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 14,
+          "end": 16,
+          "dictionary_form": "曖眛"
+        },
+        "model_tokens": [
+          "[UNK]"
+        ],
+        "contains_unknown_token": true,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2021年12月N2听力-147-0-21-奇麗",
+      "corpus": "2021年12月N2听力",
+      "segment": 147,
+      "sentence_index": 0,
+      "start_char": 21,
+      "end_char": 23,
+      "source_sentence": "今日隣の店が色ごとに分けてたのを見て見た目綺麗だからあんな並べ方するのもいいかなって思ったんだ",
+      "source_time_seconds": [
+        1202.98,
+        1210.3
+      ],
+      "target_surface": "綺麗",
+      "candidate": "奇麗",
+      "reference_line": 27,
+      "reference_text": "女：フリーマーケット一日目、お疲れ様。服予想以上に売れたね。男：うん。シャツとかズボンとか、服の種類サイズ別に分けて見やすく並べたのが、よかったんじゃない。女：そうだね。あしたはどうしようか。今日、隣の店が色ごとに分けてたのを見て、見た目きれいだから、あんな並べ方するのもいいかなって思ったんだ。男：うーん、色の種類がそんなにあるわけじゃないし、そこまでしなくていいよ。それより、値段もうすこし高い設定でもよかったかも。女：でも、お客さん喜んでくれてたよ。値札は変えなくていいんじゃない。男：じゃあ、そのままでいいか。そういえば、値段が高いのから安いのまでごちゃごちゃにおいてたのはよくなかったかもしれないね。女：そうだね。サイズ別に分けて、それをさらに値段の順番で並べてみる？お客さんにしたら、そのほうがいいかな。男：じゃ、明日の朝、早めに来て取り掛かろう。二人はあした新たに何をすることにしましたか。",
+      "reference_surface": "きれい",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "奇麗",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "奇麗"
+          ],
+          "dictionary_readings": [
+            "きれい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "綺麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 21,
+          "end": 23
+        },
+        "candidate_context": {
+          "surface": "奇麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 21,
+          "end": 23,
+          "dictionary_form": "奇麗"
+        },
+        "model_tokens": [
+          "奇",
+          "##麗"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2021年12月N2听力-157-0-7-速め",
+      "corpus": "2021年12月N2听力",
+      "segment": 157,
+      "sentence_index": 0,
+      "start_char": 7,
+      "end_char": 9,
+      "source_sentence": "じゃあ明日の朝早めに来て取り掛かろう",
+      "source_time_seconds": [
+        1243.61,
+        1246.09
+      ],
+      "target_surface": "早め",
+      "candidate": "速め",
+      "reference_line": 27,
+      "reference_text": "女：フリーマーケット一日目、お疲れ様。服予想以上に売れたね。男：うん。シャツとかズボンとか、服の種類サイズ別に分けて見やすく並べたのが、よかったんじゃない。女：そうだね。あしたはどうしようか。今日、隣の店が色ごとに分けてたのを見て、見た目きれいだから、あんな並べ方するのもいいかなって思ったんだ。男：うーん、色の種類がそんなにあるわけじゃないし、そこまでしなくていいよ。それより、値段もうすこし高い設定でもよかったかも。女：でも、お客さん喜んでくれてたよ。値札は変えなくていいんじゃない。男：じゃあ、そのままでいいか。そういえば、値段が高いのから安いのまでごちゃごちゃにおいてたのはよくなかったかもしれないね。女：そうだね。サイズ別に分けて、それをさらに値段の順番で並べてみる？お客さんにしたら、そのほうがいいかな。男：じゃ、明日の朝、早めに来て取り掛かろう。二人はあした新たに何をすることにしましたか。",
+      "reference_surface": "早め",
+      "assistant_label": "keep_tentative",
+      "human_label": null,
+      "review_note": "参考稿保留早め；语境为更早到达或更早进入下一阶段，暂认为速め不适合；需独立确认。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "速め",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "速め"
+          ],
+          "dictionary_readings": [
+            "はやめ"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "早め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9
+        },
+        "candidate_context": {
+          "surface": "速め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9,
+          "dictionary_form": "速め"
+        },
+        "model_tokens": [
+          "速",
+          "##め"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2021年12月N2听力-270-0-7-速め",
+      "corpus": "2021年12月N2听力",
+      "segment": 270,
+      "sentence_index": 0,
+      "start_char": 7,
+      "end_char": 9,
+      "source_sentence": "2急いでるから早めに出して",
+      "source_time_seconds": [
+        2241.985,
+        2244.94
+      ],
+      "target_surface": "早め",
+      "candidate": "速め",
+      "reference_line": 103,
+      "reference_text": " 2 急いでるから、早めに出して。",
+      "reference_surface": "早め",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "速め",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "速め"
+          ],
+          "dictionary_readings": [
+            "はやめ"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "早め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9
+        },
+        "candidate_context": {
+          "surface": "速め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9,
+          "dictionary_form": "速め"
+        },
+        "model_tokens": [
+          "速",
+          "##め"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2021年12月N2听力-286-0-2-曖眛",
+      "corpus": "2021年12月N2听力",
+      "segment": 286,
+      "sentence_index": 0,
+      "start_char": 2,
+      "end_char": 4,
+      "source_sentence": "3 曖昧だったのはどこですか",
+      "source_time_seconds": [
+        2354.22,
+        2356.56
+      ],
+      "target_surface": "曖昧",
+      "candidate": "曖眛",
+      "reference_line": 122,
+      "reference_text": "3 曖昧だったのはどこですか",
+      "reference_surface": "曖昧",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "曖眛",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "曖眛"
+          ],
+          "dictionary_readings": [
+            "あいまい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "曖昧",
+          "reading": "あいまい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 2,
+          "end": 4
+        },
+        "candidate_context": {
+          "surface": "曖眛",
+          "reading": "あいまい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 2,
+          "end": 4,
+          "dictionary_form": "曖眛"
+        },
+        "model_tokens": [
+          "[UNK]"
+        ],
+        "contains_unknown_token": true,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-124-0-3-裕か",
+      "corpus": "2025年07月N2听力",
+      "segment": 124,
+      "sentence_index": 0,
+      "start_char": 3,
+      "end_char": 5,
+      "source_sentence": "自然の豊かなところだった",
+      "source_time_seconds": [
+        904.492,
+        905.849
+      ],
+      "target_surface": "豊か",
+      "candidate": "裕か",
+      "reference_line": 93,
+      "reference_text": "男：結構よかったよ。自然の豊かなところだった。",
+      "reference_surface": "豊か",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "裕か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "裕か"
+          ],
+          "dictionary_readings": [
+            "ゆたか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "豊か",
+          "reading": "ゆたか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 3,
+          "end": 5
+        },
+        "candidate_context": {
+          "surface": "裕か",
+          "reading": "ゆたか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 3,
+          "end": 5,
+          "dictionary_form": "裕か"
+        },
+        "model_tokens": [
+          "裕",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-124-0-3-豐か",
+      "corpus": "2025年07月N2听力",
+      "segment": 124,
+      "sentence_index": 0,
+      "start_char": 3,
+      "end_char": 5,
+      "source_sentence": "自然の豊かなところだった",
+      "source_time_seconds": [
+        904.492,
+        905.849
+      ],
+      "target_surface": "豊か",
+      "candidate": "豐か",
+      "reference_line": 93,
+      "reference_text": "男：結構よかったよ。自然の豊かなところだった。",
+      "reference_surface": "豊か",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "豐か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "豐か"
+          ],
+          "dictionary_readings": [
+            "ゆたか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "豊か",
+          "reading": "ゆたか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 3,
+          "end": 5
+        },
+        "candidate_context": {
+          "surface": "豐か",
+          "reading": "ゆたか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 3,
+          "end": 5,
+          "dictionary_form": "豐か"
+        },
+        "model_tokens": [
+          "豐",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-124-0-3-閎か",
+      "corpus": "2025年07月N2听力",
+      "segment": 124,
+      "sentence_index": 0,
+      "start_char": 3,
+      "end_char": 5,
+      "source_sentence": "自然の豊かなところだった",
+      "source_time_seconds": [
+        904.492,
+        905.849
+      ],
+      "target_surface": "豊か",
+      "candidate": "閎か",
+      "reference_line": 93,
+      "reference_text": "男：結構よかったよ。自然の豊かなところだった。",
+      "reference_surface": "豊か",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "閎か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "閎か"
+          ],
+          "dictionary_readings": [
+            "ゆたか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "豊か",
+          "reading": "ゆたか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 3,
+          "end": 5
+        },
+        "candidate_context": {
+          "surface": "閎か",
+          "reading": "ゆたか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 3,
+          "end": 5,
+          "dictionary_form": "閎か"
+        },
+        "model_tokens": [
+          "閎",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-143-0-0-奇麗",
+      "corpus": "2025年07月N2听力",
+      "segment": 143,
+      "sentence_index": 0,
+      "start_char": 0,
+      "end_char": 2,
+      "source_sentence": "綺麗になると街の人にも喜んでもらえてやりがいもありますよ",
+      "source_time_seconds": [
+        1028.132,
+        1032.29
+      ],
+      "target_surface": "綺麗",
+      "candidate": "奇麗",
+      "reference_line": 108,
+      "reference_text": "男：花を植えたり、雑草を抜いたり、掃除をしたり。うちはアパートなんで、庭がないんですが、花を育ててみたいとずっと思ってたんですよ。それを友達に話したら、紹介してくれたんです。綺麗になると街の人にも喜んでもらえて、やりがいもありますよ。",
+      "reference_surface": "綺麗",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "奇麗",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "奇麗"
+          ],
+          "dictionary_readings": [
+            "きれい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "綺麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2
+        },
+        "candidate_context": {
+          "surface": "奇麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 0,
+          "end": 2,
+          "dictionary_form": "奇麗"
+        },
+        "model_tokens": [
+          "奇",
+          "##麗"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-190-0-60-徐か",
+      "corpus": "2025年07月N2听力",
+      "segment": 190,
+      "sentence_index": 0,
+      "start_char": 60,
+      "end_char": 62,
+      "source_sentence": "一緒に食事したり会話をする相手がいないと寂しいでしょうと言われることもありますが訪れる街を自分のペースで巡り美しい景色を静かに眺めていると穏やかな気分で過ごすことができるんです",
+      "source_time_seconds": [
+        1459.371,
+        1482.059
+      ],
+      "target_surface": "静か",
+      "candidate": "徐か",
+      "reference_line": 137,
+      "reference_text": "私は旅行が趣味で、最近はよく1人で行くんです。1人での旅は家族や親しい友人とグループで行く時と違って、旅先での一つ一つの経験をより深く味わえるように思います。「一緒に食事したり、会話をする相手がいないと寂しいでしょう。」と言われることもありますが、訪れる街を自分のペースで巡り、美しい景色を静かに眺めていると、穏やかな気分で過ごすことができるんです。",
+      "reference_surface": "静か",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "徐か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "徐か"
+          ],
+          "dictionary_readings": [
+            "しずか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "静か",
+          "reading": "しずか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 60,
+          "end": 62
+        },
+        "candidate_context": {
+          "surface": "徐か",
+          "reading": "しずか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 60,
+          "end": 62,
+          "dictionary_form": "徐か"
+        },
+        "model_tokens": [
+          "徐",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-190-0-60-閑か",
+      "corpus": "2025年07月N2听力",
+      "segment": 190,
+      "sentence_index": 0,
+      "start_char": 60,
+      "end_char": 62,
+      "source_sentence": "一緒に食事したり会話をする相手がいないと寂しいでしょうと言われることもありますが訪れる街を自分のペースで巡り美しい景色を静かに眺めていると穏やかな気分で過ごすことができるんです",
+      "source_time_seconds": [
+        1459.371,
+        1482.059
+      ],
+      "target_surface": "静か",
+      "candidate": "閑か",
+      "reference_line": 137,
+      "reference_text": "私は旅行が趣味で、最近はよく1人で行くんです。1人での旅は家族や親しい友人とグループで行く時と違って、旅先での一つ一つの経験をより深く味わえるように思います。「一緒に食事したり、会話をする相手がいないと寂しいでしょう。」と言われることもありますが、訪れる街を自分のペースで巡り、美しい景色を静かに眺めていると、穏やかな気分で過ごすことができるんです。",
+      "reference_surface": "静か",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "閑か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "閑か"
+          ],
+          "dictionary_readings": [
+            "しずか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "静か",
+          "reading": "しずか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 60,
+          "end": 62
+        },
+        "candidate_context": {
+          "surface": "閑か",
+          "reading": "しずか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 60,
+          "end": 62,
+          "dictionary_form": "閑か"
+        },
+        "model_tokens": [
+          "閑",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-213-0-6-充分",
+      "corpus": "2025年07月N2听力",
+      "segment": 213,
+      "sentence_index": 0,
+      "start_char": 6,
+      "end_char": 8,
+      "source_sentence": "睡眠によって十分な休養が取れたと感じられることが大切です",
+      "source_time_seconds": [
+        1706.361,
+        1711.791
+      ],
+      "target_surface": "十分",
+      "candidate": "充分",
+      "reference_line": 167,
+      "reference_text": "睡眠時間は長いのに、昼間眠くてしょうがないという方はいらっしゃいませんか？睡眠時間は長ければいいというものではありません。睡眠によって十分な休養が取れたと感じられることが大切です。それには寝室が静かで暗く快適な温度や湿度であることや、寝る時の服装が体温調整に向いているかなどが関係します。",
+      "reference_surface": "十分",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "充分",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "充分"
+          ],
+          "dictionary_readings": [
+            "じゅうぶん"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "十分",
+          "reading": "じゅうぶん",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 6,
+          "end": 8
+        },
+        "candidate_context": {
+          "surface": "充分",
+          "reading": "じゅうぶん",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 6,
+          "end": 8,
+          "dictionary_form": "充分"
+        },
+        "model_tokens": [
+          "充分"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-213-1-7-徐か",
+      "corpus": "2025年07月N2听力",
+      "segment": 213,
+      "sentence_index": 1,
+      "start_char": 7,
+      "end_char": 9,
+      "source_sentence": "それには寝室が静かで暗く快適な温度や湿度であることや",
+      "source_time_seconds": [
+        1711.791,
+        1717.02
+      ],
+      "target_surface": "静か",
+      "candidate": "徐か",
+      "reference_line": 167,
+      "reference_text": "睡眠時間は長いのに、昼間眠くてしょうがないという方はいらっしゃいませんか？睡眠時間は長ければいいというものではありません。睡眠によって十分な休養が取れたと感じられることが大切です。それには寝室が静かで暗く快適な温度や湿度であることや、寝る時の服装が体温調整に向いているかなどが関係します。",
+      "reference_surface": "静か",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "徐か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "徐か"
+          ],
+          "dictionary_readings": [
+            "しずか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "静か",
+          "reading": "しずか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9
+        },
+        "candidate_context": {
+          "surface": "徐か",
+          "reading": "しずか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9,
+          "dictionary_form": "徐か"
+        },
+        "model_tokens": [
+          "徐",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-213-1-7-閑か",
+      "corpus": "2025年07月N2听力",
+      "segment": 213,
+      "sentence_index": 1,
+      "start_char": 7,
+      "end_char": 9,
+      "source_sentence": "それには寝室が静かで暗く快適な温度や湿度であることや",
+      "source_time_seconds": [
+        1711.791,
+        1717.02
+      ],
+      "target_surface": "静か",
+      "candidate": "閑か",
+      "reference_line": 167,
+      "reference_text": "睡眠時間は長いのに、昼間眠くてしょうがないという方はいらっしゃいませんか？睡眠時間は長ければいいというものではありません。睡眠によって十分な休養が取れたと感じられることが大切です。それには寝室が静かで暗く快適な温度や湿度であることや、寝る時の服装が体温調整に向いているかなどが関係します。",
+      "reference_surface": "静か",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "閑か",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "閑か"
+          ],
+          "dictionary_readings": [
+            "しずか"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "静か",
+          "reading": "しずか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9
+        },
+        "candidate_context": {
+          "surface": "閑か",
+          "reading": "しずか",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9,
+          "dictionary_form": "閑か"
+        },
+        "model_tokens": [
+          "閑",
+          "##か"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-252-0-17-素的",
+      "corpus": "2025年07月N2听力",
+      "segment": 252,
+      "sentence_index": 0,
+      "start_char": 17,
+      "end_char": 19,
+      "source_sentence": "2番 先週の旅行雨だったけど帰って素敵だったよね",
+      "source_time_seconds": [
+        1963.781,
+        1968.46
+      ],
+      "target_surface": "素敵",
+      "candidate": "素的",
+      "reference_line": 193,
+      "reference_text": "先週の旅行、雨だったけど、返って素敵だったよね。",
+      "reference_surface": "素敵",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "素的",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "素的"
+          ],
+          "dictionary_readings": [
+            "すてき"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "素敵",
+          "reading": "すてき",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 17,
+          "end": 19
+        },
+        "candidate_context": {
+          "surface": "素的",
+          "reading": "すてき",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 17,
+          "end": 19,
+          "dictionary_form": "素的"
+        },
+        "model_tokens": [
+          "素",
+          "##的"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-252-0-17-素適",
+      "corpus": "2025年07月N2听力",
+      "segment": 252,
+      "sentence_index": 0,
+      "start_char": 17,
+      "end_char": 19,
+      "source_sentence": "2番 先週の旅行雨だったけど帰って素敵だったよね",
+      "source_time_seconds": [
+        1963.781,
+        1968.46
+      ],
+      "target_surface": "素敵",
+      "candidate": "素適",
+      "reference_line": 193,
+      "reference_text": "先週の旅行、雨だったけど、返って素敵だったよね。",
+      "reference_surface": "素敵",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "素適",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "素適"
+          ],
+          "dictionary_readings": [
+            "すてき"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "素敵",
+          "reading": "すてき",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 17,
+          "end": 19
+        },
+        "candidate_context": {
+          "surface": "素適",
+          "reading": "すてき",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 17,
+          "end": 19,
+          "dictionary_form": "素適"
+        },
+        "model_tokens": [
+          "素",
+          "##適"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-255-0-7-奇麗",
+      "corpus": "2025年07月N2听力",
+      "segment": 255,
+      "sentence_index": 0,
+      "start_char": 7,
+      "end_char": 9,
+      "source_sentence": "3 雨の景色も綺麗だったね",
+      "source_time_seconds": [
+        1985.121,
+        1988.25
+      ],
+      "target_surface": "綺麗",
+      "candidate": "奇麗",
+      "reference_line": 196,
+      "reference_text": "③雨の景色もきれいだったね。",
+      "reference_surface": "きれい",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "奇麗",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "奇麗"
+          ],
+          "dictionary_readings": [
+            "きれい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "綺麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9
+        },
+        "candidate_context": {
+          "surface": "奇麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 7,
+          "end": 9,
+          "dictionary_form": "奇麗"
+        },
+        "model_tokens": [
+          "奇",
+          "##麗"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年07月N2听力-334-0-14-奇麗",
+      "corpus": "2025年07月N2听力",
+      "segment": 334,
+      "sentence_index": 0,
+      "start_char": 14,
+      "end_char": 16,
+      "source_sentence": "夕日が水に映るとキラキラして綺麗だもんね",
+      "source_time_seconds": [
+        2606.221,
+        2609.419
+      ],
+      "target_surface": "綺麗",
+      "candidate": "奇麗",
+      "reference_line": 285,
+      "reference_text": "女：天気がよさそうだし、2泊するから2回見られるね。夕日が水に映ると、キラキラして綺麗だもんね。",
+      "reference_surface": "綺麗",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "奇麗",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "奇麗"
+          ],
+          "dictionary_readings": [
+            "きれい"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "綺麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 14,
+          "end": 16
+        },
+        "candidate_context": {
+          "surface": "奇麗",
+          "reading": "きれい",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 14,
+          "end": 16,
+          "dictionary_form": "奇麗"
+        },
+        "model_tokens": [
+          "奇",
+          "##麗"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年12月N2听力-103-3-55-速め",
+      "corpus": "2025年12月N2听力",
+      "segment": 103,
+      "sentence_index": 3,
+      "start_char": 55,
+      "end_char": 57,
+      "source_sentence": "今年は国際大会で過去最高の成績を残せていいシーズンでしたし、体力的にもまだ戦えると思っていたので迷いましたが、早めにそちらの道に進もうと引退を決めました",
+      "source_time_seconds": [
+        782.662,
+        794.68
+      ],
+      "target_surface": "早め",
+      "candidate": "速め",
+      "reference_line": 105,
+      "reference_text": "女：もともと将来は指導者になりたいと思っていたので、去年大学院に入り、競技を続けながら、スポーツ心理学などを学んでいました。そんな時、大学の陸上部でコーチをしないかと誘っていただきました。今年は国際大会で過去最高の成績を残せていいシーズンでしたし、体力的にもまだ戦えると思っていたので迷いましたが、早めにそちらの道に進もうと引退を決めました。 この選手は引退を決めた理由は何だと言っていますか？",
+      "reference_surface": "早め",
+      "assistant_label": "keep_tentative",
+      "human_label": null,
+      "review_note": "参考稿保留早め；语境为更早到达或更早进入下一阶段，暂认为速め不适合；需独立确认。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "速め",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "速め"
+          ],
+          "dictionary_readings": [
+            "はやめ"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "早め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 55,
+          "end": 57
+        },
+        "candidate_context": {
+          "surface": "速め",
+          "reading": "はやめ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 55,
+          "end": 57,
+          "dictionary_form": "速め"
+        },
+        "model_tokens": [
+          "速",
+          "##め"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年12月N2听力-144-0-34-活溌",
+      "corpus": "2025年12月N2听力",
+      "segment": 144,
+      "sentence_index": 0,
+      "start_char": 34,
+      "end_char": 36,
+      "source_sentence": "後半はグループに分かれていろいろな所属の人と意見交換をしたんですけど活発な話し合いができていろいろな気づきがありました",
+      "source_time_seconds": [
+        1320.542,
+        1329.56
+      ],
+      "target_surface": "活発",
+      "candidate": "活溌",
+      "reference_line": 170,
+      "reference_text": "男：ええ、前半が講義で、後半がグループワークでした。講義は一般的な内容でしたね。講義の最後に具体的な例の紹介があると聞いて、楽しみにしていたんですが、時間の関係でだいぶ削られたんですよ。後半はグループに分かれていろいろな所属の人と意見交換をしたんですけど、活発な話し合いができて、色々な気づきがありました。参加した甲斐があったと思います。",
+      "reference_surface": "活発",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "活溌",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "活溌"
+          ],
+          "dictionary_readings": [
+            "かっぱつ"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "活発",
+          "reading": "かっぱつ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 34,
+          "end": 36
+        },
+        "candidate_context": {
+          "surface": "活溌",
+          "reading": "かっぱつ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 34,
+          "end": 36,
+          "dictionary_form": "活溌"
+        },
+        "model_tokens": [
+          "活",
+          "##溌"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年12月N2听力-144-0-34-活潑",
+      "corpus": "2025年12月N2听力",
+      "segment": 144,
+      "sentence_index": 0,
+      "start_char": 34,
+      "end_char": 36,
+      "source_sentence": "後半はグループに分かれていろいろな所属の人と意見交換をしたんですけど活発な話し合いができていろいろな気づきがありました",
+      "source_time_seconds": [
+        1320.542,
+        1329.56
+      ],
+      "target_surface": "活発",
+      "candidate": "活潑",
+      "reference_line": 170,
+      "reference_text": "男：ええ、前半が講義で、後半がグループワークでした。講義は一般的な内容でしたね。講義の最後に具体的な例の紹介があると聞いて、楽しみにしていたんですが、時間の関係でだいぶ削られたんですよ。後半はグループに分かれていろいろな所属の人と意見交換をしたんですけど、活発な話し合いができて、色々な気づきがありました。参加した甲斐があったと思います。",
+      "reference_surface": "活発",
+      "assistant_label": "pending_variant_or_semantics",
+      "human_label": null,
+      "review_note": "参考稿支持原词或相应假名形式，但不能仅凭用字不同断定候选错误或可互换。",
+      "generated_by": "single_cjk_substitution_shadow",
+      "generation_evidence": {
+        "text": "活潑",
+        "source": "single_cjk_substitution_from_tokenizer_vocabulary",
+        "dictionary_evidence": {
+          "dictionary_forms": [
+            "活潑"
+          ],
+          "dictionary_readings": [
+            "かっぱつ"
+          ],
+          "dictionary_pos": [
+            [
+              "形状詞",
+              "一般",
+              "*",
+              "*",
+              "*",
+              "*"
+            ]
+          ]
+        },
+        "source_context": {
+          "surface": "活発",
+          "reading": "かっぱつ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 34,
+          "end": 36
+        },
+        "candidate_context": {
+          "surface": "活潑",
+          "reading": "かっぱつ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "start": 34,
+          "end": 36,
+          "dictionary_form": "活潑"
+        },
+        "model_tokens": [
+          "活",
+          "##潑"
+        ],
+        "contains_unknown_token": false,
+        "audio_evidence": "unavailable",
+        "semantic_evidence": "not_checked",
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    },
+    {
+      "case_id": "2025年12月N2听力-242-0-0-十代",
+      "corpus": "2025年12月N2听力",
+      "segment": 242,
+      "sentence_index": 0,
+      "start_char": 0,
+      "end_char": 2,
+      "source_sentence": "重大がターゲットの新発売のゲーム、予想に反して、各年代に受けていますね。",
+      "source_time_seconds": [
+        1997.681,
+        2003.4
+      ],
+      "target_surface": "重大",
+      "candidate": "十代",
+      "reference_line": 312,
+      "reference_text": "十代がターゲットの新発売のゲーム、予想に反して各年代に受けていますね。",
+      "reference_surface": "十代",
+      "assistant_label": "replace_reference_supported",
+      "human_label": null,
+      "review_note": "转写的重大与原文十代同音；原文语境是游戏的目标年龄。候选为数词加助数词，需允许跨词性／跨词元，且此实验的单字替换方案不能生成。",
+      "generated_by": "reference_diff_not_shadow_generated",
+      "generation_evidence": {
+        "source_reading": "じゅうだい",
+        "source_pos": "形状詞",
+        "reference_reading": "じゅうだい",
+        "reference_tokens": [
+          {
+            "surface": "十",
+            "pos": "名詞-数詞"
+          },
+          {
+            "surface": "代",
+            "pos": "名詞-助数詞可能"
+          }
+        ],
+        "scope_exclusions": [
+          "multiple_cjk_changes",
+          "cross_pos_and_morpheme_boundary"
+        ],
+        "review_required": true,
+        "automatic_replacement_allowed": false
+      },
+      "formal_generation_status": "unknown_final_export_only"
+    }
+  ],
+  "limitations": [
+    "Final exports, not raw stage artifacts: no claim about formal candidate decisions or original recognition.",
+    "The generator only substitutes one CJK character and requires same POS and contextual word boundary; it cannot cover the positive 重大→十代.",
+    "Candidate proposals are not confirmed errors; user labels are blank unless individually confirmed.",
+    "Reference-diff leaves many sentences unaligned; no error prevalence or recall estimate."
+  ]
+}

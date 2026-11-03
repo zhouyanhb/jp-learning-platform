@@ -1,0 +1,219 @@
+{
+  "scope": "Nine actual candidate occurrences from experimental one-character substitutions; reference line manually checked. Original 40 scanned shape morpheme occurrences are in source report.",
+  "source_report": "output/jlpt-n2-shadow-exact/shape-word-shadow-coverage-v1.json",
+  "source_report_sha256": "81497b0552d92c63213b1688b69c48c985019a680395b9e61de23c31e1d30e8a",
+  "input_artifact": "output/jlpt-n2-shadow-exact/.work/20261101_120820_740641/2024年12月N2听力/02_align.json",
+  "input_sha256": "18e42ef31ddeeeb9590a4b698879113c955ed549be48e21c03a09b9b21048c11",
+  "reference": "input/source-text1/2024年12月日语N2听力.md",
+  "reference_sha256": "307d07f4aa8e494e4444c24bf06f4d717f457c93fe89e4bbbb6a89bd1166443f",
+  "label_policy": "Human label only explicit user case; tentative keeps are linguistic/reference hypotheses requiring human confirmation. Pending variants are not negatives.",
+  "counts": {
+    "keep_confirmed": 4,
+    "pending": 4,
+    "replace_confirmed": 1
+  },
+  "cases": [
+    {
+      "case_id": "shape-97-0-6",
+      "segment": 97,
+      "source_sentence": "次の試合では早めに先頭を取りに行きたいです選手はどうして今日勝つことができたと言っていますか",
+      "start_char": 6,
+      "end_char": 8,
+      "target_surface": "早め",
+      "candidate": "速め",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 91,
+      "reference_text": "女：そうですね。最後はきつかったんですけど、思い切ってスピードを上げて、それが効いたんだと思います。もっと早い段階で前に出て自分のペースを維持できればよかったんですけど、今回の試合は風が強かったのでスピードを落とさずにいる自信がなくて・・・。それで途中まではほかの選手についていきました。次の試合は早めに先頭を取りに行きたいです。",
+      "sentence_time_range": {
+        "end_seconds": 1041.8,
+        "start_seconds": 1029.67
+      },
+      "assistant_label": "keep_confirmed",
+      "human_label": "应保留",
+      "review_note": "用户明确确认本处保留原词，不接受该候选。",
+      "candidate_generation": "contextual_dictionary_candidate",
+      "review_required": true,
+      "automatic_replacement_allowed": false,
+      "label_source": "user_confirmed"
+    },
+    {
+      "case_id": "shape-105-0-0",
+      "segment": 105,
+      "source_sentence": "確かに いつもは事前に論文に目を通さなきゃいけないけど今回は参加者の負担もなくてたまにはそれもいいかなって",
+      "start_char": 0,
+      "end_char": 2,
+      "target_surface": "確か",
+      "candidate": "慥か",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 102,
+      "reference_text": "女：確かに。",
+      "sentence_time_range": {
+        "end_seconds": 1154.45,
+        "start_seconds": 1145.66
+      },
+      "assistant_label": "pending",
+      "human_label": null,
+      "review_note": "参考稿为確か；慥か是否作为可接受写法尚未确认。",
+      "candidate_generation": "contextual_dictionary_candidate",
+      "review_required": true,
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "shape-113-0-18",
+      "segment": 113,
+      "source_sentence": "えー今年度は実務経験のある方の採用を大幅に増やす予定ですが 応募者数がかなり多いのでしっかり先行してください",
+      "start_char": 18,
+      "end_char": 20,
+      "target_surface": "大幅",
+      "candidate": "大巾",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 111,
+      "reference_text": "男：えー、今年度は実務経験のある方の採用を大幅に増やす予定ですが、応募者数がかなり多いのでしっかり選考してください。面接では専門的な知識や経験の有無はもちろんのこと、いろいろな環境に柔軟に対応できる力があるかを見てください。それから、応募者がわが社での活躍をどのようにイメージできているかという点も見てください。",
+      "sentence_time_range": {
+        "end_seconds": 1282.79,
+        "start_seconds": 1272.63
+      },
+      "assistant_label": "pending",
+      "human_label": null,
+      "review_note": "参考稿为大幅；大巾是否作为可接受写法尚未确认。",
+      "candidate_generation": "contextual_dictionary_candidate",
+      "review_required": true,
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "shape-134-0-10",
+      "segment": 134,
+      "source_sentence": "ものがあるようです 温かなイラストや心にまっすぐ届く言葉で描かれた絵本は疲れた心をリラックス",
+      "start_char": 10,
+      "end_char": 12,
+      "target_surface": "温か",
+      "candidate": "暖か",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 132,
+      "reference_text": "女：はい。絵本は子供でもわかるシンプルな言葉で書かれていますが、大人が読んでも心に響くものがあるようです。暖かなイラストと心にまっすぐ届く言葉で描かれた絵本は疲れた心をリラックスさせる効果があるという声が聞かれます。",
+      "sentence_time_range": {
+        "end_seconds": 1472.24,
+        "start_seconds": 1464.26
+      },
+      "assistant_label": "replace_confirmed",
+      "human_label": "应替换",
+      "review_note": "用户明确确认这里写暖か。",
+      "candidate_generation": "contextual_dictionary_candidate",
+      "review_required": true,
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "shape-136-0-53",
+      "segment": 136,
+      "source_sentence": "理由の一つなのかもしれませんね ええ以前は絵本というと子供に読んで聞かせるものと思われがちでしたが大人でも十分に",
+      "start_char": 53,
+      "end_char": 55,
+      "target_surface": "十分",
+      "candidate": "充分",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 134,
+      "reference_text": "女：ええ。以前は絵本というと子供に読んで聞かせるものと思われがちでしたが、大人でも十分に楽しめるんだなと感じています。",
+      "sentence_time_range": {
+        "end_seconds": 1491.82,
+        "start_seconds": 1482.08
+      },
+      "assistant_label": "pending",
+      "human_label": null,
+      "review_note": "参考稿为十分；充分是否在该处可互换尚未确认。",
+      "candidate_generation": "contextual_dictionary_candidate",
+      "review_required": true,
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "shape-188-0-8",
+      "segment": 188,
+      "source_sentence": "2 いけないなら早めに返事するんだね",
+      "start_char": 8,
+      "end_char": 10,
+      "target_surface": "早め",
+      "candidate": "速め",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 198,
+      "reference_text": "２．行けないなら早めに返事するんだね",
+      "sentence_time_range": {
+        "end_seconds": 1972.929,
+        "start_seconds": 1970.581
+      },
+      "assistant_label": "keep_confirmed",
+      "human_label": "应保留",
+      "review_note": "用户明确确认本处保留原词，不接受该候选。",
+      "candidate_generation": "contextual_dictionary_candidate",
+      "review_required": true,
+      "automatic_replacement_allowed": false,
+      "label_source": "user_confirmed"
+    },
+    {
+      "case_id": "shape-202-0-34",
+      "segment": 202,
+      "source_sentence": "10番 課長緑社に来年のイベントへの協力を依頼しているんですが返事が曖昧なんです",
+      "start_char": 34,
+      "end_char": 36,
+      "target_surface": "曖昧",
+      "candidate": "曖眛",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 220,
+      "reference_text": "男：課長、みどり社に来年のイベントへの協力を依頼しているんですが、返事が曖昧なんです。",
+      "sentence_time_range": {
+        "end_seconds": 2115.17,
+        "start_seconds": 2107.48
+      },
+      "assistant_label": "pending",
+      "human_label": null,
+      "review_note": "参考稿为曖昧；曖眛是否接受尚未确认，且候选分词含未知词元。",
+      "candidate_generation": "contextual_dictionary_candidate",
+      "review_required": true,
+      "automatic_replacement_allowed": false
+    },
+    {
+      "case_id": "shape-235-0-9",
+      "segment": 235,
+      "source_sentence": "どなたにでもできる簡単なテストでご自分の体力年齢を測定することができます 第2会場では健康づくりに役立つ体操を紹介しております",
+      "start_char": 9,
+      "end_char": 11,
+      "target_surface": "簡単",
+      "candidate": "簡短",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 254,
+      "reference_text": "女１：市民健康イベントにお越しいただきありがとうございます。館内には４つの会場がございます。第１会場では体力測定を実施しております。どなたにもできる簡単なテストでご自分の体力年齢を測定することができます。",
+      "sentence_time_range": {
+        "end_seconds": 2444.76,
+        "start_seconds": 2434.021
+      },
+      "assistant_label": "keep_confirmed",
+      "human_label": "应保留",
+      "review_note": "用户明确确认本处保留原词，不接受该候选。",
+      "candidate_generation": "contextual_dictionary_candidate",
+      "review_required": true,
+      "automatic_replacement_allowed": false,
+      "label_source": "user_confirmed"
+    },
+    {
+      "case_id": "shape-236-0-6",
+      "segment": 236,
+      "source_sentence": "職場や家庭で簡単にできるものからちょっと難しめのものまでご自分の体力に合わせて 運動していただけます",
+      "start_char": 6,
+      "end_char": 8,
+      "target_surface": "簡単",
+      "candidate": "簡短",
+      "reference_source": "input/source-text1/2024年12月日语N2听力.md",
+      "reference_line": 255,
+      "reference_text": "第２会場では健康づくりに役立つ体操を紹介しております。職場や家庭で簡単にできるものからちょっと難しめのものまでご自分の体力に合わせて運動していただけます。ぜひ体験してみてください。第３会場では健康な食生活をテーマに毎日の献立や調理法を講師が紹介します。栄養が偏りがちな方におすすめです。第４会場では健康に関する悩みや相談に個別にお答えします。１時から４時まで医師がおりますのでこの機会をご利用ください。",
+      "sentence_time_range": {
+        "end_seconds": 2453.4,
+        "start_seconds": 2445.761
+      },
+      "assistant_label": "keep_confirmed",
+      "human_label": "应保留",
+      "review_note": "用户明确确认本处保留原词，不接受该候选。",
+      "candidate_generation": "contextual_dictionary_candidate",
+      "review_required": true,
+      "automatic_replacement_allowed": false,
+      "label_source": "user_confirmed"
+    }
+  ]
+}

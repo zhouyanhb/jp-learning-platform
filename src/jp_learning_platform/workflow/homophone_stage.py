@@ -122,6 +122,10 @@ class HomophoneResolutionDecision:
     target_end: int | None = None
     asr_confidence: float | None = None
     score_ratio: float | None = None
+    review_required: bool = False
+    dependency_reason: str | None = None
+    dependency_evidence: tuple[str, ...] = ()
+    dependency_context_ratio: float | None = None
 
     def __post_init__(self) -> None:
         object.__setattr__(
@@ -155,6 +159,11 @@ class HomophoneResolutionDecision:
             "score_ratio",
             _normalize_optional_score(self.score_ratio, "score_ratio"),
         )
+        if not isinstance(self.review_required, bool):
+            raise TypeError("review_required must be a bool.")
+        object.__setattr__(self,"dependency_evidence",tuple(self.dependency_evidence))
+        object.__setattr__(self,"dependency_context_ratio",_normalize_optional_score(
+            self.dependency_context_ratio,"dependency_context_ratio"))
         if not isinstance(self.accepted, bool):
             raise TypeError("accepted must be a bool.")
 
@@ -280,6 +289,7 @@ class HomophoneResolution:
     decisions: tuple[HomophoneResolutionDecision, ...] = ()
     candidate_generation_audits: tuple[HomophoneCandidateGenerationAudit, ...] = ()
     shadow_candidates: tuple[HomophoneShadowCandidate, ...] = ()
+    independent_shadow_audit: dict | None = None
 
     def __post_init__(self) -> None:
         segments = _tuple_of_type(self.segments, Segment, "segments")
@@ -400,16 +410,17 @@ class HomophoneResolutionStage:
             document=document,
             working_directory=context.working_directory,
         )
+        data = {
+            "decisions": resolution.decisions,
+            "candidate_generation_audits": resolution.candidate_generation_audits,
+            "shadow_candidates": resolution.shadow_candidates,
+        }
+        if resolution.independent_shadow_audit is not None:
+            data["independent_shadow_audit"] = resolution.independent_shadow_audit
         return StageResult(
             stage_name=self.name,
             context=next_context,
-            data={
-                "decisions": resolution.decisions,
-                "candidate_generation_audits": (
-                    resolution.candidate_generation_audits
-                ),
-                "shadow_candidates": resolution.shadow_candidates,
-            },
+            data=data,
         )
 
 

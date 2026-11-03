@@ -11,7 +11,12 @@ requires-python = ">=3.12"
 authors = [
   { name = "JP Learning Platform Maintainers" }
 ]
-dependencies = []
+dependencies = [
+  "ginza>=5.2,<6",
+  "ja-ginza>=5.2,<6",
+  "sudachipy>=0.6",
+  "sudachidict-core>=2024.1",
+]
 
 [project.optional-dependencies]
 asr = [
@@ -35,6 +40,10 @@ word-normalization = [
 qwen = [
   "llama-cpp-python>=0.2"
 ]
+subtitle-syntax = [
+  "ginza>=5.2,<6",
+  "ja-ginza>=5.2,<6",
+]
 dev = [
   "pytest>=8.0"
 ]
@@ -47,7 +56,7 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["src"]
+pythonpath = ["src", "."]
 addopts = [
   "--strict-config",
   "--strict-markers"

@@ -7,6 +7,11 @@ from enum import Enum
 import unicodedata
 
 from jp_learning_platform.domain.models import Document, LearningWord, Segment, Subtitle
+from jp_learning_platform.domain.subtitle_source import (
+    matches_source_slice,
+    source_sentence_texts,
+    subtitle_source_slice,
+)
 
 FIRST_SEGMENT_POSITION = 0
 FIRST_SUBTITLE_INDEX = 1
@@ -20,6 +25,10 @@ class ValidationCode(Enum):
     GAP_IN_SUBTITLE_INDEXES = "gap_in_subtitle_indexes"
     OVERLAPPING_SUBTITLES = "overlapping_subtitles"
     INVALID_LEARNING_WORD_COVERAGE = "invalid_learning_word_coverage"
+    MISSING_SUBTITLE_SOURCE_RANGE = "missing_subtitle_source_range"
+    SUBTITLE_SOURCE_OUT_OF_BOUNDS = "subtitle_source_out_of_bounds"
+    SUBTITLE_SOURCE_TEXT_MISMATCH = "subtitle_source_text_mismatch"
+    SUBTITLE_SOURCE_COVERAGE = "subtitle_source_coverage"
 
 
 @dataclass(frozen=True, slots=True)
@@ -81,6 +90,8 @@ class ValidationResult:
 class DocumentValidator:
     """Validate cross-model document consistency."""
 
+    require_source_ranges: bool = True
+
     def validate(self, document: Document) -> ValidationResult:
         if not isinstance(document, Document):
             raise TypeError("document must be a Document.")
@@ -88,6 +99,10 @@ class DocumentValidator:
         issues = (
             *_validate_segments(document.segments),
             *_validate_subtitles(document.subtitles),
+            *_validate_subtitle_sources(
+                document.segments, document.subtitles,
+                require_source_ranges=self.require_source_ranges,
+            ),
         )
         return ValidationResult(issues=issues)
 
@@ -211,6 +226,133 @@ def _validate_subtitles(
                     location=f"document.subtitles[{current.index}]",
                 )
             )
+
+    return tuple(issues)
+
+
+def _validate_subtitle_sources(
+    segments: tuple[Segment, ...],
+    subtitles: tuple[Subtitle, ...],
+    *,
+    require_source_ranges: bool,
+) -> tuple[ValidationIssue, ...]:
+    """Check the concatenation invariant between sentences and their cues.
+
+    New pipeline output requires ranges even when every range (or cue) has
+    been lost. Only explicit legacy mode permits wholly untracked output.
+    Mixed tracked/untracked data is rejected in either mode.
+    """
+    if not require_source_ranges and not any(subtitle.has_source_range for subtitle in subtitles):
+        return ()
+
+    issues: list[ValidationIssue] = []
+    sentence_texts = source_sentence_texts(segments)
+    cues_by_sentence: dict[int, list[Subtitle]] = {}
+    appearance_order: list[int] = []
+    # Sentences already reported as out of bounds: their root cause is known,
+    # so tiling them again would only add misleading follow-up issues.
+    unusable_sentences: set[int] = set()
+
+    for subtitle in subtitles:
+        location = f"document.subtitles[{subtitle.index}]"
+        if not subtitle.has_source_range:
+            issues.append(
+                ValidationIssue(
+                    code=ValidationCode.MISSING_SUBTITLE_SOURCE_RANGE,
+                    message=(
+                        "Subtitle has no source range although other subtitles "
+                        "in the document do."
+                    ),
+                    location=location,
+                )
+            )
+            continue
+
+        sentence_index = subtitle.source_sentence_index
+        source_slice = subtitle_source_slice(subtitle, sentence_texts)
+        if source_slice is None:
+            unusable_sentences.add(sentence_index)
+            issues.append(
+                ValidationIssue(
+                    code=ValidationCode.SUBTITLE_SOURCE_OUT_OF_BOUNDS,
+                    message=(
+                        f"Subtitle range [{subtitle.start_char}, "
+                        f"{subtitle.end_char}) does not fit source sentence "
+                        f"{sentence_index}."
+                    ),
+                    location=location,
+                )
+            )
+            continue
+
+        if not matches_source_slice(subtitle.text, source_slice):
+            issues.append(
+                ValidationIssue(
+                    code=ValidationCode.SUBTITLE_SOURCE_TEXT_MISMATCH,
+                    message=(
+                        "Subtitle text differs from its source slice beyond "
+                        "whitespace and punctuation."
+                    ),
+                    location=location,
+                )
+            )
+
+        cues_by_sentence.setdefault(sentence_index, []).append(subtitle)
+        if not appearance_order or appearance_order[-1] != sentence_index:
+            appearance_order.append(sentence_index)
+
+    if appearance_order != sorted(set(appearance_order)):
+        issues.append(
+            ValidationIssue(
+                code=ValidationCode.SUBTITLE_SOURCE_COVERAGE,
+                message="Subtitles must follow the order of their source sentences.",
+                location="document.subtitles",
+            )
+        )
+
+    for sentence_index, sentence_text in enumerate(sentence_texts):
+        if sentence_index in unusable_sentences:
+            continue
+        cues = cues_by_sentence.get(sentence_index)
+        location = f"document.sentences[{sentence_index}]"
+        if not cues:
+            issues.append(
+                ValidationIssue(
+                    code=ValidationCode.SUBTITLE_SOURCE_COVERAGE,
+                    message="Sentence has no subtitles.",
+                    location=location,
+                )
+            )
+            continue
+
+        cursor = 0
+        for cue in cues:
+            if cue.start_char != cursor:
+                issues.append(
+                    ValidationIssue(
+                        code=ValidationCode.SUBTITLE_SOURCE_COVERAGE,
+                        message=(
+                            f"Subtitles must tile the sentence without gaps or "
+                            f"overlaps: expected a cue starting at {cursor}, "
+                            f"found {cue.start_char}."
+                        ),
+                        location=f"document.subtitles[{cue.index}]",
+                    )
+                )
+                break
+            cursor = cue.end_char
+        else:
+            if cursor != len(sentence_text):
+                issues.append(
+                    ValidationIssue(
+                        code=ValidationCode.SUBTITLE_SOURCE_COVERAGE,
+                        message=(
+                            f"Subtitles end at {cursor} but the sentence has "
+                            f"{len(sentence_text)} characters."
+                        ),
+                        location=location,
+                    )
+                )
 
     return tuple(issues)
 
