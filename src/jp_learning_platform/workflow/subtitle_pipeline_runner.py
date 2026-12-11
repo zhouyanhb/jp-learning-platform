@@ -1050,6 +1050,16 @@ def _audio_digest(source_path: Path) -> str:
 
 
 def _stable_configuration(value: object) -> object:
+    """Serialize the state that takes part in a stage cache fingerprint.
+
+    Dataclass field contract: private names (``_`` prefix) and container
+    values stay excluded, and every other public field participates by
+    default. A field opts out only by declaring
+    ``field(metadata={"cache_fingerprint": False})``; field names are never
+    interpreted, so business names such as ``max_tokens`` or
+    ``secret_detection_threshold`` keep their configuration in the
+    fingerprint.
+    """
     if value is None or isinstance(value, str | int | float | bool):
         return value
     if isinstance(value, Path):
@@ -1066,11 +1076,17 @@ def _stable_configuration(value: object) -> object:
             "implementation": _implementation_digest(type(value)),
         }
         for item in fields(value):
-            if item.name.startswith("_") or "token" in item.name.lower():
+            if item.name.startswith("_"):
                 continue
+
+            if item.metadata.get("cache_fingerprint") is False:
+                continue
+
             field_value = getattr(value, item.name)
+
             if isinstance(field_value, list | dict | set):
                 continue
+
             configuration[item.name] = _stable_configuration(field_value)
         _add_environment_identity(configuration, value)
         return configuration
