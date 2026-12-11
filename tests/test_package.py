@@ -71,6 +71,17 @@ def test_transcribe_command_accepts_optional_srt_export() -> None:
     assert args.export_srt
 
 
+def test_transcribe_rejects_using_one_speaker_reference_for_a_directory(tmp_path) -> None:
+    error = StringIO()
+    reference = tmp_path / "reference.md"
+    reference.write_text("女：はい。\n男：じゃあ、確認してください。", encoding="utf-8")
+    assert main(
+        ("transcribe", str(tmp_path), "--sentence-boundary-reference", str(reference)),
+        stderr=error,
+    ) == 1
+    assert "requires a single input file" in error.getvalue()
+
+
 def test_transcribe_command_accepts_asr_model_options() -> None:
     args = build_parser().parse_args(
         (
@@ -174,3 +185,11 @@ def test_cli_homophone_resolver_does_not_enable_experimental_dependency_gate():
     assert resolver is not None
     assert resolver.syntax_verifier is None
     assert resolver.dependency_audit_only is True
+
+
+def test_homophone_cli_defaults_to_review_only_and_requires_explicit_application():
+    parser = build_parser()
+    args = parser.parse_args(['transcribe', 'audio.mp3', '--enable-homophone-resolver'])
+    assert _build_homophone_resolver(args).apply_automatically is False
+    args = parser.parse_args(['transcribe', 'audio.mp3', '--enable-homophone-resolver', '--apply-homophone-corrections'])
+    assert _build_homophone_resolver(args).apply_automatically is True

@@ -35,8 +35,16 @@ class ReviewedTranscriptStage:
                 cursor = offsets[-1][1]
             indexes = [i for i,(lo,hi) in enumerate(offsets) if lo < end and hi > start]
             first, last = indexes[0], indexes[-1]
-            lo, hi = offsets[first][0], offsets[last][1]
-            repaired = text[lo:start] + new + text[end:hi]
+            lo = offsets[first][0]
+            # Matching ignores whitespace, but whitespace outside the patch
+            # remains an input boundary hint for alignment and sentence repair.
+            # Do not compact the entire ASR segment for a local word correction.
+            original = ''.join(unicodedata.normalize('NFKC', s.text)
+                               for s in segments[first:last+1])
+            character_positions = [i for i, c in enumerate(original) if not c.isspace()]
+            patch_start = character_positions[start - lo]
+            patch_end = character_positions[end - lo - 1] + 1
+            repaired = original[:patch_start] + new + original[patch_end:]
             time = TimeRange(segments[first].time_range.start_seconds, segments[last].time_range.end_seconds)
             # Stale ASR word times must not survive a textual correction.
             sentence = Sentence(repaired, time)

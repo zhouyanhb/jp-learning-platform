@@ -1,0 +1,3902 @@
+{
+  "scope": "Current dictionary/morphology evidence on 22 saved policy selections plus constructed text controls; not word correctness or correction-effectiveness. No masked LM scoring, inference on audio or application. Dictionary entries are not semantic/context validity. Controls are not independent samples or evidence that the current single-morpheme generator supports multi-morpheme targets.",
+  "sudachi_environment": "sudachi:sudachidict-core=20260428;sudachipy=0.6.11",
+  "dictionary_configuration": "dictionary.Dictionary() default; SplitMode.C",
+  "selected_input_sha256": "184cad585c0cc94cc1152bbeaac964612380a8e8da16b8b1163cbc0d3a3d7863",
+  "pairs": [
+    {
+      "recording": "2018-07",
+      "segment": 0,
+      "original": {
+        "surface": "懲戒",
+        "whole_surface_lookup": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "懲戒試験を始める前に音を聞いてください。まだ問題用紙を開けないでください。音がよく聞こえないときは手を挙げてください。",
+        "target_range": [
+          0,
+          2
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "聴解",
+        "whole_surface_lookup": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "聴解試験を始める前に音を聞いてください。まだ問題用紙を開けないでください。音がよく聞こえないときは手を挙げてください。",
+        "target_range": [
+          0,
+          2
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "unresolved_reference_mapping",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2018-07",
+      "segment": 5,
+      "original": {
+        "surface": "懲戒",
+        "whole_surface_lookup": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "日本語能力試験 懲戒 N2",
+        "target_range": [
+          8,
+          10
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 8,
+            "end": 10
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "聴解",
+        "whole_surface_lookup": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "日本語能力試験 聴解 N2",
+        "target_range": [
+          8,
+          10
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 8,
+            "end": 10
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "unresolved_reference_mapping",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2018-07",
+      "segment": 6,
+      "original": {
+        "surface": "懲戒",
+        "whole_surface_lookup": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "これからN2の懲戒試験を始めます",
+        "target_range": [
+          7,
+          9
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 7,
+            "end": 9
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "聴解",
+        "whole_surface_lookup": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "これからN2の聴解試験を始めます",
+        "target_range": [
+          7,
+          9
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 7,
+            "end": 9
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "unresolved_reference_mapping",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2018-07",
+      "segment": 29,
+      "original": {
+        "surface": "方法",
+        "whole_surface_lookup": [
+          {
+            "surface": "方法",
+            "reading": "ホウホウ",
+            "dictionary_form": "方法",
+            "normalized_form": "方法",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "方法",
+            "reading": "ホウホウ",
+            "dictionary_form": "方法",
+            "normalized_form": "方法",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "それにしてもこの分析方法面白いね",
+        "target_range": [
+          10,
+          12
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "方法",
+            "reading": "ホウホウ",
+            "dictionary_form": "方法",
+            "normalized_form": "方法",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 10,
+            "end": 12
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "法法",
+        "whole_surface_lookup": [
+          {
+            "surface": "法法",
+            "reading": "ホウホウ",
+            "dictionary_form": "法法",
+            "normalized_form": "法法",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "法法",
+            "reading": "ホウホウ",
+            "dictionary_form": "法法",
+            "normalized_form": "法法",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "それにしてもこの分析法法面白いね",
+        "target_range": [
+          10,
+          12
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "法法",
+            "reading": "ホウホウ",
+            "dictionary_form": "法法",
+            "normalized_form": "法法",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 10,
+            "end": 12
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": true,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2018-07",
+      "segment": 37,
+      "original": {
+        "surface": "出来上がっ",
+        "whole_surface_lookup": [
+          {
+            "surface": "出来上がっ",
+            "reading": "デキアガッ",
+            "dictionary_form": "出来上がる",
+            "normalized_form": "出来上がる",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "出来上がっ",
+            "reading": "デキアガッ",
+            "dictionary_form": "出来上がる",
+            "normalized_form": "出来上がる",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "印刷屋さんから案内のハガキが出来上がってきたから",
+        "target_range": [
+          14,
+          19
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "出来上がっ",
+            "reading": "デキアガッ",
+            "dictionary_form": "出来上がる",
+            "normalized_form": "出来上がる",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 14,
+            "end": 19
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "出来あがっ",
+        "whole_surface_lookup": [
+          {
+            "surface": "出来あがっ",
+            "reading": "デキアガッ",
+            "dictionary_form": "出来あがる",
+            "normalized_form": "出来上がる",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "出来あがっ",
+            "reading": "デキアガッ",
+            "dictionary_form": "出来あがる",
+            "normalized_form": "出来上がる",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "印刷屋さんから案内のハガキが出来あがってきたから",
+        "target_range": [
+          14,
+          19
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "出来あがっ",
+            "reading": "デキアガッ",
+            "dictionary_form": "出来あがる",
+            "normalized_form": "出来上がる",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 14,
+            "end": 19
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": null,
+      "equal_inflection_class": true
+    },
+    {
+      "recording": "2018-07",
+      "segment": 60,
+      "original": {
+        "surface": "Tシャツ",
+        "whole_surface_lookup": [],
+        "standalone_tokens": [
+          {
+            "surface": "Tシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "Tシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "そうそれからTシャツは多めに持ってった方がいいよ",
+        "target_range": [
+          6,
+          10
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "Tシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "Tシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 6,
+            "end": 10
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "ティーシャツ",
+        "whole_surface_lookup": [
+          {
+            "surface": "ティーシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "ティーシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "ティーシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "ティーシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "そうそれからティーシャツは多めに持ってった方がいいよ",
+        "target_range": [
+          6,
+          12
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "ティーシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "ティーシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 6,
+            "end": 12
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": true,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2018-07",
+      "segment": 65,
+      "original": {
+        "surface": "Tシャツ",
+        "whole_surface_lookup": [],
+        "standalone_tokens": [
+          {
+            "surface": "Tシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "Tシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "Tシャツは作業着があるからいいかなって思って",
+        "target_range": [
+          0,
+          4
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "Tシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "Tシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "ティーシャツ",
+        "whole_surface_lookup": [
+          {
+            "surface": "ティーシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "ティーシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "ティーシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "ティーシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "ティーシャツは作業着があるからいいかなって思って",
+        "target_range": [
+          0,
+          6
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "ティーシャツ",
+            "reading": "ティーシャツ",
+            "dictionary_form": "ティーシャツ",
+            "normalized_form": "Tシャツ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": true,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2018-07",
+      "segment": 118,
+      "original": {
+        "surface": "恐れ入り",
+        "whole_surface_lookup": [
+          {
+            "surface": "恐れ入り",
+            "reading": "オソレイリ",
+            "dictionary_form": "恐れ入る",
+            "normalized_form": "恐れ入る",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "恐れ入り",
+            "reading": "オソレイリ",
+            "dictionary_form": "恐れ入る",
+            "normalized_form": "恐れ入る",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "はい恐れ入りますがもう少々お待ちください 東京行きの飛行機の出発時間が遅れている理由は何ですか",
+        "target_range": [
+          2,
+          6
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "恐れ入り",
+            "reading": "オソレイリ",
+            "dictionary_form": "恐れ入る",
+            "normalized_form": "恐れ入る",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 2,
+            "end": 6
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "恐れいり",
+        "whole_surface_lookup": [
+          {
+            "surface": "恐れいり",
+            "reading": "オソレイリ",
+            "dictionary_form": "恐れいる",
+            "normalized_form": "恐れ入る",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "恐れいり",
+            "reading": "オソレイリ",
+            "dictionary_form": "恐れいる",
+            "normalized_form": "恐れ入る",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "はい恐れいりますがもう少々お待ちください 東京行きの飛行機の出発時間が遅れている理由は何ですか",
+        "target_range": [
+          2,
+          6
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "恐れいり",
+            "reading": "オソレイリ",
+            "dictionary_form": "恐れいる",
+            "normalized_form": "恐れ入る",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 2,
+            "end": 6
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": null,
+      "equal_inflection_class": true
+    },
+    {
+      "recording": "2018-07",
+      "segment": 260,
+      "original": {
+        "surface": "引き受ける",
+        "whole_surface_lookup": [
+          {
+            "surface": "引き受ける",
+            "reading": "ヒキウケル",
+            "dictionary_form": "引き受ける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          },
+          {
+            "surface": "引き受ける",
+            "reading": "ヒキウケル",
+            "dictionary_form": "引き受ける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "連体形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "引き受ける",
+            "reading": "ヒキウケル",
+            "dictionary_form": "引き受ける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "1 引き受けるかどうか迷ってるの",
+        "target_range": [
+          2,
+          7
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "引き受ける",
+            "reading": "ヒキウケル",
+            "dictionary_form": "引き受ける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 2,
+            "end": 7
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "引きうける",
+        "whole_surface_lookup": [
+          {
+            "surface": "引きうける",
+            "reading": "ヒキウケル",
+            "dictionary_form": "引きうける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          },
+          {
+            "surface": "引きうける",
+            "reading": "ヒキウケル",
+            "dictionary_form": "引きうける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "連体形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "引きうける",
+            "reading": "ヒキウケル",
+            "dictionary_form": "引きうける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "1 引きうけるかどうか迷ってるの",
+        "target_range": [
+          2,
+          7
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "引きうける",
+            "reading": "ヒキウケル",
+            "dictionary_form": "引きうける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 2,
+            "end": 7
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": null,
+      "equal_inflection_class": true
+    },
+    {
+      "recording": "2018-07",
+      "segment": 263,
+      "original": {
+        "surface": "今日",
+        "whole_surface_lookup": [
+          {
+            "surface": "今日",
+            "reading": "キョウ",
+            "dictionary_form": "今日",
+            "normalized_form": "今日",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "副詞可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "surface": "今日",
+            "reading": "コンニチ",
+            "dictionary_form": "今日",
+            "normalized_form": "今日",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "副詞可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "今日",
+            "reading": "キョウ",
+            "dictionary_form": "今日",
+            "normalized_form": "今日",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "副詞可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "6番 今日の講演会聞きに来た回がありましたね",
+        "target_range": [
+          3,
+          5
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "今日",
+            "reading": "キョウ",
+            "dictionary_form": "今日",
+            "normalized_form": "今日",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "副詞可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 3,
+            "end": 5
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "教",
+        "whole_surface_lookup": [
+          {
+            "surface": "教",
+            "reading": "オシエ",
+            "dictionary_form": "教える",
+            "normalized_form": "教える",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-ア行",
+              "連用形-一般+送り仮名省略"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 1
+          },
+          {
+            "surface": "教",
+            "reading": "キョウ",
+            "dictionary_form": "教",
+            "normalized_form": "教",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 1
+          },
+          {
+            "surface": "教",
+            "reading": "キョウ",
+            "dictionary_form": "教",
+            "normalized_form": "教",
+            "part_of_speech": [
+              "接尾辞",
+              "名詞的",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "教",
+            "reading": "キョウ",
+            "dictionary_form": "教",
+            "normalized_form": "教",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "6番 教の講演会聞きに来た回がありましたね",
+        "target_range": [
+          3,
+          4
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "教",
+            "reading": "キョウ",
+            "dictionary_form": "教",
+            "normalized_form": "教",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 3,
+            "end": 4
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "unresolved_reference_mapping",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2021-12",
+      "segment": 3,
+      "original": {
+        "surface": "懲戒",
+        "whole_surface_lookup": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "2021年第2回日本語能力試験 懲戒N2",
+        "target_range": [
+          16,
+          18
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 16,
+            "end": 18
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "聴解",
+        "whole_surface_lookup": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "2021年第2回日本語能力試験 聴解N2",
+        "target_range": [
+          16,
+          18
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 16,
+            "end": 18
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "unresolved_reference_mapping",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2021-12",
+      "segment": 4,
+      "original": {
+        "surface": "懲戒",
+        "whole_surface_lookup": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "これからN2の懲戒試験を始めます",
+        "target_range": [
+          7,
+          9
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 7,
+            "end": 9
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "聴解",
+        "whole_surface_lookup": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "これからN2の聴解試験を始めます",
+        "target_range": [
+          7,
+          9
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 7,
+            "end": 9
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "unresolved_reference_mapping",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2021-12",
+      "segment": 361,
+      "original": {
+        "surface": "買える",
+        "whole_surface_lookup": [
+          {
+            "surface": "買える",
+            "reading": "カエル",
+            "dictionary_form": "買える",
+            "normalized_form": "買う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-ア行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "surface": "買える",
+            "reading": "カエル",
+            "dictionary_form": "買える",
+            "normalized_form": "買う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-ア行",
+              "連体形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 3
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "買える",
+            "reading": "カエル",
+            "dictionary_form": "買える",
+            "normalized_form": "買う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-ア行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 3
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "1 ポイントと交換する品物を買える",
+        "target_range": [
+          14,
+          17
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "買える",
+            "reading": "カエル",
+            "dictionary_form": "買える",
+            "normalized_form": "買う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-ア行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 14,
+            "end": 17
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "変える",
+        "whole_surface_lookup": [
+          {
+            "surface": "変える",
+            "reading": "カエル",
+            "dictionary_form": "変える",
+            "normalized_form": "変える",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-ア行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 3
+          },
+          {
+            "surface": "変える",
+            "reading": "カエル",
+            "dictionary_form": "変える",
+            "normalized_form": "変える",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-ア行",
+              "連体形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 3
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "変える",
+            "reading": "カエル",
+            "dictionary_form": "変える",
+            "normalized_form": "変える",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-ア行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 3
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "1 ポイントと交換する品物を変える",
+        "target_range": [
+          14,
+          17
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "変える",
+            "reading": "カエル",
+            "dictionary_form": "変える",
+            "normalized_form": "変える",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-ア行",
+              "終止形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 14,
+            "end": 17
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_selected_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": null,
+      "equal_inflection_class": true
+    },
+    {
+      "recording": "2021-12",
+      "segment": 391,
+      "original": {
+        "surface": "懲戒",
+        "whole_surface_lookup": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "これで懲戒試験を終わります",
+        "target_range": [
+          3,
+          5
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 3,
+            "end": 5
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "聴解",
+        "whole_surface_lookup": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "これで聴解試験を終わります",
+        "target_range": [
+          3,
+          5
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 3,
+            "end": 5
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "unresolved_reference_mapping",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2023-12",
+      "segment": 86,
+      "original": {
+        "surface": "企画",
+        "whole_surface_lookup": [
+          {
+            "surface": "企画",
+            "reading": "キカク",
+            "dictionary_form": "企画",
+            "normalized_form": "企画",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "企画",
+            "reading": "キカク",
+            "dictionary_form": "企画",
+            "normalized_form": "企画",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "はいわかりました 女の人の企画は何が問題ですか",
+        "target_range": [
+          13,
+          15
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "企画",
+            "reading": "キカク",
+            "dictionary_form": "企画",
+            "normalized_form": "企画",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 13,
+            "end": 15
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "気格",
+        "whole_surface_lookup": [
+          {
+            "surface": "気格",
+            "reading": "キカク",
+            "dictionary_form": "気格",
+            "normalized_form": "気格",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "気格",
+            "reading": "キカク",
+            "dictionary_form": "気格",
+            "normalized_form": "気格",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "はいわかりました 女の人の気格は何が問題ですか",
+        "target_range": [
+          13,
+          15
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "気格",
+            "reading": "キカク",
+            "dictionary_form": "気格",
+            "normalized_form": "気格",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 13,
+            "end": 15
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2023-12",
+      "segment": 278,
+      "original": {
+        "surface": "引き受け",
+        "whole_surface_lookup": [
+          {
+            "surface": "引き受け",
+            "reading": "ヒキウケ",
+            "dictionary_form": "引き受ける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "未然形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          },
+          {
+            "surface": "引き受け",
+            "reading": "ヒキウケ",
+            "dictionary_form": "引き受ける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          },
+          {
+            "surface": "引き受け",
+            "reading": "ヒキウケ",
+            "dictionary_form": "引き受け",
+            "normalized_form": "引き受け",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "引き受け",
+            "reading": "ヒキウケ",
+            "dictionary_form": "引き受ける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "2 お引き受けいただけてよかったです",
+        "target_range": [
+          3,
+          7
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "引き受け",
+            "reading": "ヒキウケ",
+            "dictionary_form": "引き受ける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 3,
+            "end": 7
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "引きうけ",
+        "whole_surface_lookup": [
+          {
+            "surface": "引きうけ",
+            "reading": "ヒキウケ",
+            "dictionary_form": "引きうける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "未然形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          },
+          {
+            "surface": "引きうけ",
+            "reading": "ヒキウケ",
+            "dictionary_form": "引きうける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "引きうけ",
+            "reading": "ヒキウケ",
+            "dictionary_form": "引きうける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "2 お引きうけいただけてよかったです",
+        "target_range": [
+          3,
+          7
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "引きうけ",
+            "reading": "ヒキウケ",
+            "dictionary_form": "引きうける",
+            "normalized_form": "引き受ける",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-カ行",
+              "連用形-一般"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 3,
+            "end": 7
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": null,
+      "equal_inflection_class": true
+    },
+    {
+      "recording": "2023-12",
+      "segment": 292,
+      "original": {
+        "surface": "歌っ",
+        "whole_surface_lookup": [
+          {
+            "surface": "歌っ",
+            "reading": "ウタッ",
+            "dictionary_form": "歌う",
+            "normalized_form": "歌う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ワア行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "歌っ",
+            "reading": "ウタッ",
+            "dictionary_form": "歌う",
+            "normalized_form": "歌う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ワア行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "会場の子供たちとやりとりしたりみんなで一緒に歌ったりする人形劇をやっている団体がありますよ ああ全員が劇に参加できるんですね",
+        "target_range": [
+          22,
+          24
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "歌っ",
+            "reading": "ウタッ",
+            "dictionary_form": "歌う",
+            "normalized_form": "歌う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ワア行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 22,
+            "end": 24
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "唄っ",
+        "whole_surface_lookup": [
+          {
+            "surface": "唄っ",
+            "reading": "ウタッ",
+            "dictionary_form": "唄う",
+            "normalized_form": "歌う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ワア行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "唄っ",
+            "reading": "ウタッ",
+            "dictionary_form": "唄う",
+            "normalized_form": "歌う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ワア行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "会場の子供たちとやりとりしたりみんなで一緒に唄ったりする人形劇をやっている団体がありますよ ああ全員が劇に参加できるんですね",
+        "target_range": [
+          22,
+          24
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "唄っ",
+            "reading": "ウタッ",
+            "dictionary_form": "唄う",
+            "normalized_form": "歌う",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ワア行",
+              "連用形-促音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 22,
+            "end": 24
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": null,
+      "equal_inflection_class": true
+    },
+    {
+      "recording": "2024-12",
+      "segment": 2,
+      "original": {
+        "surface": "懲戒",
+        "whole_surface_lookup": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "日本語能力試験 懲戒 N2",
+        "target_range": [
+          8,
+          10
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 8,
+            "end": 10
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "聴解",
+        "whole_surface_lookup": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "日本語能力試験 聴解 N2",
+        "target_range": [
+          8,
+          10
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 8,
+            "end": 10
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "unresolved_reference_mapping",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2024-12",
+      "segment": 3,
+      "original": {
+        "surface": "懲戒",
+        "whole_surface_lookup": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "これからN2の懲戒試験を始めます。",
+        "target_range": [
+          7,
+          9
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "懲戒",
+            "reading": "チョウカイ",
+            "dictionary_form": "懲戒",
+            "normalized_form": "懲戒",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 7,
+            "end": 9
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "聴解",
+        "whole_surface_lookup": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "これからN2の聴解試験を始めます。",
+        "target_range": [
+          7,
+          9
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "聴解",
+            "reading": "チョウカイ",
+            "dictionary_form": "聴解",
+            "normalized_form": "聴解",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 7,
+            "end": 9
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "unresolved_reference_mapping",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2024-12",
+      "segment": 102,
+      "original": {
+        "surface": "読ん",
+        "whole_surface_lookup": [
+          {
+            "surface": "読ん",
+            "reading": "ヨン",
+            "dictionary_form": "読む",
+            "normalized_form": "読む",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-マ行",
+              "連用形-撥音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "読ん",
+            "reading": "ヨン",
+            "dictionary_form": "読む",
+            "normalized_form": "読む",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-マ行",
+              "連用形-撥音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "そうだね講師は一人じゃなくて何人か読んだ方が良かったかな いや一人の先輩の話だからこそじっくり話が聞けたんだと思うよ",
+        "target_range": [
+          17,
+          19
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "読ん",
+            "reading": "ヨン",
+            "dictionary_form": "読む",
+            "normalized_form": "読む",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-マ行",
+              "連用形-撥音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 17,
+            "end": 19
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "呼ん",
+        "whole_surface_lookup": [
+          {
+            "surface": "呼ん",
+            "reading": "ヨン",
+            "dictionary_form": "呼ぶ",
+            "normalized_form": "呼ぶ",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-バ行",
+              "連用形-撥音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "呼ん",
+            "reading": "ヨン",
+            "dictionary_form": "呼ぶ",
+            "normalized_form": "呼ぶ",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-バ行",
+              "連用形-撥音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "そうだね講師は一人じゃなくて何人か呼んだ方が良かったかな いや一人の先輩の話だからこそじっくり話が聞けたんだと思うよ",
+        "target_range": [
+          17,
+          19
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "呼ん",
+            "reading": "ヨン",
+            "dictionary_form": "呼ぶ",
+            "normalized_form": "呼ぶ",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-バ行",
+              "連用形-撥音便"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 17,
+            "end": 19
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_selected_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": null,
+      "equal_inflection_class": false
+    },
+    {
+      "recording": "2024-12",
+      "segment": 113,
+      "original": {
+        "surface": "先行",
+        "whole_surface_lookup": [
+          {
+            "surface": "先行",
+            "reading": "センコウ",
+            "dictionary_form": "先行",
+            "normalized_form": "先行",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "先行",
+            "reading": "センコウ",
+            "dictionary_form": "先行",
+            "normalized_form": "先行",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "えー今年度は実務経験のある方の採用を大幅に増やす予定ですが 応募者数がかなり多いのでしっかり先行してください",
+        "target_range": [
+          46,
+          48
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "先行",
+            "reading": "センコウ",
+            "dictionary_form": "先行",
+            "normalized_form": "先行",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 46,
+            "end": 48
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "選考",
+        "whole_surface_lookup": [
+          {
+            "surface": "選考",
+            "reading": "センコウ",
+            "dictionary_form": "選考",
+            "normalized_form": "選考",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "選考",
+            "reading": "センコウ",
+            "dictionary_form": "選考",
+            "normalized_form": "選考",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "えー今年度は実務経験のある方の採用を大幅に増やす予定ですが 応募者数がかなり多いのでしっかり選考してください",
+        "target_range": [
+          46,
+          48
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "選考",
+            "reading": "センコウ",
+            "dictionary_form": "選考",
+            "normalized_form": "選考",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 46,
+            "end": 48
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_selected_candidate",
+      "human_evidence_status": "not_connected",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": true,
+      "equal_inflection_class": null
+    },
+    {
+      "recording": "2025-12",
+      "segment": 67,
+      "original": {
+        "surface": "前年",
+        "whole_surface_lookup": [
+          {
+            "surface": "前年",
+            "reading": "ゼンネン",
+            "dictionary_form": "前年",
+            "normalized_form": "前年",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "副詞可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "前年",
+            "reading": "ゼンネン",
+            "dictionary_form": "前年",
+            "normalized_form": "前年",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "副詞可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "前年のデータが含まれていませんね",
+        "target_range": [
+          0,
+          2
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "前年",
+            "reading": "ゼンネン",
+            "dictionary_form": "前年",
+            "normalized_form": "前年",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "副詞可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "candidate": {
+        "surface": "全年",
+        "whole_surface_lookup": [
+          {
+            "surface": "全年",
+            "reading": "ゼンネン",
+            "dictionary_form": "全年",
+            "normalized_form": "全年",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "standalone_tokens": [
+          {
+            "surface": "全年",
+            "reading": "ゼンネン",
+            "dictionary_form": "全年",
+            "normalized_form": "全年",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_known_standalone_token": true,
+        "context": "全年のデータが含まれていませんね",
+        "target_range": [
+          0,
+          2
+        ],
+        "context_target_tokens": [
+          {
+            "surface": "全年",
+            "reading": "ゼンネン",
+            "dictionary_form": "全年",
+            "normalized_form": "全年",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "is_oov": false,
+            "dictionary_id": 0,
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "single_exact_known_context_token": true
+      },
+      "reference_control_status": "reference_supports_source_candidate",
+      "human_evidence_status": "supports_source",
+      "already_applied_in_saved_stage": false,
+      "current_pos_compatible": true,
+      "equal_noun_subtype": false,
+      "equal_inflection_class": null
+    }
+  ],
+  "scope_controls": [
+    {
+      "surface": "情報処理",
+      "whole_surface_lookup": [
+        {
+          "surface": "情報処理",
+          "reading": "ジョウホウショリ",
+          "dictionary_form": "情報処理",
+          "normalized_form": "情報処理",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 4
+        }
+      ],
+      "standalone_tokens": [
+        {
+          "surface": "情報処理",
+          "reading": "ジョウホウショリ",
+          "dictionary_form": "情報処理",
+          "normalized_form": "情報処理",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 4
+        }
+      ],
+      "single_known_standalone_token": true
+    },
+    {
+      "surface": "参加者名簿",
+      "whole_surface_lookup": [],
+      "standalone_tokens": [
+        {
+          "surface": "参加者",
+          "reading": "サンカシャ",
+          "dictionary_form": "参加者",
+          "normalized_form": "参加者",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 3
+        },
+        {
+          "surface": "名簿",
+          "reading": "メイボ",
+          "dictionary_form": "名簿",
+          "normalized_form": "名簿",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 3,
+          "end": 5
+        }
+      ],
+      "single_known_standalone_token": false
+    },
+    {
+      "surface": "読み上げ",
+      "whole_surface_lookup": [
+        {
+          "surface": "読み上げ",
+          "reading": "ヨミアゲ",
+          "dictionary_form": "読み上げる",
+          "normalized_form": "読み上げる",
+          "part_of_speech": [
+            "動詞",
+            "一般",
+            "*",
+            "*",
+            "下一段-ガ行",
+            "未然形-一般"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 4
+        },
+        {
+          "surface": "読み上げ",
+          "reading": "ヨミアゲ",
+          "dictionary_form": "読み上げる",
+          "normalized_form": "読み上げる",
+          "part_of_speech": [
+            "動詞",
+            "一般",
+            "*",
+            "*",
+            "下一段-ガ行",
+            "連用形-一般"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 4
+        },
+        {
+          "surface": "読み上げ",
+          "reading": "ヨミアゲ",
+          "dictionary_form": "読み上げ",
+          "normalized_form": "読み上げ",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 4
+        }
+      ],
+      "standalone_tokens": [
+        {
+          "surface": "読み上げ",
+          "reading": "ヨミアゲ",
+          "dictionary_form": "読み上げ",
+          "normalized_form": "読み上げ",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 4
+        }
+      ],
+      "single_known_standalone_token": true
+    },
+    {
+      "surface": "打ち合わせ",
+      "whole_surface_lookup": [
+        {
+          "surface": "打ち合わせ",
+          "reading": "ウチアワセ",
+          "dictionary_form": "打ち合わせる",
+          "normalized_form": "打ち合わせる",
+          "part_of_speech": [
+            "動詞",
+            "一般",
+            "*",
+            "*",
+            "下一段-サ行",
+            "未然形-一般"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 5
+        },
+        {
+          "surface": "打ち合わせ",
+          "reading": "ウチアワセ",
+          "dictionary_form": "打ち合わせる",
+          "normalized_form": "打ち合わせる",
+          "part_of_speech": [
+            "動詞",
+            "一般",
+            "*",
+            "*",
+            "下一段-サ行",
+            "連用形-一般"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 5
+        },
+        {
+          "surface": "打ち合わせ",
+          "reading": "ウチアワセ",
+          "dictionary_form": "打ち合わす",
+          "normalized_form": "打ち合わす",
+          "part_of_speech": [
+            "動詞",
+            "一般",
+            "*",
+            "*",
+            "五段-サ行",
+            "仮定形-一般"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 5
+        },
+        {
+          "surface": "打ち合わせ",
+          "reading": "ウチアワセ",
+          "dictionary_form": "打ち合わす",
+          "normalized_form": "打ち合わす",
+          "part_of_speech": [
+            "動詞",
+            "一般",
+            "*",
+            "*",
+            "五段-サ行",
+            "命令形"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 5
+        },
+        {
+          "surface": "打ち合わせ",
+          "reading": "ウチアワセ",
+          "dictionary_form": "打ち合わせ",
+          "normalized_form": "打ち合わせ",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "サ変可能",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 5
+        }
+      ],
+      "standalone_tokens": [
+        {
+          "surface": "打ち合わせ",
+          "reading": "ウチアワセ",
+          "dictionary_form": "打ち合わせ",
+          "normalized_form": "打ち合わせ",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "サ変可能",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 5
+        }
+      ],
+      "single_known_standalone_token": true
+    },
+    {
+      "surface": "読んだ",
+      "whole_surface_lookup": [],
+      "standalone_tokens": [
+        {
+          "surface": "読ん",
+          "reading": "ヨン",
+          "dictionary_form": "読む",
+          "normalized_form": "読む",
+          "part_of_speech": [
+            "動詞",
+            "一般",
+            "*",
+            "*",
+            "五段-マ行",
+            "連用形-撥音便"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 2
+        },
+        {
+          "surface": "だ",
+          "reading": "ダ",
+          "dictionary_form": "だ",
+          "normalized_form": "た",
+          "part_of_speech": [
+            "助動詞",
+            "*",
+            "*",
+            "*",
+            "助動詞-タ",
+            "終止形-一般"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 2,
+          "end": 3
+        }
+      ],
+      "single_known_standalone_token": false
+    },
+    {
+      "surface": "買った",
+      "whole_surface_lookup": [],
+      "standalone_tokens": [
+        {
+          "surface": "買っ",
+          "reading": "カッ",
+          "dictionary_form": "買う",
+          "normalized_form": "買う",
+          "part_of_speech": [
+            "動詞",
+            "一般",
+            "*",
+            "*",
+            "五段-ワア行",
+            "連用形-促音便"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 2
+        },
+        {
+          "surface": "た",
+          "reading": "タ",
+          "dictionary_form": "た",
+          "normalized_form": "た",
+          "part_of_speech": [
+            "助動詞",
+            "*",
+            "*",
+            "*",
+            "助動詞-タ",
+            "終止形-一般"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 2,
+          "end": 3
+        }
+      ],
+      "single_known_standalone_token": false
+    },
+    {
+      "surface": "おかげ",
+      "whole_surface_lookup": [
+        {
+          "surface": "おかげ",
+          "reading": "オカゲ",
+          "dictionary_form": "おかげ",
+          "normalized_form": "御陰",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 3
+        }
+      ],
+      "standalone_tokens": [
+        {
+          "surface": "おかげ",
+          "reading": "オカゲ",
+          "dictionary_form": "おかげ",
+          "normalized_form": "御陰",
+          "part_of_speech": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "is_oov": false,
+          "dictionary_id": 0,
+          "start": 0,
+          "end": 3
+        }
+      ],
+      "single_known_standalone_token": true
+    }
+  ],
+  "prior_observation": {
+    "path": "/Users/vicky/code/language/jp-learning-platform/output/homophone-scoring-readonly-2018/diagnostic.json",
+    "sha256": "47872b0fe1c02e354834fb5caec1ff90c9d5d7700d706a47c79b682a4707010d",
+    "candidate_sudachi": [
+      {
+        "surface": "法法",
+        "reading": "ホウホウ",
+        "dictionary_id": 0,
+        "is_oov": false,
+        "pos": [
+          "名詞",
+          "普通名詞",
+          "一般",
+          "*",
+          "*",
+          "*"
+        ]
+      }
+    ],
+    "generation": {
+      "candidates_count": 1,
+      "candidate_in_lexical_results": true,
+      "direct_same_reading_piece": false,
+      "single_hou_pieces": [
+        {
+          "surface": "法",
+          "reading": "ほう"
+        }
+      ],
+      "note": "Current model and tokenizer; original generation branch is not recorded."
+    },
+    "scope": "Saved earlier observation only; no scoring rerun or historical dictionary identity proof"
+  },
+  "python": "3.12.0 (main, May 14 2026, 08:19:07) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "driver_sha256": "34341a39f7316f0a962dac0422e5fdca7a3c591c87c2b71aa36cfe1d314b29e2",
+  "resolver_source_sha256": "02bbeb0d5ed94f73c337ecd6d71ef2e7f00d3ee4f1c4744822fc4d6701406db9",
+  "decision": "Do not add a dictionary-membership/single-known-token gate to address the motivating cases. Do not tighten noun subtype or conjugation class based on these development examples. No production rule, threshold or application setting changed."
+}

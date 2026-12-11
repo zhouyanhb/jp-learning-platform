@@ -70,7 +70,8 @@ def test_batch_rejects_ambiguous_ids_and_unknown_selection(tmp_path):
         replay_table((), (), bad, **args)
 
 
-def test_cli_batch_report_flows_directly_into_evaluator_and_checks_table_hash(tmp_path, monkeypatch):
+@pytest.mark.parametrize("mode", [None, "review_only", "automatic"])
+def test_cli_batch_report_flows_directly_into_evaluator_and_checks_table_hash(tmp_path, monkeypatch, mode):
     import jp_learning_platform.homophone_shadow_batch as batch
     source, _, rows = _fixture(tmp_path)
     source.update(run_name='run', source_path='audio.mp3', status='succeeded', stage='whisperx-alignment')
@@ -78,6 +79,8 @@ def test_cli_batch_report_flows_directly_into_evaluator_and_checks_table_hash(tm
     audit = HomophoneCandidateGenerationAudit(0, 0, '開け', 'あけ', ('動詞',), 2, 4, 'inflected_candidate_not_generated')
     from dataclasses import asdict
     stage.update(stage='homophone-resolution', data={'decisions': [], 'candidate_generation_audits': [asdict(audit)]})
+    if mode is not None:
+        stage['data']['application_mode'] = mode
     input_path, stage_path = tmp_path / 'input.json', tmp_path / 'stage.json'
     input_path.write_text(json.dumps(source), encoding='utf-8')
     stage_path.write_text(json.dumps(stage), encoding='utf-8')
@@ -212,7 +215,8 @@ def test_supported_unconfirmed_reading_has_its_own_outcome_category(tmp_path):
         assert out['reading_unconfirmed'] is True and out['outcome'].startswith('unconfirmed_reading_supported_')
 
 
-def test_cli_all_targets_without_a_review_table_and_flag_validation(tmp_path, monkeypatch, capsys):
+@pytest.mark.parametrize("mode", [None, "review_only", "automatic"])
+def test_cli_all_targets_without_a_review_table_and_flag_validation(tmp_path, monkeypatch, capsys, mode):
     import jp_learning_platform.homophone_shadow_batch as batch
     from dataclasses import asdict
     source, _, rows = _fixture(tmp_path)
@@ -220,6 +224,8 @@ def test_cli_all_targets_without_a_review_table_and_flag_validation(tmp_path, mo
     stage = deepcopy(source)
     audit = HomophoneCandidateGenerationAudit(0, 0, '開け', 'あけ', ('動詞',), 2, 4, 'inflected_candidate_not_generated')
     stage.update(stage='homophone-resolution', data={'decisions': [], 'candidate_generation_audits': [asdict(audit)]})
+    if mode is not None:
+        stage['data']['application_mode'] = mode
     input_path, stage_path = tmp_path / 'input.json', tmp_path / 'stage.json'
     input_path.write_text(json.dumps(source), encoding='utf-8')
     stage_path.write_text(json.dumps(stage), encoding='utf-8')

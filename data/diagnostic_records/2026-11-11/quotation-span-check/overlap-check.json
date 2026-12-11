@@ -1,0 +1,290 @@
+[
+  {
+    "key": [
+      "2024-12",
+      70,
+      1
+    ],
+    "spans": [
+      {
+        "start": 0,
+        "end": 42,
+        "head": 37,
+        "marker": 17,
+        "text": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われます"
+      },
+      {
+        "start": 23,
+        "end": 42,
+        "head": 37,
+        "marker": 34,
+        "text": "簡潔な言葉で示すべきだとよく言われます"
+      }
+    ],
+    "grouped": [
+      {
+        "head": 37,
+        "start": 0,
+        "end": 42
+      }
+    ],
+    "cuts": [
+      {
+        "offset": 43,
+        "marked": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われますが｜まずは聞き手の立場に意識を向けましょう",
+        "same_head_cover": false,
+        "all_heads_envelope_cover": false
+      }
+    ],
+    "marker_tokens": [
+      {
+        "offset": 17,
+        "text": "と",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "する"
+      },
+      {
+        "offset": 34,
+        "text": "と",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "示す"
+      }
+    ]
+  },
+  {
+    "key": [
+      "2025-12",
+      105,
+      1
+    ],
+    "spans": [
+      {
+        "start": 2,
+        "end": 25,
+        "head": 21,
+        "marker": 20,
+        "text": "僕そろそろ就職のための活動を始めようと思ってる"
+      }
+    ],
+    "grouped": [
+      {
+        "head": 21,
+        "start": 2,
+        "end": 25
+      }
+    ],
+    "cuts": [
+      {
+        "offset": 31,
+        "marked": "先輩僕そろそろ就職のための活動を始めようと思ってるんですけど、｜みんなはどういう基準で会社を選んでるのかなと思って",
+        "same_head_cover": false,
+        "all_heads_envelope_cover": false
+      }
+    ],
+    "marker_tokens": [
+      {
+        "offset": 20,
+        "text": "と",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "始めよう"
+      },
+      {
+        "offset": 52,
+        "text": "と",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "選ん"
+      }
+    ]
+  },
+  {
+    "key": [
+      "2023-12",
+      74,
+      1
+    ],
+    "spans": [
+      {
+        "start": 2,
+        "end": 18,
+        "head": 13,
+        "marker": 12,
+        "text": "駅に近い方が来やすいと思いまして"
+      },
+      {
+        "start": 0,
+        "end": 57,
+        "head": 53,
+        "marker": 52,
+        "text": "はい駅に近い方が来やすいと思いましてそれはいいんですが駐車場が子供連れだと車で来ようとする人も少なくないと思います"
+      }
+    ],
+    "grouped": [
+      {
+        "head": 13,
+        "start": 2,
+        "end": 18
+      },
+      {
+        "head": 53,
+        "start": 0,
+        "end": 57
+      }
+    ],
+    "cuts": [
+      {
+        "offset": 27,
+        "marked": "はい駅に近い方が来やすいと思いましてそれはいいんですが｜駐車場が子供連れだと車で来ようとする人も少なくないと思いますよ",
+        "same_head_cover": true,
+        "all_heads_envelope_cover": true
+      }
+    ],
+    "marker_tokens": [
+      {
+        "offset": 12,
+        "text": "と",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "来"
+      },
+      {
+        "offset": 36,
+        "text": "と",
+        "dep": "mark",
+        "pos": "SCONJ",
+        "head": "連れ"
+      },
+      {
+        "offset": 42,
+        "text": "と",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "来よう"
+      },
+      {
+        "offset": 52,
+        "text": "と",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "ない"
+      }
+    ],
+    "confirmed_turn_offset": 18,
+    "confirmed_turn_covered": true
+  },
+  {
+    "key": [
+      "2013-07",
+      113,
+      0
+    ],
+    "spans": [
+      {
+        "start": 28,
+        "end": 42,
+        "head": 37,
+        "marker": 35,
+        "text": "最初4時でいいって言われてた"
+      },
+      {
+        "start": 44,
+        "end": 60,
+        "head": 54,
+        "marker": 52,
+        "text": "3時に配達できるって言っちゃった"
+      }
+    ],
+    "grouped": [
+      {
+        "head": 37,
+        "start": 28,
+        "end": 42
+      },
+      {
+        "head": 54,
+        "start": 44,
+        "end": 60
+      }
+    ],
+    "cuts": [
+      {
+        "offset": 28,
+        "marked": "はいすみません焼けるのが予定よりちょっと遅くなっちゃって｜最初4時でいいって言われてたのに3時に配達できるって言っちゃったんでしょ",
+        "same_head_cover": false,
+        "all_heads_envelope_cover": false
+      }
+    ],
+    "marker_tokens": [
+      {
+        "offset": 35,
+        "text": "って",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "いい"
+      },
+      {
+        "offset": 52,
+        "text": "って",
+        "dep": "mark",
+        "pos": "PART",
+        "head": "配達"
+      }
+    ]
+  },
+  {
+    "key": [
+      "2018-07",
+      113,
+      0
+    ],
+    "spans": [
+      {
+        "start": 28,
+        "end": 48,
+        "head": 45,
+        "marker": 44,
+        "text": "職場ではまだまだ力が足りないなぁと感じる"
+      }
+    ],
+    "grouped": [
+      {
+        "head": 45,
+        "start": 28,
+        "end": 48
+      }
+    ],
+    "cuts": [
+      {
+        "offset": 28,
+        "marked": "毎日の暮らしの中で言葉で不自由を感じることはありませんが｜職場ではまだまだ力が足りないなぁと感じる場面があり日本語教室で学ぶことはたくさんあると感じています",
+        "same_head_cover": false,
+        "all_heads_envelope_cover": false
+      },
+      {
+        "offset": 45,
+        "marked": "毎日の暮らしの中で言葉で不自由を感じることはありませんが職場ではまだまだ力が足りないなぁと｜感じる場面があり日本語教室で学ぶことはたくさんあると感じています",
+        "same_head_cover": true,
+        "all_heads_envelope_cover": true
+      }
+    ],
+    "marker_tokens": [
+      {
+        "offset": 44,
+        "text": "と",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "足り"
+      },
+      {
+        "offset": 70,
+        "text": "と",
+        "dep": "case",
+        "pos": "ADP",
+        "head": "ある"
+      }
+    ]
+  }
+]

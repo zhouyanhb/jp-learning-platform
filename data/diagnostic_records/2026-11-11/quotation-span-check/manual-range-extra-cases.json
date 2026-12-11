@@ -1,0 +1,56 @@
+[
+  {
+    "label": "2021-12",
+    "recording": "2021-12",
+    "segment": 176,
+    "sentence_index": 0,
+    "contains": "買い物をするときは店に行って",
+    "range": [
+      0,
+      37
+    ],
+    "extra_excluded_offsets": [
+      38
+    ],
+    "expected_range_only_cuts": [
+      38
+    ],
+    "judgments": {}
+  },
+  {
+    "label": "2023-12",
+    "recording": "2023-12",
+    "segment": 255,
+    "sentence_index": 0,
+    "contains": "一部の子供だけ舞台に上がるより",
+    "range": [
+      0,
+      38
+    ],
+    "extra_excluded_offsets": [
+      40
+    ],
+    "expected_range_only_cuts": [
+      40
+    ],
+    "judgments": {}
+  },
+  {
+    "label": "2024-12-control",
+    "recording": "2024-12",
+    "segment": 70,
+    "sentence_index": 1,
+    "contains": "資料を作るときは大きめの文字に",
+    "range": [
+      20,
+      42
+    ],
+    "extra_excluded_offsets": [],
+    "expected_range_only_cuts": [
+      43
+    ],
+    "judgments": {
+      "43": "natural"
+    }
+  }
+]

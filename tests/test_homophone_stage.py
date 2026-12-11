@@ -89,6 +89,9 @@ def test_homophone_resolution_stage_replaces_segments(tmp_path: Path) -> None:
         "decisions": (decision,),
         "candidate_generation_audits": (),
         "shadow_candidates": (),
+        "application_mode": "automatic",
+        "decision_acceptance_meaning": "applied_to_transcript",
+        "review_required_sentences": [],
     }
     assert resolver.requests == [
         HomophoneResolutionRequest(

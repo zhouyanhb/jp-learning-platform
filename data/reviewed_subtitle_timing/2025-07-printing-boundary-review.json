@@ -1,0 +1,24 @@
+{
+  "audio": {
+    "path": "input/source/2025年07月N2听力.mp3",
+    "sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de"
+  },
+  "cues": [
+    {
+      "text": "資料の印刷、後回しになっていました。",
+      "original_range_seconds": [295.342, 298.59],
+      "reviewed_range_seconds": [295.342, 298.3],
+      "reviewed_clip_sha256": "26f32734a908116ef780ba0a32bb9ecae6609427f81482d76730e12d4ea03de4",
+      "original_issue": "尾部串入下一句",
+      "user_confirmation": "完整，无串音"
+    },
+    {
+      "text": "すぐ取り掛かります。",
+      "original_range_seconds": [298.59, 300.033],
+      "reviewed_range_seconds": [298.4, 300.033],
+      "reviewed_clip_sha256": "653aca8450eced5e0cdbdfd3d454ebffde4d4f2df1813194d8825fb6d8f795eb",
+      "original_issue": "A开头不完整",
+      "user_confirmation": "B完整也没带入上一句"
+    }
+  ]
+}

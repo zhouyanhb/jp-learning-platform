@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "recordings": [
+    {
+      "filename": "2013年07月N2听力.mp3",
+      "sha256": "3c2c4d43ae503c224790b675fa392a27f0e01ffbdf0002291642df5d134f9dd9",
+      "corrections": [
+        {
+          "text": "2ほんと時間が経つのが遅いね。",
+          "original_start_seconds": 1718.446,
+          "original_end_seconds": 1721.75,
+          "reviewed_end_seconds": 1722.1,
+          "reference": "data/diagnostic_records/2026-11-16/isolated-subtitle-tail-regressions/P08-listening-evidence.json"
+        }
+      ]
+    },
+    {
+      "filename": "2016年07月N2听力.mp3",
+      "sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+      "corrections": [
+        {
+          "text": "今朝声をかけて3人にお願いしてあります",
+          "original_start_seconds": 422.433,
+          "original_end_seconds": 425.4,
+          "reviewed_end_seconds": 425.41,
+          "reference": "data/diagnostic_records/2026-11-16/isolated-subtitle-tail-regressions/listening-results.json"
+        }
+      ]
+    },
+    {
+      "filename": "2019年12月N2听力.mp3",
+      "sha256": "e4b312d459d46bcb213b6f8f9c692ddab0f84b60bc6d404ac0a3d5c7ed983c09",
+      "corrections": [
+        {
+          "text": "味もボリュームもステーキはこの店に限るね",
+          "original_start_seconds": 1863.942,
+          "original_end_seconds": 1866.919,
+          "reviewed_end_seconds": 1867.039,
+          "reference": "data/diagnostic_records/2026-11-16/isolated-subtitle-tail-regressions/listening-results.json"
+        }
+      ]
+    },
+    {
+      "filename": "2021年12月N2听力.mp3",
+      "sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "corrections": [
+        {
+          "text": "ああサッカーですか？",
+          "original_start_seconds": 1413.426,
+          "original_end_seconds": 1415.691,
+          "reviewed_end_seconds": 1415.591
+        }
+      ]
+    },
+    {
+      "filename": "2025年07月N2听力.mp3",
+      "sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "corrections": [
+        {
+          "text": "どのくらいの年齢の方が多いんですか？",
+          "original_start_seconds": 1034.231,
+          "original_end_seconds": 1036.78,
+          "reviewed_end_seconds": 1036.58
+        },
+        {
+          "text": "はい",
+          "original_start_seconds": 533.63,
+          "original_end_seconds": 534.254,
+          "reviewed_start_seconds": 533.45,
+          "reviewed_end_seconds": 534.15,
+          "reference": "data/reviewed_subtitle_timing/2025-07-hai-handoff-review.json"
+        },
+        {
+          "text": "資料の印刷、後回しになっていました。",
+          "original_start_seconds": 295.342,
+          "original_end_seconds": 298.59,
+          "reviewed_end_seconds": 298.3,
+          "reference": "data/reviewed_subtitle_timing/2025-07-printing-boundary-review.json"
+        },
+        {
+          "text": "すぐ取り掛かります。",
+          "original_start_seconds": 298.59,
+          "original_end_seconds": 300.033,
+          "reviewed_start_seconds": 298.4,
+          "reference": "data/reviewed_subtitle_timing/2025-07-printing-boundary-review.json"
+        },
+        {
+          "text": "文房具の会社で、課長と男の人が話しています。",
+          "original_start_seconds": 332.971,
+          "original_end_seconds": 337.303,
+          "reviewed_end_seconds": 336.75,
+          "reference": "data/reviewed_subtitle_timing/2025-07-stationery-tail-review.json"
+        },
+        {
+          "text": "男の人は、この後まず何をしますか?",
+          "original_start_seconds": 337.303,
+          "original_end_seconds": 339.83,
+          "reviewed_start_seconds": 336.98,
+          "reference": "data/reviewed_subtitle_timing/2025-07-stationery-tail-review.json"
+        },
+        {
+          "text": "その時は相談してくれたらいいですよ。",
+          "original_start_seconds": 368.912,
+          "original_end_seconds": 371.636,
+          "reviewed_end_seconds": 371.35,
+          "reference": "data/reviewed_subtitle_timing/2025-07-stationery-tail-review.json"
+        }
+      ]
+    },
+    {
+      "filename": "2025年12月N2听力.mp3",
+      "sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "corrections": [
+        {
+          "text": "あの完成した花瓶を宅配で送っていただきたいんですが",
+          "original_start_seconds": 135.881,
+          "original_end_seconds": 138.92,
+          "reviewed_start_seconds": 135.0,
+          "reference": "data/reviewed_subtitle_timing/2025-12-ano-start-review.json"
+        },
+        {
+          "text": "カフェで男の店員と女の店長が話しています",
+          "original_start_seconds": 170.101,
+          "original_end_seconds": 175.071,
+          "reviewed_end_seconds": 174.3,
+          "reference": "data/reviewed_subtitle_timing/2025-12-cafe-tail-review.json"
+        }
+      ]
+    }
+  ]
+}

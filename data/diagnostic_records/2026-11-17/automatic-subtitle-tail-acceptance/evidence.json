@@ -1,0 +1,489 @@
+[
+  {
+    "path": "output/jlpt-n2-auto-tail-2020-12/tail-verification-listening/listening-results.json",
+    "sha256": "0311f57cfc6950af85c5e1e496fe6070b111124433ccb5c678a964140df20891",
+    "record": {
+      "manifest_sha256": "62b6cc0bf7d4b6f704f3b30f9b7baa91a7f800bdfd1d718f2bb35ff3bf599da1",
+      "cases": [
+        {
+          "case": "A01",
+          "cue": 306,
+          "label": "A",
+          "mode": "extended",
+          "start": 1987.825,
+          "end": 1991.039,
+          "feedback": "更自然",
+          "contains_next": false,
+          "noticeable_trailing_silence": false,
+          "clip_sha256": "d18633dc60f3511f01ec2ddb3a7e07935147745a87c46319730246123be86bae"
+        },
+        {
+          "case": "A01",
+          "cue": 306,
+          "label": "B",
+          "mode": "original",
+          "start": 1987.825,
+          "end": 1990.599,
+          "feedback": "截短",
+          "contains_next": null,
+          "noticeable_trailing_silence": null,
+          "clip_sha256": "6c1c5c77efdf7aa029f3353088f22ccb8a82307b0c5ee59c1442b4551c2a190b"
+        },
+        {
+          "case": "A02",
+          "cue": 157,
+          "label": "A",
+          "mode": "extended",
+          "start": 965.519,
+          "end": 972.27,
+          "feedback": "更自然",
+          "contains_next": false,
+          "noticeable_trailing_silence": false,
+          "clip_sha256": "7219f67bcaabe9ef67067183bf646aa805945e42df4d81b459cddebe11cb4001"
+        },
+        {
+          "case": "A02",
+          "cue": 157,
+          "label": "B",
+          "mode": "original",
+          "start": 965.519,
+          "end": 971.99,
+          "feedback": "截短",
+          "contains_next": null,
+          "noticeable_trailing_silence": null,
+          "clip_sha256": "d972d1438ab71d691be2e5fd5d0cac829200b6b129802c0011c4c572475f88af"
+        }
+      ]
+    }
+  },
+  {
+    "path": "output/jlpt-n2-auto-tail-2020-12/tail-verification-stratified-v1/listening-results.json",
+    "sha256": "3bd098630a4347417fa7801ce7700e32752ec628e3cb718ee254ed26b5226ba9",
+    "record": {
+      "answer_key_sha256": "c4e9627e73dd298f6a0e160c11f3848749be4832dff933af0fb8374f615d827a",
+      "scope": "八条按延后量随机分层抽样。串音和拖尾仅对选中版本有明确听核，未与连续原音复核。",
+      "cases": [
+        {
+          "case": "Q01",
+          "preferred_label": "A",
+          "preferred_mode": "extended",
+          "versions": [
+            {
+              "case": "Q01",
+              "label": "A",
+              "mode": "extended",
+              "cue": 72,
+              "stratum": 4,
+              "delay_ms": 370,
+              "range": [
+                354.937,
+                355.957
+              ],
+              "sha256": "60474968a3bb51635d4853ff4b625eb13b65d48c65061bb15a05adf2c2c7cc5b",
+              "feedback": "收尾更自然",
+              "contains_next": false,
+              "noticeable_trailing_silence": false
+            },
+            {
+              "case": "Q01",
+              "label": "B",
+              "mode": "original",
+              "cue": 72,
+              "stratum": 4,
+              "delay_ms": 370,
+              "range": [
+                354.937,
+                355.587
+              ],
+              "sha256": "60de19082eaa85c0d107dd7345de8267cca2ae684a5502f2ae5e30ca2a14da98",
+              "feedback": "尾音截短",
+              "contains_next": null,
+              "noticeable_trailing_silence": null
+            }
+          ]
+        },
+        {
+          "case": "Q02",
+          "preferred_label": "B",
+          "preferred_mode": "extended",
+          "versions": [
+            {
+              "case": "Q02",
+              "label": "A",
+              "mode": "original",
+              "cue": 238,
+              "stratum": 1,
+              "delay_ms": 230,
+              "range": [
+                1527.111,
+                1530.47
+              ],
+              "sha256": "6b933b6078bda870f2966215a685f15bad1c46ea984f1be4f58797d4e395df95",
+              "feedback": "尾音截短",
+              "contains_next": null,
+              "noticeable_trailing_silence": null
+            },
+            {
+              "case": "Q02",
+              "label": "B",
+              "mode": "extended",
+              "cue": 238,
+              "stratum": 1,
+              "delay_ms": 230,
+              "range": [
+                1527.111,
+                1530.7
+              ],
+              "sha256": "4aed80e94c2aa5030ca9631635543f87675cea7f1cb245a04db95165cae44d16",
+              "feedback": "收尾更自然",
+              "contains_next": false,
+              "noticeable_trailing_silence": false
+            }
+          ]
+        },
+        {
+          "case": "Q03",
+          "preferred_label": "A",
+          "preferred_mode": "extended",
+          "versions": [
+            {
+              "case": "Q03",
+              "label": "A",
+              "mode": "extended",
+              "cue": 116,
+              "stratum": 2,
+              "delay_ms": 250,
+              "range": [
+                655.961,
+                660.61
+              ],
+              "sha256": "79a53a797834ced83362c1b4742bafe725eb94963e99044715516cf3d0f77d45",
+              "feedback": "收尾更自然",
+              "contains_next": false,
+              "noticeable_trailing_silence": false
+            },
+            {
+              "case": "Q03",
+              "label": "B",
+              "mode": "original",
+              "cue": 116,
+              "stratum": 2,
+              "delay_ms": 250,
+              "range": [
+                655.961,
+                660.36
+              ],
+              "sha256": "e0e57f43c1bad36518a77116ba4dc23d48f16e67b69b82e153b386ce5cef8bb4",
+              "feedback": "尾音截短",
+              "contains_next": null,
+              "noticeable_trailing_silence": null
+            }
+          ]
+        },
+        {
+          "case": "Q04",
+          "preferred_label": "A",
+          "preferred_mode": "extended",
+          "versions": [
+            {
+              "case": "Q04",
+              "label": "A",
+              "mode": "extended",
+              "cue": 283,
+              "stratum": 3,
+              "delay_ms": 340,
+              "range": [
+                1856.419,
+                1858.109
+              ],
+              "sha256": "63e84c4c0f2f77b7502adc7e046d217fd7deb1744254b4e862ca7039681b928a",
+              "feedback": "收尾更自然",
+              "contains_next": false,
+              "noticeable_trailing_silence": false
+            },
+            {
+              "case": "Q04",
+              "label": "B",
+              "mode": "original",
+              "cue": 283,
+              "stratum": 3,
+              "delay_ms": 340,
+              "range": [
+                1856.419,
+                1857.769
+              ],
+              "sha256": "8e6fede0a0a678125538815c0604835270f1e263fa3706bf2451a0dc54eea865",
+              "feedback": "尾音截短",
+              "contains_next": null,
+              "noticeable_trailing_silence": null
+            }
+          ]
+        },
+        {
+          "case": "Q05",
+          "preferred_label": "B",
+          "preferred_mode": "extended",
+          "versions": [
+            {
+              "case": "Q05",
+              "label": "A",
+              "mode": "original",
+              "cue": 308,
+              "stratum": 2,
+              "delay_ms": 250,
+              "range": [
+                2008.281,
+                2012.26
+              ],
+              "sha256": "c8a50b17afcac373f5609c63ad05d2a7095e437b9eeafcccb6366c9177d01965",
+              "feedback": "尾音截短",
+              "contains_next": null,
+              "noticeable_trailing_silence": null
+            },
+            {
+              "case": "Q05",
+              "label": "B",
+              "mode": "extended",
+              "cue": 308,
+              "stratum": 2,
+              "delay_ms": 250,
+              "range": [
+                2008.281,
+                2012.51
+              ],
+              "sha256": "1d0ad918d001f304f14c09d5562a32c445219f16ba0224e93c555b75949b49ef",
+              "feedback": "收尾更自然",
+              "contains_next": false,
+              "noticeable_trailing_silence": false
+            }
+          ]
+        },
+        {
+          "case": "Q06",
+          "preferred_label": "A",
+          "preferred_mode": "extended",
+          "versions": [
+            {
+              "case": "Q06",
+              "label": "A",
+              "mode": "extended",
+              "cue": 286,
+              "stratum": 3,
+              "delay_ms": 330,
+              "range": [
+                1878.128,
+                1881.18
+              ],
+              "sha256": "7f714eda6dda1938b96b541121bfbec82c0130985287554747994e8f685969ce",
+              "feedback": "收尾更自然",
+              "contains_next": false,
+              "noticeable_trailing_silence": false
+            },
+            {
+              "case": "Q06",
+              "label": "B",
+              "mode": "original",
+              "cue": 286,
+              "stratum": 3,
+              "delay_ms": 330,
+              "range": [
+                1878.128,
+                1880.85
+              ],
+              "sha256": "febda464cfe78a247a3a26d0a267897c0644279bc7c1e875ca1f51523e589235",
+              "feedback": "尾音截短",
+              "contains_next": null,
+              "noticeable_trailing_silence": null
+            }
+          ]
+        },
+        {
+          "case": "Q07",
+          "preferred_label": "A",
+          "preferred_mode": "extended",
+          "versions": [
+            {
+              "case": "Q07",
+              "label": "A",
+              "mode": "extended",
+              "cue": 217,
+              "stratum": 4,
+              "delay_ms": 430,
+              "range": [
+                1388.221,
+                1391.86
+              ],
+              "sha256": "1cb8ea7b54aa6c66149f6a605c4b7d33d57ae96dfaffd54cf4e0b1b919350f96",
+              "feedback": "收尾更自然",
+              "contains_next": false,
+              "noticeable_trailing_silence": false
+            },
+            {
+              "case": "Q07",
+              "label": "B",
+              "mode": "original",
+              "cue": 217,
+              "stratum": 4,
+              "delay_ms": 430,
+              "range": [
+                1388.221,
+                1391.43
+              ],
+              "sha256": "5103e3d4e9b6d09d04271c093032320a02094cdfe64ebbc252749191a877519c",
+              "feedback": "尾音截短",
+              "contains_next": null,
+              "noticeable_trailing_silence": null
+            }
+          ]
+        },
+        {
+          "case": "Q08",
+          "preferred_label": "B",
+          "preferred_mode": "extended",
+          "versions": [
+            {
+              "case": "Q08",
+              "label": "A",
+              "mode": "original",
+              "cue": 220,
+              "stratum": 1,
+              "delay_ms": 220,
+              "range": [
+                1417.141,
+                1422.92
+              ],
+              "sha256": "27114d055dd39ee9c2aa1dfc4ae47768a0b1e38857beff559fcc587687871e18",
+              "feedback": "尾音截短",
+              "contains_next": null,
+              "noticeable_trailing_silence": null
+            },
+            {
+              "case": "Q08",
+              "label": "B",
+              "mode": "extended",
+              "cue": 220,
+              "stratum": 1,
+              "delay_ms": 220,
+              "range": [
+                1417.141,
+                1423.14
+              ],
+              "sha256": "795d3f0608e016ba4090f556191b4500eb5b532e94fe88c82d4c8ff1b59674cf",
+              "feedback": "收尾更自然",
+              "contains_next": false,
+              "noticeable_trailing_silence": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "output/automatic-tail-default-safety-v1/listening-results.json",
+    "sha256": "0c16a48abf63d90c55a8e6d7ec204bcf45f585e1a9669078de9f5c6e59d339d9",
+    "record": {
+      "manifest_sha256": "e73dec11028f97fc3fb9c2c55a60614cf55efcb2b00ab7deb14f43f75e9cda63",
+      "cases": [
+        {
+          "id": "D01",
+          "baseline": "疑似截尾",
+          "original_sha256": "3e17dd30682e8f4066973f52e47614d64c6d7003ad4783b50792308fbaa91c9d",
+          "versions": [
+            {
+              "label": "continuous",
+              "mode": "continuous",
+              "end": 2464.193,
+              "sha256": "eabce7d15110b7bf146a89603980c64aea84e391203e2f9ea3d8edf921a90c82"
+            }
+          ],
+          "continuous_confirmation": "确认截尾",
+          "extended": {
+            "end": 2446.34,
+            "sha256": "529e8318bb259798c687267dec61227d27dd3c2278c0c898f260c09039d47598",
+            "tail_complete": true,
+            "contains_next": false,
+            "noticeable_trailing_silence": false
+          }
+        },
+        {
+          "id": "D02",
+          "baseline": "疑似截尾",
+          "original_sha256": "4188f6d0b998dc868e9e964ef8fec380423731a2b1daf387fa5ae8e0b675b342",
+          "versions": [
+            {
+              "label": "continuous",
+              "mode": "continuous",
+              "end": 1845.954,
+              "sha256": "0d90b2bad221aaa51dcbeeeb697ca55e25fa2948e2d8faba9df0a862cdef83d8"
+            }
+          ],
+          "continuous_confirmation": "确认截尾",
+          "extended": {
+            "end": 1842.94,
+            "sha256": "61a4cf88b9f261e15f421ae117345e3b2e9953ed65554c3d5b972eef4c299b32",
+            "tail_complete": true,
+            "contains_next": false,
+            "noticeable_trailing_silence": false
+          }
+        },
+        {
+          "id": "D03",
+          "baseline": "完整自然",
+          "original_sha256": "1decda7f01a1266f43b36df1604cbaff489236737dc4eefe2df15d555c3135f5",
+          "versions": [
+            {
+              "label": "A",
+              "mode": "original",
+              "end": 1552.11,
+              "sha256": "1decda7f01a1266f43b36df1604cbaff489236737dc4eefe2df15d555c3135f5"
+            },
+            {
+              "label": "B",
+              "mode": "extended",
+              "end": 1552.3,
+              "sha256": "83451039c96763e784db966f9b59c731a301a2dcdd41363a946b57ce3b981031"
+            }
+          ],
+          "feedback": {
+            "preferred": "B",
+            "mode": "extended",
+            "tail_complete": true,
+            "contains_next": false,
+            "noticeable_trailing_silence": false
+          }
+        },
+        {
+          "id": "D04",
+          "baseline": "完整但偏急",
+          "original_sha256": "929479f315903d9da86b22946b678e5a451c8262fd068d70a471ace6c86ef439",
+          "versions": [
+            {
+              "label": "A",
+              "mode": "original",
+              "end": 1641.9,
+              "sha256": "929479f315903d9da86b22946b678e5a451c8262fd068d70a471ace6c86ef439"
+            },
+            {
+              "label": "B",
+              "mode": "extended",
+              "end": 1642.11,
+              "sha256": "ab7f1c9563b0f651b2e54cae3399269bd7425d877ae005ec694135e70913242b"
+            }
+          ],
+          "feedback": {
+            "preferred": "B",
+            "mode": "extended",
+            "tail_complete": true,
+            "contains_next": false,
+            "noticeable_trailing_silence": false
+          }
+        }
+      ],
+      "summary": {
+        "confirmed_clipped_repaired": 2,
+        "complete_controls_preferred_extended": 2,
+        "extended_without_bleed_or_noticeable_trailing_silence": 4
+      }
+    }
+  }
+]

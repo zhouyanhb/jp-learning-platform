@@ -1,0 +1,65 @@
+{
+  "scope": "Read only after predictions have been written. Development cases, not an independent holdout.",
+  "cases": [
+    {
+      "id": "C01",
+      "expected_relation": "different",
+      "review_status": "user_confirmed_clean",
+      "original_id": "short-reply-different"
+    },
+    {
+      "id": "C02",
+      "expected_relation": "different",
+      "review_status": "user_confirmed_clean",
+      "original_id": "food-different"
+    },
+    {
+      "id": "C03",
+      "expected_relation": "same",
+      "review_status": "user_confirmed_clean",
+      "original_id": "reference-2025-12-04"
+    },
+    {
+      "id": "C04",
+      "expected_relation": "different",
+      "review_status": "user_confirmed_clean",
+      "original_id": "reference-2025-12-05"
+    },
+    {
+      "id": "C05",
+      "expected_relation": "different",
+      "review_status": "user_confirmed_clean",
+      "original_id": "holdout-episode2-85-86"
+    },
+    {
+      "id": "C06",
+      "expected_relation": "same",
+      "review_status": "user_confirmed_clean",
+      "original_id": "T01-clean-recut"
+    },
+    {
+      "id": "C07",
+      "expected_relation": "same",
+      "review_status": "user_confirmed_clean",
+      "original_id": "T02-clean-recut"
+    },
+    {
+      "id": "C08",
+      "expected_relation": "same",
+      "review_status": "user_confirmed_clean",
+      "original_id": "T03-clean-recut"
+    },
+    {
+      "id": "C09",
+      "expected_relation": "same",
+      "review_status": "user_confirmed_clean",
+      "original_id": "T04-clean-recut"
+    },
+    {
+      "id": "C10",
+      "expected_relation": "same",
+      "review_status": "user_confirmed_clean",
+      "original_id": "T06-clean-recut"
+    }
+  ]
+}

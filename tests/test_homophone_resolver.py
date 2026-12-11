@@ -258,6 +258,7 @@ def _resolver(
         candidate_generator=generator,
         analyzer=analyzer,
         require_original_score=require_original_score,
+        apply_automatically=True,
     )
 
 
@@ -281,6 +282,16 @@ def test_homophone_resolver_accepts_same_reading_candidate_with_better_context_s
     assert decision.reason == "accepted_same_reading_context"
     assert decision.original_score == 0.01
     assert decision.selected_score == 0.8
+
+
+def test_review_only_keeps_original_text_and_words_but_records_candidate() -> None:
+    resolver = _resolver((HomophoneLanguageModelCandidate(text="聴解", score=0.8),), original_score=0.01)
+    resolver.apply_automatically = False
+    source = _segment("2021年第2回日本語能力試験 懲戒N2")
+    result = resolver.resolve(_request(source))
+    assert result.segments == (source,)
+    assert result.decisions[0].accepted
+    assert result.decisions[0].selected_text == "聴解"
 
 
 def test_homophone_resolver_propagates_strict_confirmation_within_document() -> None:
@@ -324,6 +335,7 @@ def test_homophone_resolver_propagates_strict_confirmation_within_document() -> 
     result = BertHomophoneResolver(
         candidate_generator=generator,
         analyzer=analyzer,
+        apply_automatically=True,
     ).resolve(
         HomophoneResolutionRequest(
             source_path=Path("lesson.mp3"),
@@ -343,6 +355,9 @@ def test_homophone_resolver_propagates_strict_confirmation_within_document() -> 
         "accepted_high_asr_confidence_with_strong_context",
         "accepted_high_asr_confidence_with_strong_context",
     ]
+    # Every decision that changed the text, including propagated ones, is
+    # recorded as applied.
+    assert all(decision.applied for decision in result.decisions)
 
 
 def test_document_confirmation_rejects_conflicting_mappings() -> None:
@@ -417,6 +432,7 @@ def test_homophone_resolver_never_rewrites_person_name_without_external_evidence
     result = BertHomophoneResolver(
         candidate_generator=generator,
         analyzer=analyzer,
+        apply_automatically=True,
     ).resolve(_request(segment))
 
     assert result.segments[0].text == text
@@ -447,6 +463,7 @@ def test_person_name_pos_does_not_block_a_place_name_component() -> None:
     result = BertHomophoneResolver(
         candidate_generator=generator,
         analyzer=analyzer,
+        apply_automatically=True,
     ).resolve(_request(segment))
 
     assert result.segments[0].text == "終点は河口湖です"
@@ -1457,3 +1474,62 @@ def test_dependency_audit_does_not_veto_legacy_correction_or_suppress_learning()
     assert result.decisions[0].dependency_reason=='dependency_role_changed'
     assert '聴解' in result.segments[0].text
     assert 'homophone_review_required' not in result.segments[0].sentences[0].anomaly_kinds
+
+
+def test_applied_flag_is_false_in_review_only_and_true_when_replacement_is_written() -> None:
+    source = _segment("2021年第2回日本語能力試験 懲戒N2")
+    candidates = (HomophoneLanguageModelCandidate(text="聴解", score=0.8),)
+
+    review = _resolver(candidates, original_score=0.01)
+    review.apply_automatically = False
+    review_decision = review.resolve(_request(source)).decisions[0]
+    assert review_decision.accepted and not review_decision.applied
+
+    automatic = _resolver(candidates, original_score=0.01)
+    automatic_result = automatic.resolve(_request(source))
+    assert automatic_result.decisions[0].accepted and automatic_result.decisions[0].applied
+    assert "聴解" in automatic_result.segments[0].text
+
+
+def test_review_only_keeps_dependency_review_information_out_of_the_transcript() -> None:
+    from jp_learning_platform.infrastructure.dependency_homophone_verifier import DependencyVerification
+
+    class Verifier:
+        def verify(self, *args):
+            return DependencyVerification(False, "dependency_context_inconclusive", ("nsubj:test",), 1.02)
+
+    source = _segment("2021年第2回日本語能力試験 懲戒N2")
+    for apply in (False, True):
+        resolver = _resolver((HomophoneLanguageModelCandidate(text="聴解", score=0.8),), original_score=0.01)
+        resolver.syntax_verifier = Verifier()
+        resolver.dependency_audit_only = False
+        resolver.apply_automatically = apply
+        result = resolver.resolve(_request(source))
+        # The information is always reported separately.
+        assert result.review_required_sentences == ((source.position, 0),)
+        marked = "homophone_review_required" in result.segments[0].sentences[0].anomaly_kinds
+        if apply:
+            assert marked
+        else:
+            assert result.segments == (source,)
+            assert not marked
+
+
+def test_applied_evidence_verifies_multiple_edits_and_repeated_surfaces():
+    from dataclasses import replace
+    from jp_learning_platform.infrastructure.homophone_resolver import _record_applied_decisions
+    old = _segment('前年と前年')
+    decisions = tuple(HomophoneResolutionDecision(
+        segment_position=0, sentence_index=0, original_text='前年', selected_text=selected,
+        reading='ぜんねん', accepted=True, reason='accepted_same_reading_context',
+        target_start=start, target_end=start + 2,
+    ) for start, selected in [(0, '全年分'), (3, '全年')])
+    after_sentence = replace(old.sentences[0], text='全年分と全年')
+    after = replace(old, text='全年分と全年', sentences=(after_sentence,))
+    assert all(d.applied for d in _record_applied_decisions((old,), (after,), decisions, True))
+    with pytest.raises(ValueError, match='recorded edits'):
+        _record_applied_decisions((old,), (old,), decisions, True)
+    with pytest.raises(ValueError, match='target range'):
+        _record_applied_decisions((old,), (after,), (replace(decisions[0], target_end=99),), True)
+    with pytest.raises(ValueError, match='overlapping'):
+        _record_applied_decisions((old,), (after,), (decisions[0], decisions[0]), True)

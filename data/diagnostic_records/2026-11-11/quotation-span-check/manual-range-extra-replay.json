@@ -1,0 +1,1563 @@
+[
+ {
+  "label": "2021-12",
+  "recording": "2021-12",
+  "control": {
+   "extra_offsets_selected_by_range_only": {
+    "38": true
+   },
+   "expected_range_only_cuts": [
+    38
+   ],
+   "range_only_cuts": [
+    38
+   ],
+   "status": "as_planned",
+   "problems": []
+  },
+  "segment_position": 176,
+  "sentence_number": 0,
+  "text": "買い物をするときは店に行って自分の目で確かめてからしか買わないと言っていた 人も最近この方法を利用するようになってきたそうです",
+  "range": [
+   0,
+   37
+  ],
+  "extra_excluded_offsets": [
+   38
+  ],
+  "steps": [
+   {
+    "step": "baseline",
+    "excluded_offsets": [],
+    "branch": "dynamic_programming",
+    "planner_called": true,
+    "boundaries_after_filter": [
+     {
+      "offset": 4,
+      "left": "買い物を",
+      "right": "するときは店",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 6,
+      "left": "買い物をする",
+      "right": "ときは店に行",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -5.0,
+      "plan_priority": -5.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 9,
+      "left": "をするときは",
+      "right": "店に行って自",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 11,
+      "left": "るときは店に",
+      "right": "行って自分の",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 14,
+      "left": "は店に行って",
+      "right": "自分の目で確",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": 4.0,
+      "plan_priority": 4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 17,
+      "left": "行って自分の",
+      "right": "目で確かめて",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -7.0,
+      "plan_priority": -7.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 19,
+      "left": "て自分の目で",
+      "right": "確かめてから",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 27,
+      "left": "めてからしか",
+      "right": "買わないと言",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 32,
+      "left": "か買わないと",
+      "right": "言っていた ",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": true,
+      "human_judgment": null
+     },
+     {
+      "offset": 35,
+      "left": "ないと言って",
+      "right": "いた 人も最",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -15.0,
+      "plan_priority": -15.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 38,
+      "left": "言っていた ",
+      "right": "人も最近この",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -5.0,
+      "plan_priority": -5.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 40,
+      "left": "ていた 人も",
+      "right": "最近この方法",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -7.0,
+      "plan_priority": -7.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 42,
+      "left": "た 人も最近",
+      "right": "この方法を利",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -9.0,
+      "plan_priority": -9.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 44,
+      "left": "人も最近この",
+      "right": "方法を利用す",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -11.0,
+      "plan_priority": -11.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 47,
+      "left": "近この方法を",
+      "right": "利用するよう",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -11.0,
+      "plan_priority": -11.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 51,
+      "left": "法を利用する",
+      "right": "ようになって",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -21.0,
+      "plan_priority": -21.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 54,
+      "left": "用するように",
+      "right": "なってきたそ",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -5.0,
+      "plan_priority": -5.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 57,
+      "left": "ようになって",
+      "right": "きたそうです",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -20.0,
+      "plan_priority": -20.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 59,
+      "left": "になってきた",
+      "right": "そうです",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -10.0,
+      "plan_priority": -10.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     }
+    ],
+    "chosen_cuts": [
+     32
+    ],
+    "cues": [
+     {
+      "text": "買い物をするときは店に行って自分の目で確かめてからしか買わないと",
+      "chars": 32,
+      "seconds": 5.39,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     },
+     {
+      "text": "言っていた 人も最近この方法を利用するようになってきたそうです",
+      "chars": 31,
+      "seconds": 4.689,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     }
+    ],
+    "whole_sentence_kept": false,
+    "cuts_removed_vs_baseline": [],
+    "cuts_added_vs_baseline": []
+   },
+   {
+    "step": "range_only",
+    "excluded_offsets": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "branch": "dynamic_programming",
+    "planner_called": true,
+    "boundaries_after_filter": [
+     {
+      "offset": 38,
+      "left": "言っていた ",
+      "right": "人も最近この",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -5.0,
+      "plan_priority": -5.0,
+      "complete_clause": false,
+      "chosen_cut": true,
+      "human_judgment": null
+     },
+     {
+      "offset": 40,
+      "left": "ていた 人も",
+      "right": "最近この方法",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -7.0,
+      "plan_priority": -7.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 42,
+      "left": "た 人も最近",
+      "right": "この方法を利",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -9.0,
+      "plan_priority": -9.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 44,
+      "left": "人も最近この",
+      "right": "方法を利用す",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -11.0,
+      "plan_priority": -11.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 47,
+      "left": "近この方法を",
+      "right": "利用するよう",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -11.0,
+      "plan_priority": -11.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 51,
+      "left": "法を利用する",
+      "right": "ようになって",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -21.0,
+      "plan_priority": -21.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 54,
+      "left": "用するように",
+      "right": "なってきたそ",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -5.0,
+      "plan_priority": -5.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 57,
+      "left": "ようになって",
+      "right": "きたそうです",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -20.0,
+      "plan_priority": -20.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 59,
+      "left": "になってきた",
+      "right": "そうです",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -10.0,
+      "plan_priority": -10.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     }
+    ],
+    "chosen_cuts": [
+     38
+    ],
+    "cues": [
+     {
+      "text": "買い物をするときは店に行って自分の目で確かめてからしか買わないと言っていた ",
+      "chars": 38,
+      "seconds": 5.791,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     },
+     {
+      "text": "人も最近この方法を利用するようになってきたそうです",
+      "chars": 25,
+      "seconds": 4.288,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     }
+    ],
+    "whole_sentence_kept": false,
+    "cuts_removed_vs_baseline": [
+     32
+    ],
+    "cuts_added_vs_baseline": [
+     38
+    ]
+   },
+   {
+    "step": "range_extra",
+    "excluded_offsets": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     38
+    ],
+    "branch": "dynamic_programming",
+    "planner_called": true,
+    "boundaries_after_filter": [
+     {
+      "offset": 40,
+      "left": "ていた 人も",
+      "right": "最近この方法",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -7.0,
+      "plan_priority": -7.0,
+      "complete_clause": false,
+      "chosen_cut": true,
+      "human_judgment": null
+     },
+     {
+      "offset": 42,
+      "left": "た 人も最近",
+      "right": "この方法を利",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -9.0,
+      "plan_priority": -9.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 44,
+      "left": "人も最近この",
+      "right": "方法を利用す",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -11.0,
+      "plan_priority": -11.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 47,
+      "left": "近この方法を",
+      "right": "利用するよう",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -11.0,
+      "plan_priority": -11.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 51,
+      "left": "法を利用する",
+      "right": "ようになって",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -21.0,
+      "plan_priority": -21.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 54,
+      "left": "用するように",
+      "right": "なってきたそ",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -5.0,
+      "plan_priority": -5.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 57,
+      "left": "ようになって",
+      "right": "きたそうです",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -20.0,
+      "plan_priority": -20.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 59,
+      "left": "になってきた",
+      "right": "そうです",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -10.0,
+      "plan_priority": -10.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     }
+    ],
+    "chosen_cuts": [
+     40
+    ],
+    "cues": [
+     {
+      "text": "買い物をするときは店に行って自分の目で確かめてからしか買わないと言っていた 人も",
+      "chars": 40,
+      "seconds": 6.692,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     },
+     {
+      "text": "最近この方法を利用するようになってきたそうです",
+      "chars": 23,
+      "seconds": 3.387,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     }
+    ],
+    "whole_sentence_kept": false,
+    "cuts_removed_vs_baseline": [
+     32
+    ],
+    "cuts_added_vs_baseline": [
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "label": "2023-12",
+  "recording": "2023-12",
+  "control": {
+   "extra_offsets_selected_by_range_only": {
+    "40": true
+   },
+   "expected_range_only_cuts": [
+    40
+   ],
+   "range_only_cuts": [
+    40
+   ],
+   "status": "as_planned",
+   "problems": []
+  },
+  "segment_position": 255,
+  "sentence_number": 0,
+  "text": "一部の子供だけ舞台に上がるより、客席からみんなが声を出して参加できるっていうのがいいですね",
+  "range": [
+   0,
+   38
+  ],
+  "extra_excluded_offsets": [
+   40
+  ],
+  "steps": [
+   {
+    "step": "baseline",
+    "excluded_offsets": [],
+    "branch": "dynamic_programming",
+    "planner_called": true,
+    "boundaries_after_filter": [
+     {
+      "offset": 7,
+      "left": "部の子供だけ",
+      "right": "舞台に上がる",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 10,
+      "left": "供だけ舞台に",
+      "right": "上がるより、",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 16,
+      "left": "上がるより、",
+      "right": "客席からみん",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -1.99,
+      "plan_priority": -1.99,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 20,
+      "left": "り、客席から",
+      "right": "みんなが声を",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 26,
+      "left": "みんなが声を",
+      "right": "出して参加で",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -13.0,
+      "plan_priority": -13.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 29,
+      "left": "が声を出して",
+      "right": "参加できるっ",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": 2.0,
+      "plan_priority": 2.0,
+      "complete_clause": false,
+      "chosen_cut": true,
+      "human_judgment": null
+     },
+     {
+      "offset": 31,
+      "left": "を出して参加",
+      "right": "できるってい",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -12.0,
+      "plan_priority": -12.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 36,
+      "left": "加できるって",
+      "right": "いうのがいい",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 40,
+      "left": "っていうのが",
+      "right": "いいですね",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -7.0,
+      "plan_priority": -7.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     }
+    ],
+    "chosen_cuts": [
+     29
+    ],
+    "cues": [
+     {
+      "text": "一部の子供だけ舞台に上がるより、客席からみんなが声を出して",
+      "chars": 29,
+      "seconds": 4.87,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     },
+     {
+      "text": "参加できるっていうのがいいですね",
+      "chars": 16,
+      "seconds": 1.608,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     }
+    ],
+    "whole_sentence_kept": false,
+    "cuts_removed_vs_baseline": [],
+    "cuts_added_vs_baseline": []
+   },
+   {
+    "step": "range_only",
+    "excluded_offsets": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "branch": "dynamic_programming",
+    "planner_called": true,
+    "boundaries_after_filter": [
+     {
+      "offset": 40,
+      "left": "っていうのが",
+      "right": "いいですね",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -7.0,
+      "plan_priority": -7.0,
+      "complete_clause": false,
+      "chosen_cut": true,
+      "human_judgment": null
+     }
+    ],
+    "chosen_cuts": [
+     40
+    ],
+    "cues": [
+     {
+      "text": "一部の子供だけ舞台に上がるより、客席からみんなが声を出して参加できるっていうのが",
+      "chars": 40,
+      "seconds": 6.056,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     },
+     {
+      "text": "いいですね",
+      "chars": 5,
+      "seconds": 0.422,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     }
+    ],
+    "whole_sentence_kept": false,
+    "cuts_removed_vs_baseline": [
+     29
+    ],
+    "cuts_added_vs_baseline": [
+     40
+    ]
+   },
+   {
+    "step": "range_extra",
+    "excluded_offsets": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     40
+    ],
+    "branch": "dynamic_programming",
+    "planner_called": true,
+    "boundaries_after_filter": [],
+    "chosen_cuts": [],
+    "cues": [
+     {
+      "text": "一部の子供だけ舞台に上がるより、客席からみんなが声を出して参加できるっていうのがいいですね",
+      "chars": 45,
+      "seconds": 6.478,
+      "cue_exceeds_max_chars": true,
+      "cue_exceeds_max_seconds": false
+     }
+    ],
+    "whole_sentence_kept": true,
+    "cuts_removed_vs_baseline": [
+     29
+    ],
+    "cuts_added_vs_baseline": []
+   }
+  ]
+ },
+ {
+  "label": "2024-12-control",
+  "recording": "2024-12",
+  "control": {
+   "extra_offsets_selected_by_range_only": {},
+   "expected_range_only_cuts": [
+    43
+   ],
+   "range_only_cuts": [
+    43
+   ],
+   "status": "as_planned",
+   "problems": []
+  },
+  "segment_position": 70,
+  "sentence_number": 1,
+  "text": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われますがまずは聞き手の立場に意識を向けましょう",
+  "range": [
+   20,
+   42
+  ],
+  "extra_excluded_offsets": [],
+  "steps": [
+   {
+    "step": "baseline",
+    "excluded_offsets": [],
+    "branch": "dynamic_programming",
+    "planner_called": true,
+    "boundaries_after_filter": [
+     {
+      "offset": 3,
+      "left": "資料を",
+      "right": "作るときは大",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 5,
+      "left": "資料を作る",
+      "right": "ときは大きめ",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -5.0,
+      "plan_priority": -5.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 8,
+      "left": "を作るときは",
+      "right": "大きめの文字",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 12,
+      "left": "きは大きめの",
+      "right": "文字にすると",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -7.0,
+      "plan_priority": -7.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 15,
+      "left": "きめの文字に",
+      "right": "するとか、内",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 20,
+      "left": "にするとか、",
+      "right": "内容は簡潔な",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": 0.01,
+      "plan_priority": 0.01,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 23,
+      "left": "とか、内容は",
+      "right": "簡潔な言葉で",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -9.0,
+      "plan_priority": -9.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 26,
+      "left": "内容は簡潔な",
+      "right": "言葉で示すべ",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -14.0,
+      "plan_priority": -14.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 29,
+      "left": "簡潔な言葉で",
+      "right": "示すべきだと",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -11.0,
+      "plan_priority": -11.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 35,
+      "left": "示すべきだと",
+      "right": "よく言われま",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -11.0,
+      "plan_priority": -11.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 37,
+      "left": "べきだとよく",
+      "right": "言われますが",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -13.0,
+      "plan_priority": -13.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 43,
+      "left": "言われますが",
+      "right": "まずは聞き手",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": 4.0,
+      "plan_priority": 4.0,
+      "complete_clause": true,
+      "chosen_cut": true,
+      "human_judgment": "natural"
+     },
+     {
+      "offset": 46,
+      "left": "ますがまずは",
+      "right": "聞き手の立場",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 50,
+      "left": "ずは聞き手の",
+      "right": "立場に意識を",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -9.0,
+      "plan_priority": -9.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 53,
+      "left": "き手の立場に",
+      "right": "意識を向けま",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -6.0,
+      "plan_priority": -6.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 56,
+      "left": "立場に意識を",
+      "right": "向けましょう",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -8.0,
+      "plan_priority": -8.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     }
+    ],
+    "chosen_cuts": [
+     43
+    ],
+    "cues": [
+     {
+      "text": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われますが",
+      "chars": 43,
+      "seconds": 7.478,
+      "cue_exceeds_max_chars": true,
+      "cue_exceeds_max_seconds": false
+     },
+     {
+      "text": "まずは聞き手の立場に意識を向けましょう",
+      "chars": 19,
+      "seconds": 2.447,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     }
+    ],
+    "whole_sentence_kept": false,
+    "cuts_removed_vs_baseline": [],
+    "cuts_added_vs_baseline": []
+   },
+   {
+    "step": "range_only",
+    "excluded_offsets": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41
+    ],
+    "branch": "dynamic_programming",
+    "planner_called": true,
+    "boundaries_after_filter": [
+     {
+      "offset": 3,
+      "left": "資料を",
+      "right": "作るときは大",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 5,
+      "left": "資料を作る",
+      "right": "ときは大きめ",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -5.0,
+      "plan_priority": -5.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 8,
+      "left": "を作るときは",
+      "right": "大きめの文字",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 12,
+      "left": "きは大きめの",
+      "right": "文字にすると",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -7.0,
+      "plan_priority": -7.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 15,
+      "left": "きめの文字に",
+      "right": "するとか、内",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 20,
+      "left": "にするとか、",
+      "right": "内容は簡潔な",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": 0.01,
+      "plan_priority": 0.01,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 43,
+      "left": "言われますが",
+      "right": "まずは聞き手",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": 4.0,
+      "plan_priority": 4.0,
+      "complete_clause": true,
+      "chosen_cut": true,
+      "human_judgment": "natural"
+     },
+     {
+      "offset": 46,
+      "left": "ますがまずは",
+      "right": "聞き手の立場",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 50,
+      "left": "ずは聞き手の",
+      "right": "立場に意識を",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -9.0,
+      "plan_priority": -9.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 53,
+      "left": "き手の立場に",
+      "right": "意識を向けま",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -6.0,
+      "plan_priority": -6.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 56,
+      "left": "立場に意識を",
+      "right": "向けましょう",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -8.0,
+      "plan_priority": -8.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     }
+    ],
+    "chosen_cuts": [
+     43
+    ],
+    "cues": [
+     {
+      "text": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われますが",
+      "chars": 43,
+      "seconds": 7.478,
+      "cue_exceeds_max_chars": true,
+      "cue_exceeds_max_seconds": false
+     },
+     {
+      "text": "まずは聞き手の立場に意識を向けましょう",
+      "chars": 19,
+      "seconds": 2.447,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     }
+    ],
+    "whole_sentence_kept": false,
+    "cuts_removed_vs_baseline": [],
+    "cuts_added_vs_baseline": []
+   },
+   {
+    "step": "range_extra",
+    "excluded_offsets": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41
+    ],
+    "branch": "dynamic_programming",
+    "planner_called": true,
+    "boundaries_after_filter": [
+     {
+      "offset": 3,
+      "left": "資料を",
+      "right": "作るときは大",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 5,
+      "left": "資料を作る",
+      "right": "ときは大きめ",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -5.0,
+      "plan_priority": -5.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 8,
+      "left": "を作るときは",
+      "right": "大きめの文字",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -2.0,
+      "plan_priority": -2.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 12,
+      "left": "きは大きめの",
+      "right": "文字にすると",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -7.0,
+      "plan_priority": -7.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 15,
+      "left": "きめの文字に",
+      "right": "するとか、内",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 20,
+      "left": "にするとか、",
+      "right": "内容は簡潔な",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": 0.01,
+      "plan_priority": 0.01,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 43,
+      "left": "言われますが",
+      "right": "まずは聞き手",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": 4.0,
+      "plan_priority": 4.0,
+      "complete_clause": true,
+      "chosen_cut": true,
+      "human_judgment": "natural"
+     },
+     {
+      "offset": 46,
+      "left": "ますがまずは",
+      "right": "聞き手の立場",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -4.0,
+      "plan_priority": -4.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 50,
+      "left": "ずは聞き手の",
+      "right": "立場に意識を",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -9.0,
+      "plan_priority": -9.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 53,
+      "left": "き手の立場に",
+      "right": "意識を向けま",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -6.0,
+      "plan_priority": -6.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     },
+     {
+      "offset": 56,
+      "left": "立場に意識を",
+      "right": "向けましょう",
+      "safe": true,
+      "candidate_for_plan": true,
+      "priority": -8.0,
+      "plan_priority": -8.0,
+      "complete_clause": false,
+      "chosen_cut": false,
+      "human_judgment": null
+     }
+    ],
+    "chosen_cuts": [
+     43
+    ],
+    "cues": [
+     {
+      "text": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われますが",
+      "chars": 43,
+      "seconds": 7.478,
+      "cue_exceeds_max_chars": true,
+      "cue_exceeds_max_seconds": false
+     },
+     {
+      "text": "まずは聞き手の立場に意識を向けましょう",
+      "chars": 19,
+      "seconds": 2.447,
+      "cue_exceeds_max_chars": false,
+      "cue_exceeds_max_seconds": false
+     }
+    ],
+    "whole_sentence_kept": false,
+    "cuts_removed_vs_baseline": [],
+    "cuts_added_vs_baseline": []
+   }
+  ]
+ }
+]

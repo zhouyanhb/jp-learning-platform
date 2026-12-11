@@ -43,6 +43,10 @@ class CaseResult:
     shadow_reason: str | None = None
     shadow_reference_agreement: bool | None = None
     known_gap: str | None = None
+    applied: bool | None = None
+    policy_passed: bool | None = None
+    application_mode: str = ""
+    application_mode_basis: str = ""
 
 
 # Where the official path stopped for this target. These describe what the
@@ -88,24 +92,26 @@ def evaluate_cases(
     optionally ``sentence_index``), otherwise it fails as ``ambiguous_location``.
 
     When input_artifact is provided, locate in the input and verify the output
-    against all accepted decisions. The CLI always requires both artifacts.
+    against actually applied decisions. The CLI always requires both artifacts.
     Without input_artifact, legacy callers use output-only best-effort matching.
     The artifact's sentences are the stage *output*, so after a replacement the
     original fragment is gone: a ``replace`` case is also searched for with the
     corrected text. Decisions refer to the pre-correction sentence, so the
-    located offset is mapped back by the length change of the accepted
+    located offset is mapped back by the length change of the applied
     decisions before it, then matched to ``target_start`` exactly. A decision
     for the same surface at another position is never attributed to the case.
     Several decisions at one position fail as ``ambiguous``.
 
     A ``keep`` case passes when the surface was not replaced (including when no
-    decision exists). A ``replace`` case passes only when a decision accepted
-    exactly ``expected_text``. A case that cannot be located fails with
+    decision exists). A ``replace`` case passes only when a decision actually applied
+    exactly ``expected_text``; policy_passed separately reports the selection. A case that cannot be located fails with
     ``sentence_not_found``, so missing coverage is never silent.
     """
+    from jp_learning_platform.homophone_artifact_mode import artifact_application_view
+    resolved_decisions, application = artifact_application_view(artifact)
     document = artifact["context"]["document"]  # type: ignore[index]
     data = artifact["data"]  # type: ignore[index]
-    decisions = list(data["decisions"])  # type: ignore[index]
+    decisions = resolved_decisions  # type: ignore[index]
     audits = list(data.get("candidate_generation_audits", ()))  # type: ignore[union-attr]
     results: list[CaseResult] = []
     source_document = input_artifact["context"]["document"] if input_artifact is not None else document
@@ -144,9 +150,9 @@ def evaluate_cases(
                 continue
             original = source_segment["sentences"][sentence_index]["text"]
             output = output_segment["sentences"][sentence_index]["text"]
-            accepted_items = sorted((x for x in in_sentence if x["accepted"]), key=lambda x: x["target_start"], reverse=True)
+            applied_items = sorted((x for x in in_sentence if x["applied"]), key=lambda x: x["target_start"], reverse=True)
             rebuilt = original
-            for item in accepted_items:
+            for item in applied_items:
                 start, end = item["target_start"], item["target_end"]
                 if original[start:end] != item["original_text"]:
                     rebuilt = None
@@ -167,10 +173,13 @@ def evaluate_cases(
         decision = matching[0]
         accepted = bool(decision["accepted"])
         selected = str(decision["selected_text"])
+        applied = decision["applied"]
         if expected == "keep":
-            passed = not accepted or selected == surface
+            policy_passed = not accepted or selected == surface
+            passed = not applied or selected == surface
         else:
-            passed = accepted and selected == str(case["expected_text"])
+            policy_passed = accepted and selected == str(case["expected_text"])
+            passed = applied and selected == str(case["expected_text"])
         dependency_reason = decision.get("dependency_reason")
         results.append(
             CaseResult(
@@ -186,8 +195,14 @@ def evaluate_cases(
                 dependency_reason is not None,
                 None if dependency_reason is None else str(dependency_reason),
                 audit_reason,
+                applied=applied,
+                policy_passed=policy_passed,
             )
         )
+    results = [replace(result, application_mode=application["application_mode"],
+                       application_mode_basis=application["application_mode_basis"],
+                       policy_passed=(result.expected == "keep" if result.status == "no_decision" else result.policy_passed))
+               for result in results]
     if shadow_report is not None:
         results = list(_attach_shadow_results(results, cases, source_document, shadow_report))
     return tuple(results)
@@ -293,7 +308,7 @@ def _source_offset(decisions: Sequence[Mapping[str, object]], offset: int) -> in
     for item in sorted(decisions, key=lambda d: d["target_start"]):  # type: ignore[arg-type, return-value]
         if int(item["target_start"]) + shift >= offset:  # type: ignore[arg-type]
             break
-        if item["accepted"]:
+        if item.get("applied", item["accepted"]):
             shift += len(str(item["selected_text"])) - len(str(item["original_text"]))
     return offset - shift
 
@@ -318,7 +333,9 @@ def _audit_reason(
 
 def _stage_of(decision: Mapping[str, object], surface: str) -> str:
     if decision["accepted"]:
-        return STAGE_REPLACED if decision["selected_text"] != surface else STAGE_KEPT
+        if decision["selected_text"] == surface:
+            return STAGE_KEPT
+        return STAGE_REPLACED if decision.get("applied", True) else "selected_not_applied"
     reason = str(decision.get("reason"))
     if decision.get("dependency_reason") is not None:
         return STAGE_DEPENDENCY_REJECTED
@@ -354,6 +371,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         sys.stdout.write(
             f"FORMAL_{'PASS' if result.passed else 'FAIL'} {result.case_id} "
             f"expected={result.expected} status={result.status} stage={result.stage} "
+            f"mode={result.application_mode} applied={result.applied} policy_passed={result.policy_passed} "
             f"accepted={result.accepted} selected={result.selected_text} "
             f"reason={result.reason} review={result.review_required} "
             f"dependency_checked={result.dependency_checked} "
@@ -362,7 +380,10 @@ def main(argv: Sequence[str] | None = None) -> int:
             f"shadow_reason={result.shadow_reason} shadow_reference_agreement={result.shadow_reference_agreement} "
             f"known_gap={result.known_gap}\n"
         )
+    compared_policy = [r for r in results if r.policy_passed is not None]
+    sys.stdout.write(f"Policy selection label agreement: {sum(r.policy_passed for r in compared_policy)}/{len(compared_policy)} compared; not applied text or independently verified correctness\n")
     failed = sum(1 for result in results if not result.passed)
+    sys.stdout.write("PASS/FAIL evaluates actual application against supplied labels; policy_passed evaluates selection, not correctness.\n")
     sys.stdout.write(f"Formal reference agreement: {len(results) - failed}/{len(results)} passed\n")
     if shadow is not None:
         from collections import Counter

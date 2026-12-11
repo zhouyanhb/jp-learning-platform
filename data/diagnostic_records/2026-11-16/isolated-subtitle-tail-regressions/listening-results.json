@@ -1,0 +1,107 @@
+{
+  "scope": "仅比较三个已试听点；未报告的串音记为未知，未估计最早可用点或安全范围。正式字幕未修改。",
+  "items": [
+    {
+      "case": "T01",
+      "label": "A",
+      "variant": "replay",
+      "left": [
+        422.433,
+        425.41
+      ],
+      "right": [
+        426.223,
+        427.84
+      ],
+      "source_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+      "clip_sha256": "78a107a7f5a26ed7293172e41c564b12fe1a3fc8478ff0c4bec8d49ca49b38c1",
+      "tail_feedback": "完整",
+      "tail_contains_next": false
+    },
+    {
+      "case": "T01",
+      "label": "B",
+      "variant": "original",
+      "left": [
+        422.433,
+        425.4
+      ],
+      "right": [
+        426.223,
+        427.84
+      ],
+      "source_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+      "clip_sha256": "e355da6132deee501ee5464dbc7c1685c95220e0ab705a313163c37c29782f55",
+      "tail_feedback": "す可辨，收尾偏急",
+      "tail_contains_next": null
+    },
+    {
+      "case": "T01",
+      "label": "C",
+      "variant": "reviewed",
+      "left": [
+        422.433,
+        425.52
+      ],
+      "right": [
+        426.223,
+        427.84
+      ],
+      "source_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+      "clip_sha256": "8be6d63bc2ddf17071fb479dd24f21d13ac2a3940506519eb4d4a9b2491f381f",
+      "tail_feedback": "完整",
+      "tail_contains_next": false
+    },
+    {
+      "case": "T02",
+      "label": "A",
+      "variant": "reviewed",
+      "left": [
+        1863.942,
+        1867.039
+      ],
+      "right": [
+        1869.107,
+        1872.26
+      ],
+      "source_sha256": "e4b312d459d46bcb213b6f8f9c692ddab0f84b60bc6d404ac0a3d5c7ed983c09",
+      "clip_sha256": "d15041d44162eac35a99a6f66ab9af5be8ac8f170b9fccc8a395eeb9a60fa94e",
+      "tail_feedback": "完整",
+      "tail_contains_next": false
+    },
+    {
+      "case": "T02",
+      "label": "B",
+      "variant": "original",
+      "left": [
+        1863.942,
+        1866.919
+      ],
+      "right": [
+        1869.107,
+        1872.26
+      ],
+      "source_sha256": "e4b312d459d46bcb213b6f8f9c692ddab0f84b60bc6d404ac0a3d5c7ed983c09",
+      "clip_sha256": "d5ac6bfabdb8b693b62b55ec3450eff5e72fa09c5fdbc61639c56531bbe0318c",
+      "tail_feedback": "ね略短",
+      "tail_contains_next": null
+    },
+    {
+      "case": "T02",
+      "label": "C",
+      "variant": "replay",
+      "left": [
+        1863.942,
+        1866.929
+      ],
+      "right": [
+        1869.107,
+        1872.26
+      ],
+      "source_sha256": "e4b312d459d46bcb213b6f8f9c692ddab0f84b60bc6d404ac0a3d5c7ed983c09",
+      "clip_sha256": "3b0ac523c413f699a368d01343f81952025dd4338658e8a832c3f8b3632c13be",
+      "tail_feedback": "ね略短",
+      "tail_contains_next": null
+    }
+  ]
+}

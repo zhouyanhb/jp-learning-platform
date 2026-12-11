@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "purpose": "Read-only diagnostic evidence, not production correction catalog",
+  "records": [
+    {
+      "id": "2025-12-okage-wording",
+      "input_artifact_sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+      "segment_position": 29,
+      "sentence_index": 0,
+      "target_start": 37,
+      "target_end": 39,
+      "source_sentence": "店長ランチのお客様まだたくさんお並びですね 昨日ネットに店の紹介記事が出たお金かもね",
+      "original_text": "お金",
+      "confirmed_text": "おかげ",
+      "confirmation_scope": "wording",
+      "evidence": {
+        "source": "data/reviewed_transcript_corrections/2025-12-okage-reference.md",
+        "quote": "确认，按「おかげ」修正",
+        "limitation": "This is human text evidence only, not timing/speaker confirmation. Current input binding is explicit by saved context; historical audio byte identity is not independently proven."
+      }
+    },
+    {
+      "id": "2025-12-zennen-heard-word",
+      "input_artifact_sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+      "segment_position": 67,
+      "sentence_index": 0,
+      "target_start": 0,
+      "target_end": 2,
+      "source_sentence": "前年のデータが含まれていませんね",
+      "original_text": "前年",
+      "confirmed_text": "前年",
+      "confirmation_scope": "heard_word",
+      "evidence": {
+        "source": "data/homophone_confirmation_evidence/2025-12-zennen.md",
+        "quote": "前年（ぜんねん）",
+        "limitation": "This is human text evidence only, not timing/speaker confirmation. Current input binding is explicit by saved context; historical audio byte identity is not independently proven."
+      }
+    }
+  ]
+}

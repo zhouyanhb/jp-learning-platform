@@ -96,3 +96,30 @@ Install only this optional capability with:
 ```console
 python3.12 -m pip install -e '.[word-normalization]'
 ```
+
+### Source-gap playback projection (2026-11-22)
+
+An experiment changed exact-boundary learning-word starts to the following
+source onset. Although cue47's onset passed listening, this changed pause scores
+and moved one display cut to an explicitly user-rejected location. That
+normalizer change was reverted; its patch, tests and rejection evidence remain
+under `output/word-onset-gap-fix-2026-11-22/`.
+
+The replacement operates only after the builder has selected and padded its
+cues. It preserves the planner's inputs, every text cut and every endpoint.
+For an internal cue start still at or before the preceding source token's end,
+require exact source-text correspondence, an exact source-token start at the
+cut, and a positive source gap. Project into that gap using the midpoint of the
+preceding learning unit's end and the following source onset. Already-in-gap,
+within-token, mismatched, overlapping or too-short results remain unchanged.
+It changes no syntax rules, weights or case-specific production exceptions.
+
+Two-recording replay retained all cuts/endpoints and unchanged normalized words:
+2025-07 adjusted 14 playback starts; 2025-12 adjusted 11. The rejected offset39
+is absent and existing offset20 retained. Cue47's start is again 220.5055 s,
+identical to the user-confirmed complete onset with no preceding speech.
+Other adjusted starts have not all been listened to. The end stays 224.598 s,
+a confirmed trailing-bleed issue requiring separate work. Both recordings passed
+validation and JSON/SRT diagnostic export; formal outputs were not overwritten.
+See `playback-only-report.json` and `playback-only-export-verification.json` in
+the evidence directory. Builder helper/source identity invalidates old caches.

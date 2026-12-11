@@ -1,0 +1,357 @@
+{
+  "scope": "01/02 descriptive onset counts only; no audio, no H1/H2 decision; thresholds are descriptive",
+  "matching": "If equal counts and identical ordered text, pair by order. If equal counts with exactly one text mismatch, same-position mismatch is text_changed. Otherwise only exact text unique on both sides, retaining monotonic anchors; no fuzzy matching. Unresolved pairs are excluded.",
+  "valid_unit": "first nonempty unit containing a Unicode letter or number; leading whitespace/punctuation/symbol-only units skipped; all such skips are counted",
+  "strict_thresholds": "Decimal(str(end))-Decimal(str(start)) <0.050 and confidence <0.1; missing data excluded from all three flags",
+  "script_sha256": "a4c8941299f0cb970c975d4b37e4a212435d3bacd69083a1199fb050d2ee96e4",
+  "git_commit": "59a5525916dde5e26dec679e156c2176d88b88e1",
+  "recordings": [
+    {
+      "recording": "2010-07",
+      "coverage": "first15m derived audio",
+      "inputs": [
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/holdout-2010-07-current/.work/20261107_182803_892791/2010-07-first15m/01_whisper.json",
+          "sha256": "0c4e06da0b4c88bc3a0d23637fd53da2a91dfb004d4880334b4c5e6279e421f0",
+          "stage": "whisper",
+          "run_name": "20261107_182803_892791"
+        },
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/holdout-2010-07-current/.work/20261107_182803_892791/2010-07-first15m/02_align.json",
+          "sha256": "a78e494da14ad74afa280d8a5077c796a2017fd98e324ed6f87b707c7e32122b",
+          "stage": "whisperx-alignment",
+          "run_name": "20261107_182803_892791"
+        }
+      ],
+      "input_segments": 139,
+      "aligned_segments": 139,
+      "matching_mode": "ordered_equal_text_with_at_most_one_reported_change",
+      "aligned_segments_without_match": 0,
+      "counts": {
+        "matched_pairs": 139,
+        "skipped_empty_units": 0,
+        "skipped_punctuation_or_symbol_units": 0,
+        "single_character": 139,
+        "assessable": 139,
+        "duration_lt_50ms": 7,
+        "confidence_lt_point1": 5,
+        "both": 5
+      },
+      "delta_n": 139,
+      "onset_delta_seconds_quantiles": {
+        "0": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.1515,
+        "0.5": 0.261,
+        "0.75": 0.335,
+        "0.95": 0.7077,
+        "1": 1.942
+      },
+      "rows_file": "2010-07-rows.json"
+    },
+    {
+      "recording": "2013-07",
+      "coverage": "whole saved artifact, not proof of complete ASR coverage",
+      "inputs": [
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2013年07月N2听力/01_whisper.json",
+          "sha256": "e7aab487595ea39d12ad5926f6e15110841a9b47509b7d1977e6c8d7fa7a3f80",
+          "stage": "whisper",
+          "run_name": "20261106_222800_946972"
+        },
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2013年07月N2听力/02_align.json",
+          "sha256": "e61abf382cdcc5a6d97230e0a52b22dc07b1b4636cddcdc06b05aa6ec0f72f4b",
+          "stage": "whisperx-alignment",
+          "run_name": "20261106_222800_946972"
+        }
+      ],
+      "input_segments": 393,
+      "aligned_segments": 397,
+      "matching_mode": "globally_unique_exact_text_monotonic",
+      "aligned_segments_without_match": 117,
+      "counts": {
+        "matched_pairs": 280,
+        "skipped_empty_units": 0,
+        "skipped_punctuation_or_symbol_units": 0,
+        "single_character": 280,
+        "assessable": 280,
+        "duration_lt_50ms": 22,
+        "confidence_lt_point1": 15,
+        "both": 15,
+        "unmatched": 113
+      },
+      "delta_n": 280,
+      "onset_delta_seconds_quantiles": {
+        "0": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.201,
+        "0.5": 0.262,
+        "0.75": 0.343,
+        "0.95": 0.70685,
+        "1": 6.148
+      },
+      "rows_file": "2013-07-rows.json"
+    },
+    {
+      "recording": "2018-07",
+      "coverage": "whole saved artifact, not proof of complete ASR coverage",
+      "inputs": [
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/01_whisper.json",
+          "sha256": "19627393d6e395fd3d3937486a4fd0e99d190ba7f6819fe53b5c996e969a00ca",
+          "stage": "whisper",
+          "run_name": "20261106_222800_946972"
+        },
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/02_align.json",
+          "sha256": "7a27f3d603660f1fa6924978d050606211b795c869d39339796e622fbd54e5dd",
+          "stage": "whisperx-alignment",
+          "run_name": "20261106_222800_946972"
+        }
+      ],
+      "input_segments": 376,
+      "aligned_segments": 376,
+      "matching_mode": "ordered_equal_text_with_at_most_one_reported_change",
+      "aligned_segments_without_match": 0,
+      "counts": {
+        "matched_pairs": 376,
+        "skipped_empty_units": 0,
+        "skipped_punctuation_or_symbol_units": 0,
+        "single_character": 376,
+        "assessable": 376,
+        "duration_lt_50ms": 32,
+        "confidence_lt_point1": 25,
+        "both": 25
+      },
+      "delta_n": 376,
+      "onset_delta_seconds_quantiles": {
+        "0": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.1955,
+        "0.5": 0.281,
+        "0.75": 0.363,
+        "0.95": 0.84425,
+        "1": 33.209
+      },
+      "rows_file": "2018-07-rows.json"
+    },
+    {
+      "recording": "2021-12",
+      "coverage": "whole saved artifact, not proof of complete ASR coverage",
+      "inputs": [
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/01_whisper.json",
+          "sha256": "6e58873839b857389103e92bbbb8ac72909e80e53128dfe555d80aa94c34e79d",
+          "stage": "whisper",
+          "run_name": "20261106_222800_946972"
+        },
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/02_align.json",
+          "sha256": "73191465db042f2b0cadc24c31acad491546b11bee687082f39502b6015d8127",
+          "stage": "whisperx-alignment",
+          "run_name": "20261106_222800_946972"
+        }
+      ],
+      "input_segments": 392,
+      "aligned_segments": 392,
+      "matching_mode": "ordered_equal_text_with_at_most_one_reported_change",
+      "aligned_segments_without_match": 0,
+      "counts": {
+        "matched_pairs": 392,
+        "skipped_empty_units": 0,
+        "skipped_punctuation_or_symbol_units": 0,
+        "single_character": 392,
+        "assessable": 392,
+        "duration_lt_50ms": 37,
+        "confidence_lt_point1": 29,
+        "both": 29
+      },
+      "delta_n": 392,
+      "onset_delta_seconds_quantiles": {
+        "0": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.181,
+        "0.5": 0.262,
+        "0.75": 0.38425,
+        "0.95": 0.86245,
+        "1": 24.238
+      },
+      "rows_file": "2021-12-rows.json"
+    },
+    {
+      "recording": "2023-12",
+      "coverage": "whole saved artifact, not proof of complete ASR coverage",
+      "inputs": [
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/01_whisper.json",
+          "sha256": "5850153d84e504b9d918c506680fe41c8155931ab889dcd58d8b4624a44ebfaa",
+          "stage": "whisper",
+          "run_name": "20261107_094821_958959"
+        },
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/02_align.json",
+          "sha256": "e71065a451ff089c71dac1d91df105c97664eb80d65dd2e0206c9ff9431ad428",
+          "stage": "whisperx-alignment",
+          "run_name": "20261107_094821_958959"
+        }
+      ],
+      "input_segments": 330,
+      "aligned_segments": 330,
+      "matching_mode": "ordered_equal_text_with_at_most_one_reported_change",
+      "aligned_segments_without_match": 0,
+      "counts": {
+        "matched_pairs": 330,
+        "skipped_empty_units": 0,
+        "skipped_punctuation_or_symbol_units": 0,
+        "single_character": 330,
+        "assessable": 330,
+        "duration_lt_50ms": 48,
+        "confidence_lt_point1": 46,
+        "both": 46
+      },
+      "delta_n": 330,
+      "onset_delta_seconds_quantiles": {
+        "0": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.189,
+        "0.5": 0.263,
+        "0.75": 0.3365,
+        "0.95": 0.6539,
+        "1": 1.742
+      },
+      "rows_file": "2023-12-rows.json"
+    },
+    {
+      "recording": "2024-12",
+      "coverage": "whole saved artifact, not proof of complete ASR coverage",
+      "inputs": [
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/01_whisper.json",
+          "sha256": "15c83b9988877bff7e999cab87bc2d66dc725b179a1345544c7c6d9e71e94361",
+          "stage": "whisper",
+          "run_name": "20261106_222800_946972"
+        },
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/02_align.json",
+          "sha256": "eb241fd95cf2d699acaa138ef55ae90f3137dc84068e92f698d10fda4f86192c",
+          "stage": "whisperx-alignment",
+          "run_name": "20261106_222800_946972"
+        }
+      ],
+      "input_segments": 258,
+      "aligned_segments": 257,
+      "matching_mode": "globally_unique_exact_text_monotonic",
+      "aligned_segments_without_match": 12,
+      "counts": {
+        "matched_pairs": 245,
+        "skipped_empty_units": 0,
+        "skipped_punctuation_or_symbol_units": 0,
+        "single_character": 245,
+        "assessable": 245,
+        "duration_lt_50ms": 9,
+        "confidence_lt_point1": 5,
+        "both": 5,
+        "unmatched": 13
+      },
+      "delta_n": 245,
+      "onset_delta_seconds_quantiles": {
+        "0": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.121,
+        "0.5": 0.241,
+        "0.75": 0.301,
+        "0.95": 0.859,
+        "1": 1.143
+      },
+      "rows_file": "2024-12-rows.json"
+    },
+    {
+      "recording": "2025-07",
+      "coverage": "whole saved artifact, not proof of complete ASR coverage",
+      "inputs": [
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/01_whisper.json",
+          "sha256": "2726d609a06f59b68aae70d64dcdf31affd06925f80056c75bf6ab443ab5a19a",
+          "stage": "whisper",
+          "run_name": "20261106_222800_946972"
+        },
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/02_align.json",
+          "sha256": "edeeb52cccab41228999fa611901d3b1f23605cf8bedb0aa82d77c1add77543d",
+          "stage": "whisperx-alignment",
+          "run_name": "20261106_222800_946972"
+        }
+      ],
+      "input_segments": 401,
+      "aligned_segments": 401,
+      "matching_mode": "ordered_equal_text_with_at_most_one_reported_change",
+      "aligned_segments_without_match": 0,
+      "counts": {
+        "matched_pairs": 401,
+        "skipped_empty_units": 0,
+        "skipped_punctuation_or_symbol_units": 0,
+        "single_character": 400,
+        "assessable": 400,
+        "duration_lt_50ms": 34,
+        "confidence_lt_point1": 29,
+        "both": 29,
+        "text_changed": 1
+      },
+      "delta_n": 400,
+      "onset_delta_seconds_quantiles": {
+        "0": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.161,
+        "0.5": 0.281,
+        "0.75": 0.483,
+        "0.95": 0.8259,
+        "1": 1.31
+      },
+      "rows_file": "2025-07-rows.json"
+    },
+    {
+      "recording": "2025-12",
+      "coverage": "whole saved artifact, not proof of complete ASR coverage",
+      "inputs": [
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/01_whisper.json",
+          "sha256": "de68644fbcd38fb2122ae05d75b3094e31a5c674c5b208455ce50ea7f5a3b028",
+          "stage": "whisper",
+          "run_name": "20261108_110125_019792"
+        },
+        {
+          "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/02_align.json",
+          "sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+          "stage": "whisperx-alignment",
+          "run_name": "20261108_110125_019792"
+        }
+      ],
+      "input_segments": 361,
+      "aligned_segments": 361,
+      "matching_mode": "ordered_equal_text_with_at_most_one_reported_change",
+      "aligned_segments_without_match": 0,
+      "counts": {
+        "matched_pairs": 361,
+        "skipped_empty_units": 0,
+        "skipped_punctuation_or_symbol_units": 0,
+        "single_character": 361,
+        "assessable": 361,
+        "duration_lt_50ms": 58,
+        "confidence_lt_point1": 49,
+        "both": 49
+      },
+      "delta_n": 361,
+      "onset_delta_seconds_quantiles": {
+        "0": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.181,
+        "0.5": 0.262,
+        "0.75": 0.443,
+        "0.95": 0.628,
+        "1": 14.029
+      },
+      "rows_file": "2025-12-rows.json"
+    }
+  ]
+}

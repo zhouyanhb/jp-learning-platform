@@ -1,0 +1,25 @@
+{
+  "audio": {
+    "path": "/Users/vicky/code/language/jp-learning-platform/input/source/2025年12月N2听力.mp3",
+    "sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc"
+  },
+  "cue_text": "あの完成した花瓶を宅配で送っていただきたいんですが",
+  "original_start_seconds": 135.881,
+  "original_end_seconds": 138.92,
+  "reviewed_start_seconds": 135.0,
+  "reviewed_clip_sha256": "5e1b113853dfc0037a9440b7c6e3492050db0d110dde7f896257e0bd85db4edc",
+  "reviewed_clip_start_seconds": 135.0,
+  "reviewed_clip_end_seconds": 138.92,
+  "user_confirmation": "完整，没有带入上一句",
+  "rejected_starts": [
+    {
+      "start_seconds": 135.881,
+      "reply": "开头不完整"
+    },
+    {
+      "start_seconds": 135.74,
+      "reply": "仍然漏掉开头"
+    }
+  ],
+  "evidence_scope": "user verified complete onset and no previous-speech intrusion at this cue only; tail and model word/sentence timings unverified"
+}

@@ -1153,7 +1153,11 @@
           "end": 5.979
         }
       ],
-      "duration": 5.979
+      "duration": 5.979,
+      "accepted_overflow_parts": [
+        "頭に浮かんだアイデアを自分の手で家具として完成させていくっていう過程が たまらないんです"
+      ],
+      "expectation_note": "Text-only exception: preserve the complete quoted/nominalized expression and following short predicate; 43 compact characters (44 with space) is not itself a failure. Retain original forbidden boundary and complete source/timing checks."
     },
     {
       "baseline_cue_index": 158,
@@ -2797,7 +2801,13 @@
       "expected_parts": [
         "市役所の国際課から日本に来たばかりの小学生に国の言葉で日本語を教えてくれる人は",
         "いないかって話が来たんです"
-      ]
+      ],
+      "alternative_parts": [
+        [
+          "市役所の国際課から日本に来たばかりの小学生に国の言葉で日本語を教えてくれる人はいないかって話が来たんです"
+        ]
+      ],
+      "expectation_note": "Original recorded plan remains a permitted text grouping; keeping this complete bounded sentence is also acceptable under completeness-first policy. This is not an audio confirmation or permission to exceed arbitrary configurations."
     },
     {
       "sentence_number": 117,
@@ -3148,7 +3158,15 @@
       "expected_parts": [
         "仕事があるので集中して一気に作ることは難しいしうまくできないと",
         "ストレスになることもあるんですけどやっぱり楽しいですね"
-      ]
+      ],
+      "alternative_parts": [
+        [
+          "仕事があるので集中して一気に作ることは難しいし",
+          "うまくできないとストレスになることもあるんですけど",
+          "やっぱり楽しいですね"
+        ]
+      ],
+      "expectation_note": "Text-only alternative at complete subordinate-clause endings: し / けど. Keep the conditional and consequence together. Neither alternative is a playback-boundary truth label."
     },
     {
       "sentence_number": 182,
@@ -3541,7 +3559,13 @@
       "expected_parts": [
         "温かなイラストや心にまっすぐ届く言葉で描かれた絵本は",
         "疲れた心をリラックスさせる効果があるという声が聞かれます"
-      ]
+      ],
+      "alternative_parts": [
+        [
+          "温かなイラストや心にまっすぐ届く言葉で描かれた絵本は疲れた心をリラックスさせる効果があるという声が聞かれます"
+        ]
+      ],
+      "expectation_note": "Original recorded plan remains a permitted text grouping; keeping this complete bounded sentence is also acceptable under completeness-first policy. This is not an audio confirmation or permission to exceed arbitrary configurations."
     },
     {
       "sentence_number": 214,

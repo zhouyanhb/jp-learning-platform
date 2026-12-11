@@ -1,0 +1,108 @@
+{
+  "scope": "Development expectations for quotation-range diagnostics. Cut offsets are Unicode code points. Span starts are inclusive and ends exclusive. Diagnostic controls record observed non-coverage, without a human judgment on cut acceptability. Known bad cuts are not passing builder regressions.",
+  "source": "docs/cut-review-quotation-shortlist-2026-11-11.md",
+  "cases": [
+    {
+      "recording": "2018-07",
+      "segment": 113,
+      "sentence_index": 0,
+      "text": "毎日の暮らしの中で言葉で不自由を感じることはありませんが職場ではまだまだ力が足りないなぁと感じる場面があり日本語教室で学ぶことはたくさんあると感じています",
+      "offset": 45,
+      "expect_quotation_protection": true,
+      "status": "known_bad_cut"
+    },
+    {
+      "recording": "2021-12",
+      "segment": 176,
+      "sentence_index": 0,
+      "text": "買い物をするときは店に行って自分の目で確かめてからしか買わないと言っていた 人も最近この方法を利用するようになってきたそうです",
+      "offset": 32,
+      "expect_quotation_protection": true,
+      "status": "known_bad_cut"
+    },
+    {
+      "recording": "2023-12",
+      "segment": 255,
+      "sentence_index": 0,
+      "text": "一部の子供だけ舞台に上がるより、客席からみんなが声を出して参加できるっていうのがいいですね",
+      "offset": 29,
+      "expect_quotation_protection": true,
+      "status": "known_bad_cut"
+    },
+    {
+      "recording": "2025-07",
+      "segment": 186,
+      "sentence_index": 0,
+      "text": "一緒に食事したり会話をする相手がいないと寂しいでしょうと言われることもありますが訪れる街を自分のペースで巡り美しい景色を静かに眺めていると穏やかな気分で過ごすことができるんです",
+      "offset": 20,
+      "expect_quotation_protection": true,
+      "status": "known_bad_cut"
+    },
+    {
+      "recording": "2024-12",
+      "segment": 70,
+      "sentence_index": 1,
+      "text": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われますがまずは聞き手の立場に意識を向けましょう",
+      "offset": 43,
+      "expect_quotation_protection": false,
+      "status": "confirmed_allowed_cut"
+    },
+    {
+      "recording": "2023-12",
+      "segment": 74,
+      "sentence_index": 1,
+      "text": "はい駅に近い方が来やすいと思いましてそれはいいんですが駐車場が子供連れだと車で来ようとする人も少なくないと思いますよ",
+      "offset": 18,
+      "expect_quotation_protection": false,
+      "status": "confirmed_speaker_turn",
+      "historical_display_cut": 27,
+      "rejected_span": [
+        0,
+        57
+      ],
+      "applies_to": "quotation_range_extraction_on_historical_unsplit_sentence",
+      "historical_display_cut_status": "unreviewed",
+      "note": "Current upstream sentence-boundary resolution separates this confirmed speaker turn in the recorded regression. This case does not assert a cut in current builder output."
+    },
+    {
+      "recording": "2018-07",
+      "segment": 113,
+      "sentence_index": 0,
+      "text": "毎日の暮らしの中で言葉で不自由を感じることはありませんが職場ではまだまだ力が足りないなぁと感じる場面があり日本語教室で学ぶことはたくさんあると感じています",
+      "offset": 28,
+      "expect_quotation_protection": false,
+      "status": "diagnostic_outside_span",
+      "applies_to": "quotation_range_extraction"
+    },
+    {
+      "recording": "2025-07",
+      "segment": 186,
+      "sentence_index": 0,
+      "text": "一緒に食事したり会話をする相手がいないと寂しいでしょうと言われることもありますが訪れる街を自分のペースで巡り美しい景色を静かに眺めていると穏やかな気分で過ごすことができるんです",
+      "offset": 52,
+      "expect_quotation_protection": false,
+      "status": "diagnostic_outside_span",
+      "applies_to": "quotation_range_extraction"
+    },
+    {
+      "recording": "2010-07",
+      "segment": 37,
+      "sentence_index": 0,
+      "text": "地震が来た時のために何かしとかなくちゃって思ってるんだけど、実際にどういうことをすればいいのかな",
+      "offset": 30,
+      "expect_quotation_protection": false,
+      "status": "diagnostic_outside_span",
+      "applies_to": "quotation_range_extraction"
+    },
+    {
+      "recording": "2025-12",
+      "segment": 101,
+      "sentence_index": 1,
+      "text": "もともと将来は指導者になりたいと思っていたので昨年大学院に入り競技を続けながらスポーツ心理学などを学んでいました",
+      "offset": 23,
+      "expect_quotation_protection": false,
+      "status": "diagnostic_outside_span",
+      "applies_to": "quotation_range_extraction"
+    }
+  ]
+}

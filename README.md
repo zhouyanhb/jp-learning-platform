@@ -62,6 +62,56 @@ audio can reuse existing Whisper and later-stage results. Use
 `--output-dir` only when a custom output directory is needed.
 WhisperX forced alignment is enabled by default; use `--disable-whisperx` only
 when word-level forced alignment is intentionally unavailable.
+Automatic subtitle tail extension is enabled by default for audio and video.
+Use `--disable-automatic-subtitle-tail` to turn it off for a run.
+Use `--automatic-subtitle-onset` to try earlier playback starts at separated
+subtitle boundaries. It requires `mfa` on PATH and the local `japanese_mfa`
+acoustic model, dictionary, and G2P model. It is off by default.
+A candidate must advance the start by 100–450 ms and retain at least 100 ms
+after the previous subtitle, both in batch alignment and in a separate alignment
+of the identical audio window and text. The later of the two starts is used.
+On supported POSIX MFA installations, one preloaded parent serves both batch
+alignment and separate checks. `JP_MFA_ONSET_CONCURRENCY` sets the maximum
+number of fresh child processes (integer 1–16, default 2). Any completed job
+frees a slot immediately; a failed job stops further scheduling. Invalid settings
+are rejected at onset stage entry, including when no candidates exist. The parsed
+limit is included in cache identity and recorded as `mfa.concurrency`. This is a
+configured upper bound for worker mode; CLI fallback remains sequential.
+Each alignment retains its own corpus and alignment state. Worker startup
+failures fall back to sequential CLI calls. Stage data records the mode,
+fallback reason, and startup, batch, and check timings. Full pronunciation
+dictionaries are retained. Separate alignment adds processing time and can
+reject useful advances near the 100 ms cutoff. The two runs use the same model
+and can share errors.
+MFA subprocesses use `PYTHONHASHSEED=0`, overriding any inherited hash seed for
+those processes to stabilize corpus ordering. The seed is recorded in stage
+data and included in cache identity. Model feature parameters are preserved.
+Read-only MFA reproducibility diagnostics are available through
+`PYTHONPATH=src python -m experiments.compare_mfa_runs --help`.
+New runs record the current hash seed and condition C's one-shot preloaded worker
+backend. Historical reports retain their registered settings in `--compare-only`.
+
+MFA onset artifacts also include `data.mfa.job_profiles`: per-job wall-clock
+measurements for setup, dictionary loading, feature generation, alignment,
+analysis and export. `inclusive_seconds` includes nested steps;
+`exclusive_seconds` subtracts instrumented child steps. Do not sum inclusive
+measurements or treat concurrent job totals as stage elapsed time. Unavailable
+hooks and CLI fallback are explicitly marked. These measurements do not change
+alignment parameters or onset eligibility.
+
+Each job also records CPU deltas for the alignment process and its reaped
+subprocesses. These are not phase attribution or proof of I/O waiting.
+Set `JP_MFA_ONSET_PROFILE=1` to collect `profile.pstats` and a cumulative top-60
+function ranking (adds overhead; do not use profiled times for speed claims).
+Set `JP_MFA_ONSET_DIAGNOSTICS=<directory>` to retain timing, profiles and logs
+in a unique session directory, including failures, before temporary cleanup.
+Log subdirectories are preserved. The retained path is printed to stderr and
+included in successful stage artifacts. Persistence is best effort; a forced
+process kill can leave incomplete diagnostics. Without this setting, detailed
+files remain temporary; `data.mfa.job_profiles` still retains task summaries.
+CLI fallback has no method-level or CPU profile and is explicitly marked
+unavailable. Cached stages do not rerun diagnostics.
+
 
 During transcription, the command reports the current file and pipeline stage
 to stderr. Per-stage JSON artifacts are saved under

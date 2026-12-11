@@ -1,0 +1,1227 @@
+{
+  "scope": "Read-only offline shadow observations on selected, previously seen cases; not an accuracy or recall estimate.",
+  "samples": "data/speaker_turn_evaluation/diagnostic-v1.json",
+  "samples_sha256": "78f95a65330df4b46df9672c6f8afc6640e0db93cd77fbcffe261a115959fcd6",
+  "script_sha256": "51225676b3d8710bc2b9fb82183524f752f05718eb6d7101cbf0524bb9bd68e2",
+  "model": "pyannote/speaker-diarization-3.1",
+  "model_files_sha256": {
+    "pyannote/speaker-diarization-3.1/config.yaml": "04ad9cd59a93c3a7c754200ecc9e1c4ba87bf1657ef8a4debf7555e711daeeda",
+    "pyannote/segmentation-3.0/pytorch_model.bin": "da85c29829d4002daedd676e012936488234d9255e65e86dfab9bec6b1729298",
+    "pyannote/wespeaker-voxceleb-resnet34-LM/pytorch_model.bin": "366edf44f4c80889a3eb7a9d7bdf02c4aede3127f7dd15e274dcdb826b143c56"
+  },
+  "versions": {
+    "torch": "2.8.0",
+    "pyannote": "3.3.2"
+  },
+  "context_seconds_each_side": 8,
+  "comparison_windows_relative_to_model_boundary": [
+    [
+      -1.5,
+      -0.15
+    ],
+    [
+      0.15,
+      1.5
+    ]
+  ],
+  "diagnostic_min_model_speech_seconds": 0.35,
+  "diagnostic_min_dominant_fraction": 0.8,
+  "elapsed_seconds": 63.22,
+  "counts": {
+    "total": 18,
+    "expected_different_speakers": 12,
+    "observed_different_speakers": 9,
+    "failed": 0,
+    "agreed": 13,
+    "observed_uncertain": 2,
+    "observed_same_speaker": 7,
+    "disagreed": 3,
+    "expected_same_speaker": 6
+  },
+  "cases": [
+    {
+      "id": "reference-2021-01",
+      "recording": "2021",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "捨てるのもったいなくて",
+      "right": "この間大学の掲示板",
+      "boundary_approx_seconds": 389.83,
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "status": "ok",
+      "context_start": 381.83,
+      "context_end": 397.83,
+      "left_window": [
+        388.33,
+        389.68
+      ],
+      "right_window": [
+        389.98,
+        391.33
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 0.968
+      },
+      "right_overlap": {
+        "SPEAKER_00": 0.099,
+        "SPEAKER_01": 0.88
+      },
+      "observation": "different_speakers",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 382.013,
+          "end_seconds": 384.038,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 384.477,
+          "end_seconds": 385.489,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 386.147,
+          "end_seconds": 388.29,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 388.712,
+          "end_seconds": 390.079,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 390.45,
+          "end_seconds": 397.808,
+          "speaker": "SPEAKER_01"
+        }
+      ]
+    },
+    {
+      "id": "reference-2025-07-02",
+      "recording": "2025-07",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "ポスターを掲示してもらって",
+      "right": "それもいいですが",
+      "boundary_approx_seconds": 2397.7,
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "status": "ok",
+      "context_start": 2389.7,
+      "context_end": 2405.7,
+      "left_window": [
+        2396.2,
+        2397.55
+      ],
+      "right_window": [
+        2397.85,
+        2399.2
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_00": 0.133,
+        "SPEAKER_01": 0.947
+      },
+      "observation": "different_speakers",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 2389.731,
+          "end_seconds": 2390.659,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 2390.912,
+          "end_seconds": 2397.983,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 2398.253,
+          "end_seconds": 2404.125,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 2404.378,
+          "end_seconds": 2405.07,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 2405.425,
+          "end_seconds": 2405.678,
+          "speaker": "SPEAKER_01"
+        }
+      ]
+    },
+    {
+      "id": "reference-2025-12-03",
+      "recording": "2025-12",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "いただきたいんですが",
+      "right": "では会計後",
+      "boundary_approx_seconds": 138.92,
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "status": "ok",
+      "context_start": 130.92,
+      "context_end": 146.92,
+      "left_window": [
+        137.42,
+        138.77
+      ],
+      "right_window": [
+        139.07,
+        140.42
+      ],
+      "left_overlap": {
+        "SPEAKER_01": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_01": 0.065,
+        "SPEAKER_00": 0.762
+      },
+      "observation": "different_speakers",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 130.951,
+          "end_seconds": 133.533,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 133.955,
+          "end_seconds": 134.714,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 135.102,
+          "end_seconds": 135.524,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 136.081,
+          "end_seconds": 139.135,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 139.658,
+          "end_seconds": 142.105,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 142.308,
+          "end_seconds": 144.89,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 145.632,
+          "end_seconds": 146.003,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 146.611,
+          "end_seconds": 146.898,
+          "speaker": "SPEAKER_01"
+        }
+      ]
+    },
+    {
+      "id": "reference-2025-12-04",
+      "recording": "2025-12",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "うん",
+      "right": "まずはパンフレット",
+      "boundary_approx_seconds": 264.713,
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "status": "ok",
+      "context_start": 256.713,
+      "context_end": 272.713,
+      "left_window": [
+        263.213,
+        264.563
+      ],
+      "right_window": [
+        264.863,
+        266.213
+      ],
+      "left_overlap": {
+        "SPEAKER_01": 0.467,
+        "SPEAKER_00": 0.286
+      },
+      "right_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "observation": "uncertain",
+      "agrees_with_reference": null,
+      "turns": [
+        {
+          "start_seconds": 257.605,
+          "end_seconds": 260.338,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 260.71,
+          "end_seconds": 261.334,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 261.773,
+          "end_seconds": 263.68,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 263.815,
+          "end_seconds": 264.101,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 264.675,
+          "end_seconds": 266.835,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 267.19,
+          "end_seconds": 269.029,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 269.417,
+          "end_seconds": 271.577,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 272.033,
+          "end_seconds": 272.691,
+          "speaker": "SPEAKER_01"
+        }
+      ]
+    },
+    {
+      "id": "reference-2025-12-05",
+      "recording": "2025-12",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "はい",
+      "right": "資料の印刷",
+      "boundary_approx_seconds": 449.523,
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "status": "ok",
+      "context_start": 441.523,
+      "context_end": 457.523,
+      "left_window": [
+        448.023,
+        449.373
+      ],
+      "right_window": [
+        449.673,
+        451.023
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 0.804
+      },
+      "right_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "observation": "same_speaker",
+      "agrees_with_reference": false,
+      "turns": [
+        {
+          "start_seconds": 441.554,
+          "end_seconds": 448.439,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 448.709,
+          "end_seconds": 449.097,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 449.384,
+          "end_seconds": 455.847,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 456.488,
+          "end_seconds": 457.13,
+          "speaker": "SPEAKER_01"
+        }
+      ]
+    },
+    {
+      "id": "reference-2025-12-06",
+      "recording": "2025-12",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "かなと思って",
+      "right": "大野君は",
+      "boundary_approx_seconds": 862.791,
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "status": "ok",
+      "context_start": 854.791,
+      "context_end": 870.791,
+      "left_window": [
+        861.291,
+        862.641
+      ],
+      "right_window": [
+        862.941,
+        864.291
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.209
+      },
+      "right_overlap": {
+        "SPEAKER_01": 1.35
+      },
+      "observation": "different_speakers",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 854.822,
+          "end_seconds": 858.804,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 859.378,
+          "end_seconds": 862.5,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 862.736,
+          "end_seconds": 866.078,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 866.415,
+          "end_seconds": 867.09,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 867.563,
+          "end_seconds": 869.655,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 870.043,
+          "end_seconds": 870.769,
+          "speaker": "SPEAKER_01"
+        }
+      ]
+    },
+    {
+      "id": "reference-2025-12-07",
+      "recording": "2025-12",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "思いまして",
+      "right": "それで消滅",
+      "boundary_approx_seconds": 1000.599,
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "status": "ok",
+      "context_start": 992.599,
+      "context_end": 1008.599,
+      "left_window": [
+        999.099,
+        1000.449
+      ],
+      "right_window": [
+        1000.749,
+        1002.099
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.192
+      },
+      "right_overlap": {
+        "SPEAKER_01": 1.35
+      },
+      "observation": "different_speakers",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 992.63,
+          "end_seconds": 1000.291,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1000.544,
+          "end_seconds": 1007.581,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 1007.936,
+          "end_seconds": 1008.577,
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "reference-2021-08",
+      "recording": "2021",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "ああサッカーですか",
+      "right": "最近は友人",
+      "boundary_approx_seconds": 1415.691,
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "status": "ok",
+      "context_start": 1407.691,
+      "context_end": 1423.691,
+      "left_window": [
+        1414.191,
+        1415.541
+      ],
+      "right_window": [
+        1415.841,
+        1417.191
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.226
+      },
+      "right_overlap": {
+        "SPEAKER_01": 1.35
+      },
+      "observation": "different_speakers",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 1407.722,
+          "end_seconds": 1410.084,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 1410.726,
+          "end_seconds": 1413.139,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 1413.426,
+          "end_seconds": 1415.417,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1415.603,
+          "end_seconds": 1423.669,
+          "speaker": "SPEAKER_01"
+        }
+      ]
+    },
+    {
+      "id": "2021-same-phone",
+      "recording": "2021",
+      "relation": "same_speaker",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "山田さんから電話があって",
+      "right": "次のレッスンから",
+      "boundary_approx_seconds": 215.26,
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "status": "ok",
+      "context_start": 207.26,
+      "context_end": 223.26,
+      "left_window": [
+        213.76,
+        215.11
+      ],
+      "right_window": [
+        215.41,
+        216.76
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "observation": "same_speaker",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 207.291,
+          "end_seconds": 210.058,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 210.261,
+          "end_seconds": 211.122,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 211.358,
+          "end_seconds": 220.943,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 221.517,
+          "end_seconds": 223.238,
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "2021-same-deictic",
+      "recording": "2021",
+      "relation": "same_speaker",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "話をするようになって",
+      "right": "それが結構楽しくて",
+      "boundary_approx_seconds": 1434.74,
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "status": "ok",
+      "context_start": 1426.74,
+      "context_end": 1442.74,
+      "left_window": [
+        1433.24,
+        1434.59
+      ],
+      "right_window": [
+        1434.89,
+        1436.24
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_00": 0.745
+      },
+      "observation": "same_speaker",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 1426.771,
+          "end_seconds": 1427.767,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1428.155,
+          "end_seconds": 1429.083,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 1429.538,
+          "end_seconds": 1431.074,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1431.817,
+          "end_seconds": 1434.888,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1435.495,
+          "end_seconds": 1436.947,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1437.655,
+          "end_seconds": 1439.663,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1440.457,
+          "end_seconds": 1442.718,
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "2024-same-question",
+      "recording": "2024",
+      "relation": "same_speaker",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "練習休みがちだけど",
+      "right": "どうしたの",
+      "boundary_approx_seconds": 1847.0,
+      "audio": "input/source/2024年12月N2听力.mp3",
+      "audio_sha256": "3f5f3315f5617d6c25c7d3b461a8ba72985050b448a8a443f01aee3db4ba65bd",
+      "status": "ok",
+      "context_start": 1839.0,
+      "context_end": 1855.0,
+      "left_window": [
+        1845.5,
+        1846.85
+      ],
+      "right_window": [
+        1847.15,
+        1848.5
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_00": 1.027
+      },
+      "observation": "same_speaker",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 1840.786,
+          "end_seconds": 1841.36,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 1842.507,
+          "end_seconds": 1843.402,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1843.739,
+          "end_seconds": 1848.177,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1849.78,
+          "end_seconds": 1850.236,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1851.333,
+          "end_seconds": 1853.746,
+          "speaker": "SPEAKER_02"
+        }
+      ]
+    },
+    {
+      "id": "2024-same-causal",
+      "recording": "2024",
+      "relation": "same_speaker",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "風が強かったので",
+      "right": "スピードを落とさず",
+      "boundary_approx_seconds": 1022.676,
+      "audio": "input/source/2024年12月N2听力.mp3",
+      "audio_sha256": "3f5f3315f5617d6c25c7d3b461a8ba72985050b448a8a443f01aee3db4ba65bd",
+      "status": "ok",
+      "context_start": 1014.676,
+      "context_end": 1030.676,
+      "left_window": [
+        1021.176,
+        1022.526
+      ],
+      "right_window": [
+        1022.826,
+        1024.176
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "observation": "same_speaker",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 1014.707,
+          "end_seconds": 1024.916,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1025.591,
+          "end_seconds": 1028.764,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1029.641,
+          "end_seconds": 1030.654,
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "2024-same-topic",
+      "recording": "2024",
+      "relation": "same_speaker",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "本当に欲しい家具って",
+      "right": "なかなかないんですよね",
+      "boundary_approx_seconds": 915.36,
+      "audio": "input/source/2024年12月N2听力.mp3",
+      "audio_sha256": "3f5f3315f5617d6c25c7d3b461a8ba72985050b448a8a443f01aee3db4ba65bd",
+      "status": "ok",
+      "context_start": 907.36,
+      "context_end": 923.36,
+      "left_window": [
+        913.86,
+        915.21
+      ],
+      "right_window": [
+        915.51,
+        916.86
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "observation": "same_speaker",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 907.391,
+          "end_seconds": 909.281,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 910.007,
+          "end_seconds": 917.432,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 918.09,
+          "end_seconds": 922.511,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 923.169,
+          "end_seconds": 923.338,
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "2024-reference-different-adjacent",
+      "recording": "2024",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels",
+      "audio_relation_confirmed": false,
+      "left": "席と席の間が狭くなってしまいますよね",
+      "right": "うーんそうですね",
+      "boundary_approx_seconds": 2329.805,
+      "audio": "input/source/2024年12月N2听力.mp3",
+      "audio_sha256": "3f5f3315f5617d6c25c7d3b461a8ba72985050b448a8a443f01aee3db4ba65bd",
+      "status": "ok",
+      "context_start": 2321.805,
+      "context_end": 2337.805,
+      "left_window": [
+        2328.305,
+        2329.655
+      ],
+      "right_window": [
+        2329.955,
+        2331.305
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 0.703
+      },
+      "right_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "observation": "same_speaker",
+      "agrees_with_reference": false,
+      "turns": [
+        {
+          "start_seconds": 2321.836,
+          "end_seconds": 2324.958,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 2325.886,
+          "end_seconds": 2329.008,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 2329.75,
+          "end_seconds": 2337.783,
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "2025-07-unfixed-food",
+      "recording": "2025-07",
+      "relation": "different_speakers",
+      "relation_evidence": "reference_speaker_labels_lines_119_120",
+      "audio_relation_confirmed": false,
+      "left": "多い方がいいかなと思ってそうしたんですが",
+      "right": "健康のためには少し減らしてみましょうか",
+      "boundary_approx_seconds": 1129.759,
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "status": "ok",
+      "context_start": 1121.759,
+      "context_end": 1137.759,
+      "left_window": [
+        1128.259,
+        1129.609
+      ],
+      "right_window": [
+        1129.909,
+        1131.259
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_00": 0.048,
+        "SPEAKER_01": 1.015
+      },
+      "observation": "different_speakers",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 1121.79,
+          "end_seconds": 1122.786,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 1122.786,
+          "end_seconds": 1122.802,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1122.971,
+          "end_seconds": 1124.946,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1125.199,
+          "end_seconds": 1126.971,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1127.19,
+          "end_seconds": 1129.957,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1130.244,
+          "end_seconds": 1133.552,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 1133.889,
+          "end_seconds": 1135.729,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1135.897,
+          "end_seconds": 1137.636,
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "drama1-confirmed-different",
+      "recording": "drama1",
+      "relation": "different_speakers",
+      "relation_evidence": "user_listening",
+      "audio_relation_confirmed": true,
+      "left": "電話ボックスなんてあったっけ",
+      "right": "あったよ",
+      "boundary_approx_seconds": 102.156,
+      "audio": "input/source1/第1集 看完去搜了“大食蚁兽”.mp4",
+      "audio_sha256": "e7c0872a783152f98623f477476e6947db398c94dc22f9886d4cda04d5d055bb",
+      "status": "ok",
+      "context_start": 94.156,
+      "context_end": 110.156,
+      "left_window": [
+        100.656,
+        102.006
+      ],
+      "right_window": [
+        102.306,
+        103.656
+      ],
+      "left_overlap": {
+        "SPEAKER_01": 0.264,
+        "SPEAKER_02": 1.086
+      },
+      "right_overlap": {
+        "SPEAKER_02": 0.793,
+        "SPEAKER_01": 0.473
+      },
+      "observation": "uncertain",
+      "agrees_with_reference": null,
+      "turns": [
+        {
+          "start_seconds": 95.756,
+          "end_seconds": 96.347,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 96.684,
+          "end_seconds": 97.022,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 97.68,
+          "end_seconds": 99.368,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 99.671,
+          "end_seconds": 99.789,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 100.262,
+          "end_seconds": 100.515,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 100.515,
+          "end_seconds": 100.566,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 100.566,
+          "end_seconds": 100.92,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 100.92,
+          "end_seconds": 102.489,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 102.489,
+          "end_seconds": 102.928,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 102.928,
+          "end_seconds": 102.945,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 102.945,
+          "end_seconds": 102.979,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 103.063,
+          "end_seconds": 105.476,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 105.746,
+          "end_seconds": 106.134,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 106.134,
+          "end_seconds": 106.691,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 106.691,
+          "end_seconds": 107.282,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 107.282,
+          "end_seconds": 107.535,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 107.535,
+          "end_seconds": 107.569,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 107.569,
+          "end_seconds": 107.586,
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "drama1-confirmed-same",
+      "recording": "drama1",
+      "relation": "same_speaker",
+      "relation_evidence": "user_listening",
+      "audio_relation_confirmed": true,
+      "left": "なれなれしいっつって",
+      "right": "普通に挨拶でしょ",
+      "boundary_approx_seconds": 280.08,
+      "audio": "input/source1/第1集 看完去搜了“大食蚁兽”.mp4",
+      "audio_sha256": "e7c0872a783152f98623f477476e6947db398c94dc22f9886d4cda04d5d055bb",
+      "status": "ok",
+      "context_start": 272.08,
+      "context_end": 288.08,
+      "left_window": [
+        278.58,
+        279.93
+      ],
+      "right_window": [
+        280.23,
+        281.58
+      ],
+      "left_overlap": {
+        "SPEAKER_01": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_02": 1.032
+      },
+      "observation": "different_speakers",
+      "agrees_with_reference": false,
+      "turns": [
+        {
+          "start_seconds": 272.111,
+          "end_seconds": 273.09,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 273.545,
+          "end_seconds": 277.697,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 277.308,
+          "end_seconds": 277.747,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 278.321,
+          "end_seconds": 278.405,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 278.405,
+          "end_seconds": 278.49,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 278.49,
+          "end_seconds": 278.54,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 278.54,
+          "end_seconds": 278.557,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 278.557,
+          "end_seconds": 278.574,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 278.574,
+          "end_seconds": 280.211,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 280.548,
+          "end_seconds": 282.978,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 282.152,
+          "end_seconds": 283.333,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 283.772,
+          "end_seconds": 285.138,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 285.138,
+          "end_seconds": 285.172,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 285.172,
+          "end_seconds": 287.231,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 287.737,
+          "end_seconds": 288.058,
+          "speaker": "SPEAKER_02"
+        }
+      ]
+    },
+    {
+      "id": "drama1-confirmed-different-2",
+      "recording": "drama1",
+      "relation": "different_speakers",
+      "relation_evidence": "user_listening",
+      "audio_relation_confirmed": true,
+      "left": "早く感じるようになるんだって",
+      "right": "確かにそのくらい早いよね",
+      "boundary_approx_seconds": 1347.189,
+      "audio": "input/source1/第1集 看完去搜了“大食蚁兽”.mp4",
+      "audio_sha256": "e7c0872a783152f98623f477476e6947db398c94dc22f9886d4cda04d5d055bb",
+      "status": "ok",
+      "context_start": 1339.189,
+      "context_end": 1355.189,
+      "left_window": [
+        1345.689,
+        1347.039
+      ],
+      "right_window": [
+        1347.339,
+        1348.689
+      ],
+      "left_overlap": {
+        "SPEAKER_01": 1.35
+      },
+      "right_overlap": {
+        "SPEAKER_01": 0.15,
+        "SPEAKER_02": 1.149
+      },
+      "observation": "different_speakers",
+      "agrees_with_reference": true,
+      "turns": [
+        {
+          "start_seconds": 1339.22,
+          "end_seconds": 1347.489,
+          "speaker": "SPEAKER_01"
+        },
+        {
+          "start_seconds": 1347.489,
+          "end_seconds": 1348.265,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 1348.316,
+          "end_seconds": 1353.024,
+          "speaker": "SPEAKER_02"
+        },
+        {
+          "start_seconds": 1353.024,
+          "end_seconds": 1354.593,
+          "speaker": "SPEAKER_00"
+        },
+        {
+          "start_seconds": 1355.049,
+          "end_seconds": 1355.167,
+          "speaker": "SPEAKER_00"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Speaker labels are local to each crop; no speaker identity across crops.",
+    "Reference relation and model-derived timestamp are separate evidence; exact onset is not verified.",
+    "Windows can include silence or other turns; unknown is not correct or incorrect.",
+    "Previously seen, selected and imbalanced cases; no held-out accuracy claim.",
+    "No automatic production decisions or subtitle changes."
+  ]
+}

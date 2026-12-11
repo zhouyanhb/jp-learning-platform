@@ -88,7 +88,8 @@ def test_mismatch_or_duplicate_fails_instead_of_guessing(tmp_path):
         evaluate_review_rows([bad], shadow, source, root=tmp_path)
 
 
-def test_cli_reads_review_table_and_checks_artifact_hashes(tmp_path, monkeypatch):
+@pytest.mark.parametrize("mode", [None, "review_only", "automatic"])
+def test_cli_reads_review_table_and_checks_artifact_hashes(tmp_path, monkeypatch, mode):
     import csv
     import hashlib
     import json
@@ -97,6 +98,8 @@ def test_cli_reads_review_table_and_checks_artifact_hashes(tmp_path, monkeypatch
     source.update(run_name='run', source_path='audio.mp3', status='succeeded')
     stage = deepcopy(source)
     stage.update(stage='homophone-resolution', data={'decisions': []})
+    if mode is not None:
+        stage['data']['application_mode'] = mode
     source_path, stage_path = tmp_path / 'input.json', tmp_path / 'stage.json'
     source_path.write_text(json.dumps(source), encoding='utf-8')
     stage_path.write_text(json.dumps(stage), encoding='utf-8')

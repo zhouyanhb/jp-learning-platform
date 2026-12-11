@@ -1,0 +1,146 @@
+{
+  "source": "user listening feedback in conversation, 2026-11-27",
+  "scope": "Exactly T01–T06 WAV clips linked in the preceding message; not the inward-trim variants or future recuts.",
+  "relation_labels_valid_for_reviewed_content": true,
+  "clean_pairs_eligible_for_acoustic_comparison": 0,
+  "cases": [
+    {
+      "review_id": "T01",
+      "case_id": "art-male-same",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        526.533,
+        532.81
+      ],
+      "right_range": [
+        534.254,
+        536.75
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "abrupt_tail_unverified",
+      "user_note": "A尾部截短了，B收尾急了",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping."
+    },
+    {
+      "review_id": "T02",
+      "case_id": "art-female-same-short",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        510.935,
+        512.289
+      ],
+      "right_range": [
+        533.63,
+        534.254
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "mixed_tail",
+      "user_note": "A尾部截短了，B尾部串了一点点",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping."
+    },
+    {
+      "review_id": "T03",
+      "case_id": "food-male-same",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1125.244,
+        1126.719
+      ],
+      "right_range": [
+        1127.263,
+        1129.759
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "abrupt_tail_unverified",
+      "user_note": "A尾部截短了，B收尾急了",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping."
+    },
+    {
+      "review_id": "T04",
+      "case_id": "food-female-same",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1130.282,
+        1133.38
+      ],
+      "right_range": [
+        1141.641,
+        1143.945
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "mixed_tail",
+      "user_note": "A尾部截短了，B尾部串了一点点",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping."
+    },
+    {
+      "review_id": "T05",
+      "case_id": "2021-same-phone",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        213.76,
+        215.26
+      ],
+      "right_range": [
+        215.901,
+        217.401
+      ],
+      "user_relation": "different",
+      "left_status": "clipped_tail",
+      "right_status": "clipped_tail",
+      "user_note": "A尾部截短了，B尾部截短了",
+      "provisional_reference_relation": "same",
+      "reference_conflict": true,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping."
+    },
+    {
+      "review_id": "T06",
+      "case_id": "2021-same-deictic",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        1433.24,
+        1434.74
+      ],
+      "right_range": [
+        1435.581,
+        1437.081
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "complete_clean",
+      "user_note": "A尾部截短了，B完整",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping."
+    }
+  ]
+}

@@ -4,8 +4,69 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- Use recorded ASR boundaries as a small tie-breaker only for safe cue cuts
+  independently supported by dependency syntax; preserve selected clause plans.
+- Add opt-in, audio-SHA-256 and cue-identity matched reviewed subtitle endings,
+  with explicit applied or skipped decisions before final validation.
+- Add read-only alignment-tail replay with production decision comparison,
+  lineage checks, and configurable shadow thresholds for audio review.
+
 ### Fixed
 
+- Recover numbered-item ownership across ASR boundaries using joint sequence
+  evidence, preserving counter expressions and separating a confirmed next
+  question label without changing recognized text.
+
+- Project selected cue playback starts into explicit source gaps after planning,
+  preserving all text cuts and endpoints. Revert the normalization experiment
+  that moved a user-rejected cut; retain the listened onset regression.
+
+
+- Recognize copular discourse restart evidence after marked predicate endings
+  without treating tense auxiliaries as that evidence; reconcile explicit
+  complete-expression display alternatives while retaining bad-cut assertions.
+
+- Allow diagnostic homophone consumers to read review-only artifacts while
+  reporting policy selection separately from actual application; validate output
+  against applied decisions and preserve source offsets for unapplied proposals.
+
+- Preserve dependency- and morphology-confirmed adverbial nominal frames
+  and their modifier arguments within display cues; retain source text and
+  word timing while allowing other long-sentence cuts.
+- Keep dependency-confirmed fixed verbal/auxiliary chains together at a
+  question-particle candidate, preserving genuine following questions or
+  conditional clauses; include the guard in the boundary cache identity.
+- Validate reviewed timing catalogs, expose skipped corrections on cached and
+  uncached runs, and annotate independently verified review decisions in the
+  cue timing audit without suppressing the underlying discrepancy.
+- Include alignment-tail decision helpers and audio end detection in that
+  stage's cache fingerprint; earlier-stage caches remain reusable.
+- Preserve independently framed conversational restarts, including certain
+  short acknowledgements, across original and reconstructed ASR boundaries;
+  these grammatical cues do not identify speakers.
+- Split an independently parsed polite question from a following independent
+  clause inside an original ASR segment, while retaining embedded questions;
+  this grammatical evidence does not identify speakers.
+- Preserve independently framed discourse restarts across conjunctive ASR
+  boundaries and keep a following reported-statement boundary intact; the
+  decision does not infer speaker identity.
+- Separate a paused copular-causal clause from a structurally independent
+  discourse restart at a recorded ASR boundary, without inferring speakers;
+  register the reviewed 2025 N2 example orthography for pre-alignment correction.
+- Reconstruct prefixed nominal dependencies across ASR segments and preserve
+  independently parsed polite or imperative sentence boundaries through merging.
+- Avoid truncating cue audio at the display duration target when a sentence or
+  indivisible word cannot be split safely; retain audio-supported response-tail
+  repair and audit abnormal word timings separately.
+- Add a read-only cue/learning-word timing audit with validated source
+  mappings, partial-word endpoint checks, and explicit unchecked counts.
+- Retain a bounded embedded topic and predicate in one cue when no safe
+  internal cut has positive syntactic support.
+- Let a strongly supported clause boundary compete with a whole short cue,
+  preserving tight grammatical continuations and selected boundaries through
+  subtitle merging.
 - Compare complete clause prefixes when a long dependency parse attaches a
   subject to a later predicate, and protect strong selected clause boundaries
   from subsequent subtitle merging.
@@ -259,3 +320,22 @@ All notable changes to this project are documented in this file.
 - Added project metadata and pytest configuration.
 - Added a minimal runnable package entrypoint.
 - Added CI checks for compilation and tests.
+
+### Homophone observability (2026-11-07)
+
+- Record actual application separately from model candidate acceptance, preserve review information in stage artifacts, validate historical mode evidence, and stop unsupported review-only consumers before they infer applied edits.
+- Announce the current application mode and verify cache reuse when switching modes.
+
+- Preserve a paused evaluative restart with an explanatory nominalizer, with recorded downstream JSON/SRT regression and helper-source cache identity.
+
+- Preserve a slightly over-length final main clause after a dependency-supported subordinate-clause boundary, retaining the existing duration cap and punctuation ownership.
+
+- Avoid rewarding a quoted complement before its reporting predicate as a completed display clause.
+
+- Apply the user-confirmed 2025-12 N2 お金→おかげ correction through the source-scoped reviewed catalog; preserve whitespace outside local reviewed patches so re-alignment retains existing utterance boundary hints.
+
+- Support exact-audio/cue reviewed earlier starts alongside existing shorter endings, reject overlaps, and annotate both in the timing audit; apply the user-confirmed 2025-12「あの」start without changing word or sentence timings.
+
+- Record and apply the user-confirmed 2025-12 cafe-introduction cue ending, preserving the prior reviewed onset and おかげ correction.
+
+- Include the subtitle builder's active module-level display helpers, default parser wrappers and short-response detector dependencies in its cache identity. Helper edits now invalidate the builder and downstream caches while retaining unrelated cached prefixes; display rules and existing outputs are unchanged.

@@ -1,0 +1,434 @@
+[
+  {
+    "segment": 0,
+    "sentence_index": 0,
+    "source_start_seconds": 4.36,
+    "source_end_seconds": 19.16,
+    "original": "懲戒",
+    "selected": "聴解",
+    "original_sentence": "懲戒試験を始める前に音を聞いてください。まだ問題用紙を開けないでください。音がよく聞こえないときは手を挙げてください。",
+    "expected_replacement_context": "懲戒試験を始める前に音を聞いてください。まだ問題用紙を開けないでください。音がよく聞こえないときは手を挙げてください。",
+    "prospective_policy_context": "聴解試験を始める前に音を聞いてください。まだ問題用紙を開けないでください。音がよく聞こえないときは手を挙げてください。",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "懲戒試験を始める前に音を聞いてください。まだ問題用紙を開けないでください。音がよく聞こえないときは手を挙げてください。",
+    "target_start": 0,
+    "target_end": 2,
+    "reason": "accepted_document_consistency",
+    "score_ratio": 64.33197840353832,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  },
+  {
+    "segment": 5,
+    "sentence_index": 0,
+    "source_start_seconds": 43.591,
+    "source_end_seconds": 47.009,
+    "original": "懲戒",
+    "selected": "聴解",
+    "original_sentence": "日本語能力試験 懲戒 N2",
+    "expected_replacement_context": "日本語能力試験 懲戒 N2",
+    "prospective_policy_context": "日本語能力試験 聴解 N2",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "日本語能力試験 懲戒 N2",
+    "target_start": 8,
+    "target_end": 10,
+    "reason": "accepted_high_asr_confidence_with_strong_context",
+    "score_ratio": 922.102399910898,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  },
+  {
+    "segment": 6,
+    "sentence_index": 0,
+    "source_start_seconds": 49.491,
+    "source_end_seconds": 53.21,
+    "original": "懲戒",
+    "selected": "聴解",
+    "original_sentence": "これからN2の懲戒試験を始めます",
+    "expected_replacement_context": "これからN2の懲戒試験を始めます",
+    "prospective_policy_context": "これからN2の聴解試験を始めます",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "これからN2の懲戒試験を始めます",
+    "target_start": 7,
+    "target_end": 9,
+    "reason": "accepted_document_consistency",
+    "score_ratio": 8.466368952152973,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  },
+  {
+    "segment": 29,
+    "sentence_index": 0,
+    "source_start_seconds": 168.281,
+    "source_end_seconds": 171.3,
+    "original": "方法",
+    "selected": "法法",
+    "original_sentence": "それにしてもこの分析方法面白いね",
+    "expected_replacement_context": "それにしてもこの分析方法面白いね",
+    "prospective_policy_context": "それにしてもこの分析法法面白いね",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "それにしてもこの分析方法面白いね",
+    "target_start": 10,
+    "target_end": 12,
+    "reason": "accepted_high_asr_confidence_with_strong_context",
+    "score_ratio": 819.6321073053439,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_source_candidate",
+      "source_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "それにしてもこの分析方法面白いね",
+          "reference_context": "それにしても、この分析方法、面白いね",
+          "reference_target": "方法",
+          "reference_start_char": 324,
+          "reference_end_char": 326,
+          "reference_first_line": 12,
+          "reference_last_line": 12
+        }
+      ],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": true,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  },
+  {
+    "segment": 37,
+    "sentence_index": 0,
+    "source_start_seconds": 219.401,
+    "source_end_seconds": 222.3,
+    "original": "出来上がっ",
+    "selected": "出来あがっ",
+    "original_sentence": "印刷屋さんから案内のハガキが出来上がってきたから",
+    "expected_replacement_context": "印刷屋さんから案内のハガキが出来上がってきたから",
+    "prospective_policy_context": "印刷屋さんから案内のハガキが出来あがってきたから",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "印刷屋さんから案内のハガキが出来上がってきたから",
+    "target_start": 14,
+    "target_end": 19,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 41.103238472937235,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_source_candidate",
+      "source_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "が出来上がってきたから",
+          "reference_context": "が出来上がってきたから",
+          "reference_target": "出来上がっ",
+          "reference_start_char": 472,
+          "reference_end_char": 477,
+          "reference_first_line": 20,
+          "reference_last_line": 20
+        }
+      ],
+      "selected_evidence": [],
+      "surface_relation": "mixed_or_numeric",
+      "counterexample_candidate": true,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  },
+  {
+    "segment": 60,
+    "sentence_index": 0,
+    "source_start_seconds": 323.822,
+    "source_end_seconds": 326.919,
+    "original": "Tシャツ",
+    "selected": "ティーシャツ",
+    "original_sentence": "そうそれからTシャツは多めに持ってった方がいいよ",
+    "expected_replacement_context": "そうそれからTシャツは多めに持ってった方がいいよ",
+    "prospective_policy_context": "そうそれからティーシャツは多めに持ってった方がいいよ",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "そうそれからTシャツは多めに持ってった方がいいよ",
+    "target_start": 6,
+    "target_end": 10,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 102.14080823678648,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_source_candidate",
+      "source_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "そうそれからTシャツは多めに持ってった",
+          "reference_context": "そう。それから、Tシャツは多めに持ってった",
+          "reference_target": "Tシャツ",
+          "reference_start_char": 939,
+          "reference_end_char": 943,
+          "reference_first_line": 34,
+          "reference_last_line": 34
+        }
+      ],
+      "selected_evidence": [],
+      "surface_relation": "mixed_or_numeric",
+      "counterexample_candidate": true,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  },
+  {
+    "segment": 65,
+    "sentence_index": 0,
+    "source_start_seconds": 344.422,
+    "source_end_seconds": 347.26,
+    "original": "Tシャツ",
+    "selected": "ティーシャツ",
+    "original_sentence": "Tシャツは作業着があるからいいかなって思って",
+    "expected_replacement_context": "Tシャツは作業着があるからいいかなって思って",
+    "prospective_policy_context": "ティーシャツは作業着があるからいいかなって思って",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "Tシャツは作業着があるからいいかなって思って",
+    "target_start": 0,
+    "target_end": 4,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 69.77458041351862,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_source_candidate",
+      "source_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "Tシャツは作業着があるからいいかなって思って",
+          "reference_context": "Tシャツは、作業着があるからいいかなって思って",
+          "reference_target": "Tシャツ",
+          "reference_start_char": 1055,
+          "reference_end_char": 1059,
+          "reference_first_line": 35,
+          "reference_last_line": 35
+        }
+      ],
+      "selected_evidence": [],
+      "surface_relation": "mixed_or_numeric",
+      "counterexample_candidate": true,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  },
+  {
+    "segment": 118,
+    "sentence_index": 0,
+    "source_start_seconds": 808.181,
+    "source_end_seconds": 824.14,
+    "original": "恐れ入り",
+    "selected": "恐れいり",
+    "original_sentence": "はい恐れ入りますがもう少々お待ちください 東京行きの飛行機の出発時間が遅れている理由は何ですか",
+    "expected_replacement_context": "はい恐れ入りますがもう少々お待ちください 東京行きの飛行機の出発時間が遅れている理由は何ですか",
+    "prospective_policy_context": "はい恐れいりますがもう少々お待ちください 東京行きの飛行機の出発時間が遅れている理由は何ですか",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "はい恐れ入りますがもう少々お待ちください 東京行きの飛行機の出発時間が遅れている理由は何ですか",
+    "target_start": 2,
+    "target_end": 6,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 72.68487120157495,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_source_candidate",
+      "source_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "はい恐れ入りますがもう少々お待ちください東京行きの飛行機の出発時間が遅れている理由は何ですか",
+          "reference_context": "はい。恐れ入りますが、もう少々お待ちください。東京行きの飛行機の出発時間が遅れている理由は何ですか",
+          "reference_target": "恐れ入り",
+          "reference_start_char": 2765,
+          "reference_end_char": 2769,
+          "reference_first_line": 78,
+          "reference_last_line": 78
+        }
+      ],
+      "selected_evidence": [],
+      "surface_relation": "mixed_or_numeric",
+      "counterexample_candidate": true,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  },
+  {
+    "segment": 260,
+    "sentence_index": 0,
+    "source_start_seconds": 1960.89,
+    "source_end_seconds": 1963.68,
+    "original": "引き受ける",
+    "selected": "引きうける",
+    "original_sentence": "1 引き受けるかどうか迷ってるの",
+    "expected_replacement_context": "1 引き受けるかどうか迷ってるの",
+    "prospective_policy_context": "1 引きうけるかどうか迷ってるの",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "1 引き受けるかどうか迷ってるの",
+    "target_start": 2,
+    "target_end": 7,
+    "reason": "accepted_high_asr_confidence_with_strong_context",
+    "score_ratio": 416.51471383766835,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_source_candidate",
+      "source_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "1引き受けるかどうか迷ってるの",
+          "reference_context": "1 引き受けるかどうか迷ってるの",
+          "reference_target": "引き受ける",
+          "reference_start_char": 6213,
+          "reference_end_char": 6218,
+          "reference_first_line": 196,
+          "reference_last_line": 196
+        }
+      ],
+      "selected_evidence": [],
+      "surface_relation": "mixed_or_numeric",
+      "counterexample_candidate": true,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  },
+  {
+    "segment": 263,
+    "sentence_index": 0,
+    "source_start_seconds": 1985.57,
+    "source_end_seconds": 1990.06,
+    "original": "今日",
+    "selected": "教",
+    "original_sentence": "6番 今日の講演会聞きに来た回がありましたね",
+    "expected_replacement_context": "6番 今日の講演会聞きに来た回がありましたね",
+    "prospective_policy_context": "6番 教の講演会聞きに来た回がありましたね",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "6番 今日の講演会聞きに来た回がありましたね",
+    "target_start": 3,
+    "target_end": 5,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 136.21244270313926,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2018-07",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md"
+  }
+]

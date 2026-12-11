@@ -1,0 +1,130 @@
+{
+  "scope": "Offline ECAPA embedding comparison only; cosine similarity is not calibrated and is not a speaker identity decision.",
+  "manifest": "output/speaker-clean-recut-evaluation-2026-11-27/manifest.json",
+  "manifest_sha256": "e4d29d31a533e47ddcbf3a70a0a03be8c56634202d38d42022d0f233b32850f1",
+  "script_sha256": "b2905cd51c96f4f211d22858087d9a3aa701f6ab2b6887051e75ca54e7aca00c",
+  "model": "speechbrain/spkrec-ecapa-voxceleb",
+  "model_snapshot": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+  "model_file_sha256": {
+    "hyperparams.yaml": "6f78854fa04ba59e761437b76a2575d3aba5e5016de3e9b69f0c9a5077fb1a41",
+    "embedding_model.ckpt": "0575cb64845e6b9a10db9bcb74d5ac32b326b8dc90352671d345e2ee3d0126a2",
+    "mean_var_norm_emb.ckpt": "cd70225b05b37be64fc5a95e24395d804231d43f74b2e1e5a513db7b69b34c33",
+    "classifier.ckpt": "fd9e3634fe68bd0a427c95e354c0c677374f62b3f434e45b78599950d860d535",
+    "label_encoder.txt": "e13c3a167bb4112685670ee896d20e2b565af16b3a4ceeaa8689fa4d22adb8b9"
+  },
+  "versions": {
+    "torch": "2.8.0",
+    "speechbrain": "1.1.0"
+  },
+  "seed": 0,
+  "elapsed_seconds": 0.77,
+  "cases": [
+    {
+      "id": "T01-clean-recut",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        526.533,
+        533.113
+      ],
+      "right_range": [
+        534.254,
+        536.94
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "User listening: original same-person attribution retained; both exact recut clips confirmed complete and clean.",
+      "review_source": "data/speaker_turn_evaluation/reviews/2026-11-27/recut-user-review.json",
+      "review_status": "user_confirmed_clean",
+      "status": "ok",
+      "cosine_similarity": 0.810345,
+      "decision": "not_calibrated"
+    },
+    {
+      "id": "T02-clean-recut",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        510.935,
+        512.587
+      ],
+      "right_range": [
+        533.63,
+        533.906
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "User listening: original same-person attribution retained; both exact recut clips confirmed complete and clean.",
+      "review_source": "data/speaker_turn_evaluation/reviews/2026-11-27/recut-user-review.json",
+      "review_status": "user_confirmed_clean",
+      "status": "ok",
+      "cosine_similarity": 0.191756,
+      "decision": "not_calibrated"
+    },
+    {
+      "id": "T03-clean-recut",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1125.244,
+        1126.992
+      ],
+      "right_range": [
+        1127.263,
+        1129.981
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "User listening: original same-person attribution retained; both exact recut clips confirmed complete and clean.",
+      "review_source": "data/speaker_turn_evaluation/reviews/2026-11-27/recut-user-review.json",
+      "review_status": "user_confirmed_clean",
+      "status": "ok",
+      "cosine_similarity": 0.781961,
+      "decision": "not_calibrated"
+    },
+    {
+      "id": "T04-clean-recut",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1130.282,
+        1133.63
+      ],
+      "right_range": [
+        1141.641,
+        1143.613
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "User listening: original same-person attribution retained; both exact recut clips confirmed complete and clean.",
+      "review_source": "data/speaker_turn_evaluation/reviews/2026-11-27/recut-user-review.json",
+      "review_status": "user_confirmed_clean",
+      "status": "ok",
+      "cosine_similarity": 0.586654,
+      "decision": "not_calibrated"
+    },
+    {
+      "id": "T06-clean-recut",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        1433.24,
+        1434.988
+      ],
+      "right_range": [
+        1435.581,
+        1437.081
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "User listening: original same-person attribution retained; both exact recut clips confirmed complete and clean.",
+      "review_source": "data/speaker_turn_evaluation/reviews/2026-11-27/recut-user-review.json",
+      "review_status": "user_confirmed_clean",
+      "status": "ok",
+      "cosine_similarity": 0.50457,
+      "decision": "not_calibrated"
+    }
+  ],
+  "limitations": [
+    "Short clips, non-speech, recording effects and music can change embeddings.",
+    "Reference-only clips are not verified by listening.",
+    "No threshold or model performance claim can be estimated from this selected set.",
+    "Previously seen examples are not a holdout; separate verified material is required.",
+    "No production audio, subtitle or rule is modified."
+  ]
+}

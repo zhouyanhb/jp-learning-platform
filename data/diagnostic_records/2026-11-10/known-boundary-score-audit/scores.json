@@ -1,0 +1,2068 @@
+{
+  "scope": "Current restored builder and real Sudachi/GiNZA on two already exposed inputs. Actual dependency calls captured while existing probe runs; no score editing, ablation, replay of audio or production change. Probe priorities are display-rounded; raw dependency result stored separately.",
+  "source_sha256": {
+    "/Users/vicky/code/language/jp-learning-platform/src/jp_learning_platform/infrastructure/word_subtitle_builder.py": "05aff9b5bc2307e599066582481ae1956b4fccfa709abeafc4e8386861ab6d4c",
+    "/Users/vicky/code/language/jp-learning-platform/src/jp_learning_platform/infrastructure/japanese_display_syntax.py": "dd0b1f9ee4b18cbea51d94c74bca338c966c8ef81f8e8c14de0e96c05d35406f"
+  },
+  "cases": [
+    {
+      "id": "nominal-predicate",
+      "source": "data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/recorded-sentence.json",
+      "source_sha256": "becc62977a37282b021a421410b2e56bde9d00e6c892e0a9ac661cc681f2d9e9",
+      "segment": null,
+      "sentence_index": null,
+      "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+      "probe": {
+        "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+        "start_seconds": 1719.498,
+        "end_seconds": 1730.777,
+        "max_chars": 42,
+        "max_seconds": 10.0,
+        "display_revision": "strict-source-range-plan-v19",
+        "scope": "current code and default configuration; not a reconstruction of the original run; aligned gaps are not measured audio pauses",
+        "cues": [
+          {
+            "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところも",
+            "start": 1719.498,
+            "end": 1726.871
+          },
+          {
+            "text": "あり人を呼び込むことにつながっている例もあります",
+            "start": 1726.871,
+            "end": 1730.777
+          }
+        ],
+        "branch": "dynamic_programming",
+        "clause_plan_returned": [],
+        "boundaries": [
+          {
+            "index": 0,
+            "offset": 0,
+            "time": 1719.498,
+            "aligned_gap_seconds": null,
+            "left": "",
+            "right": "全国の例を調",
+            "priority": null,
+            "plan_priority": null,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 1,
+            "offset": 2,
+            "time": 1719.959,
+            "aligned_gap_seconds": 0.0,
+            "left": "全国",
+            "right": "の例を調べて",
+            "priority": -10.0,
+            "plan_priority": -10.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 2,
+            "offset": 3,
+            "time": 1720.099,
+            "aligned_gap_seconds": 0.0,
+            "left": "全国の",
+            "right": "例を調べてみ",
+            "priority": -5.0,
+            "plan_priority": -5.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 3,
+            "offset": 4,
+            "time": 1720.28,
+            "aligned_gap_seconds": 0.0,
+            "left": "全国の例",
+            "right": "を調べてみま",
+            "priority": -7.0,
+            "plan_priority": -7.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 4,
+            "offset": 5,
+            "time": 1720.42,
+            "aligned_gap_seconds": 0.0,
+            "left": "全国の例を",
+            "right": "調べてみます",
+            "priority": -2.0,
+            "plan_priority": -2.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 5,
+            "offset": 8,
+            "time": 1720.881,
+            "aligned_gap_seconds": 0.0,
+            "left": "の例を調べて",
+            "right": "みますと自治",
+            "priority": -17.0,
+            "plan_priority": -17.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": true,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 6,
+            "offset": 11,
+            "time": 1721.241,
+            "aligned_gap_seconds": 0.0,
+            "left": "調べてみます",
+            "right": "と自治体が空",
+            "priority": -7.0,
+            "plan_priority": -7.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 7,
+            "offset": 12,
+            "time": 1721.943,
+            "aligned_gap_seconds": 0.0,
+            "left": "べてみますと",
+            "right": "自治体が空き",
+            "priority": 4.0,
+            "plan_priority": 4.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": true,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 8,
+            "offset": 15,
+            "time": 1722.463,
+            "aligned_gap_seconds": 0.0,
+            "left": "ますと自治体",
+            "right": "が空き家を管",
+            "priority": -14.0,
+            "plan_priority": -14.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 9,
+            "offset": 16,
+            "time": 1722.624,
+            "aligned_gap_seconds": 0.0,
+            "left": "すと自治体が",
+            "right": "空き家を管理",
+            "priority": -9.0,
+            "plan_priority": -9.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 10,
+            "offset": 19,
+            "time": 1723.044,
+            "aligned_gap_seconds": 0.0,
+            "left": "治体が空き家",
+            "right": "を管理し商業",
+            "priority": -16.0,
+            "plan_priority": -16.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 11,
+            "offset": 20,
+            "time": 1723.165,
+            "aligned_gap_seconds": 0.0,
+            "left": "体が空き家を",
+            "right": "管理し商業施",
+            "priority": -11.0,
+            "plan_priority": -11.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 12,
+            "offset": 23,
+            "time": 1724.166,
+            "aligned_gap_seconds": 0.0,
+            "left": "き家を管理し",
+            "right": "商業施設とし",
+            "priority": -7.0,
+            "plan_priority": -7.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 13,
+            "offset": 25,
+            "time": 1724.667,
+            "aligned_gap_seconds": 0.0,
+            "left": "を管理し商業",
+            "right": "施設として再",
+            "priority": -12.0,
+            "plan_priority": -12.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 14,
+            "offset": 27,
+            "time": 1725.008,
+            "aligned_gap_seconds": 0.0,
+            "left": "理し商業施設",
+            "right": "として再生さ",
+            "priority": -14.0,
+            "plan_priority": -14.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 15,
+            "offset": 28,
+            "time": 1725.148,
+            "aligned_gap_seconds": 0.0,
+            "left": "し商業施設と",
+            "right": "して再生させ",
+            "priority": -19.0,
+            "plan_priority": -19.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 16,
+            "offset": 30,
+            "time": 1725.428,
+            "aligned_gap_seconds": 0.0,
+            "left": "業施設として",
+            "right": "再生させてい",
+            "priority": -9.0,
+            "plan_priority": -9.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 17,
+            "offset": 35,
+            "time": 1726.23,
+            "aligned_gap_seconds": 0.0,
+            "left": "て再生させて",
+            "right": "いるところも",
+            "priority": -12.0,
+            "plan_priority": -12.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 18,
+            "offset": 37,
+            "time": 1726.31,
+            "aligned_gap_seconds": 0.0,
+            "left": "生させている",
+            "right": "ところもあり",
+            "priority": -7.0,
+            "plan_priority": -7.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": true,
+            "chosen_cut": false
+          },
+          {
+            "index": 19,
+            "offset": 40,
+            "time": 1726.771,
+            "aligned_gap_seconds": 0.0,
+            "left": "ているところ",
+            "right": "もあり人を呼",
+            "priority": -11.0,
+            "plan_priority": -11.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 20,
+            "offset": 41,
+            "time": 1726.871,
+            "aligned_gap_seconds": 0.0,
+            "left": "いるところも",
+            "right": "あり人を呼び",
+            "priority": -6.0,
+            "plan_priority": -6.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": true
+          },
+          {
+            "index": 21,
+            "offset": 43,
+            "time": 1727.552,
+            "aligned_gap_seconds": 0.0,
+            "left": "ところもあり",
+            "right": "人を呼び込む",
+            "priority": -4.0,
+            "plan_priority": -4.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 22,
+            "offset": 44,
+            "time": 1727.833,
+            "aligned_gap_seconds": 0.0,
+            "left": "ころもあり人",
+            "right": "を呼び込むこ",
+            "priority": -11.0,
+            "plan_priority": -11.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 23,
+            "offset": 45,
+            "time": 1727.993,
+            "aligned_gap_seconds": 0.0,
+            "left": "ろもあり人を",
+            "right": "呼び込むこと",
+            "priority": -6.0,
+            "plan_priority": -6.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 24,
+            "offset": 49,
+            "time": 1728.494,
+            "aligned_gap_seconds": 0.0,
+            "left": "人を呼び込む",
+            "right": "ことにつなが",
+            "priority": -9.0,
+            "plan_priority": -9.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 25,
+            "offset": 51,
+            "time": 1728.755,
+            "aligned_gap_seconds": 0.0,
+            "left": "呼び込むこと",
+            "right": "につながって",
+            "priority": -11.0,
+            "plan_priority": -11.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 26,
+            "offset": 52,
+            "time": 1728.915,
+            "aligned_gap_seconds": 0.0,
+            "left": "び込むことに",
+            "right": "つながってい",
+            "priority": -6.0,
+            "plan_priority": -6.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": true,
+            "chosen_cut": false
+          },
+          {
+            "index": 27,
+            "offset": 57,
+            "time": 1729.476,
+            "aligned_gap_seconds": 0.0,
+            "left": "につながって",
+            "right": "いる例もあり",
+            "priority": -14.0,
+            "plan_priority": -14.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 28,
+            "offset": 59,
+            "time": 1729.636,
+            "aligned_gap_seconds": 0.0,
+            "left": "ながっている",
+            "right": "例もあります",
+            "priority": -9.0,
+            "plan_priority": -9.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 29,
+            "offset": 60,
+            "time": 1729.817,
+            "aligned_gap_seconds": 0.0,
+            "left": "がっている例",
+            "right": "もあります",
+            "priority": -16.0,
+            "plan_priority": -16.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 30,
+            "offset": 61,
+            "time": 1729.917,
+            "aligned_gap_seconds": 0.0,
+            "left": "っている例も",
+            "right": "あります",
+            "priority": -11.0,
+            "plan_priority": -11.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 31,
+            "offset": 65,
+            "time": 1730.777,
+            "aligned_gap_seconds": null,
+            "left": "例もあります",
+            "right": "",
+            "priority": null,
+            "plan_priority": null,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          }
+        ],
+        "tokens_extra_parse": [
+          {
+            "text": "全国",
+            "relation": "nmod",
+            "pos": "NOUN",
+            "head": "例"
+          },
+          {
+            "text": "の",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "全国"
+          },
+          {
+            "text": "例",
+            "relation": "obj",
+            "pos": "NOUN",
+            "head": "調べ"
+          },
+          {
+            "text": "を",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "例"
+          },
+          {
+            "text": "調べ",
+            "relation": "advcl",
+            "pos": "VERB",
+            "head": "あり"
+          },
+          {
+            "text": "て",
+            "relation": "mark",
+            "pos": "SCONJ",
+            "head": "調べ"
+          },
+          {
+            "text": "み",
+            "relation": "fixed",
+            "pos": "VERB",
+            "head": "て"
+          },
+          {
+            "text": "ます",
+            "relation": "aux",
+            "pos": "AUX",
+            "head": "調べ"
+          },
+          {
+            "text": "と",
+            "relation": "mark",
+            "pos": "SCONJ",
+            "head": "調べ"
+          },
+          {
+            "text": "自治体",
+            "relation": "nsubj",
+            "pos": "NOUN",
+            "head": "管理"
+          },
+          {
+            "text": "が",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "自治体"
+          },
+          {
+            "text": "空き家",
+            "relation": "obj",
+            "pos": "NOUN",
+            "head": "管理"
+          },
+          {
+            "text": "を",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "空き家"
+          },
+          {
+            "text": "管理",
+            "relation": "advcl",
+            "pos": "VERB",
+            "head": "再生"
+          },
+          {
+            "text": "し",
+            "relation": "aux",
+            "pos": "AUX",
+            "head": "管理"
+          },
+          {
+            "text": "商業",
+            "relation": "compound",
+            "pos": "NOUN",
+            "head": "施設"
+          },
+          {
+            "text": "施設",
+            "relation": "obl",
+            "pos": "NOUN",
+            "head": "再生"
+          },
+          {
+            "text": "と",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "施設"
+          },
+          {
+            "text": "し",
+            "relation": "fixed",
+            "pos": "AUX",
+            "head": "と"
+          },
+          {
+            "text": "て",
+            "relation": "fixed",
+            "pos": "SCONJ",
+            "head": "と"
+          },
+          {
+            "text": "再生",
+            "relation": "acl",
+            "pos": "VERB",
+            "head": "ところ"
+          },
+          {
+            "text": "さ",
+            "relation": "aux",
+            "pos": "AUX",
+            "head": "再生"
+          },
+          {
+            "text": "せ",
+            "relation": "aux",
+            "pos": "AUX",
+            "head": "再生"
+          },
+          {
+            "text": "て",
+            "relation": "mark",
+            "pos": "SCONJ",
+            "head": "再生"
+          },
+          {
+            "text": "いる",
+            "relation": "fixed",
+            "pos": "VERB",
+            "head": "て"
+          },
+          {
+            "text": "ところ",
+            "relation": "obl",
+            "pos": "NOUN",
+            "head": "あり"
+          },
+          {
+            "text": "も",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "ところ"
+          },
+          {
+            "text": "あり",
+            "relation": "dep",
+            "pos": "VERB",
+            "head": "ところ"
+          },
+          {
+            "text": "人",
+            "relation": "obj",
+            "pos": "NOUN",
+            "head": "呼び込む"
+          },
+          {
+            "text": "を",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "人"
+          },
+          {
+            "text": "呼び込む",
+            "relation": "acl",
+            "pos": "VERB",
+            "head": "こと"
+          },
+          {
+            "text": "こと",
+            "relation": "obl",
+            "pos": "NOUN",
+            "head": "つながっ"
+          },
+          {
+            "text": "に",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "こと"
+          },
+          {
+            "text": "つながっ",
+            "relation": "acl",
+            "pos": "VERB",
+            "head": "例"
+          },
+          {
+            "text": "て",
+            "relation": "mark",
+            "pos": "SCONJ",
+            "head": "つながっ"
+          },
+          {
+            "text": "いる",
+            "relation": "fixed",
+            "pos": "VERB",
+            "head": "て"
+          },
+          {
+            "text": "例",
+            "relation": "nsubj",
+            "pos": "NOUN",
+            "head": "あり"
+          },
+          {
+            "text": "も",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "例"
+          },
+          {
+            "text": "あり",
+            "relation": "ROOT",
+            "pos": "VERB",
+            "head": "あり"
+          },
+          {
+            "text": "ます",
+            "relation": "aux",
+            "pos": "AUX",
+            "head": "あり"
+          }
+        ]
+      },
+      "audited_boundaries": [
+        {
+          "index": 18,
+          "offset": 37,
+          "time": 1726.31,
+          "aligned_gap_seconds": 0.0,
+          "left": "生させている",
+          "right": "ところもあり",
+          "priority": -7.0,
+          "plan_priority": -7.0,
+          "safe": true,
+          "candidate_for_plan": true,
+          "complete_clause": false,
+          "asr_boundary": true,
+          "chosen_cut": false,
+          "dependency_score_actual_calls": -7.0,
+          "crossing_dependencies": [
+            {
+              "text": "調べ",
+              "range": [
+                5,
+                7
+              ],
+              "head": "あり",
+              "head_range": [
+                61,
+                63
+              ],
+              "relation": "advcl"
+            },
+            {
+              "text": "再生",
+              "range": [
+                30,
+                32
+              ],
+              "head": "ところ",
+              "head_range": [
+                37,
+                40
+              ],
+              "relation": "acl"
+            }
+          ]
+        },
+        {
+          "index": 20,
+          "offset": 41,
+          "time": 1726.871,
+          "aligned_gap_seconds": 0.0,
+          "left": "いるところも",
+          "right": "あり人を呼び",
+          "priority": -6.0,
+          "plan_priority": -6.0,
+          "safe": true,
+          "candidate_for_plan": true,
+          "complete_clause": false,
+          "asr_boundary": false,
+          "chosen_cut": true,
+          "dependency_score_actual_calls": -6.0,
+          "crossing_dependencies": [
+            {
+              "text": "調べ",
+              "range": [
+                5,
+                7
+              ],
+              "head": "あり",
+              "head_range": [
+                61,
+                63
+              ],
+              "relation": "advcl"
+            },
+            {
+              "text": "ところ",
+              "range": [
+                37,
+                40
+              ],
+              "head": "あり",
+              "head_range": [
+                61,
+                63
+              ],
+              "relation": "obl"
+            },
+            {
+              "text": "あり",
+              "range": [
+                41,
+                43
+              ],
+              "head": "ところ",
+              "head_range": [
+                37,
+                40
+              ],
+              "relation": "dep"
+            }
+          ]
+        }
+      ],
+      "actual_full_sentence_tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "head_start": 3,
+          "head_end": 4,
+          "relation": "nmod",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "head_start": 0,
+          "head_end": 2,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "head_start": 5,
+          "head_end": 7,
+          "relation": "obj",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "head_start": 3,
+          "head_end": 4,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "head_start": 61,
+          "head_end": 63,
+          "relation": "advcl",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "head_start": 5,
+          "head_end": 7,
+          "relation": "mark",
+          "part_of_speech": "SCONJ"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "head_start": 7,
+          "head_end": 8,
+          "relation": "fixed",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "head_start": 5,
+          "head_end": 7,
+          "relation": "aux",
+          "part_of_speech": "AUX"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "head_start": 5,
+          "head_end": 7,
+          "relation": "mark",
+          "part_of_speech": "SCONJ"
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "head_start": 20,
+          "head_end": 22,
+          "relation": "nsubj",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "head_start": 12,
+          "head_end": 15,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "head_start": 20,
+          "head_end": 22,
+          "relation": "obj",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "head_start": 16,
+          "head_end": 19,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "head_start": 30,
+          "head_end": 32,
+          "relation": "advcl",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "head_start": 20,
+          "head_end": 22,
+          "relation": "aux",
+          "part_of_speech": "AUX"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "head_start": 25,
+          "head_end": 27,
+          "relation": "compound",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 25,
+          "end": 27,
+          "head_start": 30,
+          "head_end": 32,
+          "relation": "obl",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "head_start": 25,
+          "head_end": 27,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "head_start": 27,
+          "head_end": 28,
+          "relation": "fixed",
+          "part_of_speech": "AUX"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "head_start": 27,
+          "head_end": 28,
+          "relation": "fixed",
+          "part_of_speech": "SCONJ"
+        },
+        {
+          "start": 30,
+          "end": 32,
+          "head_start": 37,
+          "head_end": 40,
+          "relation": "acl",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "head_start": 30,
+          "head_end": 32,
+          "relation": "aux",
+          "part_of_speech": "AUX"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "head_start": 30,
+          "head_end": 32,
+          "relation": "aux",
+          "part_of_speech": "AUX"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "head_start": 30,
+          "head_end": 32,
+          "relation": "mark",
+          "part_of_speech": "SCONJ"
+        },
+        {
+          "start": 35,
+          "end": 37,
+          "head_start": 34,
+          "head_end": 35,
+          "relation": "fixed",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 37,
+          "end": 40,
+          "head_start": 61,
+          "head_end": 63,
+          "relation": "obl",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "head_start": 37,
+          "head_end": 40,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 41,
+          "end": 43,
+          "head_start": 37,
+          "head_end": 40,
+          "relation": "dep",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "head_start": 45,
+          "head_end": 49,
+          "relation": "obj",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "head_start": 43,
+          "head_end": 44,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 45,
+          "end": 49,
+          "head_start": 49,
+          "head_end": 51,
+          "relation": "acl",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 49,
+          "end": 51,
+          "head_start": 52,
+          "head_end": 56,
+          "relation": "obl",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 51,
+          "end": 52,
+          "head_start": 49,
+          "head_end": 51,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 52,
+          "end": 56,
+          "head_start": 59,
+          "head_end": 60,
+          "relation": "acl",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "head_start": 52,
+          "head_end": 56,
+          "relation": "mark",
+          "part_of_speech": "SCONJ"
+        },
+        {
+          "start": 57,
+          "end": 59,
+          "head_start": 56,
+          "head_end": 57,
+          "relation": "fixed",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 59,
+          "end": 60,
+          "head_start": 61,
+          "head_end": 63,
+          "relation": "nsubj",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 60,
+          "end": 61,
+          "head_start": 59,
+          "head_end": 60,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 61,
+          "end": 63,
+          "head_start": 61,
+          "head_end": 63,
+          "relation": "ROOT",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 63,
+          "end": 65,
+          "head_start": 61,
+          "head_end": 63,
+          "relation": "aux",
+          "part_of_speech": "AUX"
+        }
+      ]
+    },
+    {
+      "id": "demonstrative-compound",
+      "source": "output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/06_word_normalization.json",
+      "source_sha256": "dd3285a82812360d188beae04fd1a9961527ebd0bb17fb222fd2613f05c01f43",
+      "segment": 113,
+      "sentence_index": 0,
+      "text": "しかしその一方で他社製品は2センチ以上の段差があっても自動で乗り越えることができるものが多い中",
+      "probe": {
+        "text": "しかしその一方で他社製品は2センチ以上の段差があっても自動で乗り越えることができるものが多い中",
+        "start_seconds": 1255.401,
+        "end_seconds": 1264.52,
+        "max_chars": 42,
+        "max_seconds": 10.0,
+        "display_revision": "strict-source-range-plan-v19",
+        "scope": "current code and default configuration; not a reconstruction of the original run; aligned gaps are not measured audio pauses",
+        "cues": [
+          {
+            "text": "しかしその一方で他社",
+            "start": 1255.401,
+            "end": 1258.166
+          },
+          {
+            "text": "製品は2センチ以上の段差があっても自動で乗り越えることができるものが多い中",
+            "start": 1258.166,
+            "end": 1264.52
+          }
+        ],
+        "branch": "dynamic_programming",
+        "clause_plan_returned": [],
+        "boundaries": [
+          {
+            "index": 0,
+            "offset": 0,
+            "time": 1255.401,
+            "aligned_gap_seconds": null,
+            "left": "",
+            "right": "しかしその一",
+            "priority": null,
+            "plan_priority": null,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 1,
+            "offset": 3,
+            "time": 1256.342,
+            "aligned_gap_seconds": 0.0,
+            "left": "しかし",
+            "right": "その一方で他",
+            "priority": -10.0,
+            "plan_priority": -10.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 2,
+            "offset": 5,
+            "time": 1256.603,
+            "aligned_gap_seconds": 0.0,
+            "left": "しかしその",
+            "right": "一方で他社製",
+            "priority": -4.0,
+            "plan_priority": -4.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 3,
+            "offset": 7,
+            "time": 1256.984,
+            "aligned_gap_seconds": 0.0,
+            "left": "かしその一方",
+            "right": "で他社製品は",
+            "priority": -9.0,
+            "plan_priority": -9.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 4,
+            "offset": 8,
+            "time": 1257.745,
+            "aligned_gap_seconds": 0.0,
+            "left": "しその一方で",
+            "right": "他社製品は2",
+            "priority": -4.0,
+            "plan_priority": -4.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 5,
+            "offset": 10,
+            "time": 1258.166,
+            "aligned_gap_seconds": 0.0,
+            "left": "の一方で他社",
+            "right": "製品は2セン",
+            "priority": -9.0,
+            "plan_priority": -9.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": true
+          },
+          {
+            "index": 6,
+            "offset": 12,
+            "time": 1258.547,
+            "aligned_gap_seconds": 0.0,
+            "left": "方で他社製品",
+            "right": "は2センチ以",
+            "priority": -16.0,
+            "plan_priority": -16.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 7,
+            "offset": 13,
+            "time": 1259.409,
+            "aligned_gap_seconds": 0.0,
+            "left": "で他社製品は",
+            "right": "2センチ以上",
+            "priority": -11.0,
+            "plan_priority": -11.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 8,
+            "offset": 17,
+            "time": 1259.95,
+            "aligned_gap_seconds": 0.0,
+            "left": "品は2センチ",
+            "right": "以上の段差が",
+            "priority": -21.0,
+            "plan_priority": -21.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 9,
+            "offset": 19,
+            "time": 1260.291,
+            "aligned_gap_seconds": 0.0,
+            "left": "2センチ以上",
+            "right": "の段差があっ",
+            "priority": -21.0,
+            "plan_priority": -21.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 10,
+            "offset": 20,
+            "time": 1260.471,
+            "aligned_gap_seconds": 0.0,
+            "left": "センチ以上の",
+            "right": "段差があって",
+            "priority": -16.0,
+            "plan_priority": -16.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 11,
+            "offset": 22,
+            "time": 1260.852,
+            "aligned_gap_seconds": 0.0,
+            "left": "チ以上の段差",
+            "right": "があっても自",
+            "priority": -23.0,
+            "plan_priority": -23.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 12,
+            "offset": 23,
+            "time": 1260.952,
+            "aligned_gap_seconds": 0.0,
+            "left": "以上の段差が",
+            "right": "あっても自動",
+            "priority": -18.0,
+            "plan_priority": -18.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 13,
+            "offset": 26,
+            "time": 1261.253,
+            "aligned_gap_seconds": 0.0,
+            "left": "段差があって",
+            "right": "も自動で乗り",
+            "priority": -21.0,
+            "plan_priority": -21.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 14,
+            "offset": 27,
+            "time": 1261.814,
+            "aligned_gap_seconds": 0.0,
+            "left": "差があっても",
+            "right": "自動で乗り越",
+            "priority": -16.0,
+            "plan_priority": -16.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 15,
+            "offset": 29,
+            "time": 1262.195,
+            "aligned_gap_seconds": 0.0,
+            "left": "あっても自動",
+            "right": "で乗り越える",
+            "priority": -23.0,
+            "plan_priority": -23.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 16,
+            "offset": 30,
+            "time": 1262.335,
+            "aligned_gap_seconds": 0.0,
+            "left": "っても自動で",
+            "right": "乗り越えるこ",
+            "priority": -18.0,
+            "plan_priority": -18.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 17,
+            "offset": 35,
+            "time": 1262.916,
+            "aligned_gap_seconds": 0.0,
+            "left": "で乗り越える",
+            "right": "ことができる",
+            "priority": -12.0,
+            "plan_priority": -12.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 18,
+            "offset": 37,
+            "time": 1263.137,
+            "aligned_gap_seconds": 0.0,
+            "left": "り越えること",
+            "right": "ができるもの",
+            "priority": -17.0,
+            "plan_priority": -17.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 19,
+            "offset": 38,
+            "time": 1263.317,
+            "aligned_gap_seconds": 0.0,
+            "left": "越えることが",
+            "right": "できるものが",
+            "priority": -12.0,
+            "plan_priority": -12.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 20,
+            "offset": 41,
+            "time": 1263.698,
+            "aligned_gap_seconds": 0.0,
+            "left": "ことができる",
+            "right": "ものが多い中",
+            "priority": -7.0,
+            "plan_priority": -7.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 21,
+            "offset": 43,
+            "time": 1263.958,
+            "aligned_gap_seconds": 0.0,
+            "left": "ができるもの",
+            "right": "が多い中",
+            "priority": -14.0,
+            "plan_priority": -14.0,
+            "safe": false,
+            "candidate_for_plan": false,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 22,
+            "offset": 44,
+            "time": 1264.199,
+            "aligned_gap_seconds": 0.0,
+            "left": "できるものが",
+            "right": "多い中",
+            "priority": -9.0,
+            "plan_priority": -9.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 23,
+            "offset": 46,
+            "time": 1264.5,
+            "aligned_gap_seconds": 0.0,
+            "left": "るものが多い",
+            "right": "中",
+            "priority": -7.0,
+            "plan_priority": -7.0,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          },
+          {
+            "index": 24,
+            "offset": 47,
+            "time": 1264.52,
+            "aligned_gap_seconds": null,
+            "left": "ものが多い中",
+            "right": "",
+            "priority": null,
+            "plan_priority": null,
+            "safe": true,
+            "candidate_for_plan": true,
+            "complete_clause": false,
+            "asr_boundary": false,
+            "chosen_cut": false
+          }
+        ],
+        "tokens_extra_parse": [
+          {
+            "text": "しかし",
+            "relation": "cc",
+            "pos": "CCONJ",
+            "head": "中"
+          },
+          {
+            "text": "その",
+            "relation": "det",
+            "pos": "DET",
+            "head": "一方"
+          },
+          {
+            "text": "一方",
+            "relation": "obl",
+            "pos": "NOUN",
+            "head": "乗り越える"
+          },
+          {
+            "text": "で",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "一方"
+          },
+          {
+            "text": "他社",
+            "relation": "compound",
+            "pos": "NOUN",
+            "head": "製品"
+          },
+          {
+            "text": "製品",
+            "relation": "nsubj",
+            "pos": "NOUN",
+            "head": "乗り越える"
+          },
+          {
+            "text": "は",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "製品"
+          },
+          {
+            "text": "2",
+            "relation": "compound",
+            "pos": "NUM",
+            "head": "以上"
+          },
+          {
+            "text": "センチ",
+            "relation": "compound",
+            "pos": "NOUN",
+            "head": "以上"
+          },
+          {
+            "text": "以上",
+            "relation": "nmod",
+            "pos": "NOUN",
+            "head": "段差"
+          },
+          {
+            "text": "の",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "以上"
+          },
+          {
+            "text": "段差",
+            "relation": "nsubj",
+            "pos": "NOUN",
+            "head": "あっ"
+          },
+          {
+            "text": "が",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "段差"
+          },
+          {
+            "text": "あっ",
+            "relation": "advcl",
+            "pos": "VERB",
+            "head": "乗り越える"
+          },
+          {
+            "text": "て",
+            "relation": "mark",
+            "pos": "SCONJ",
+            "head": "あっ"
+          },
+          {
+            "text": "も",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "あっ"
+          },
+          {
+            "text": "自動",
+            "relation": "obl",
+            "pos": "NOUN",
+            "head": "乗り越える"
+          },
+          {
+            "text": "で",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "自動"
+          },
+          {
+            "text": "乗り越える",
+            "relation": "acl",
+            "pos": "VERB",
+            "head": "もの"
+          },
+          {
+            "text": "こと",
+            "relation": "compound",
+            "pos": "NOUN",
+            "head": "乗り越える"
+          },
+          {
+            "text": "が",
+            "relation": "fixed",
+            "pos": "ADP",
+            "head": "こと"
+          },
+          {
+            "text": "できる",
+            "relation": "fixed",
+            "pos": "AUX",
+            "head": "こと"
+          },
+          {
+            "text": "もの",
+            "relation": "nsubj",
+            "pos": "NOUN",
+            "head": "多い"
+          },
+          {
+            "text": "が",
+            "relation": "case",
+            "pos": "ADP",
+            "head": "もの"
+          },
+          {
+            "text": "多い",
+            "relation": "acl",
+            "pos": "ADJ",
+            "head": "中"
+          },
+          {
+            "text": "中",
+            "relation": "ROOT",
+            "pos": "NOUN",
+            "head": "中"
+          }
+        ]
+      },
+      "audited_boundaries": [
+        {
+          "index": 2,
+          "offset": 5,
+          "time": 1256.603,
+          "aligned_gap_seconds": 0.0,
+          "left": "しかしその",
+          "right": "一方で他社製",
+          "priority": -4.0,
+          "plan_priority": -4.0,
+          "safe": true,
+          "candidate_for_plan": true,
+          "complete_clause": false,
+          "asr_boundary": false,
+          "chosen_cut": false,
+          "dependency_score_actual_calls": -4.0,
+          "crossing_dependencies": [
+            {
+              "text": "しかし",
+              "range": [
+                0,
+                3
+              ],
+              "head": "中",
+              "head_range": [
+                46,
+                47
+              ],
+              "relation": "cc"
+            },
+            {
+              "text": "その",
+              "range": [
+                3,
+                5
+              ],
+              "head": "一方",
+              "head_range": [
+                5,
+                7
+              ],
+              "relation": "det"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "offset": 10,
+          "time": 1258.166,
+          "aligned_gap_seconds": 0.0,
+          "left": "の一方で他社",
+          "right": "製品は2セン",
+          "priority": -9.0,
+          "plan_priority": -9.0,
+          "safe": true,
+          "candidate_for_plan": true,
+          "complete_clause": false,
+          "asr_boundary": false,
+          "chosen_cut": true,
+          "dependency_score_actual_calls": -9.0,
+          "crossing_dependencies": [
+            {
+              "text": "しかし",
+              "range": [
+                0,
+                3
+              ],
+              "head": "中",
+              "head_range": [
+                46,
+                47
+              ],
+              "relation": "cc"
+            },
+            {
+              "text": "一方",
+              "range": [
+                5,
+                7
+              ],
+              "head": "乗り越える",
+              "head_range": [
+                30,
+                35
+              ],
+              "relation": "obl"
+            },
+            {
+              "text": "他社",
+              "range": [
+                8,
+                10
+              ],
+              "head": "製品",
+              "head_range": [
+                10,
+                12
+              ],
+              "relation": "compound"
+            }
+          ]
+        }
+      ],
+      "actual_full_sentence_tokens": [
+        {
+          "start": 0,
+          "end": 3,
+          "head_start": 46,
+          "head_end": 47,
+          "relation": "cc",
+          "part_of_speech": "CCONJ"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "head_start": 5,
+          "head_end": 7,
+          "relation": "det",
+          "part_of_speech": "DET"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "head_start": 30,
+          "head_end": 35,
+          "relation": "obl",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "head_start": 5,
+          "head_end": 7,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "head_start": 10,
+          "head_end": 12,
+          "relation": "compound",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "head_start": 30,
+          "head_end": 35,
+          "relation": "nsubj",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "head_start": 10,
+          "head_end": 12,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "head_start": 17,
+          "head_end": 19,
+          "relation": "compound",
+          "part_of_speech": "NUM"
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "head_start": 17,
+          "head_end": 19,
+          "relation": "compound",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 17,
+          "end": 19,
+          "head_start": 20,
+          "head_end": 22,
+          "relation": "nmod",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "head_start": 17,
+          "head_end": 19,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "head_start": 23,
+          "head_end": 25,
+          "relation": "nsubj",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "head_start": 20,
+          "head_end": 22,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "head_start": 30,
+          "head_end": 35,
+          "relation": "advcl",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "head_start": 23,
+          "head_end": 25,
+          "relation": "mark",
+          "part_of_speech": "SCONJ"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "head_start": 23,
+          "head_end": 25,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 27,
+          "end": 29,
+          "head_start": 30,
+          "head_end": 35,
+          "relation": "obl",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "head_start": 27,
+          "head_end": 29,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 30,
+          "end": 35,
+          "head_start": 41,
+          "head_end": 43,
+          "relation": "acl",
+          "part_of_speech": "VERB"
+        },
+        {
+          "start": 35,
+          "end": 37,
+          "head_start": 30,
+          "head_end": 35,
+          "relation": "compound",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "head_start": 35,
+          "head_end": 37,
+          "relation": "fixed",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 38,
+          "end": 41,
+          "head_start": 35,
+          "head_end": 37,
+          "relation": "fixed",
+          "part_of_speech": "AUX"
+        },
+        {
+          "start": 41,
+          "end": 43,
+          "head_start": 44,
+          "head_end": 46,
+          "relation": "nsubj",
+          "part_of_speech": "NOUN"
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "head_start": 41,
+          "head_end": 43,
+          "relation": "case",
+          "part_of_speech": "ADP"
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "head_start": 46,
+          "head_end": 47,
+          "relation": "acl",
+          "part_of_speech": "ADJ"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "head_start": 46,
+          "head_end": 47,
+          "relation": "ROOT",
+          "part_of_speech": "NOUN"
+        }
+      ]
+    }
+  ]
+}

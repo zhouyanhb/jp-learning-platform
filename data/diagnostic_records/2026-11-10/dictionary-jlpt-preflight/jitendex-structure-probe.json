@@ -1,0 +1,215 @@
+{
+  "note": "structure probe only; no matching, no gloss judgement, no network",
+  "jitendex": {
+    "path": "input/dictionaries/jitendex-zh/v2026.08.11-zh.4/jitendex-yomitan-zh-full-review-dedup-20260927.zip",
+    "size_bytes": 36703585,
+    "sha256": "9872fc32d05e3f7ea9b5b70a253610e49d99b6eef7db519b96faad1bbec2b678",
+    "published_sha256": "9872fc32d05e3f7ea9b5b70a253610e49d99b6eef7db519b96faad1bbec2b678",
+    "sha256_matches_published": true,
+    "inspection_status": "inspected",
+    "uncompressed_member_bytes": 491144304,
+    "file_count": 471,
+    "file_name_kinds": [
+      [
+        "term_bank",
+        218
+      ],
+      [
+        "index.json",
+        1
+      ],
+      [
+        "styles.css",
+        1
+      ],
+      [
+        "tag_bank",
+        1
+      ],
+      [
+        "00cd343631ba8ec31a79e25a52b32cd8.avif",
+        1
+      ],
+      [
+        "00d967d907f494abb069c805dc7157e9.avif",
+        1
+      ],
+      [
+        "013cd657a091b64f19729866631980a0.avif",
+        1
+      ],
+      [
+        "03b622596aa2018c2153764e3742ba48.avif",
+        1
+      ],
+      [
+        "04f16deed38f9a48b688f4242d280378.avif",
+        1
+      ],
+      [
+        "07a2f5f27abf839fdd5d025d540e8ffc.avif",
+        1
+      ],
+      [
+        "07b8e537b33daf3c69cf3281eae80b2e.avif",
+        1
+      ],
+      [
+        "08f4f688e18cab4543bde7d415203a22.avif",
+        1
+      ]
+    ],
+    "index_json": {
+      "title": "Jitendex.org [2026-08-11] 中文版 全库校订去重版",
+      "revision": "2026.08.11.0.zh-common5-luna-20260921.zh-common20-gpt6luna-20260923.zh-fullreview-20260927.dedup-20260927",
+      "format": 3,
+      "version": null,
+      "author": "Stephen Kraus",
+      "description": "非官方 Jitendex 日文→简体中文词典，基于2026-09-27全库模型校订版。全部211,107个有释义JMdict ID已有模型复校记录；专业疑点仍按校订报告保留待核。本包对全库同一义项内内容和格式完全一致的重复释义保留首次出现项，并清理释义及交叉引用摘要中以分号分隔的完全重复内容。不合并不同义项或近义译法，保留日文、读音、词性、例句、注释、图片、链接及来源。这是排版去重，不是新增语义校对。原校订字段编号以去重前版本为准，去重记录可追溯被移除项。后续公开版本请通过项目GitHub Releases获取。\n\nOriginal Jitendex by Stephen Kraus. Support the original project: https://ko-fi.com/jitendex",
+      "sequenced": true,
+      "attribution": "© CC BY-SA 4.0 Stephen Kraus 2023-2026\n\nYou are free to use, modify, and redistribute Jitendex files under the terms of the Creative Commons Attribution-ShareAlike License (V4.0)\n\nJitendex includes material from several copyrighted sources in compliance with the terms and conditions of those projects.\n\n• JMdict (EDICT, etc.) dictionary data is provided by the Electronic Dictionaries Research Group. Visit edrdg.org for more information.\n• Example sentences (Japanese and English) are provided by Tatoeba (https://tatoeba.org/). This data is licensed CC BY 2.0 FR."
+    },
+    "term_bank_files": 218,
+    "entries": 435448,
+    "row_lengths": {
+      "8": 435448
+    },
+    "distinct_positive_sequences": 211107,
+    "entries_without_positive_sequence": 138529,
+    "sequence_shared_by_multiple_entries": 61629,
+    "structured_content_tags": {
+      "div": 1723020,
+      "span": 1070467,
+      "ul": 496755,
+      "li": 992258,
+      "a": 543938,
+      "ruby": 762290,
+      "rt": 762290,
+      "table": 43543,
+      "tr": 128639,
+      "th": 235512,
+      "td": 182213,
+      "ol": 36433,
+      "img": 627
+    },
+    "structured_content_data_keys_all": {
+      "content": 2991863,
+      "class": 1021935,
+      "code": 506310,
+      "sentence-key": 50804,
+      "source": 50804,
+      "source-type": 50804
+    },
+    "structured_content_object_keys": {
+      "type": 435448,
+      "content": 10178788,
+      "tag": 6977985,
+      "data": 3164141,
+      "title": 831823,
+      "class": 1021935,
+      "code": 506310,
+      "lang": 395776,
+      "href": 543938,
+      "style": 97150,
+      "listStyleType": 97150,
+      "sentence-key": 50804,
+      "source": 50804,
+      "source-type": 50804,
+      "height": 627,
+      "width": 627,
+      "sizeUnits": 627,
+      "appearance": 627,
+      "collapsible": 627,
+      "collapsed": 627,
+      "background": 627,
+      "path": 627,
+      "colSpan": 2523,
+      "rowSpan": 1315,
+      "alt": 183
+    },
+    "structured_content_observation_note": "Observed tag/data keys, not proof of per-sense provenance or its absence elsewhere.",
+    "sequence_note": "Repeated sequence IDs can represent spelling/reading variants; positivity or uniqueness does not verify JMdict identity.",
+    "structured_content_tags_top": [
+      [
+        "div",
+        1723020
+      ],
+      [
+        "span",
+        1070467
+      ],
+      [
+        "li",
+        992258
+      ],
+      [
+        "ruby",
+        762290
+      ],
+      [
+        "rt",
+        762290
+      ],
+      [
+        "a",
+        543938
+      ],
+      [
+        "ul",
+        496755
+      ],
+      [
+        "th",
+        235512
+      ],
+      [
+        "td",
+        182213
+      ],
+      [
+        "tr",
+        128639
+      ],
+      [
+        "table",
+        43543
+      ],
+      [
+        "ol",
+        36433
+      ],
+      [
+        "img",
+        627
+      ]
+    ],
+    "structured_content_data_keys": [
+      [
+        "content",
+        2991863
+      ],
+      [
+        "class",
+        1021935
+      ],
+      [
+        "code",
+        506310
+      ],
+      [
+        "sentence-key",
+        50804
+      ],
+      [
+        "source",
+        50804
+      ],
+      [
+        "source-type",
+        50804
+      ]
+    ],
+    "first_text_strings_truncated": [],
+    "samples_truncated": []
+  }
+}

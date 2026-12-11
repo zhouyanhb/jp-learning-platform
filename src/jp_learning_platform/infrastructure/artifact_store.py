@@ -42,6 +42,9 @@ STAGE_ARTIFACT_FILENAMES: Mapping[str, str] = {
     "subtitle-display-normalization": "07a_subtitle_display_normalization.json",
     "subtitle-merger": "08_merge.json",
     "readability-optimizer": "09_readability.json",
+    "automatic-subtitle-tail": "09_auto_subtitle_tail.json",
+    "automatic-subtitle-onset": "09_auto_subtitle_onset.json",
+    "reviewed-subtitle-timing": "09a_reviewed_subtitle_timing.json",
     "subtitle-validator": "10_validate.json",
     "subtitle-writer": "11_write.json",
 }

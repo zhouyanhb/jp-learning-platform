@@ -1,0 +1,10 @@
+# Homophone decision and consumer compatibility contract (draft)
+
+This contract specifies planned behavior. It does not claim that the current implementation or existing tools already satisfy it.
+
+- A stage artifact with `application_mode: review_only` records model proposals, not text edits. A selected/accepted candidate must have a separate per-decision application state; it is not proof of an applied edit. Automatic mode must record whether each edit was actually applied, rather than infer success solely from model acceptance.
+- A historical artifact without `application_mode` is `legacy_unrecorded`: historical code normally applied accepted decisions, but modified working trees, custom resolvers or incomplete artifacts are possible. This is a documented inference, not proof; consumers must preserve the ambiguity and may independently compare source and output text.
+- An explicit but unrecognized mode is an error or an explicit unsupported result; never silently treat it as automatic or review-only. Missing or contradictory decision-level application evidence is unknown, not applied or unapplied by assumption.
+- Audit, export, reference comparison, shadow/replay and evaluation consumers must handle the mode and per-decision state consistently, or stop with a clear unsupported result. Add tests for historical, review-only, automatic, unsupported and contradictory evidence, including cache serialization and multiple decisions per sentence.
+- Until downstream consumers including Movlingo can be verified compatible, the default is to record review information in the stage artifact only; do not introduce new anomaly values or other fields into the final learning JSON. Preserve already-existing annotations and the original text. A later final JSON contract requires its own explicit version/compatibility review.
+- Treat candidate acceptance, actual application and review status as separate concepts. Counters and labels must not classify review-only selections as completed edits. No automatic candidate application or production threshold is changed by this document.

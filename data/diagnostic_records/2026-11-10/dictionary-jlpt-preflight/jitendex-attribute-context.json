@@ -1,0 +1,77 @@
+{
+  "entries": 435448,
+  "sequence_types": {
+    "int": 435448
+  },
+  "observed_source_type_values": {
+    "tat": 50804
+  },
+  "observed_source_contexts": {
+    "{\"ancestor_content\": [\"sense-group\", \"sense\", \"extra-info\"], \"content\": \"example-sentence\", \"tag\": \"div\"}": 50804
+  },
+  "source_value_types": {
+    "str": 50804
+  },
+  "data_content_values": {
+    "sense-group": 310062,
+    "part-of-speech-info": 392375,
+    "sense": 355688,
+    "glossary": 355610,
+    "extra-info": 116281,
+    "xref": 54970,
+    "xref-content": 54970,
+    "reference-label": 56466,
+    "xref-glossary": 54970,
+    "attribution": 296919,
+    "info-gloss": 5682,
+    "info-gloss-label": 5682,
+    "info-gloss-content": 5682,
+    "forms": 146307,
+    "forms-label": 146307,
+    "forms-header-row": 43543,
+    "sense-groups": 38381,
+    "sense-note": 12344,
+    "sense-note-label": 12344,
+    "sense-note-content": 12344,
+    "example-sentence": 50804,
+    "example-sentence-a": 50804,
+    "example-keyword": 51062,
+    "example-sentence-b": 50804,
+    "misc-info": 67862,
+    "redirect-glossary": 138529,
+    "dialect-info": 930,
+    "attribution-footnote": 9784,
+    "graphic": 444,
+    "graphic-attribution": 444,
+    "forms-row-senses": 6797,
+    "field-info": 45143,
+    "lang-source": 10526,
+    "lang-source-label": 10526,
+    "lang-source-content": 10526,
+    "forms-col-senses-row": 1315,
+    "antonym": 1496,
+    "antonym-content": 1496,
+    "antonym-glossary": 1496,
+    "lang-source-wasei": 4114,
+    "registered-trademark": 34
+  },
+  "note": "Raw structure metadata only; source attributes must be interpreted by their enclosing content. No term matching or sense correctness assessment.",
+  "sequence_sign_summary": {
+    "negative_rows": 138529,
+    "zero_rows": 0,
+    "distinct_negative_sequences": 75827,
+    "negative_min": -2872587,
+    "negative_max": -1000130,
+    "note": "All negative rows checked for redirect-glossary structure. Absolute-ID membership is an internal-package relationship, not independent verification against JMdict."
+  },
+  "sequence_redirect_check": {
+    "negative_with_redirect": 138529,
+    "negative_without_redirect": 0,
+    "positive_with_redirect": 0,
+    "positive_without_redirect": 296919,
+    "distinct_positive": 211107,
+    "distinct_negative": 75827,
+    "negative_abs_id_in_positive": 75827,
+    "negative_abs_id_missing": 0
+  }
+}

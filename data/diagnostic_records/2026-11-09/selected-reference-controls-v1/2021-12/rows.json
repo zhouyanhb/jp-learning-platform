@@ -1,0 +1,158 @@
+[
+  {
+    "segment": 3,
+    "sentence_index": 0,
+    "source_start_seconds": 34.35,
+    "source_end_seconds": 40.349,
+    "original": "懲戒",
+    "selected": "聴解",
+    "original_sentence": "2021年第2回日本語能力試験 懲戒N2",
+    "expected_replacement_context": "2021年第2回日本語能力試験 懲戒N2",
+    "prospective_policy_context": "2021年第2回日本語能力試験 聴解N2",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "2021年第2回日本語能力試験 懲戒N2",
+    "target_start": 16,
+    "target_end": 18,
+    "reason": "accepted_high_asr_confidence_with_strong_context",
+    "score_ratio": 246.79505520334396,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2021-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2021年12月N2听力.md"
+  },
+  {
+    "segment": 4,
+    "sentence_index": 0,
+    "source_start_seconds": 42.264,
+    "source_end_seconds": 45.44,
+    "original": "懲戒",
+    "selected": "聴解",
+    "original_sentence": "これからN2の懲戒試験を始めます",
+    "expected_replacement_context": "これからN2の懲戒試験を始めます",
+    "prospective_policy_context": "これからN2の聴解試験を始めます",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "これからN2の懲戒試験を始めます",
+    "target_start": 7,
+    "target_end": 9,
+    "reason": "accepted_document_consistency",
+    "score_ratio": 8.466368952152973,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2021-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2021年12月N2听力.md"
+  },
+  {
+    "segment": 361,
+    "sentence_index": 0,
+    "source_start_seconds": 2681.254,
+    "source_end_seconds": 2683.85,
+    "original": "買える",
+    "selected": "変える",
+    "original_sentence": "1 ポイントと交換する品物を買える",
+    "expected_replacement_context": "1 ポイントと交換する品物を買える",
+    "prospective_policy_context": "1 ポイントと交換する品物を変える",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "1 ポイントと交換する品物を買える",
+    "target_start": 14,
+    "target_end": 17,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 52.37941905952933,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_selected_candidate",
+      "source_evidence": [],
+      "selected_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "1ポイントと交換する品物を変える",
+          "reference_context": "1 ポイントと交換する品物を変える",
+          "reference_target": "変える",
+          "reference_start_char": 7807,
+          "reference_end_char": 7810,
+          "reference_first_line": 164,
+          "reference_last_line": 164
+        }
+      ],
+      "surface_relation": "mixed_or_numeric",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2021-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2021年12月N2听力.md"
+  },
+  {
+    "segment": 391,
+    "sentence_index": 0,
+    "source_start_seconds": 2880.02,
+    "source_end_seconds": 2882.08,
+    "original": "懲戒",
+    "selected": "聴解",
+    "original_sentence": "これで懲戒試験を終わります",
+    "expected_replacement_context": "これで懲戒試験を終わります",
+    "prospective_policy_context": "これで聴解試験を終わります",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "これで懲戒試験を終わります",
+    "target_start": 3,
+    "target_end": 5,
+    "reason": "accepted_document_consistency",
+    "score_ratio": 2.3495241604971966,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2021-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2021年12月N2听力.md"
+  }
+]

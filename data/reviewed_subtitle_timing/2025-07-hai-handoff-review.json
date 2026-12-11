@@ -1,0 +1,25 @@
+{
+  "audio": {
+    "path": "input/source/2025年07月N2听力.mp3",
+    "sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de"
+  },
+  "cue_text": "はい",
+  "original_start_seconds": 533.63,
+  "original_end_seconds": 534.254,
+  "reviewed_start_seconds": 533.45,
+  "reviewed_end_seconds": 534.15,
+  "reviewed_clip_sha256": "fe515090ed419985fbe037368ff0314a247c0bf0be3ee2873710de7b6ff1cbc9",
+  "reviewed_clip_start_seconds": 533.45,
+  "reviewed_clip_end_seconds": 534.15,
+  "user_confirmation": "完整，尾部没有串音",
+  "rejected_ranges": [
+    {"start_seconds": 533.63, "end_seconds": 534.254, "reply": "「はい」听不到"},
+    {"start_seconds": 533.45, "end_seconds": 534.254, "reply": "完整听到，尾部有一点点串入别的音"}
+  ],
+  "following_cue": {
+    "text": "じゃあさっきのところだけ調整してくれる",
+    "start_seconds": 534.254,
+    "end_seconds": 536.75,
+    "user_confirmation": "完整，没有带入下一句"
+  }
+}

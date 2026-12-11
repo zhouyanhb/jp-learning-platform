@@ -1,0 +1,93 @@
+{
+  "review": "/Users/vicky/Downloads/utterance-window-review-results (2).json",
+  "review_sha256": "6d76dadefb455978811ae6c148d41064e47670db548d2b346f69ef4a3836e37f",
+  "model": "output/speaker-turn-evaluation-samples/acoustic-v1/results.json",
+  "model_sha256": "5b52a4596838a3cf37c6b766ff373a0e61941f9ab592b373c2570f0fabc33da3",
+  "holdout": "output/speaker-turn-evaluation-samples/holdout-episode2/probe.json",
+  "holdout_sha256": "ac8e254737cd998378e34ba6858b70b6608c231ffff9363f706fdb8b7d3d43d2",
+  "note": "Only user-confirmed clean complete audio windows can be compared. Local model labels are not person identities; no new model inference or production change.",
+  "cases": [
+    {
+      "id": "reference-2025-12-04",
+      "left_status": "",
+      "right_status": "",
+      "user_relation": "not_provided",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "reference_speaker_labels",
+      "user_note": "",
+      "comparison_status": "not_comparable",
+      "reason": "one_or_both_windows_not_confirmed_complete_and_clean"
+    },
+    {
+      "id": "reference-2025-12-05",
+      "left_status": "",
+      "right_status": "",
+      "user_relation": "not_provided",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "reference_speaker_labels",
+      "user_note": "",
+      "comparison_status": "not_comparable",
+      "reason": "one_or_both_windows_not_confirmed_complete_and_clean"
+    },
+    {
+      "id": "2024-reference-different-adjacent",
+      "left_status": "",
+      "right_status": "",
+      "user_relation": "not_provided",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "reference_speaker_labels",
+      "user_note": "",
+      "comparison_status": "not_comparable",
+      "reason": "one_or_both_windows_not_confirmed_complete_and_clean"
+    },
+    {
+      "id": "drama1-confirmed-different",
+      "left_status": "",
+      "right_status": "",
+      "user_relation": "not_provided",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "user_listening",
+      "user_note": "",
+      "comparison_status": "not_comparable",
+      "reason": "one_or_both_windows_not_confirmed_complete_and_clean"
+    },
+    {
+      "id": "drama1-confirmed-same",
+      "left_status": "",
+      "right_status": "",
+      "user_relation": "not_provided",
+      "reference_relation": "same_speaker",
+      "reference_evidence": "user_listening",
+      "user_note": "",
+      "comparison_status": "not_comparable",
+      "reason": "one_or_both_windows_not_confirmed_complete_and_clean"
+    },
+    {
+      "id": "holdout-episode2-85-86",
+      "left_status": "complete_clean",
+      "right_status": "complete_clean",
+      "user_relation": "different",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "SRT character labels; alignment unverified",
+      "user_note": "",
+      "comparison_status": "compared",
+      "left_range": [
+        307.4,
+        309.84
+      ],
+      "right_range": [
+        309.84,
+        311.44
+      ],
+      "left_overlap": {
+        "SPEAKER_01": 2.127
+      },
+      "right_overlap": {
+        "SPEAKER_01": 1.6
+      },
+      "model_observation": "same",
+      "agrees_with_user": false,
+      "reference_conflict": false
+    }
+  ]
+}

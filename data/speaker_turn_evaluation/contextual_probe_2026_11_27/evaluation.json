@@ -1,0 +1,772 @@
+{
+  "scope": "Counts on selected, previously seen development cases only; not accuracy, generalization, or readiness for production.",
+  "counts": {
+    "cases": 10,
+    "matching": 3,
+    "conflicting": 0,
+    "uncertain": 7
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "original_id": "short-reply-different",
+      "expected": "different",
+      "predicted": "uncertain",
+      "status": "uncertain",
+      "shortest_target_seconds": 0.624,
+      "context_observations": [
+        {
+          "id": "C01",
+          "context_margin": 8.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.06554579734802246
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.7191911935806274
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        },
+        {
+          "id": "C01",
+          "context_margin": 16.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.06428255140781403
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.7005792856216431
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "original_id": "food-different",
+      "expected": "different",
+      "predicted": "different",
+      "status": "matching",
+      "shortest_target_seconds": 2.496,
+      "context_observations": [
+        {
+          "id": "C02",
+          "context_margin": 8.0,
+          "relation": "different",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.7112363576889038
+                ],
+                [
+                  "SPEAKER_01",
+                  0.19777849316596985
+                ]
+              ],
+              "best": "SPEAKER_00",
+              "margin": 0.513457864522934
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.8031309843063354
+                ],
+                [
+                  "SPEAKER_00",
+                  0.04836934432387352
+                ]
+              ],
+              "best": "SPEAKER_01",
+              "margin": 0.7547616399824619
+            }
+          },
+          "eligible_context_groups": 2,
+          "reason": "uncalibrated_context_ranking"
+        },
+        {
+          "id": "C02",
+          "context_margin": 16.0,
+          "relation": "different",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.7085011005401611
+                ],
+                [
+                  "SPEAKER_00",
+                  0.210676908493042
+                ]
+              ],
+              "best": "SPEAKER_01",
+              "margin": 0.49782419204711914
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.7927765846252441
+                ],
+                [
+                  "SPEAKER_01",
+                  0.06094677373766899
+                ]
+              ],
+              "best": "SPEAKER_00",
+              "margin": 0.7318298108875751
+            }
+          },
+          "eligible_context_groups": 2,
+          "reason": "uncalibrated_context_ranking"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "original_id": "reference-2025-12-04",
+      "expected": "same",
+      "predicted": "uncertain",
+      "status": "uncertain",
+      "shortest_target_seconds": 0.862,
+      "context_observations": [
+        {
+          "id": "C03",
+          "context_margin": 8.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.05253581330180168
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.16066977381706238
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        },
+        {
+          "id": "C03",
+          "context_margin": 16.0,
+          "relation": "same",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.113646000623703
+                ],
+                [
+                  "SPEAKER_02",
+                  0.04049185663461685
+                ]
+              ],
+              "best": "SPEAKER_01",
+              "margin": 0.07315414398908615
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.42834940552711487
+                ],
+                [
+                  "SPEAKER_02",
+                  0.14587046205997467
+                ]
+              ],
+              "best": "SPEAKER_01",
+              "margin": 0.2824789434671402
+            }
+          },
+          "eligible_context_groups": 2,
+          "reason": "uncalibrated_context_ranking"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "original_id": "reference-2025-12-05",
+      "expected": "different",
+      "predicted": "uncertain",
+      "status": "uncertain",
+      "shortest_target_seconds": 0.762,
+      "context_observations": [
+        {
+          "id": "C04",
+          "context_margin": 8.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.08616116642951965
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.8390377163887024
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        },
+        {
+          "id": "C04",
+          "context_margin": 16.0,
+          "relation": "different",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.17869484424591064
+                ],
+                [
+                  "SPEAKER_01",
+                  0.1398930549621582
+                ],
+                [
+                  "SPEAKER_02",
+                  0.05174631252884865
+                ]
+              ],
+              "best": "SPEAKER_00",
+              "margin": 0.03880178928375244
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_02",
+                  0.8807032108306885
+                ],
+                [
+                  "SPEAKER_01",
+                  0.39871513843536377
+                ],
+                [
+                  "SPEAKER_00",
+                  0.22909735143184662
+                ]
+              ],
+              "best": "SPEAKER_02",
+              "margin": 0.4819880723953247
+            }
+          },
+          "eligible_context_groups": 3,
+          "reason": "uncalibrated_context_ranking"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "original_id": "holdout-episode2-85-86",
+      "expected": "different",
+      "predicted": "uncertain",
+      "status": "uncertain",
+      "shortest_target_seconds": 1.6,
+      "context_observations": [
+        {
+          "id": "C05",
+          "context_margin": 8.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.11998191475868225
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.00636371411383152
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        },
+        {
+          "id": "C05",
+          "context_margin": 16.0,
+          "relation": "same",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_02",
+                  0.396909236907959
+                ],
+                [
+                  "SPEAKER_01",
+                  0.18648011982440948
+                ]
+              ],
+              "best": "SPEAKER_02",
+              "margin": 0.2104291170835495
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_02",
+                  0.5122596621513367
+                ],
+                [
+                  "SPEAKER_01",
+                  0.039933376014232635
+                ]
+              ],
+              "best": "SPEAKER_02",
+              "margin": 0.47232628613710403
+            }
+          },
+          "eligible_context_groups": 2,
+          "reason": "uncalibrated_context_ranking"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "original_id": "T01-clean-recut",
+      "expected": "same",
+      "predicted": "uncertain",
+      "status": "uncertain",
+      "shortest_target_seconds": 2.686,
+      "context_observations": [
+        {
+          "id": "C06",
+          "context_margin": 8.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.8727484941482544
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.7136183977127075
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        },
+        {
+          "id": "C06",
+          "context_margin": 16.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.8689651489257812
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.6952981948852539
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "original_id": "T02-clean-recut",
+      "expected": "same",
+      "predicted": "uncertain",
+      "status": "uncertain",
+      "shortest_target_seconds": 0.276,
+      "context_observations": [
+        {
+          "id": "C07",
+          "context_margin": 8.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.21455919742584229
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.05391337350010872
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        },
+        {
+          "id": "C07",
+          "context_margin": 16.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.20289713144302368
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.06177632510662079
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "original_id": "T03-clean-recut",
+      "expected": "same",
+      "predicted": "same",
+      "status": "matching",
+      "shortest_target_seconds": 1.748,
+      "context_observations": [
+        {
+          "id": "C08",
+          "context_margin": 8.0,
+          "relation": "same",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.7534379363059998
+                ],
+                [
+                  "SPEAKER_01",
+                  0.19059525430202484
+                ]
+              ],
+              "best": "SPEAKER_00",
+              "margin": 0.5628426820039749
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.740768551826477
+                ],
+                [
+                  "SPEAKER_01",
+                  0.17922505736351013
+                ]
+              ],
+              "best": "SPEAKER_00",
+              "margin": 0.5615434944629669
+            }
+          },
+          "eligible_context_groups": 2,
+          "reason": "uncalibrated_context_ranking"
+        },
+        {
+          "id": "C08",
+          "context_margin": 16.0,
+          "relation": "same",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.7443158030509949
+                ],
+                [
+                  "SPEAKER_00",
+                  0.20933377742767334
+                ]
+              ],
+              "best": "SPEAKER_01",
+              "margin": 0.5349820256233215
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.7381196022033691
+                ],
+                [
+                  "SPEAKER_00",
+                  0.2048824280500412
+                ]
+              ],
+              "best": "SPEAKER_01",
+              "margin": 0.5332371741533279
+            }
+          },
+          "eligible_context_groups": 2,
+          "reason": "uncalibrated_context_ranking"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "original_id": "T04-clean-recut",
+      "expected": "same",
+      "predicted": "same",
+      "status": "matching",
+      "shortest_target_seconds": 1.972,
+      "context_observations": [
+        {
+          "id": "C09",
+          "context_margin": 8.0,
+          "relation": "same",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.8291480541229248
+                ],
+                [
+                  "SPEAKER_00",
+                  0.056061625480651855
+                ]
+              ],
+              "best": "SPEAKER_01",
+              "margin": 0.773086428642273
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.703697681427002
+                ],
+                [
+                  "SPEAKER_00",
+                  0.12698335945606232
+                ]
+              ],
+              "best": "SPEAKER_01",
+              "margin": 0.5767143219709396
+            }
+          },
+          "eligible_context_groups": 2,
+          "reason": "uncalibrated_context_ranking"
+        },
+        {
+          "id": "C09",
+          "context_margin": 16.0,
+          "relation": "same",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.8194897174835205
+                ],
+                [
+                  "SPEAKER_01",
+                  0.06940589845180511
+                ]
+              ],
+              "best": "SPEAKER_00",
+              "margin": 0.7500838190317154
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_00",
+                  0.7455445528030396
+                ],
+                [
+                  "SPEAKER_01",
+                  0.13649040460586548
+                ]
+              ],
+              "best": "SPEAKER_00",
+              "margin": 0.6090541481971741
+            }
+          },
+          "eligible_context_groups": 2,
+          "reason": "uncalibrated_context_ranking"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "original_id": "T06-clean-recut",
+      "expected": "same",
+      "predicted": "uncertain",
+      "status": "uncertain",
+      "shortest_target_seconds": 1.5,
+      "context_observations": [
+        {
+          "id": "C10",
+          "context_margin": 8.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.7124388813972473
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.5014337301254272
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        },
+        {
+          "id": "C10",
+          "context_margin": 16.0,
+          "relation": "uncertain",
+          "sides": {
+            "left": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.7377077341079712
+                ]
+              ],
+              "best": null,
+              "margin": null
+            },
+            "right": {
+              "ranking": [
+                [
+                  "SPEAKER_01",
+                  0.5526093244552612
+                ]
+              ],
+              "best": null,
+              "margin": null
+            }
+          },
+          "eligible_context_groups": 1,
+          "reason": "insufficient_context_anchors"
+        }
+      ]
+    }
+  ],
+  "production_modified": false
+}

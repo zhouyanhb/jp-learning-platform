@@ -1,0 +1,29 @@
+{
+  "scope": "one cue only: original, one activity-including left window and one left-context control; not automatic repair",
+  "audio": {
+    "path": "/Users/vicky/code/language/jp-learning-platform/input/source/2025年12月N2听力.mp3",
+    "sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc"
+  },
+  "text": "あの完成した花瓶を宅配で送っていただきたいんですが",
+  "right": 139.0,
+  "windows": [
+    [
+      "original",
+      135.74
+    ],
+    [
+      "include_activity",
+      135.0
+    ],
+    [
+      "left_context_control",
+      134.8
+    ]
+  ],
+  "basis": "descriptive waveform: previous activity subsides by134.7, separate island around135.15..135.45; no identity inferred from energy",
+  "script_sha256": "72b227372f75b24e33cb4ce3c803ea23ef6d081dbacd030a1e6dac7ba3d2d59d",
+  "status": "succeeded",
+  "baseline_matches_saved": true,
+  "alignment_module_path": "/Users/vicky/code/language/jp-learning-platform/.venv/lib/python3.12/site-packages/whisperx/alignment.py",
+  "alignment_module_sha256": "2c84cef2adc264700d45ee7f0b1e3c6a8e70b3aad4237ebd526da94a47192e6a"
+}

@@ -1,0 +1,418 @@
+{
+  "note": "candidates for human review only; no error judgement",
+  "files": [
+    {
+      "file": "output/2026-07-speaker-boundary-diagnostics/label-fragment-script-run/2010年07月N2听力.srt",
+      "cues": 435,
+      "counts": {
+        "trailing_digit": 4,
+        "only_number": 1
+      },
+      "rows": [
+        {
+          "cue": 64,
+          "kind": "trailing_digit",
+          "text": "次に午前中をご希望なら続けて01",
+          "start": 341.332,
+          "duration": 4.077,
+          "gap_before": 1.912,
+          "gap_after": 1.875
+        },
+        {
+          "cue": 65,
+          "kind": "trailing_digit",
+          "text": "午後なら02",
+          "start": 347.284,
+          "duration": 1.476,
+          "gap_before": 1.875,
+          "gap_after": 1.642
+        },
+        {
+          "cue": 317,
+          "kind": "only_number",
+          "text": "2",
+          "start": 1987.845,
+          "duration": 0.65,
+          "gap_before": 2.355,
+          "gap_after": 0.537
+        },
+        {
+          "cue": 431,
+          "kind": "trailing_digit",
+          "text": "質問1",
+          "start": 2593.083,
+          "duration": 0.874,
+          "gap_before": 6.285,
+          "gap_after": 1.566
+        },
+        {
+          "cue": 433,
+          "kind": "trailing_digit",
+          "text": "質問2",
+          "start": 2614.564,
+          "duration": 0.895,
+          "gap_before": 16.285,
+          "gap_after": 1.202
+        }
+      ]
+    },
+    {
+      "file": "output/2026-07-speaker-boundary-diagnostics/label-fragment-script-run/2013年07月N2听力.srt",
+      "cues": 376,
+      "counts": {
+        "trailing_digit": 2
+      },
+      "rows": [
+        {
+          "cue": 373,
+          "kind": "trailing_digit",
+          "text": "質問1",
+          "start": 2145.074,
+          "duration": 0.873,
+          "gap_before": 6.236,
+          "gap_after": 1.344
+        },
+        {
+          "cue": 375,
+          "kind": "trailing_digit",
+          "text": "質問2",
+          "start": 2165.084,
+          "duration": 0.875,
+          "gap_before": 14.195,
+          "gap_after": 1.192
+        }
+      ]
+    },
+    {
+      "file": "output/2026-07-speaker-boundary-diagnostics/label-fragment-script-run/2018年07月N2听力.srt",
+      "cues": 423,
+      "counts": {
+        "only_number": 4
+      },
+      "rows": [
+        {
+          "cue": 203,
+          "kind": "only_number",
+          "text": "1",
+          "start": 1331.63,
+          "duration": 0.14,
+          "gap_before": 0.0,
+          "gap_after": 0.04
+        },
+        {
+          "cue": 288,
+          "kind": "only_number",
+          "text": "2",
+          "start": 1902.807,
+          "duration": 0.65,
+          "gap_before": 2.307,
+          "gap_after": 0.677
+        },
+        {
+          "cue": 290,
+          "kind": "only_number",
+          "text": "3",
+          "start": 1908.183,
+          "duration": 0.65,
+          "gap_before": 2.463,
+          "gap_after": 0.693
+        },
+        {
+          "cue": 294,
+          "kind": "only_number",
+          "text": "1",
+          "start": 1927.494,
+          "duration": 0.65,
+          "gap_before": 2.575,
+          "gap_after": 0.699
+        }
+      ]
+    },
+    {
+      "file": "output/2026-07-speaker-boundary-diagnostics/label-fragment-script-run/2021年12月N2听力.srt",
+      "cues": 479,
+      "counts": {
+        "other_single_char": 2,
+        "trailing_digit": 4,
+        "only_number": 1
+      },
+      "rows": [
+        {
+          "cue": 137,
+          "kind": "other_single_char",
+          "text": "例",
+          "start": 700.252,
+          "duration": 0.65,
+          "gap_before": 0.0,
+          "gap_after": 7.709
+        },
+        {
+          "cue": 257,
+          "kind": "other_single_char",
+          "text": "例",
+          "start": 1543.102,
+          "duration": 0.65,
+          "gap_before": 0.0,
+          "gap_after": 7.658
+        },
+        {
+          "cue": 317,
+          "kind": "trailing_digit",
+          "text": "4映画が良くも悪くもなかったので楽しくない 3",
+          "start": 1847.5,
+          "duration": 13.3,
+          "gap_before": 2.93,
+          "gap_after": 0.22
+        },
+        {
+          "cue": 328,
+          "kind": "only_number",
+          "text": "1",
+          "start": 1917.55,
+          "duration": 0.65,
+          "gap_before": 1.947,
+          "gap_after": 0.661
+        },
+        {
+          "cue": 330,
+          "kind": "trailing_digit",
+          "text": "トレーニングの効果的な方法 3",
+          "start": 1925.581,
+          "duration": 5.509,
+          "gap_before": 4.412,
+          "gap_after": 1.32
+        },
+        {
+          "cue": 475,
+          "kind": "trailing_digit",
+          "text": "質問1",
+          "start": 2840.566,
+          "duration": 0.872,
+          "gap_before": 5.997,
+          "gap_after": 1.344
+        },
+        {
+          "cue": 477,
+          "kind": "trailing_digit",
+          "text": "質問2",
+          "start": 2859.074,
+          "duration": 0.794,
+          "gap_before": 13.995,
+          "gap_after": 1.194
+        }
+      ]
+    },
+    {
+      "file": "output/2026-07-speaker-boundary-diagnostics/label-fragment-script-run/2023年12月N2听力.srt",
+      "cues": 393,
+      "counts": {
+        "trailing_digit": 3,
+        "only_number": 2
+      },
+      "rows": [
+        {
+          "cue": 236,
+          "kind": "trailing_digit",
+          "text": "4ネズミの被害を減らすための工夫 4",
+          "start": 1676.05,
+          "duration": 3.966,
+          "gap_before": 2.966,
+          "gap_after": 11.764
+        },
+        {
+          "cue": 272,
+          "kind": "only_number",
+          "text": "3",
+          "start": 1940.013,
+          "duration": 0.65,
+          "gap_before": 2.374,
+          "gap_after": 0.59
+        },
+        {
+          "cue": 307,
+          "kind": "only_number",
+          "text": "1",
+          "start": 2169.052,
+          "duration": 0.65,
+          "gap_before": 2.242,
+          "gap_after": 0.681
+        },
+        {
+          "cue": 390,
+          "kind": "trailing_digit",
+          "text": "質問1",
+          "start": 2636.723,
+          "duration": 0.874,
+          "gap_before": 6.153,
+          "gap_after": 1.585
+        },
+        {
+          "cue": 392,
+          "kind": "trailing_digit",
+          "text": "質問2",
+          "start": 2656.313,
+          "duration": 0.815,
+          "gap_before": 13.994,
+          "gap_after": 1.213
+        }
+      ]
+    },
+    {
+      "file": "output/2026-07-speaker-boundary-diagnostics/label-fragment-script-run/2024年12月N2听力.srt",
+      "cues": 382,
+      "counts": {
+        "trailing_digit": 2
+      },
+      "rows": [
+        {
+          "cue": 379,
+          "kind": "trailing_digit",
+          "text": "質問1",
+          "start": 2526.124,
+          "duration": 0.65,
+          "gap_before": 5.665,
+          "gap_after": 1.268
+        },
+        {
+          "cue": 381,
+          "kind": "trailing_digit",
+          "text": "質問2",
+          "start": 2533.584,
+          "duration": 0.65,
+          "gap_before": 2.325,
+          "gap_after": 1.167
+        }
+      ]
+    },
+    {
+      "file": "output/2026-07-speaker-boundary-diagnostics/label-fragment-script-run/2025年07月N2听力.srt",
+      "cues": 472,
+      "counts": {
+        "other_single_char": 3,
+        "only_number": 1,
+        "trailing_digit": 2
+      },
+      "rows": [
+        {
+          "cue": 123,
+          "kind": "other_single_char",
+          "text": "ど",
+          "start": 602.656,
+          "duration": 0.65,
+          "gap_before": 0.0,
+          "gap_after": 12.097
+        },
+        {
+          "cue": 185,
+          "kind": "other_single_char",
+          "text": "え",
+          "start": 918.179,
+          "duration": 0.65,
+          "gap_before": 0.488,
+          "gap_after": 0.283
+        },
+        {
+          "cue": 309,
+          "kind": "only_number",
+          "text": "3",
+          "start": 1672.594,
+          "duration": 0.65,
+          "gap_before": 3.646,
+          "gap_after": 1.279
+        },
+        {
+          "cue": 344,
+          "kind": "other_single_char",
+          "text": "例",
+          "start": 1884.378,
+          "duration": 0.65,
+          "gap_before": 3.809,
+          "gap_after": 0.665
+        },
+        {
+          "cue": 468,
+          "kind": "trailing_digit",
+          "text": "質問1",
+          "start": 2649.653,
+          "duration": 0.874,
+          "gap_before": 9.064,
+          "gap_after": 1.494
+        },
+        {
+          "cue": 470,
+          "kind": "trailing_digit",
+          "text": "質問2",
+          "start": 2668.994,
+          "duration": 0.794,
+          "gap_before": 13.374,
+          "gap_after": 1.493
+        }
+      ]
+    },
+    {
+      "file": "output/2026-07-speaker-boundary-diagnostics/label-fragment-script-run/2025年12月N2听力.srt",
+      "cues": 424,
+      "counts": {
+        "trailing_digit": 3,
+        "only_ban": 1,
+        "other_single_char": 2
+      },
+      "rows": [
+        {
+          "cue": 300,
+          "kind": "trailing_digit",
+          "text": "3いつまでに見ればいいですか 3",
+          "start": 1730.59,
+          "duration": 2.843,
+          "gap_before": 2.152,
+          "gap_after": 8.638
+        },
+        {
+          "cue": 301,
+          "kind": "only_ban",
+          "text": "番",
+          "start": 1742.071,
+          "duration": 0.65,
+          "gap_before": 8.638,
+          "gap_after": 0.67
+        },
+        {
+          "cue": 418,
+          "kind": "other_single_char",
+          "text": "質",
+          "start": 2351.89,
+          "duration": 0.65,
+          "gap_before": 0.122,
+          "gap_after": 5.898
+        },
+        {
+          "cue": 419,
+          "kind": "trailing_digit",
+          "text": "問1",
+          "start": 2358.438,
+          "duration": 0.65,
+          "gap_before": 5.898,
+          "gap_after": 1.573
+        },
+        {
+          "cue": 421,
+          "kind": "other_single_char",
+          "text": "質",
+          "start": 2363.92,
+          "duration": 0.65,
+          "gap_before": 0.101,
+          "gap_after": 13.668
+        },
+        {
+          "cue": 422,
+          "kind": "trailing_digit",
+          "text": "問2",
+          "start": 2378.238,
+          "duration": 0.65,
+          "gap_before": 13.668,
+          "gap_after": 1.445
+        }
+      ]
+    }
+  ]
+}

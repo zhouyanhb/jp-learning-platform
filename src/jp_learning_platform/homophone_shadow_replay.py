@@ -13,13 +13,36 @@ from jp_learning_platform.infrastructure.pipeline_cache import _context_from_pay
 from jp_learning_platform.workflow.homophone_stage import HomophoneCandidateGenerationAudit
 
 
-def _validate_input_matches_output(source, stage):
-    """Reject a different upstream state, including changed context outside the target."""
+def _validate_input_matches_output(source, stage, *, allow_review_only=False):
+    """Reject a different upstream state, including changed context outside the target.
+
+    By default a review-only artifact is refused, because these callers read
+    ``accepted`` as an applied edit. With ``allow_review_only`` the output text
+    is rebuilt from the decisions that were *actually applied* (as interpreted by
+    ``homophone_artifact_mode``): a review-only run applied none, so its output
+    text must equal its input. An unknown or inconsistent application state is
+    an error, never a guess.
+    """
+    from jp_learning_platform.homophone_artifact_mode import (
+        artifact_mode, decision_applied, require_applied_artifact)
+    if allow_review_only:
+        mode, _ = artifact_mode(stage)
+
+        def changes_text(decision):
+            return decision_applied(decision, mode)[0]
+    else:
+        require_applied_artifact(stage)
+
+        def changes_text(decision):
+            return decision['accepted']
     inputs = {segment['position']: segment for segment in source['context']['document']['segments']}
     outputs = {segment['position']: segment for segment in stage['context']['document']['segments']}
     if inputs.keys() != outputs.keys():
         raise ValueError('Input and output segment positions differ')
-    decisions = stage['data']['decisions']
+    from jp_learning_platform.homophone_artifact_mode import artifact_application_view
+    # Validate every decision, including decisions not matched to a sentence.
+    normalized, _ = artifact_application_view(stage)
+    decisions = normalized if allow_review_only else stage['data']['decisions']
     for position, segment in inputs.items():
         sentences = segment['sentences']
         output_sentences = outputs[position]['sentences']
@@ -29,7 +52,7 @@ def _validate_input_matches_output(source, stage):
             original = sentence['text']
             rebuilt = original
             changes = sorted((d for d in decisions if d['segment_position'] == position
-                              and d['sentence_index'] == index and d['accepted']),
+                              and d['sentence_index'] == index and changes_text(d)),
                              key=lambda d: d['target_start'], reverse=True)
             previous_start = len(original)
             for change in changes:
@@ -84,9 +107,11 @@ def main(argv=None):
     if source.get('stage') not in {'whisper', 'reviewed-transcript-corrections', 'whisperx-alignment', 'qwen-repair'}:
         parser.error('Input must be the stage immediately before homophone resolution')
     try:
-        _validate_input_matches_output(source, stage)
+        _validate_input_matches_output(source, stage, allow_review_only=True)
     except ValueError as error:
         parser.error(str(error))
+    from jp_learning_platform.homophone_artifact_mode import artifact_application_view
+    resolved_decisions, application = artifact_application_view(stage)
     segments = _context_from_payload(source['context']).document.segments
     resolved_segments = _context_from_payload(stage['context']).document.segments
     audits = tuple(HomophoneCandidateGenerationAudit(**item) for item in stage['data']['candidate_generation_audits'])
@@ -105,9 +130,11 @@ def main(argv=None):
                                   candidate_limit=args.candidates, model_call_limit=args.model_calls,
                                   target_model_call_limit=args.target_model_calls,
                                   sentence_index=args.sentence, target_offset=args.offset, target_surface=args.surface,
-                                  resolved_segments=resolved_segments, decisions=stage['data']['decisions'])
+                                  resolved_segments=resolved_segments, decisions=resolved_decisions)
     except ValueError as error:
         parser.error(str(error))
+    report.update(application)
+    report['evaluation_basis'] = 'shadow evidence on saved input and actually applied output; not automatic application'
     report['target_selection'] = {'include_rejected_decisions': args.include_rejected_decisions,
                                   'rejected_decision_diagnostics': selection_diagnostics,
                                   'include_compound_nouns': args.include_compound_nouns,

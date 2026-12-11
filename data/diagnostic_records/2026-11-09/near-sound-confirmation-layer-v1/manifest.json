@@ -1,0 +1,123 @@
+{
+  "scope": "Existing archived mechanical inventory plus explicit human evidence. No alignment/ASR/model rerun, no new listening. Original inventories unchanged.",
+  "catalog": "data/homophone_confirmation_evidence/catalog.json",
+  "catalog_sha256": "437f0a59f2d8d9fe88ea42a3ab346354b939f820aa70e7978fa3f3884e6fbb8b",
+  "implementation_sha256": "cb8ba371e1f4a58c8953880ae12e17e5b4658357579c28d4647f6c65b0c0a51b",
+  "recordings": [
+    {
+      "recording": "2018-07",
+      "source_sha256": "7a27f3d603660f1fa6924978d050606211b795c869d39339796e622fbd54e5dd",
+      "row_states": {
+        "not_connected": 100
+      },
+      "record_statuses": [
+        {
+          "id": "2025-12-okage-wording",
+          "status": "different_input_artifact"
+        },
+        {
+          "id": "2025-12-zennen-heard-word",
+          "status": "different_input_artifact"
+        }
+      ],
+      "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+    },
+    {
+      "recording": "2021-12",
+      "source_sha256": "73191465db042f2b0cadc24c31acad491546b11bee687082f39502b6015d8127",
+      "row_states": {
+        "not_connected": 74
+      },
+      "record_statuses": [
+        {
+          "id": "2025-12-okage-wording",
+          "status": "different_input_artifact"
+        },
+        {
+          "id": "2025-12-zennen-heard-word",
+          "status": "different_input_artifact"
+        }
+      ],
+      "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+    },
+    {
+      "recording": "2023-12",
+      "source_sha256": "e71065a451ff089c71dac1d91df105c97664eb80d65dd2e0206c9ff9431ad428",
+      "row_states": {
+        "not_connected": 58
+      },
+      "record_statuses": [
+        {
+          "id": "2025-12-okage-wording",
+          "status": "different_input_artifact"
+        },
+        {
+          "id": "2025-12-zennen-heard-word",
+          "status": "different_input_artifact"
+        }
+      ],
+      "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+    },
+    {
+      "recording": "2024-12",
+      "source_sha256": "eb241fd95cf2d699acaa138ef55ae90f3137dc84068e92f698d10fda4f86192c",
+      "row_states": {
+        "not_connected": 67
+      },
+      "record_statuses": [
+        {
+          "id": "2025-12-okage-wording",
+          "status": "different_input_artifact"
+        },
+        {
+          "id": "2025-12-zennen-heard-word",
+          "status": "different_input_artifact"
+        }
+      ],
+      "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+    },
+    {
+      "recording": "2025-07",
+      "source_sha256": "edeeb52cccab41228999fa611901d3b1f23605cf8bedb0aa82d77c1add77543d",
+      "row_states": {
+        "not_connected": 60
+      },
+      "record_statuses": [
+        {
+          "id": "2025-12-okage-wording",
+          "status": "different_input_artifact"
+        },
+        {
+          "id": "2025-12-zennen-heard-word",
+          "status": "different_input_artifact"
+        }
+      ],
+      "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+    },
+    {
+      "recording": "2025-12",
+      "source_sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+      "row_states": {
+        "not_connected": 60,
+        "supports_reference_candidate": 1
+      },
+      "record_statuses": [
+        {
+          "id": "2025-12-okage-wording",
+          "status": "attached_to_listed_difference"
+        },
+        {
+          "id": "2025-12-zennen-heard-word",
+          "status": "validated_source_no_listed_difference"
+        }
+      ],
+      "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+    }
+  ],
+  "reference_diff_sha256": "73792ef3f1b4376f3f308232850eb7bec5b61faedbdc3f5618ec917a266ba674",
+  "relevant_tests": {
+    "passed": 184,
+    "known_missing_dataset_tests_deselected": 2,
+    "full_suite_run": false
+  }
+}

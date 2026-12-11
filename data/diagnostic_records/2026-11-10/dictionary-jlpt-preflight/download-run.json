@@ -1,0 +1,42 @@
+{
+  "scope": "Two previously confirmed dictionary assets only, no query or listening JSON modification",
+  "files": [
+    {
+      "id": "kaikki-zh",
+      "url": "https://kaikki.org/zhwiktionary/raw-wiktextract-data.jsonl.gz",
+      "destination": "input/dictionaries/kaikki-zh/2026-11-01-extracted-2026-11-02/raw-wiktextract-data.jsonl.gz",
+      "size": 240275899,
+      "last_modified": "Mon, 02 Nov 2026 09:42:24 GMT",
+      "sha256": null,
+      "status": "downloaded",
+      "actual_bytes": 240275899,
+      "sha256_local": "600f8dd8050369d614cd39c17d12ab24b8ce8b8bf97c7275f424ace0417220ea",
+      "publisher_sha_matched": null,
+      "http_metadata": {
+        "Content-Length": "240275899",
+        "Last-Modified": "Mon, 02 Nov 2026 09:42:24 GMT",
+        "ETag": "\"6ae85b00-e5251bb\""
+      },
+      "elapsed_seconds": 232.45,
+      "identity_note": "local fixed copy only, not publisher authenticated"
+    },
+    {
+      "id": "jitendex-zh",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/download/v2026.08.11-zh.4/jitendex-yomitan-zh-full-review-dedup-20260927.zip",
+      "destination": "input/dictionaries/jitendex-zh/v2026.08.11-zh.4/jitendex-yomitan-zh-full-review-dedup-20260927.zip",
+      "size": 36703585,
+      "sha256": "9872fc32d05e3f7ea9b5b70a253610e49d99b6eef7db519b96faad1bbec2b678",
+      "status": "downloaded",
+      "actual_bytes": 36703585,
+      "sha256_local": "9872fc32d05e3f7ea9b5b70a253610e49d99b6eef7db519b96faad1bbec2b678",
+      "publisher_sha_matched": true,
+      "http_metadata": {
+        "Content-Length": "36703585",
+        "Last-Modified": "Sun, 27 Sep 2026 09:21:26 GMT",
+        "ETag": "\"0x8DF1C78B4D9B8E7\""
+      },
+      "elapsed_seconds": 7.51,
+      "identity_note": "verified against published SHA256"
+    }
+  ]
+}

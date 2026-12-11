@@ -1,0 +1,676 @@
+{
+  "2010-07": {
+    "historical_path": "output/jlpt-n2/.work/20261113_105032_585579/2010年07月N2听力/11_write.json",
+    "historical_counts": {
+      "选项数字独立": 1
+    },
+    "replay_path": "output/2026-07-speaker-boundary-diagnostics/registered-numbering-replay/2010-07/2010年07月N2听力.srt",
+    "replay_cues": 440,
+    "replay_counts": {},
+    "replay_hits": [],
+    "comparison_windows": [
+      {
+        "historical": {
+          "tags": [
+            "独立数字待核"
+          ],
+          "left": 317,
+          "right": 318,
+          "text": "2",
+          "next": "だって暗い方が好きだから",
+          "t": 1987.845,
+          "gap": 0.537,
+          "reviewed_category": "选项数字独立"
+        },
+        "neighboring_current": [
+          {
+            "index": 323,
+            "text": "2だって暗い方が好きだから",
+            "start": 1987.772,
+            "end": 1991.29
+          },
+          {
+            "index": 324,
+            "text": "3ごめん本読んでて寝ちゃったみたい",
+            "start": 1993.314,
+            "end": 1997.6
+          }
+        ]
+      }
+    ]
+  },
+  "2013-07": {
+    "historical_path": "output/jlpt-n2/.work/20261113_105032_585579/2013年07月N2听力/11_write.json",
+    "historical_counts": {},
+    "replay_path": "output/2026-07-speaker-boundary-diagnostics/registered-numbering-replay/2013-07/2013年07月N2听力.srt",
+    "replay_cues": 381,
+    "replay_counts": {},
+    "replay_hits": [],
+    "comparison_windows": []
+  },
+  "2018-07": {
+    "historical_path": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/11_write.json",
+    "historical_counts": {
+      "重复编号": 1,
+      "选项数字独立": 3
+    },
+    "replay_path": "output/2026-07-speaker-boundary-diagnostics/registered-numbering-replay/2018-07/2018年07月N2听力.srt",
+    "replay_cues": 442,
+    "replay_counts": {
+      "重复编号": 1,
+      "选项数字独立": 2
+    },
+    "replay_hits": [
+      {
+        "category": "重复编号",
+        "index": 209,
+        "seconds": 1331.63,
+        "text": "1",
+        "next": "1 運転最終日の様子"
+      },
+      {
+        "category": "选项数字独立",
+        "index": 299,
+        "seconds": 1902.807,
+        "text": "2",
+        "next": "すみませんダメなんですね"
+      },
+      {
+        "category": "选项数字独立",
+        "index": 301,
+        "seconds": 1908.183,
+        "text": "3",
+        "next": "じゃあ遠慮なく"
+      }
+    ],
+    "comparison_windows": [
+      {
+        "historical": {
+          "tags": [
+            "独立数字待核"
+          ],
+          "left": 203,
+          "right": 204,
+          "text": "1",
+          "next": "1 運転最終日の様子",
+          "t": 1331.63,
+          "gap": 0.04,
+          "reviewed_category": "重复编号"
+        },
+        "neighboring_current": [
+          {
+            "index": 208,
+            "text": "レポーターは山川鉄道の何について話していますか？",
+            "start": 1325.3,
+            "end": 1331.63
+          },
+          {
+            "index": 209,
+            "text": "1",
+            "start": 1331.63,
+            "end": 1331.77
+          },
+          {
+            "index": 210,
+            "text": "1 運転最終日の様子",
+            "start": 1331.81,
+            "end": 1334.939
+          },
+          {
+            "index": 211,
+            "text": "2 廃止される理由",
+            "start": 1337.832,
+            "end": 1340.619
+          },
+          {
+            "index": 212,
+            "text": "3 利用客の増加",
+            "start": 1343.621,
+            "end": 1346.54
+          }
+        ]
+      },
+      {
+        "historical": {
+          "tags": [
+            "独立数字待核"
+          ],
+          "left": 288,
+          "right": 289,
+          "text": "2",
+          "next": "すみませんダメなんですね",
+          "t": 1902.807,
+          "gap": 0.677,
+          "reviewed_category": "选项数字独立"
+        },
+        "neighboring_current": [
+          {
+            "index": 299,
+            "text": "2",
+            "start": 1902.807,
+            "end": 1903.457
+          },
+          {
+            "index": 300,
+            "text": "すみませんダメなんですね",
+            "start": 1904.134,
+            "end": 1906.08
+          },
+          {
+            "index": 301,
+            "text": "3",
+            "start": 1908.183,
+            "end": 1908.833
+          },
+          {
+            "index": 302,
+            "text": "じゃあ遠慮なく",
+            "start": 1909.526,
+            "end": 1910.6
+          }
+        ]
+      },
+      {
+        "historical": {
+          "tags": [
+            "独立数字待核"
+          ],
+          "left": 290,
+          "right": 291,
+          "text": "3",
+          "next": "じゃあ遠慮なく",
+          "t": 1908.183,
+          "gap": 0.693,
+          "reviewed_category": "选项数字独立"
+        },
+        "neighboring_current": [
+          {
+            "index": 301,
+            "text": "3",
+            "start": 1908.183,
+            "end": 1908.833
+          },
+          {
+            "index": 302,
+            "text": "じゃあ遠慮なく",
+            "start": 1909.526,
+            "end": 1910.6
+          }
+        ]
+      },
+      {
+        "historical": {
+          "tags": [
+            "独立数字待核"
+          ],
+          "left": 294,
+          "right": 295,
+          "text": "1",
+          "next": "だからつけてこなかったんだね",
+          "t": 1927.494,
+          "gap": 0.699,
+          "reviewed_category": "选项数字独立"
+        },
+        "neighboring_current": [
+          {
+            "index": 305,
+            "text": "1だからつけてこなかったんだね",
+            "start": 1927.494,
+            "end": 1930.697
+          },
+          {
+            "index": 306,
+            "text": "2うまくいったんだよかったね",
+            "start": 1932.657,
+            "end": 1936.099
+          },
+          {
+            "index": 307,
+            "text": "3えなんかあったの？",
+            "start": 1938.093,
+            "end": 1941.109
+          }
+        ]
+      }
+    ]
+  },
+  "2021-12": {
+    "historical_path": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/11_write.json",
+    "historical_counts": {
+      "题号数字粘到上一条": 1,
+      "选项数字独立": 1,
+      "选项数字粘到上一条": 1
+    },
+    "replay_path": "output/2026-07-speaker-boundary-diagnostics/registered-numbering-replay/2021-12/2021年12月N2听力.srt",
+    "replay_cues": 494,
+    "replay_counts": {
+      "题号数字粘到上一条": 1,
+      "选项数字独立": 1,
+      "选项数字粘到上一条": 1
+    },
+    "replay_hits": [
+      {
+        "category": "题号数字粘到上一条",
+        "index": 323,
+        "seconds": 1847.5,
+        "text": "4映画が良くも悪くもなかったので楽しくない 3",
+        "next": "番テレビ番組でスポーツジムの指導員が話しています"
+      },
+      {
+        "category": "选项数字独立",
+        "index": 334,
+        "seconds": 1917.55,
+        "text": "1",
+        "next": "トレーニングを続けることのメリット"
+      },
+      {
+        "category": "选项数字粘到上一条",
+        "index": 336,
+        "seconds": 1925.581,
+        "text": "トレーニングの効果的な方法 3",
+        "next": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性"
+      }
+    ],
+    "comparison_windows": [
+      {
+        "historical": {
+          "tags": [
+            "其他尾随数字待核"
+          ],
+          "left": 317,
+          "right": 318,
+          "text": "4映画が良くも悪くもなかったので楽しくない 3",
+          "next": "番テレビ番組でスポーツジムの指導員が話しています",
+          "t": 1847.5,
+          "gap": 0.22,
+          "reviewed_category": "题号数字粘到上一条"
+        },
+        "neighboring_current": [
+          {
+            "index": 323,
+            "text": "4映画が良くも悪くもなかったので楽しくない 3",
+            "start": 1847.5,
+            "end": 1860.8
+          }
+        ]
+      },
+      {
+        "historical": {
+          "tags": [
+            "独立数字待核"
+          ],
+          "left": 328,
+          "right": 329,
+          "text": "1",
+          "next": "トレーニングを続けることのメリット",
+          "t": 1917.55,
+          "gap": 0.661,
+          "reviewed_category": "选项数字独立"
+        },
+        "neighboring_current": [
+          {
+            "index": 334,
+            "text": "1",
+            "start": 1917.55,
+            "end": 1918.2
+          },
+          {
+            "index": 335,
+            "text": "トレーニングを続けることのメリット",
+            "start": 1918.861,
+            "end": 1921.399
+          },
+          {
+            "index": 336,
+            "text": "トレーニングの効果的な方法 3",
+            "start": 1925.581,
+            "end": 1931.09
+          }
+        ]
+      },
+      {
+        "historical": {
+          "tags": [
+            "其他尾随数字待核"
+          ],
+          "left": 330,
+          "right": 331,
+          "text": "トレーニングの効果的な方法 3",
+          "next": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性",
+          "t": 1925.581,
+          "gap": 1.32,
+          "reviewed_category": "选项数字粘到上一条"
+        },
+        "neighboring_current": [
+          {
+            "index": 336,
+            "text": "トレーニングの効果的な方法 3",
+            "start": 1925.581,
+            "end": 1931.09
+          },
+          {
+            "index": 337,
+            "text": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性",
+            "start": 1932.41,
+            "end": 1941.88
+          }
+        ]
+      }
+    ]
+  },
+  "2023-12": {
+    "historical_path": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/11_write.json",
+    "historical_counts": {
+      "重复编号": 1,
+      "选项数字独立": 2
+    },
+    "replay_path": "output/2026-07-speaker-boundary-diagnostics/registered-numbering-replay/2023-12/2023年12月N2听力.srt",
+    "replay_cues": 406,
+    "replay_counts": {
+      "重复编号": 1,
+      "选项数字独立": 2
+    },
+    "replay_hits": [
+      {
+        "category": "重复编号",
+        "index": 243,
+        "seconds": 1676.05,
+        "text": "4ネズミの被害を減らすための工夫 4",
+        "next": "4番"
+      },
+      {
+        "category": "选项数字独立",
+        "index": 282,
+        "seconds": 1940.013,
+        "text": "3",
+        "next": "いえ気にしないでください"
+      },
+      {
+        "category": "选项数字独立",
+        "index": 317,
+        "seconds": 2169.052,
+        "text": "1",
+        "next": "1日あれば十分だよ"
+      }
+    ],
+    "comparison_windows": [
+      {
+        "historical": {
+          "tags": [
+            "其他尾随数字待核"
+          ],
+          "left": 236,
+          "right": 237,
+          "text": "4ネズミの被害を減らすための工夫 4",
+          "next": "4番医療器具の説明会で医療器具メーカーの人が話しています",
+          "t": 1676.05,
+          "gap": 11.764,
+          "reviewed_category": "重复编号"
+        },
+        "neighboring_current": [
+          {
+            "index": 243,
+            "text": "4ネズミの被害を減らすための工夫 4",
+            "start": 1676.05,
+            "end": 1680.016
+          }
+        ]
+      },
+      {
+        "historical": {
+          "tags": [
+            "独立数字待核"
+          ],
+          "left": 272,
+          "right": 273,
+          "text": "3",
+          "next": "いえ気にしないでください",
+          "t": 1940.013,
+          "gap": 0.59,
+          "reviewed_category": "选项数字独立"
+        },
+        "neighboring_current": [
+          {
+            "index": 282,
+            "text": "3",
+            "start": 1940.013,
+            "end": 1940.663
+          },
+          {
+            "index": 283,
+            "text": "いえ気にしないでください",
+            "start": 1941.253,
+            "end": 1942.88
+          }
+        ]
+      },
+      {
+        "historical": {
+          "tags": [
+            "独立数字待核"
+          ],
+          "left": 307,
+          "right": 308,
+          "text": "1",
+          "next": "1日あれば十分だよ",
+          "t": 2169.052,
+          "gap": 0.681,
+          "reviewed_category": "选项数字独立"
+        },
+        "neighboring_current": [
+          {
+            "index": 317,
+            "text": "1",
+            "start": 2169.052,
+            "end": 2169.702
+          },
+          {
+            "index": 318,
+            "text": "1日あれば十分だよ",
+            "start": 2170.383,
+            "end": 2172.258
+          },
+          {
+            "index": 319,
+            "text": "2時間のことは考えなくていいんだね",
+            "start": 2174.185,
+            "end": 2177.868
+          },
+          {
+            "index": 320,
+            "text": "3すぐ見終わっちゃうってこと",
+            "start": 2179.833,
+            "end": 2183.01
+          }
+        ]
+      }
+    ]
+  },
+  "2024-12": {
+    "historical_path": "output/jlpt-n2/.work/20261113_105032_585579/2024年12月N2听力/11_write.json",
+    "historical_counts": {},
+    "replay_path": "output/2026-07-speaker-boundary-diagnostics/registered-numbering-replay/2024-12/2024年12月N2听力.srt",
+    "replay_cues": 402,
+    "replay_counts": {},
+    "replay_hits": [],
+    "comparison_windows": []
+  },
+  "2025-07": {
+    "historical_path": "output/jlpt-n2/.work/20261201_095412_231355/2025年07月N2听力/11_write.json",
+    "historical_counts": {
+      "选项数字独立": 1
+    },
+    "replay_path": "output/2026-07-speaker-boundary-diagnostics/registered-numbering-replay/2025-07/2025年07月N2听力.srt",
+    "replay_cues": 480,
+    "replay_counts": {},
+    "replay_hits": [],
+    "comparison_windows": [
+      {
+        "historical": {
+          "tags": [
+            "独立数字待核"
+          ],
+          "left": 309,
+          "right": 310,
+          "text": "3",
+          "next": "昔と今のお菓子の違い",
+          "t": 1672.594,
+          "gap": 1.279,
+          "reviewed_category": "选项数字独立"
+        },
+        "neighboring_current": [
+          {
+            "index": 309,
+            "text": "3昔と今のお菓子の違い",
+            "start": 1672.473,
+            "end": 1676.597
+          },
+          {
+            "index": 310,
+            "text": "4 店を長く続ける工夫",
+            "start": 1679.521,
+            "end": 1683.11
+          }
+        ]
+      }
+    ]
+  },
+  "2025-12": {
+    "historical_path": "output/jlpt-n2/.work/20261201_103246_135563/2025年12月N2听力/11_write.json",
+    "historical_counts": {
+      "题号数字粘到上一条": 1,
+      "監督／質問跨静音拆字": 2
+    },
+    "replay_path": "output/2026-07-speaker-boundary-diagnostics/registered-numbering-replay/2025-12/2025年12月N2听力.srt",
+    "replay_cues": 426,
+    "replay_counts": {
+      "監督／質問跨静音拆字": 2
+    },
+    "replay_hits": [
+      {
+        "category": "監督／質問跨静音拆字",
+        "index": 420,
+        "seconds": 2351.89,
+        "text": "質",
+        "next": "問1"
+      },
+      {
+        "category": "監督／質問跨静音拆字",
+        "index": 423,
+        "seconds": 2363.92,
+        "text": "質",
+        "next": "問2"
+      }
+    ],
+    "comparison_windows": [
+      {
+        "historical": {
+          "tags": [
+            "下题数字粘到上一条"
+          ],
+          "left": 300,
+          "right": 301,
+          "text": "3いつまでに見ればいいですか 3",
+          "next": "番",
+          "t": 1730.59,
+          "gap": 8.638,
+          "reviewed_category": "题号数字粘到上一条"
+        },
+        "neighboring_current": [
+          {
+            "index": 301,
+            "text": "3いつまでに見ればいいですか",
+            "start": 1730.59,
+            "end": 1733.413
+          },
+          {
+            "index": 302,
+            "text": "3番",
+            "start": 1741.671,
+            "end": 1742.401
+          },
+          {
+            "index": 303,
+            "text": "昨日のテニスの試合負けちゃったけど自分の力を出し切ったよ",
+            "start": 1743.391,
+            "end": 1748.224
+          }
+        ]
+      },
+      {
+        "historical": {
+          "tags": [
+            "監督／質問跨静音拆字"
+          ],
+          "left": 418,
+          "right": 419,
+          "text": "質",
+          "next": "問1",
+          "t": 2351.89,
+          "gap": 5.898,
+          "reviewed_category": "監督／質問跨静音拆字"
+        },
+        "neighboring_current": [
+          {
+            "index": 419,
+            "text": "じゃあ決まりだね",
+            "start": 2350.794,
+            "end": 2351.768
+          },
+          {
+            "index": 420,
+            "text": "質",
+            "start": 2351.89,
+            "end": 2352.54
+          },
+          {
+            "index": 421,
+            "text": "問1",
+            "start": 2358.438,
+            "end": 2359.088
+          },
+          {
+            "index": 422,
+            "text": "女の人はどの自転車を買いますか？",
+            "start": 2360.661,
+            "end": 2363.819
+          },
+          {
+            "index": 423,
+            "text": "質",
+            "start": 2363.92,
+            "end": 2364.57
+          }
+        ]
+      },
+      {
+        "historical": {
+          "tags": [
+            "監督／質問跨静音拆字"
+          ],
+          "left": 421,
+          "right": 422,
+          "text": "質",
+          "next": "問2",
+          "t": 2363.92,
+          "gap": 13.668,
+          "reviewed_category": "監督／質問跨静音拆字"
+        },
+        "neighboring_current": [
+          {
+            "index": 422,
+            "text": "女の人はどの自転車を買いますか？",
+            "start": 2360.661,
+            "end": 2363.819
+          },
+          {
+            "index": 423,
+            "text": "質",
+            "start": 2363.92,
+            "end": 2364.57
+          }
+        ]
+      }
+    ]
+  }
+}

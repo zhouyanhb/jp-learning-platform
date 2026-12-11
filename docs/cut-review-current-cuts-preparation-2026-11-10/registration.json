@@ -1,0 +1,371 @@
+{
+  "status": "local_preparation_only_not_frozen_not_approved",
+  "date": "2026-11-10",
+  "allowed_recordings": [
+    "2010-07",
+    "2013-07",
+    "2018-07",
+    "2021-12",
+    "2023-12",
+    "2024-12",
+    "2025-07",
+    "2025-12"
+  ],
+  "selection": "reuse exact eight previously registered inputs; no search or reading of other recording outputs",
+  "source_manifest": "output/display-short-piece-ablation-2026-11-08/manifest.json",
+  "source_manifest_sha256": "04d1502ce4ff26695d402de5f896271d16941f88b16c2d533d40929ee2781811",
+  "inputs": [
+    {
+      "recording": "2010-07",
+      "prebuilder_input": "output/holdout-2010-07-current/.work/20261107_182803_892791/2010-07-first15m/06_word_normalization.json",
+      "sha256": "0ec39323c414d1307082850969bcbf3886d4298d50065db602b3e26b02b6a586",
+      "sentences": 152,
+      "coverage": "first15m derived input only",
+      "historical_builder_output": "output/holdout-2010-07-current/.work/20261107_182803_892791/2010-07-first15m/07_build.json",
+      "historical_output_sha256": "defeb0de96de74fd61e4ce5abacfca250548db94f096f59d44d260777592c0e3",
+      "historical_cues": 159,
+      "current_builder_output_status": "not_generated_for_whole_recording"
+    },
+    {
+      "recording": "2013-07",
+      "prebuilder_input": "output/jlpt-n2/.work/20261106_222800_946972/2013年07月N2听力/06_word_normalization.json",
+      "sha256": "3717e7a4d7b89e9c0ff472863bc5c7350a476f4db4116643c45d9f23ca45c143",
+      "sentences": 356,
+      "coverage": "whole saved artifact; not proof of complete ASR coverage",
+      "historical_builder_output": "output/jlpt-n2/.work/20261106_222800_946972/2013年07月N2听力/07_build.json",
+      "historical_output_sha256": "a02e60b994e2584e324ff1a340f37892b4d3c0ede85475a4cba686ee87445225",
+      "historical_cues": 377,
+      "current_builder_output_status": "not_generated_for_whole_recording"
+    },
+    {
+      "recording": "2018-07",
+      "prebuilder_input": "output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/06_word_normalization.json",
+      "sha256": "1d5294e757c50091fa54f49557a6029fa272679d801bac50ac31004b5c498361",
+      "sentences": 396,
+      "coverage": "whole saved artifact; not proof of complete ASR coverage",
+      "historical_builder_output": "output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/07_build.json",
+      "historical_output_sha256": "cd57002e6ef135e14954c32b3e68c831be825ae6492faee58a5c8d124f7b78df",
+      "historical_cues": 424,
+      "current_builder_output_status": "not_generated_for_whole_recording"
+    },
+    {
+      "recording": "2021-12",
+      "prebuilder_input": "output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/06_word_normalization.json",
+      "sha256": "98dbbdfb84dd9e85f88e23c0245157426af728c3a54e0631f4bc4c64375ade48",
+      "sentences": 457,
+      "coverage": "whole saved artifact; not proof of complete ASR coverage",
+      "historical_builder_output": "output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/07_build.json",
+      "historical_output_sha256": "1c2c433bda4d7db513a93cc4bf8e27a9937120eeb8e4b51e1cc54b8e8bff8ef4",
+      "historical_cues": 480,
+      "current_builder_output_status": "not_generated_for_whole_recording"
+    },
+    {
+      "recording": "2023-12",
+      "prebuilder_input": "output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/06_word_normalization.json",
+      "sha256": "dd3285a82812360d188beae04fd1a9961527ebd0bb17fb222fd2613f05c01f43",
+      "sentences": 365,
+      "coverage": "whole saved artifact; not proof of complete ASR coverage",
+      "historical_builder_output": "output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/07_build.json",
+      "historical_output_sha256": "1a0c36b6b7643c3850584b4e5df819328d65764efe0a61b5b93f760125415fdd",
+      "historical_cues": 393,
+      "current_builder_output_status": "not_generated_for_whole_recording"
+    },
+    {
+      "recording": "2024-12",
+      "prebuilder_input": "output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/06_word_normalization.json",
+      "sha256": "50d7758d91d89dbf7623abb2d809f8a6589480129ef521a57e86b942b6e877b1",
+      "sentences": 344,
+      "coverage": "whole saved artifact; not proof of complete ASR coverage",
+      "historical_builder_output": "output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/07_build.json",
+      "historical_output_sha256": "dffdabd0d42766e104d541744f3f1ef3d6711fe0b30f9ee01bc7e87bb45702c5",
+      "historical_cues": 381,
+      "current_builder_output_status": "not_generated_for_whole_recording"
+    },
+    {
+      "recording": "2025-07",
+      "prebuilder_input": "output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/06_word_normalization.json",
+      "sha256": "48ccaf6c94060533cce1ed4dcc62155dee6a72e228a5ca0c9bfd7f4e5fe6f4c4",
+      "sentences": 430,
+      "coverage": "whole saved artifact; not proof of complete ASR coverage",
+      "historical_builder_output": "output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/07_build.json",
+      "historical_output_sha256": "3e3c4c92db2f79d779ae9d13e7bd680675f7ed5c5b3f9ada5251980be155e6d0",
+      "historical_cues": 459,
+      "current_builder_output_status": "not_generated_for_whole_recording"
+    },
+    {
+      "recording": "2025-12",
+      "prebuilder_input": "output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/06_word_normalization.json",
+      "sha256": "ac527052c9119c31b617ac653f44e2d4bf73445554a2477555d9f575bf747acd",
+      "sentences": 386,
+      "coverage": "whole saved artifact; not proof of complete ASR coverage",
+      "historical_builder_output": "output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/07_build.json",
+      "historical_output_sha256": "2ad88ba3f167947d434c121c451791538812175f1fbe1e6da5a3be3776e8f7b4",
+      "historical_cues": 418,
+      "current_builder_output_status": "not_generated_for_whole_recording"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "P01",
+      "recording": "2018-07",
+      "role": "M_candidate",
+      "membership_status": "proposed_not_frozen",
+      "segment": 198,
+      "sentence_index": 1,
+      "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+      "cues": [
+        {
+          "local_cue_index": 1,
+          "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところも",
+          "start_seconds": 1719.498,
+          "end_seconds": 1726.871,
+          "start_char": 0,
+          "end_char": 41
+        },
+        {
+          "local_cue_index": 2,
+          "text": "あり人を呼び込むことにつながっている例もあります",
+          "start_seconds": 1726.871,
+          "end_seconds": 1730.777,
+          "start_char": 41,
+          "end_char": 65
+        }
+      ],
+      "cuts": [
+        {
+          "left_local_cue_index": 1,
+          "offset": 41,
+          "left_end_seconds": 1726.871,
+          "right_start_seconds": 1726.871,
+          "left_text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところも",
+          "right_text": "あり人を呼び込むことにつながっている例もあります"
+        }
+      ],
+      "target_offset": 41,
+      "target_exists": true
+    },
+    {
+      "id": "P02",
+      "recording": "2023-12",
+      "role": "M_candidate",
+      "membership_status": "proposed_not_frozen",
+      "segment": 113,
+      "sentence_index": 0,
+      "text": "しかしその一方で他社製品は2センチ以上の段差があっても自動で乗り越えることができるものが多い中",
+      "cues": [
+        {
+          "local_cue_index": 1,
+          "text": "しかしその一方で他社",
+          "start_seconds": 1255.401,
+          "end_seconds": 1258.166,
+          "start_char": 0,
+          "end_char": 10
+        },
+        {
+          "local_cue_index": 2,
+          "text": "製品は2センチ以上の段差があっても自動で乗り越えることができるものが多い中",
+          "start_seconds": 1258.166,
+          "end_seconds": 1264.52,
+          "start_char": 10,
+          "end_char": 47
+        }
+      ],
+      "cuts": [
+        {
+          "left_local_cue_index": 1,
+          "offset": 10,
+          "left_end_seconds": 1258.166,
+          "right_start_seconds": 1258.166,
+          "left_text": "しかしその一方で他社",
+          "right_text": "製品は2センチ以上の段差があっても自動で乗り越えることができるものが多い中"
+        }
+      ],
+      "target_offset": 10,
+      "target_exists": true
+    },
+    {
+      "id": "P03",
+      "recording": "2021-12",
+      "role": "C_candidate",
+      "membership_status": "proposed_not_frozen",
+      "segment": 193,
+      "sentence_index": 0,
+      "text": "その先生があさっての金曜日急にご都合が悪くなり 日程を変更したいというご連絡があったんですが",
+      "cues": [
+        {
+          "local_cue_index": 1,
+          "text": "その先生があさっての金曜日急にご都合が悪くなり 日程を変更したいという",
+          "start_seconds": 1686.83,
+          "end_seconds": 1693.467,
+          "start_char": 0,
+          "end_char": 35
+        },
+        {
+          "local_cue_index": 2,
+          "text": "ご連絡があったんですが",
+          "start_seconds": 1693.467,
+          "end_seconds": 1694.57,
+          "start_char": 35,
+          "end_char": 46
+        }
+      ],
+      "cuts": [
+        {
+          "left_local_cue_index": 1,
+          "offset": 35,
+          "left_end_seconds": 1693.467,
+          "right_start_seconds": 1693.467,
+          "left_text": "その先生があさっての金曜日急にご都合が悪くなり 日程を変更したいという",
+          "right_text": "ご連絡があったんですが"
+        }
+      ],
+      "matches_archived_expected_texts": true,
+      "archived_expected_texts": [
+        "その先生があさっての金曜日急にご都合が悪くなり 日程を変更したいという",
+        "ご連絡があったんですが"
+      ]
+    },
+    {
+      "id": "P04",
+      "recording": "2024-12",
+      "role": "C_candidate",
+      "membership_status": "proposed_not_frozen",
+      "segment": 96,
+      "sentence_index": 0,
+      "text": "面接では専門的な知識や経験の有無はもちろんのこと いろいろな環境に柔軟に対応できる力があるかを見てください",
+      "cues": [
+        {
+          "local_cue_index": 1,
+          "text": "面接では専門的な知識や経験の有無はもちろんのこと ",
+          "start_seconds": 1283.851,
+          "end_seconds": 1288.761,
+          "start_char": 0,
+          "end_char": 25
+        },
+        {
+          "local_cue_index": 2,
+          "text": "いろいろな環境に柔軟に対応できる力があるかを見てください",
+          "start_seconds": 1288.761,
+          "end_seconds": 1293.15,
+          "start_char": 25,
+          "end_char": 53
+        }
+      ],
+      "cuts": [
+        {
+          "left_local_cue_index": 1,
+          "offset": 25,
+          "left_end_seconds": 1288.761,
+          "right_start_seconds": 1288.761,
+          "left_text": "面接では専門的な知識や経験の有無はもちろんのこと ",
+          "right_text": "いろいろな環境に柔軟に対応できる力があるかを見てください"
+        }
+      ],
+      "matches_archived_expected_texts": true,
+      "archived_expected_texts": [
+        "面接では専門的な知識や経験の有無はもちろんのこと ",
+        "いろいろな環境に柔軟に対応できる力があるかを見てください"
+      ]
+    },
+    {
+      "id": "P05",
+      "recording": "2025-07",
+      "role": "C_candidate",
+      "membership_status": "proposed_not_frozen",
+      "segment": 320,
+      "sentence_index": 1,
+      "text": "一つ目は夕日通り砂浜に沿って続くこの通りからは海を夕日が徐々にオレンジ色に染めていく光景が見られます2つ目は西ヶ丘です",
+      "cues": [
+        {
+          "local_cue_index": 1,
+          "text": "一つ目は夕日通り砂浜に沿って続くこの通りからは",
+          "start_seconds": 2551.568,
+          "end_seconds": 2557.236,
+          "start_char": 0,
+          "end_char": 23
+        },
+        {
+          "local_cue_index": 2,
+          "text": "海を夕日が徐々にオレンジ色に染めていく光景が見られます2つ目は西ヶ丘です",
+          "start_seconds": 2557.236,
+          "end_seconds": 2564.967,
+          "start_char": 23,
+          "end_char": 59
+        }
+      ],
+      "cuts": [
+        {
+          "left_local_cue_index": 1,
+          "offset": 23,
+          "left_end_seconds": 2557.236,
+          "right_start_seconds": 2557.236,
+          "left_text": "一つ目は夕日通り砂浜に沿って続くこの通りからは",
+          "right_text": "海を夕日が徐々にオレンジ色に染めていく光景が見られます2つ目は西ヶ丘です"
+        }
+      ],
+      "matches_archived_expected_texts": true,
+      "archived_expected_texts": [
+        "一つ目は夕日通り砂浜に沿って続くこの通りからは",
+        "海を夕日が徐々にオレンジ色に染めていく光景が見られます2つ目は西ヶ丘です"
+      ]
+    },
+    {
+      "id": "P06",
+      "recording": "2025-12",
+      "role": "C_candidate",
+      "membership_status": "proposed_not_frozen",
+      "segment": 109,
+      "sentence_index": 0,
+      "text": "あと趣味とか仕事以外の生活を充実させたいからって 休みが柔軟に取れるかどうかを基準にしていた人もいたよ",
+      "cues": [
+        {
+          "local_cue_index": 1,
+          "text": "あと趣味とか仕事以外の生活を充実させたいからって 休みが柔軟に取れるか",
+          "start_seconds": 887.82,
+          "end_seconds": 894.015,
+          "start_char": 0,
+          "end_char": 35
+        },
+        {
+          "local_cue_index": 2,
+          "text": "どうかを基準にしていた人もいたよ",
+          "start_seconds": 894.015,
+          "end_seconds": 895.88,
+          "start_char": 35,
+          "end_char": 51
+        }
+      ],
+      "cuts": [
+        {
+          "left_local_cue_index": 1,
+          "offset": 35,
+          "left_end_seconds": 894.015,
+          "right_start_seconds": 894.015,
+          "left_text": "あと趣味とか仕事以外の生活を充実させたいからって 休みが柔軟に取れるか",
+          "right_text": "どうかを基準にしていた人もいたよ"
+        }
+      ],
+      "matches_archived_expected_texts": true,
+      "archived_expected_texts": [
+        "あと趣味とか仕事以外の生活を充実させたいからって 休みが柔軟に取れるか",
+        "どうかを基準にしていた人もいたよ"
+      ]
+    }
+  ],
+  "code": {
+    "commit": "59a5525916dde5e26dec679e156c2176d88b88e1",
+    "file_sha256": {
+      "src/jp_learning_platform/infrastructure/word_subtitle_builder.py": "05aff9b5bc2307e599066582481ae1956b4fccfa709abeafc4e8386861ab6d4c",
+      "src/jp_learning_platform/infrastructure/japanese_display_syntax.py": "dd0b1f9ee4b18cbea51d94c74bca338c966c8ef81f8e8c14de0e96c05d35406f"
+    },
+    "snapshot_status": "not_created; required before actual trial",
+    "worktree_status": " M .ai/PROJECT_STATE.yaml\n M .ai/ROADMAP.md\n M .ai/SESSION_LOG.md\n M CHANGELOG.md\n M data/display_subtitle_blocks/semantic_boundary_regressions.json\n M data/reviewed_transcript_corrections/catalog.json\n M docs/cross-speaker-merge-audit.md\n M docs/homophone-dependency-evaluation.md\n M docs/japanese-sentence-boundary-resolution.md\n M docs/local-audio-srt-cli.md\n M docs/subtitle-builder-stage.md\n D shadow-218.json\n M src/jp_learning_platform/__main__.py\n M src/jp_learning_platform/homophone_dependency_evaluation.py\n M src/jp_learning_platform/homophone_reference_diff.py\n M src/jp_learning_platform/homophone_review_evaluation.py\n M src/jp_learning_platform/homophone_shadow_batch.py\n M src/jp_learning_platform/homophone_shadow_evaluation.py\n M src/jp_learning_platform/homophone_shadow_replay.py\n M src/jp_learning_platform/infrastructure/alignment_tail_repairer.py\n M src/jp_learning_platform/infrastructure/artifact_store.py\n M src/jp_learning_platform/infrastructure/homophone_resolver.py\n M src/jp_learning_platform/infrastructure/homophone_shadow_audit.py\n M src/jp_learning_platform/infrastructure/japanese_display_syntax.py\n M src/jp_learning_platform/infrastructure/japanese_sentence_boundary_resolver.py\n M src/jp_learning_platform/infrastructure/short_response_timing.py\n M src/jp_learning_platform/infrastructure/word_subtitle_builder.py\n M src/jp_learning_platform/workflow/homophone_stage.py\n M src/jp_learning_platform/workflow/reviewed_transcript_stage.py\n M src/jp_learning_platform/workflow/subtitle_pipeline_runner.py\n M tests/test_conjunctive_turn_regressions.py\n M tests/test_display_plan_regressions.py\n M tests/test_homophone_reference_diff.py\n M tests/test_homophone_resolver.py\n M tests/test_homophone_review_evaluation.py\n M tests/test_homophone_shadow_batch.py\n M tests/test_homophone_stage.py\n M tests/test_japanese_display_syntax.py\n M tests/test_package.py\n M tests/test_reviewed_transcript_stage.py\n M tests/test_subtitle_pipeline_runner.py\n M tests/test_word_subtitle_builder.py\n?? data/diagnostic_records/2026-11-09/README.md\n?? data/diagnostic_records/2026-11-09/archive-manifest.json\n?? data/diagnostic_records/2026-11-09/display-regression-reconciliation/README.md\n?? data/diagnostic_records/2026-11-09/display-regression-reconciliation/builder-before.py\n?? data/diagnostic_records/2026-11-09/display-regression-reconciliation/compare_development_inputs.py\n?? data/diagnostic_records/2026-11-09/display-regression-reconciliation/development-comparison.json\n?? data/diagnostic_records/2026-11-09/display-regression-reconciliation/fixture-before.json\n?? data/diagnostic_records/2026-11-09/display-regression-reconciliation/verification.json\n?? data/diagnostic_records/2026-11-09/homophone-review-only-compatibility/verification.json\n?? data/diagnostic_records/2026-11-09/lexical-validity-precheck/README.md\n?? data/diagnostic_records/2026-11-09/lexical-validity-precheck/archive-manifest.json\n?? data/diagnostic_records/2026-11-09/lexical-validity-precheck/check_current_lexicon.py\n?? data/diagnostic_records/2026-11-09/lexical-validity-precheck/evidence.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2018-07/rows.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2018-07/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2021-12/rows.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2021-12/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2023-12/rows.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2023-12/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2024-12/rows.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2024-12/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2025-07/rows.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2025-07/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2025-12/rows.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/2025-12/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/README.md\n?? data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/manifest.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2018-07/differences.csv\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2018-07/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2021-12/differences.csv\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2021-12/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2023-12/differences.csv\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2023-12/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2024-12/differences.csv\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2024-12/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2025-07/differences.csv\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2025-07/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2025-12/differences.csv\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/2025-12/summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/README.md\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/code-snapshot.zip\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/inventory-summary.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/manifest.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/near-reading-candidates.json\n?? data/diagnostic_records/2026-11-09/near-sound-gap-inventory/run_inventory.py\n?? data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/README.md\n?? data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/builder-before.py\n?? data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/compare_development_inputs.py\n?? data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/development-comparison.json\n?? data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/manifest.json\n?? data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/recorded-sentence.json\n?? data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/rejected-candidate-builder.py\n?? data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/rejected-candidate-tests.py\n?? data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/rejected-candidate.patch\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/2010-07-rows.json\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/2013-07-rows.json\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/2018-07-rows.json\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/2021-12-rows.json\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/2023-12-rows.json\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/2024-12-rows.json\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/2025-07-rows.json\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/2025-12-rows.json\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/README.md\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/count_onsets.py\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/onset-delta-by-confidence.json\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/scope-definition.md\n?? data/diagnostic_records/2026-11-09/onset-alignment-inventory/summary.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/2018-07/rows.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/2021-12/rows.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/2023-12/rows.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/2024-12/rows.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/2024-supplementary-reference-controls.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/2025-07/rows.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/2025-12/rows.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/README.md\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/all-selected.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/archive-manifest.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/controls.csv\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/human-source-controls.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/implementation/experiments/audit_accepted_homophones.py\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/implementation/src/jp_learning_platform/homophone_artifact_mode.py\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/implementation/src/jp_learning_platform/homophone_confirmation_layer.py\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/implementation/src/jp_learning_platform/homophone_reference_diff.py\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/implementation/src/jp_learning_platform/homophone_shadow_replay.py\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/reference-source-controls.json\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/run_selected_controls.py\n?? data/diagnostic_records/2026-11-09/selected-reference-controls-v1/summary.json\n?? data/diagnostic_records/2026-11-09/time-boundary-prerequisites/verification.json\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/2023-12-existing-stage-excerpts.json\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/README.md\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/manifest.json\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-evaluation-samples/acoustic-v1/README.md\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-evaluation-samples/acoustic-v1/results.json\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-evaluation-samples/ecapa-comparison/README.md\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-evaluation-samples/ecapa-comparison/manifest.json\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-evaluation-samples/ecapa-comparison/run/results.json\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-evaluation-samples/holdout-episode2/README.md\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-evaluation-samples/holdout-episode2/verified-window-recalculation.json\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-evaluation-samples/utterance-window-review/assessed/review-notes.md\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-evaluation-samples/utterance-window-review/assessed/verified-window-recalculation.json\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-overall-evaluation/README.md\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-overall-evaluation/group-listening-review/assessment.md\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/saved-evidence/speaker-turn-overall-evaluation/group-listening-review/e021-user-confirmation.md\n?? data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/sources.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/chinese-source-review.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/coverage-scope-confirmation.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/download-file-list.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/download-file-list.md\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/download-metadata.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/download-run.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/jitendex-attribute-context.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/jitendex-attribute-inspection.py\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/jitendex-structure-probe.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/kaikki-structure-probe.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/probe-adjustments.patch\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/probe-code-verification.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/structure-probe-summary.md\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/structure-probe-verification.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/structure-probe.json\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/submitted-coverage-scope.md\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/submitted-probe_dictionary_packages.py\n?? data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/verification.json\n?? data/diagnostic_records/2026-11-10/known-boundary-score-audit/README.md\n?? data/diagnostic_records/2026-11-10/known-boundary-score-audit/scores.json\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/README.md\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/archive-manifest.json\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/audit_protected_spans.py\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/builder-before.py\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/change.patch\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/compare_development_inputs.py\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/development-comparison.json\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/protected-span-audit.json\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/protected-spans.csv\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/review-supplement.json\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/review-v2.patch\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/review.patch\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/review_supplement.py\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/span-audit-verification.json\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/submitted-structure-draft.md\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/test-list.txt\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/verification.json\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/README.md\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/builder-candidate.py\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/candidate-controls.json\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/candidate-tests.py\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/decision-record.md\n?? data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/withdrawal.json\n?? data/diagnostic_records/2026-11-10/nominal-boundary-cost-audit/README.md\n?? data/diagnostic_records/2026-11-10/nominal-boundary-cost-audit/costs.json\n?? data/diagnostic_records/2026-11-10/nominal-boundary-cost-audit/reproduce.py\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/A-existing-replay-summary.json\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/B-gap-rows.json\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/B-gap-summary.json\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/B-gaps.csv\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/README.md\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/archive-manifest.json\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/existing-A-evidence/check_left_window.py\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/existing-A-evidence/left-window-manifest.json\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/existing-A-evidence/left-window-results.json\n?? data/diagnostic_records/2026-11-10/onset-gap-check-v1/measure_saved_cue_gaps.py\n?? data/homophone_confirmation_evidence/2025-12-zennen-saved-review.json\n?? data/homophone_confirmation_evidence/2025-12-zennen.md\n?? data/homophone_confirmation_evidence/README.md\n?? data/homophone_confirmation_evidence/catalog.json\n?? data/language_sentence_boundaries/n2_2010_07_conjectural_continuation.json\n?? data/language_sentence_boundaries/n2_2021_turn_and_continuation.json\n?? data/language_sentence_boundaries/n2_2023_12_paused_nominalizer.json\n?? data/language_sentence_boundaries/n2_2024_12_tail_boundary_regression.json\n?? data/language_sentence_boundaries/n2_2025_07_reconstruction_regressions.json\n?? data/language_sentence_boundaries/n2_2025_12_cross_turn_regressions.json\n?? data/language_sentence_boundaries/n2_internal_question_turn_regressions.json\n?? data/reviewed_subtitle_timing/2025-12-ano-start-review.json\n?? data/reviewed_subtitle_timing/2025-12-cafe-tail-review.json\n?? data/reviewed_subtitle_timing/catalog.json\n?? data/reviewed_transcript_corrections/2025-07-example-reference.md\n?? data/reviewed_transcript_corrections/2025-12-okage-aligned-segment.json\n?? data/reviewed_transcript_corrections/2025-12-okage-asr-segment.json\n?? data/reviewed_transcript_corrections/2025-12-okage-reference.md\n?? data/speaker_turn_evaluation/README.md\n?? data/speaker_turn_evaluation/diagnostic-v1.json\n?? data/subtitle_display_regressions/n2_2010_07_reported_thought.json\n?? data/subtitle_display_regressions/n2_2010_07_temporal_frame.json\n?? data/subtitle_display_regressions/n2_2024_picturebook_topic.json\n?? data/subtitle_display_regressions/n2_2024_short_semantic.json\n?? docs/audio-boundary-bounded-scope-2026-11-08.md\n?? docs/char-limit-relaxation-preflight-2026-11-08.md\n?? docs/chinese-dictionary-source-review-2026-11-10.md\n?? docs/cross-speaker-evidence-inventory-2026-11-10.md\n?? docs/cue-sentence-time-audit.md\n?? docs/cut-review-current-cuts-plan-v3-draft-2026-11-10.md\n?? docs/diagnostic-inventory-status-2026-11-09.md\n?? docs/dictionary-coverage-report-scope-2026-11-10.md\n?? docs/dictionary-jlpt-scope-2026-11-10.md\n?? docs/display-regression-reconciliation-2026-11-09.md\n?? docs/display-short-piece-ablation-protocol-2026-11-08.md\n?? docs/display-short-piece-ablation-results-2026-11-08.md\n?? docs/holdout-freeze-2010-12.md\n?? docs/holdout-selection-2026-11-07.md\n?? docs/holdout-validation-protocol.md\n?? docs/homophone-lexical-validity-precheck-2026-11-09.md\n?? docs/homophone-review-compatibility-contract.md\n?? docs/known-necessary-connection-score-audit-2026-11-10.md\n?? docs/length-duration-cap-mechanism-table-2026-11-08.md\n?? docs/necessary-connection-boundary-structure-2026-11-10.md\n?? docs/necessary-connection-protection-2026-11-10.md\n?? docs/nominal-predicate-boundary-assessment-2026-11-09.md\n?? docs/okane-okage-candidate-path-trace-2026-11-09.md\n?? docs/onset-alignment-scope-definition-2026-11-09.md\n?? docs/onset-e-method-definition-2026-11-09.md\n?? docs/onset-window-and-gap-check-2026-11-10.md\n?? docs/selected-homophone-reference-controls-2026-11-09.md\n?? docs/separate-subtitle-issues-status-2026-11-09.md\n?? docs/short-piece-evidence-usefulness-review-2026-11-08.md\n?? docs/subtitle-quality-repair-scope-2026-11-08.md\n?? docs/turn-replay-usage.md\n?? experiments/asr_reference_comparison.py\n?? experiments/audit_accepted_homophones.py\n?? experiments/audit_homophone_propagation.py\n?? experiments/compare_turn_replays.py\n?? experiments/consolidate_boundary_changes.py\n?? experiments/evaluate_reviewed_speaker_windows.py\n?? experiments/export_homophone_acceptances.py\n?? experiments/probe_dictionary_packages.py\n?? experiments/probe_display_boundaries.py\n?? experiments/replay_drama.py\n?? experiments/replay_short_piece_ablation.py\n?? experiments/replay_turn_dataset.py\n?? experiments/speaker_ecapa_comparison.py\n?? experiments/speaker_turn_sample_probe.py\n?? src/jp_learning_platform/cue_sentence_time_audit.py\n?? src/jp_learning_platform/homophone_artifact_mode.py\n?? src/jp_learning_platform/homophone_confirmation_layer.py\n?? src/jp_learning_platform/tail_repair_replay.py\n?? src/jp_learning_platform/workflow/reviewed_subtitle_timing_stage.py\n?? tests/test_asr_boundary_evidence.py\n?? tests/test_asr_reference_comparison.py\n?? tests/test_audit_accepted_homophones.py\n?? tests/test_audit_homophone_propagation.py\n?? tests/test_compare_turn_replays.py\n?? tests/test_conjunction_restart_display.py\n?? tests/test_consolidate_boundary_changes.py\n?? tests/test_cue_sentence_time_audit.py\n?? tests/test_export_homophone_acceptances.py\n?? tests/test_fixed_auxiliary_boundary.py\n?? tests/test_homophone_artifact_mode.py\n?? tests/test_homophone_confirmation_layer.py\n?? tests/test_homophone_mode_cache.py\n?? tests/test_homophone_review_only_consumers.py\n?? tests/test_internal_question_turn_regressions.py\n?? tests/test_n2_2025_12_cross_turns.py\n?? tests/test_n2_2025_sentence_reconstruction.py\n?? tests/test_paused_conjunctive_restart_nominalizer.py\n?? tests/test_probe_dictionary_packages.py\n?? tests/test_probe_display_boundaries.py\n?? tests/test_recorded_conjectural_continuation.py\n?? tests/test_recorded_paused_nominalizer.py\n?? tests/test_recorded_reviewed_okage.py\n?? tests/test_recorded_temporal_display_frame.py\n?? tests/test_replay_short_piece_ablation.py\n?? tests/test_replay_turn_dataset.py\n?? tests/test_reviewed_speaker_windows.py\n?? tests/test_reviewed_subtitle_timing_stage.py\n?? tests/test_selected_homophone_reference_controls.py\n?? tests/test_speaker_ecapa_comparison.py\n?? tests/test_speaker_turn_sample_probe.py\n?? tests/test_tail_repair_replay.py\n?? tests/test_temporal_modifier_spans.py\n?? tests/test_word_subtitle_builder_cache.py\n"
+  },
+  "limits": [
+    "Only six known sentences reconstructed via current _display_cues with source_path=None; no audio loaded.",
+    "These are sentence-local text cut checks, not complete build-stage artifacts; global cue indexes and padded timings not generated.",
+    "Archived historical outputs are inventoried, not treated as current outputs.",
+    "No LLM, prompt execution, sampling, listening, or frozen M/C membership.",
+    "Before trial generate and hash complete current builder outputs with declared configuration; reverify memberships."
+  ]
+}

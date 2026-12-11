@@ -1,0 +1,127 @@
+{
+  "scope": "Only eight registered development inputs; current code with/without nominal-predicate guard; source_path None disables response audio correction. Text grouping diagnosis, not historical reconstruction or effectiveness; no new holdout/listening.",
+  "before_sha256": "05aff9b5bc2307e599066582481ae1956b4fccfa709abeafc4e8386861ab6d4c",
+  "after_sha256": "42b5a4e315760a4f99212f11b3f8e97d73bc16c59d2960aece98b852270da8e4",
+  "recordings": [
+    {
+      "recording": "2010-07",
+      "input": "/Users/vicky/code/language/jp-learning-platform/output/holdout-2010-07-current/.work/20261107_182803_892791/2010-07-first15m/06_word_normalization.json",
+      "input_sha256": "0ec39323c414d1307082850969bcbf3886d4298d50065db602b3e26b02b6a586",
+      "sentences": 152,
+      "recognized_structure": 2,
+      "changed": 0,
+      "changes": []
+    },
+    {
+      "recording": "2013-07",
+      "input": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2013年07月N2听力/06_word_normalization.json",
+      "input_sha256": "3717e7a4d7b89e9c0ff472863bc5c7350a476f4db4116643c45d9f23ca45c143",
+      "sentences": 356,
+      "recognized_structure": 4,
+      "changed": 0,
+      "changes": []
+    },
+    {
+      "recording": "2018-07",
+      "input": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/06_word_normalization.json",
+      "input_sha256": "1d5294e757c50091fa54f49557a6029fa272679d801bac50ac31004b5c498361",
+      "sentences": 396,
+      "recognized_structure": 10,
+      "changed": 1,
+      "changes": [
+        {
+          "segment": 198,
+          "sentence_index": 1,
+          "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+          "protected_spans": [
+            [
+              23,
+              43
+            ],
+            [
+              43,
+              63
+            ]
+          ],
+          "before": [
+            {
+              "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところも",
+              "start_char": 0,
+              "end_char": 41,
+              "start": 1719.498,
+              "end": 1726.871
+            },
+            {
+              "text": "あり人を呼び込むことにつながっている例もあります",
+              "start_char": 41,
+              "end_char": 65,
+              "start": 1726.871,
+              "end": 1730.777
+            }
+          ],
+          "after": [
+            {
+              "text": "全国の例を調べてみますと自治体が空き家を管理し",
+              "start_char": 0,
+              "end_char": 23,
+              "start": 1719.498,
+              "end": 1724.166
+            },
+            {
+              "text": "商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+              "start_char": 23,
+              "end_char": 65,
+              "start": 1724.166,
+              "end": 1730.777
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recording": "2021-12",
+      "input": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/06_word_normalization.json",
+      "input_sha256": "98dbbdfb84dd9e85f88e23c0245157426af728c3a54e0631f4bc4c64375ade48",
+      "sentences": 457,
+      "recognized_structure": 5,
+      "changed": 0,
+      "changes": []
+    },
+    {
+      "recording": "2023-12",
+      "input": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/06_word_normalization.json",
+      "input_sha256": "dd3285a82812360d188beae04fd1a9961527ebd0bb17fb222fd2613f05c01f43",
+      "sentences": 365,
+      "recognized_structure": 13,
+      "changed": 0,
+      "changes": []
+    },
+    {
+      "recording": "2024-12",
+      "input": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/06_word_normalization.json",
+      "input_sha256": "50d7758d91d89dbf7623abb2d809f8a6589480129ef521a57e86b942b6e877b1",
+      "sentences": 344,
+      "recognized_structure": 6,
+      "changed": 0,
+      "changes": []
+    },
+    {
+      "recording": "2025-07",
+      "input": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/06_word_normalization.json",
+      "input_sha256": "48ccaf6c94060533cce1ed4dcc62155dee6a72e228a5ca0c9bfd7f4e5fe6f4c4",
+      "sentences": 430,
+      "recognized_structure": 7,
+      "changed": 0,
+      "changes": []
+    },
+    {
+      "recording": "2025-12",
+      "input": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/06_word_normalization.json",
+      "input_sha256": "ac527052c9119c31b617ac653f44e2d4bf73445554a2477555d9f575bf747acd",
+      "sentences": 386,
+      "recognized_structure": 11,
+      "changed": 0,
+      "changes": []
+    }
+  ]
+}

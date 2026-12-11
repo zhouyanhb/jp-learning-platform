@@ -1,0 +1,71 @@
+{
+  "scope": "Inspection of already saved Nov-8 local replay; no new alignment/audio/model run",
+  "existing_script_sha256": "72b227372f75b24e33cb4ce3c803ea23ef6d081dbacd030a1e6dac7ba3d2d59d",
+  "saved_02_sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+  "baseline_all_word_times_and_scores_exact": true,
+  "saved_baseline_words": 25,
+  "replayed_baseline_words": 25,
+  "variants": [
+    {
+      "variant": "original",
+      "input_start_seconds": 135.74,
+      "input_end_seconds": 139.0,
+      "text": "あの完成した花瓶を宅配で送っていただきたいんですが",
+      "first_two_characters": [
+        {
+          "char": "あ",
+          "start": 135.881,
+          "end": 135.901,
+          "score": 0.0
+        },
+        {
+          "char": "の",
+          "start": 135.901,
+          "end": 136.102,
+          "score": 0.9
+        }
+      ]
+    },
+    {
+      "variant": "include_activity",
+      "input_start_seconds": 135.0,
+      "input_end_seconds": 139.0,
+      "text": "あの完成した花瓶を宅配で送っていただきたいんですが",
+      "first_two_characters": [
+        {
+          "char": "あ",
+          "start": 135.141,
+          "end": 135.261,
+          "score": 1.0
+        },
+        {
+          "char": "の",
+          "start": 135.261,
+          "end": 136.106,
+          "score": 0.998
+        }
+      ]
+    },
+    {
+      "variant": "left_context_control",
+      "input_start_seconds": 134.8,
+      "input_end_seconds": 139.0,
+      "text": "あの完成した花瓶を宅配で送っていただきたいんですが",
+      "first_two_characters": [
+        {
+          "char": "あ",
+          "start": 135.122,
+          "end": 135.262,
+          "score": 1.0
+        },
+        {
+          "char": "の",
+          "start": 135.262,
+          "end": 136.106,
+          "score": 0.999
+        }
+      ]
+    }
+  ],
+  "limitation": "One model instance was loaded once before the saved window loop. Only target text was supplied, not previous sentence text. Model timestamp movement is not verified phonetic truth; user confirmed playback from135.000, not the newly predicted135.141 onset."
+}

@@ -1,0 +1,14 @@
+def test_span_includes_attributive_modifier_not_only_the_particle_join():
+def test_disagreement_or_insufficient_evidence_abstains(missing):
+def test_whitespace_preserves_original_coordinates():
+def test_real_analyses_recognize_different_nominals_particles_and_predicates(text, phrase):
+def test_punctuation_clause_end_and_independent_predicate_are_not_guarded(text):
+def test_recorded_case_survives_build_merge_validation_and_both_exports(tmp_path):
+def test_bare_topics_and_embedded_topic_frames_are_not_absorbed(text):
+def test_finite_predicate_is_not_a_continuative_connection():
+def test_disconnected_dependency_envelope_abstains():
+def test_missing_morphology_abstains():
+def test_previous_collateral_changes_keep_their_existing_plans(case):
+def test_completed_connection_end_is_not_filtered(monkeypatch):
+
+Recorded run: 163 passed, 0 failed; focused suite only. Historical seven failures were separately reconciled before this baseline; do not count as current failures.

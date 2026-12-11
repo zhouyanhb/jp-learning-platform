@@ -1,0 +1,786 @@
+{
+  "scope": "Diagnostic proposals only. New tails need user listening. Original relationship labels are not automatically revalidated for expanded clips.",
+  "review_sha256": "6779470e0e625cb6fce901019e3207b1ec21ec4e52051fb24005019c4998f962",
+  "script_sha256": "92090b65f6923b658401fea807c068caa7c4cd794b71fe22083db3b6d5d1ff6f",
+  "production_modified": false,
+  "cases": [
+    {
+      "review_id": "T01",
+      "case_id": "art-male-same",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        526.533,
+        532.81
+      ],
+      "right_range": [
+        534.254,
+        536.75
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "abrupt_tail_unverified",
+      "user_note": "A尾部截短了，B收尾急了",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping.",
+      "proposals": {
+        "left": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 533.113,
+          "observations": [
+            {
+              "speech_end": 533.053,
+              "following_onset": 533.565
+            },
+            {
+              "speech_end": 533.031,
+              "following_onset": 533.575
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                525.693,
+                526.205
+              ],
+              [
+                526.525,
+                529.469
+              ],
+              [
+                529.853,
+                530.269
+              ],
+              [
+                530.717,
+                533.053
+              ],
+              [
+                533.565,
+                533.821
+              ],
+              [
+                534.269,
+                534.31
+              ]
+            ],
+            [
+              [
+                525.511,
+                526.183
+              ],
+              [
+                526.535,
+                529.447
+              ],
+              [
+                529.831,
+                530.247
+              ],
+              [
+                530.727,
+                533.031
+              ],
+              [
+                533.575,
+                533.799
+              ],
+              [
+                534.279,
+                534.31
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T01-A.wav",
+          "file_sha256": "de4b3b53d06be80d8b217282c89805874af6b785425ddb65954d80ded41bbbc8"
+        },
+        "right": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 536.94,
+          "observations": [
+            {
+              "speech_end": 536.87,
+              "following_onset": 537.446
+            },
+            {
+              "speech_end": 536.88,
+              "following_onset": 537.456
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                533.574,
+                533.798
+              ],
+              [
+                534.246,
+                534.566
+              ],
+              [
+                535.078,
+                536.87
+              ],
+              [
+                537.446,
+                538.25
+              ]
+            ],
+            [
+              [
+                533.616,
+                533.808
+              ],
+              [
+                534.256,
+                534.544
+              ],
+              [
+                535.088,
+                536.88
+              ],
+              [
+                537.456,
+                538.25
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T01-B.wav",
+          "file_sha256": "647e580155f0936ca03326d82f277c5b6f87ac4aaad3de9877d4e68008079691"
+        }
+      }
+    },
+    {
+      "review_id": "T02",
+      "case_id": "art-female-same-short",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        510.935,
+        512.289
+      ],
+      "right_range": [
+        533.63,
+        534.254
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "mixed_tail",
+      "user_note": "A尾部截短了，B尾部串了一点点",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping.",
+      "proposals": {
+        "left": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 512.587,
+          "observations": [
+            {
+              "speech_end": 512.527,
+              "following_onset": 512.879
+            },
+            {
+              "speech_end": 512.505,
+              "following_onset": 512.889
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                510.031,
+                510.543
+              ],
+              [
+                510.991,
+                511.215
+              ],
+              [
+                511.759,
+                512.527
+              ],
+              [
+                512.879,
+                513.231
+              ],
+              [
+                513.743,
+                513.789
+              ]
+            ],
+            [
+              [
+                509.817,
+                510.521
+              ],
+              [
+                511.001,
+                511.193
+              ],
+              [
+                511.769,
+                512.505
+              ],
+              [
+                512.889,
+                513.209
+              ],
+              [
+                513.753,
+                513.789
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T02-A.wav",
+          "file_sha256": "148fb5cf487b860f43d7800f5d1907a1f22ac21475f886c2d1f34791af82e35d"
+        },
+        "right": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 533.906,
+          "observations": [
+            {
+              "speech_end": 533.846,
+              "following_onset": 534.262
+            },
+            {
+              "speech_end": 533.792,
+              "following_onset": 534.272
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                532.63,
+                533.078
+              ],
+              [
+                533.558,
+                533.846
+              ],
+              [
+                534.262,
+                534.582
+              ],
+              [
+                535.094,
+                535.754
+              ]
+            ],
+            [
+              [
+                532.544,
+                533.056
+              ],
+              [
+                533.568,
+                533.792
+              ],
+              [
+                534.272,
+                534.56
+              ],
+              [
+                535.104,
+                535.754
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T02-B.wav",
+          "file_sha256": "78c6d884a8bef6dc36e7051b37afdb5b1ede40d55803cb6eedae0dd23e782cb2"
+        }
+      }
+    },
+    {
+      "review_id": "T03",
+      "case_id": "food-male-same",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1125.244,
+        1126.719
+      ],
+      "right_range": [
+        1127.263,
+        1129.759
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "abrupt_tail_unverified",
+      "user_note": "A尾部截短了，B收尾急了",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping.",
+      "proposals": {
+        "left": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 1126.992,
+          "observations": [
+            {
+              "speech_end": 1126.932,
+              "following_onset": 1127.284
+            },
+            {
+              "speech_end": 1126.91,
+              "following_onset": 1127.294
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                1124.276,
+                1124.916
+              ],
+              [
+                1125.268,
+                1126.932
+              ],
+              [
+                1127.284,
+                1128.219
+              ]
+            ],
+            [
+              [
+                1124.158,
+                1124.894
+              ],
+              [
+                1125.278,
+                1126.91
+              ],
+              [
+                1127.294,
+                1128.219
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T03-A.wav",
+          "file_sha256": "eb3314e75cb690eeeb7d0d83851ad19d265bdcbc8cbb2e88b829e0004dda49cf"
+        },
+        "right": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 1129.981,
+          "observations": [
+            {
+              "speech_end": 1129.911,
+              "following_onset": 1130.295
+            },
+            {
+              "speech_end": 1129.921,
+              "following_onset": 1130.305
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                1126.263,
+                1126.967
+              ],
+              [
+                1127.287,
+                1129.911
+              ],
+              [
+                1130.295,
+                1131.259
+              ]
+            ],
+            [
+              [
+                1126.241,
+                1126.913
+              ],
+              [
+                1127.297,
+                1129.921
+              ],
+              [
+                1130.305,
+                1131.259
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T03-B.wav",
+          "file_sha256": "14ac6e46bce71302c57b4ecfa7904befeb94c6433c4c06cfba0f982970c56d63"
+        }
+      }
+    },
+    {
+      "review_id": "T04",
+      "case_id": "food-female-same",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1130.282,
+        1133.38
+      ],
+      "right_range": [
+        1141.641,
+        1143.945
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "mixed_tail",
+      "user_note": "A尾部截短了，B尾部串了一点点",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping.",
+      "proposals": {
+        "left": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 1133.63,
+          "observations": [
+            {
+              "speech_end": 1133.57,
+              "following_onset": 1133.954
+            },
+            {
+              "speech_end": 1133.548,
+              "following_onset": 1133.964
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                1129.378,
+                1129.954
+              ],
+              [
+                1130.306,
+                1131.522
+              ],
+              [
+                1131.81,
+                1133.57
+              ],
+              [
+                1133.954,
+                1134.69
+              ]
+            ],
+            [
+              [
+                1129.164,
+                1129.9
+              ],
+              [
+                1130.316,
+                1131.5
+              ],
+              [
+                1131.82,
+                1133.548
+              ],
+              [
+                1133.964,
+                1134.668
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T04-A.wav",
+          "file_sha256": "c79bf6bf0bb8595912045b12c2e179cbf23c701f406c441ef3b4b9d2dd95c3a3"
+        },
+        "right": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 1143.613,
+          "observations": [
+            {
+              "speech_end": 1143.553,
+              "following_onset": 1143.937
+            },
+            {
+              "speech_end": 1143.531,
+              "following_onset": 1143.947
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                1140.705,
+                1141.281
+              ],
+              [
+                1141.633,
+                1142.113
+              ],
+              [
+                1142.497,
+                1143.553
+              ],
+              [
+                1143.937,
+                1145.445
+              ]
+            ],
+            [
+              [
+                1140.651,
+                1141.259
+              ],
+              [
+                1141.643,
+                1142.091
+              ],
+              [
+                1142.507,
+                1143.531
+              ],
+              [
+                1143.947,
+                1145.445
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T04-B.wav",
+          "file_sha256": "9aa23a8182cdf7ba8f792cce8c508af62498d63ef58c7f895f52039bdb651fb4"
+        }
+      }
+    },
+    {
+      "review_id": "T05",
+      "case_id": "2021-same-phone",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        213.76,
+        215.26
+      ],
+      "right_range": [
+        215.901,
+        217.401
+      ],
+      "user_relation": "different",
+      "left_status": "clipped_tail",
+      "right_status": "clipped_tail",
+      "user_note": "A尾部截短了，B尾部截短了",
+      "provisional_reference_relation": "same",
+      "reference_conflict": true,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping.",
+      "proposals": {
+        "left": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 215.508,
+          "observations": [
+            {
+              "speech_end": 215.448,
+              "following_onset": 215.896
+            },
+            {
+              "speech_end": 215.426,
+              "following_onset": 215.938
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                212.824,
+                215.448
+              ],
+              [
+                215.896,
+                216.76
+              ]
+            ],
+            [
+              [
+                212.642,
+                215.426
+              ],
+              [
+                215.938,
+                216.76
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T05-A.wav",
+          "file_sha256": "c4d2aafeebf9b78efefd7f8c081d84841252e397c825298333219235399e214c"
+        },
+        "right": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 217.905,
+          "observations": [
+            {
+              "speech_end": 217.845,
+              "following_onset": 218.069
+            },
+            {
+              "speech_end": 217.823,
+              "following_onset": 218.079
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                215.029,
+                215.477
+              ],
+              [
+                215.925,
+                216.949
+              ],
+              [
+                217.205,
+                217.845
+              ],
+              [
+                218.069,
+                218.901
+              ]
+            ],
+            [
+              [
+                214.815,
+                215.423
+              ],
+              [
+                215.935,
+                216.927
+              ],
+              [
+                217.215,
+                217.823
+              ],
+              [
+                218.079,
+                218.901
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T05-B.wav",
+          "file_sha256": "3d3cc472ae7571f9a16dfd88800e3e08ec5a012bdf14ec6b8fd9cfacf3917fdc"
+        }
+      }
+    },
+    {
+      "review_id": "T06",
+      "case_id": "2021-same-deictic",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        1433.24,
+        1434.74
+      ],
+      "right_range": [
+        1435.581,
+        1437.081
+      ],
+      "user_relation": "same",
+      "left_status": "clipped_tail",
+      "right_status": "complete_clean",
+      "user_note": "A尾部截短了，B完整",
+      "provisional_reference_relation": "same",
+      "reference_conflict": false,
+      "eligible_clean_pair": false,
+      "exclusion_reason": "left tail is clipped according to user listening",
+      "interpretation_note": "收尾急了 is recorded as abrupt/unverified, not automatically equated to confirmed clipping.",
+      "proposals": {
+        "left": {
+          "status": "candidate_needs_listening",
+          "proposed_end": 1434.988,
+          "observations": [
+            {
+              "speech_end": 1434.928,
+              "following_onset": 1435.536
+            },
+            {
+              "speech_end": 1434.906,
+              "following_onset": 1435.642
+            }
+          ],
+          "padding_after_detected_speech": 0.06,
+          "vad_intervals": [
+            [
+              [
+                1432.272,
+                1434.928
+              ],
+              [
+                1435.536,
+                1436.24
+              ]
+            ],
+            [
+              [
+                1432.154,
+                1434.906
+              ],
+              [
+                1435.642,
+                1436.24
+              ]
+            ]
+          ],
+          "cut_rms_dbfs": -200.0,
+          "file": "output/speaker-control-recut-2026-11-27/T06-A.wav",
+          "file_sha256": "bdaa70d1aaaea0bb35b030bdaf4d3d43ca75424b70fc1e599a3a194d620a65cb"
+        },
+        "right": {
+          "status": "retained_user_confirmed",
+          "proposed_end": 1437.081,
+          "vad_intervals": [
+            [
+              [
+                1434.741,
+                1434.901
+              ],
+              [
+                1435.637,
+                1436.981
+              ],
+              [
+                1437.749,
+                1438.581
+              ]
+            ],
+            [
+              [
+                1434.527,
+                1434.911
+              ],
+              [
+                1435.647,
+                1436.959
+              ],
+              [
+                1437.727,
+                1438.581
+              ]
+            ]
+          ],
+          "file": "output/speaker-control-recut-2026-11-27/T06-B.wav",
+          "file_sha256": "f255006bd4835678f2dcec86cfb4ad5dd5b9cd53dff69bd9f7f86263957fc079"
+        }
+      }
+    }
+  ]
+}

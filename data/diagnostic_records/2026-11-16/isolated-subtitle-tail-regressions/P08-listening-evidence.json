@@ -1,0 +1,127 @@
+{
+  "case": "P08",
+  "recording": "2013-07 N2",
+  "clip_identity": "source_ranges_seconds_and_sha256",
+  "baseline": {
+    "path": "output/jlpt-n2/boundary-audit-2026-11-15/playback-pair-audit-2026-11-16/stratified-listening-pilot-v1/punctuation-tail-baseline-v1/P08-continuous-recheck-v1/listening-results.json",
+    "sha256": "27aca92d99a0909983ff13e0688819983117d956632455d1eec053330c384cd4",
+    "payload": {
+      "case": "P08",
+      "recording": "2013-07 N2",
+      "cue": 289,
+      "tail": "ね",
+      "original_end_seconds": 1721.75,
+      "terminal_punctuation": "。",
+      "finding": "字幕截尾",
+      "basis": "用户对照原字幕与相同起点的连续原音，确认字幕截尾。",
+      "manifest_sha256": "95f557357136e4b851befc07433c16b9e9d625cb34792a042329ed57327b8a91",
+      "versions": [
+        {
+          "file": "original.wav",
+          "source_range": [
+            1718.446,
+            1721.75
+          ],
+          "sha256": "cb90b983539c337460dde4d0425fdd1a1d0e10c812c6fc9141286fc0334863a0"
+        },
+        {
+          "file": "continuous.wav",
+          "source_range": [
+            1718.446,
+            1727.159
+          ],
+          "sha256": "13bd15a6d084632598b94d1de35d3c6f0b6425e74a6632bce96b11d154c31886"
+        }
+      ],
+      "usable_end_seconds": null,
+      "bleed": null
+    }
+  },
+  "trial_manifest": {
+    "path": "output/jlpt-n2/boundary-audit-2026-11-15/playback-pair-audit-2026-11-16/stratified-listening-pilot-v1/punctuation-tail-baseline-v1/P08-continuous-recheck-v1/pause-endpoint-check-v1/manifest.json",
+    "sha256": "2cb7c873acb757815822cef909f5002c6bfe46c9bde5c80a71045d4f3a5a9c66",
+    "payload": {
+      "case": "P08",
+      "source_sha256": "3c2c4d43ae503c224790b675fa392a27f0e01ffbdf0002291642df5d134f9dd9",
+      "original_gap": [
+        1721.75,
+        1724.114
+      ],
+      "frame_ms": 10,
+      "threshold_dbfs": [
+        -45,
+        -50,
+        -55
+      ],
+      "low_energy_by_threshold": [
+        [
+          1721.97,
+          1724.04
+        ],
+        [
+          1721.98,
+          1724.03
+        ],
+        [
+          1721.98,
+          1724.03
+        ]
+      ],
+      "candidate_basis": "1722.100 is 120 ms inside the measured common low-energy run. Listening required to establish playback safety.",
+      "clips": [
+        {
+          "name": "left-extended.wav",
+          "source_range": [
+            1718.446,
+            1722.1
+          ],
+          "sha256": "6128529cc9298e5a2750dbdf076010fe032eeca9c695d4f5e43e61c76dcf256b"
+        },
+        {
+          "name": "right-original.wav",
+          "source_range": [
+            1724.114,
+            1727.159
+          ],
+          "sha256": "1f01bb06c92e583977a952c5d1fa62f187dc5c694c0355799deb0b0685c6147b"
+        }
+      ]
+    }
+  },
+  "confirmed_trial": {
+    "path": "output/jlpt-n2/boundary-audit-2026-11-15/playback-pair-audit-2026-11-16/stratified-listening-pilot-v1/punctuation-tail-baseline-v1/P08-continuous-recheck-v1/pause-endpoint-check-v1/listening-results.json",
+    "sha256": "50a8eb85dab50f0e0cdcc6f8d4da5b321705b2f961fb0f4b5b52d7434c2865f8",
+    "payload": {
+      "case": "P08",
+      "manifest_sha256": "2cb7c873acb757815822cef909f5002c6bfe46c9bde5c80a71045d4f3a5a9c66",
+      "left": {
+        "cue": 289,
+        "clip": {
+          "name": "left-extended.wav",
+          "source_range": [
+            1718.446,
+            1722.1
+          ],
+          "sha256": "6128529cc9298e5a2750dbdf076010fe032eeca9c695d4f5e43e61c76dcf256b"
+        },
+        "contains_next": false,
+        "tail_complete": true
+      },
+      "right": {
+        "cue": 290,
+        "clip": {
+          "name": "right-original.wav",
+          "source_range": [
+            1724.114,
+            1727.159
+          ],
+          "sha256": "1f01bb06c92e583977a952c5d1fa62f187dc5c694c0355799deb0b0685c6147b"
+        },
+        "contains_previous": false,
+        "head_complete": true
+      },
+      "scope": "两侧分别试听。289「ね」完整且未带入下一条；290「まだ」完整且未带入前一句。仅登记这两个播放端点，正式字幕未修改。",
+      "status": "listening_passed"
+    }
+  }
+}

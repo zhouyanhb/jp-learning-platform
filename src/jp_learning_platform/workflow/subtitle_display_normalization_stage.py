@@ -5,7 +5,12 @@ from __future__ import annotations
 from dataclasses import dataclass
 import unicodedata
 
-from jp_learning_platform.domain import Document, PipelineContext, Subtitle
+from jp_learning_platform.domain import (
+    Document,
+    PipelineContext,
+    Subtitle,
+    matches_source_slice,
+)
 from jp_learning_platform.workflow.runtime import StageResult
 
 SUBTITLE_DISPLAY_NORMALIZATION_STAGE_NAME = "subtitle-display-normalization"
@@ -35,16 +40,27 @@ class SubtitleDisplayNormalizationStage:
         decisions: list[SubtitleDisplayNormalizationDecision] = []
         sentence_index = 0
         sentence_cursor = 0
+        source_cursor = 0
         for subtitle in context.document.subtitles:
             if sentence_index >= len(sentences):
                 raise ValueError("Display subtitle does not belong to a sentence.")
             sentence = sentences[sentence_index]
             sentence_text = _compact(sentence.text)
             subtitle_text = _compact(subtitle.text)
-            end_cursor = sentence_cursor + len(subtitle_text)
-            if sentence_text[sentence_cursor:end_cursor] != subtitle_text:
-                raise ValueError("Display subtitle text does not match its sentence.")
-            is_sentence_final_cue = end_cursor == len(sentence_text)
+            if subtitle.has_source_range:
+                if subtitle.start_char != source_cursor:
+                    raise ValueError("Display subtitle source ranges are not contiguous.")
+                source_slice = sentence.text[subtitle.start_char:subtitle.end_char]
+                if not matches_source_slice(subtitle.text, source_slice):
+                    raise ValueError("Display subtitle text does not match its sentence.")
+                source_cursor = subtitle.end_char
+                is_sentence_final_cue = source_cursor == len(sentence.text)
+                end_cursor = sentence_cursor + len(subtitle_text)
+            else:
+                end_cursor = sentence_cursor + len(subtitle_text)
+                if sentence_text[sentence_cursor:end_cursor] != subtitle_text:
+                    raise ValueError("Display subtitle text does not match its sentence.")
+                is_sentence_final_cue = end_cursor == len(sentence_text)
             display_text, original_terminal = _question_display_text(
                 subtitle.text, sentence.is_question and is_sentence_final_cue
             )
@@ -71,6 +87,7 @@ class SubtitleDisplayNormalizationStage:
             if is_sentence_final_cue:
                 sentence_index += 1
                 sentence_cursor = 0
+                source_cursor = 0
             else:
                 sentence_cursor = end_cursor
         if sentence_index != len(sentences):

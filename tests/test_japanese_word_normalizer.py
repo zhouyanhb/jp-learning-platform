@@ -602,3 +602,4 @@ def test_english_morpheme_spaces_use_compact_learning_word_offsets() -> None:
         compact_text[word.start_char : word.end_char]
         for word in normalized.learning_words
     ) == tuple(word.text for word in normalized.learning_words)
+

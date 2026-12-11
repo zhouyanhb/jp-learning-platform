@@ -1,0 +1,146 @@
+[
+  {
+    "segment": 86,
+    "sentence_index": 0,
+    "source_start_seconds": 808.221,
+    "source_end_seconds": 818.71,
+    "original": "企画",
+    "selected": "気格",
+    "original_sentence": "はいわかりました 女の人の企画は何が問題ですか",
+    "expected_replacement_context": "はいわかりました 女の人の企画は何が問題ですか",
+    "prospective_policy_context": "はいわかりました 女の人の気格は何が問題ですか",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "はいわかりました 女の人の企画は何が問題ですか",
+    "target_start": 13,
+    "target_end": 15,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 74.23528402732018,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_source_candidate",
+      "source_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "はいわかりました女の人の企画は何が問題ですか",
+          "reference_context": "はい、わかりました。\n女の人の企画は何が問題ですか",
+          "reference_target": "企画",
+          "reference_start_char": 2854,
+          "reference_end_char": 2856,
+          "reference_first_line": 108,
+          "reference_last_line": 108
+        }
+      ],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": true,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2023-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2023年12月N2听力原文.md"
+  },
+  {
+    "segment": 278,
+    "sentence_index": 0,
+    "source_start_seconds": 2281.24,
+    "source_end_seconds": 2284.299,
+    "original": "引き受け",
+    "selected": "引きうけ",
+    "original_sentence": "2 お引き受けいただけてよかったです",
+    "expected_replacement_context": "2 お引き受けいただけてよかったです",
+    "prospective_policy_context": "2 お引きうけいただけてよかったです",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "2 お引き受けいただけてよかったです",
+    "target_start": 3,
+    "target_end": 7,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 20.660506468699424,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_source_candidate",
+      "source_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "2お引き受けいただけてよかったです",
+          "reference_context": "2.お引き受けいただけてよかったです",
+          "reference_target": "引き受け",
+          "reference_start_char": 7104,
+          "reference_end_char": 7108,
+          "reference_first_line": 297,
+          "reference_last_line": 297
+        }
+      ],
+      "selected_evidence": [],
+      "surface_relation": "mixed_or_numeric",
+      "counterexample_candidate": true,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2023-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2023年12月N2听力原文.md"
+  },
+  {
+    "segment": 292,
+    "sentence_index": 0,
+    "source_start_seconds": 2405.581,
+    "source_end_seconds": 2415.58,
+    "original": "歌っ",
+    "selected": "唄っ",
+    "original_sentence": "会場の子供たちとやりとりしたりみんなで一緒に歌ったりする人形劇をやっている団体がありますよ ああ全員が劇に参加できるんですね",
+    "expected_replacement_context": "会場の子供たちとやりとりしたりみんなで一緒に歌ったりする人形劇をやっている団体がありますよ ああ全員が劇に参加できるんですね",
+    "prospective_policy_context": "会場の子供たちとやりとりしたりみんなで一緒に唄ったりする人形劇をやっている団体がありますよ ああ全員が劇に参加できるんですね",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "会場の子供たちとやりとりしたりみんなで一緒に歌ったりする人形劇をやっている団体がありますよ ああ全員が劇に参加できるんですね",
+    "target_start": 22,
+    "target_end": 24,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 36.04652012985234,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_source_candidate",
+      "source_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "会場の子供たちとやりとりしたりみんなで一緒に歌ったりする人形劇をやっている団体がありますよあ",
+          "reference_context": "会場の子供たちとやりとりしたり、みんなで一緒に歌ったりする人形劇をやっている団\n体がありますよ。\n女1：あ",
+          "reference_target": "歌っ",
+          "reference_start_char": 7533,
+          "reference_end_char": 7535,
+          "reference_first_line": 312,
+          "reference_last_line": 312
+        }
+      ],
+      "selected_evidence": [],
+      "surface_relation": "mixed_or_numeric",
+      "counterexample_candidate": true,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2023-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2023年12月N2听力原文.md"
+  }
+]

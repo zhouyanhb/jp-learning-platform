@@ -234,9 +234,87 @@ python3.12 -m jp_learning_platform.homophone_reference_diff \
   --output-csv "<新的 reference_diff.csv>" --output-summary "<新的 reference_diff.json>"
 ```
 
-CSV 的 `start_char` 是输入句子里的偏移，`candidate` 是参考稿写法；`human_label` 和 `review_note` 留空。`category` 为 `same_reading` 或 `dictionary_alternative_reading`；读音不同的差异只计数。`orthography` 按实际不同片段区分汉字、假名与混合或数字，并不判断对错。正式修正仅在目标范围可重建时比较，无法确定时为 `formal_ambiguous`；`formal_audit_only` 只表示有重叠审计记录，不证明候选已生成。
+**应用模式。** `homophone_reference_diff` 按 04 产物的应用模式解释决定：`automatic`、`review_only` 和缺少模式的旧产物（`legacy_unrecorded`，属历史推断）都可读取；未知模式、自动模式缺少逐条 `applied`、或 `applied` 与模式不一致都会报错，不会默认为已应用。输入正文与 04 输出正文的一致性按**实际应用的决定**重建核对（review-only 即输出必须等于输入）。摘要记录 `application_mode`、`application_mode_basis` 和 `decision_application_basis`。`accepted` 只表示策略选中；在 review-only 下，`formal_outcome` 为 `formal_selected_not_applied_matches_reference` 或 `formal_selected_not_applied_other`，仅描述「策略选中、未应用」，不表示选择正确，匹配参考稿也不表示参考稿正确。`formal_application` 列为 `applied`、`not_applied` 或空。
+
+**近音分组。** 读音不同但按解析器自己的读音单位（`_devoiced_reading_units`：平假名、NFD、去掉浊点和半浊点）长度相差不超过 1 且编辑距离不超过 1（`_plausible_asr_reading_variant`）的差异，归为 `near_reading`。它只是检索分组：去掉浊点会把「か／が」合并，所以不表示实际发音只差一个音，不表示是识别错误，也不表示需要修正。默认写入摘要的 `near_reading_rows`（含两侧读音单位、距离和 `near_reading_basis`），不写入 CSV，因为其他工具把 CSV 行当作同读音候选；加 `--include-near-reading-rows` 才写入。`different_reading` 计数含义不变，`near_reading` 是它的子集。读音缺失或无法分词的差异仍计入 `unanalysable_spans`，不进入分组。
+
+**目标追溯（可选）。** `--trace-targets` 给每个列出的行加 `target_trace`（CSV 中为 JSON 列），用现有真实函数核对：差异片段是否唯一对应一个词素（`mapping`）；按当前 `_should_consider` 是否有目标资格；用 04 输入句子的词数据经 `_surface_confidence` 得到的 ASR 置信度（01 的 Whisper 置信度不能代替它）；以及生产逻辑里「无候选时是否留审计记录」的三个条件，**分别**由真实函数给出，不合并成一个值：`audit_gate_confidence_condition_met`（置信度条件）、`audit_gate_inflected_content_word`（屈折实词）、`audit_gate_proper_noun`（专有名词）；生产逻辑是三者满足其一就记录。同时摘录 04 产物里与该位置**重叠**的 `recorded_audits`、`recorded_shadow_candidates` 和 `recorded_decisions`，每条保留自己的 `target_start/target_end`，并用 `range_match` 标明是 `exact`（范围完全一致）还是 `overlap_only`（仅重叠，可能是相邻目标的记录，不能当作这个词的决定）。`candidate_lookup.state` 区分：`not_requested`（未请求，不等于空）、`not_unique_mapping`、`not_eligible`、`ok_empty`（查询成功、候选为空）、`ok` 和 `failed`。`--lookup-candidates` 才调用当前的同读音候选查询（会加载语言模型依赖）；结果是用**当前代码和默认配置**对保存的输入做的重算，不是历史候选的恢复，`provenance` 字段已注明。候选查询只覆盖同读音词表查询；配置了句法验证器时，生产路径还可能加入屈折候选，追溯不复现这一部分。它不判断为什么没有候选，也不改变任何阈值或候选范围。
+
+CSV 的 `start_char` 是输入句子里的偏移，`candidate` 是参考稿写法；`human_label` 和 `review_note` 留空。CSV 中 `category` 为 `same_reading` 或 `dictionary_alternative_reading`（加开关时还有 `near_reading`）；其余读音不同的差异只计数。`orthography` 按实际不同片段区分汉字、假名与混合或数字，并不判断对错。正式修正仅在目标范围可重建时比较，无法确定时为 `formal_ambiguous`；`formal_audit_only` 只表示有重叠审计记录，不证明候选已生成。
 
 行上附有 `alignment_coverage`、`alignment_lines` 和 `alignment_method`；原文对齐失败时，仅对读音完全匹配且整份参考稿中唯一的行使用 `unique_full_reading` 回退。同音句依然可能错配，全部候选都须核对上下文。对齐不上或存在多个相同读音候选的句子列入摘要 `unaligned_sentences`。提高 `--threshold` 不能保证对齐正确。摘要记录输入和参考稿哈希，便于确认来源。
 
 `skipped_differences` 列出没有配对的纯插入、纯删除和超过 8 个字的替换，以及对齐后没有公共片段的句子。行首的说话人标记（`男１：`、`女：`）只在比较时被屏蔽，不会当作多出的文字；报告里的原文片段始终从未屏蔽的参考稿按坐标截取，所以跨行时可以包含标记。每条带 `located`：为真时有 `source_start/end`（输出句子偏移）、`reference_start_line` 与 `reference_start`（起始行及行内偏移）、`reference_end_line` 与 `reference_end`（结束行及该行内的偏移），以及去掉空白和标点的 `source`/`reference` 和原文 `source_original`/`reference_original`；为假（`no_common_block`）时无法定位具体差异，只有整句和整个对齐窗口的原文以及起止行号，没有偏移。`needs_alignment_review` 只是提示：为真表示片段较长、不是表面对齐或无法定位，更可能是对齐错位；为假不表示差异可信。参考稿与录音本身不一致（例如参考稿没有收录的「うん」「そう」）也会列为插入，该字段可能是假，它们不是已确认的漏识别。参考稿一侧只取与句子对应的部分，所以句子末尾之后的参考稿多出文字不会出现在这里；这些计数不是漏字总数，也不能当召回率。
 
+
+### Transcript safety: review-only by default
+
+`--enable-homophone-resolver` now scores candidates without applying them to the transcript. The saved homophone stage artifact contains `application_mode: review_only` and `decision_acceptance_meaning: candidate_only_not_applied`; an individual decision's `accepted: true` indicates the historical acceptance policy would select it, not that it was applied. Candidate evidence is in the stage artifact, not in the final listening JSON; consumers must check the mode and must not interpret `accepted` alone as an applied edit. Existing evaluation tools that assume accepted decisions were applied need updating before use with review-only artifacts. Independently reviewed transcript corrections remain a separate stage.
+
+Reading a saved artifact (`jp_learning_platform.homophone_artifact_mode`):
+
+- Each decision now carries `applied`: true only when the replacement was written into the transcript that continued down the pipeline. In review-only mode it is always false.
+- An artifact without `application_mode` is `legacy_unrecorded`. This is a historical inference (versions before the mode existed always applied accepted replacements), not a verified fact; modified working trees and hand-edited artifacts cannot be excluded. A recorded mode the tool does not know is an error, never a guess. A decision marked `applied` inside a `review_only` artifact is reported as inconsistent.
+- Sentences the dependency check marked for review are listed in the stage artifact as `review_required_sentences`. In review-only mode they are not written into sentence `anomaly_kinds`, so the final listening JSON is unchanged. In automatic mode the existing `homophone_review_required` marker is still written.
+- The run prints which mode is active at start-up.
+- Mode-aware readers: `experiments/export_homophone_acceptances.py`, `experiments/audit_homophone_propagation.py`, `homophone_reference_diff`, `homophone_dependency_evaluation`, `homophone_shadow_evaluation`, `homophone_shadow_replay`, `homophone_shadow_batch`, `homophone_review_evaluation`, and `experiments/audit_accepted_homophones.py`. See the selection/application contract below. Internal shadow context already respects per-decision `applied`; replay entrypoints now resolve missing legacy/review-only fields before passing decisions to it.
+
+For controlled experiments only, `--enable-homophone-resolver --apply-homophone-corrections` explicitly restores automatic application. The dependency `enforce` option checks candidates but does not apply them unless this application flag is also set. Review-only and automatic modes have distinct cache configuration; previously produced outputs remain unchanged until rerun. This change preserves original ASR mistakes as well as preventing model-induced changes; it does not establish that the remaining transcript is correct.
+
+Observability compatibility update: the per-decision `applied` value must be a JSON boolean. Explicit `application_mode: null` is invalid, rather than legacy. An explicit automatic artifact missing per-decision application evidence is unsupported (unknown), not inferred as applied. Only absent artifact mode uses the labelled `legacy_unrecorded` historical inference. Before setting `applied`, the resolver validates the actual returned sentence against all original-offset edits, including repeated targets and length changes.
+
+The dependency evaluator, legacy shadow evaluator, shadow replay/batch entry points and old accepted-inventory tool now reject review-only artifacts before interpreting accepted decisions. They still require a semantic adaptation before supporting review-only. Internal independent shadow scoring maps contexts using actually applied edits and continues to operate in review-only mode. Review information stays in the stage artifact for review-only; final JSON annotations are not expanded. Mode-switch cache reuse is tested with the real runner and local cache, not only fingerprint comparison.
+
+
+## Review-only consumers: selection versus application (2026-11-09)
+
+These are diagnostic reader changes, not a change to production candidate generation,
+scoring, thresholds or automatic application. No final listening JSON fields change.
+
+| Consumer | Meaning of its result |
+|---|---|
+| `homophone_dependency_evaluation` | `passed` / `FORMAL_PASS` checks **actual application** against supplied case labels; `policy_passed` separately checks policy selection. `applied`, `application_mode`, and `application_mode_basis` accompany case results. Selected but unapplied edits have stage `selected_not_applied`, never `replaced`. A review-only replace case can fail application while passing policy selection; keep cases can show the reverse. Neither is independent proof that labels are correct. |
+| `homophone_shadow_evaluation` | Evaluates saved shadow generation/ranking/acceptance, not applied text. Mode and interpretation appear on samples; aggregate `evaluation_basis` states that acceptance metrics are policy metrics. |
+| `homophone_shadow_replay`, `homophone_shadow_batch` | Validate input/output text using only actual edits, then collect shadow evidence. Resolve legacy or absent review-only `applied` before mapping coordinates into output. They may load models if explicitly run; this compatibility change does not start replay. |
+| `homophone_review_evaluation` | Checks labelled shadow evidence and source/table hashes. Accepts unchanged review-only output and states the report basis; no applied-transcript effectiveness claim. |
+| `experiments/audit_accepted_homophones.py` | Lists policy-selected rows with mode and actual `applied`. The historical `accepted.csv` name is retained; rows are not necessarily edits. `expected_replacement_context` is now the validated actual sentence, including **all applied edits**; `prospective_policy_context` separately reconstructs **all selections** in original coordinates, including selections not applied. |
+
+All readers reject unknown explicit modes and contradictory/nonboolean `applied`;
+explicit automatic mode requires the per-decision field. Missing mode remains
+`legacy_unrecorded` / historical inference, not verified automatic application.
+Review-only missing `applied` is resolved false from the recorded mode. Stored
+artifacts are not mutated. The shared validator retains a default legacy guard;
+updated entrypoints explicitly opt in to review-only-aware validation.
+
+The validator establishes a text/decision consistency relationship, not full audio
+identity, historical configuration, all word timings or completeness of the input
+lineage. Output-only dependency evaluation remains best effort; use paired input
+for reliable source coordinates. A missing decision can still satisfy a keep label,
+which does not show that the policy exercised the target.
+
+Verification: `tests/test_homophone_review_only_consumers.py` covers selected versus
+applied judgments, multiple length-changing edits, legacy interpretation, invalid
+modes, changed review-only output, and replay propagation. CLI batch/review-table
+integration tests also cover recorded automatic, review-only and legacy modes.
+Local saved Dec-2025 artifact check: one policy-selected row, zero applied edits;
+no model inference, new listening or rerun of transcription.
+
+本轮已完成清单与停止记录见 [诊断记录索引](diagnostic-inventory-status-2026-11-09.md)。
+
+
+## Optional explicit human confirmation layer
+
+`homophone_reference_diff --confirmations data/homophone_confirmation_evidence/catalog.json`
+attaches separately sourced human evidence to diagnostic rows. It requires exact
+saved-input SHA-256, unique source position, complete sentence and original range;
+recorded wording or heard-word evidence never changes `accepted`, `applied`, the
+input text or the reference candidate. Reading-only or timing confirmation is not
+promoted to textual correctness. Conflicting records remain conflicting; evidence
+without a listed mechanical difference remains in the summary ledger.
+
+CSV `confirmation` is a JSON column, independent of `human_label`. Without the
+flag it is empty. Matching an input artifact establishes the text binding only,
+not historical audio byte identity. See [evidence scope and format](../data/homophone_confirmation_evidence/README.md)
+and [separate issue status](separate-subtitle-issues-status-2026-11-09.md).
+
+策略选中而原文与参考稿一致的对照，见 [所选替换反例诊断](selected-homophone-reference-controls-2026-11-09.md)。确认层可显式指定策略候选角色，避免将策略支持误称参考稿支持。

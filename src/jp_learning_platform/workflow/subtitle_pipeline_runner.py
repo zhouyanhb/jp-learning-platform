@@ -299,6 +299,7 @@ class SubtitlePipelineRunner:
     aligner: WhisperXAligner | None = None
     repairer: QwenRepairer | None = None
     reviewed_corrections_json: str | None = None
+    reviewed_subtitle_timing_json: str | None = None
     alignment_tail_repairer: object | None = None
     homophone_resolver: HomophoneResolver | None = None
     word_normalizer: WordNormalizer | None = None
@@ -321,6 +322,10 @@ class SubtitlePipelineRunner:
     audio_normalizer: AudioNormalizer | None = None
     cache_namespace: str = "subtitle-pipeline-v1"
     output_extension: str = DEFAULT_SUBTITLE_OUTPUT_EXTENSION
+    automatic_subtitle_tail: bool = True
+    automatic_subtitle_onset: bool = False
+    phonetic_subtitle_tail: bool = False
+    phonetic_shared_boundary: bool = False
 
     def __post_init__(self) -> None:
         object.__setattr__(
@@ -539,10 +544,11 @@ class SubtitlePipelineRunner:
         cache_started_at = monotonic()
 
         with self.cache.work_lock(video_digest, video_pipeline_fingerprint):
-            cached_context = self.cache.load_context(
-                video_digest,
-                video_pipeline_fingerprint,
-            )
+            # Reviewed timing must execute on every run so skipped decisions
+            # and provenance remain visible, even on a video result cache hit.
+            cached_context = (None if self.reviewed_subtitle_timing_json is not None or self.automatic_subtitle_tail
+                              or self.automatic_subtitle_onset or self.phonetic_subtitle_tail or self.phonetic_shared_boundary
+                              else self.cache.load_context(video_digest, video_pipeline_fingerprint))
             progress.emit(
                 stage_name=cache_stage_name,
                 status=PipelineProgressStatus.SUCCEEDED,
@@ -618,9 +624,15 @@ class SubtitlePipelineRunner:
         normalized: bool,
     ) -> PipelineContext:
         assert self.cache is not None
+        # Resume before playback timing changes; their decisions and warnings are not
+        # contained in cached PipelineContext, so a later hit would hide them.
+        review_index = next((i for i, stage in enumerate(processing_stages)
+                             if stage.name in {'reviewed-subtitle-timing', 'automatic-subtitle-tail',
+                                               'automatic-subtitle-onset', 'phonetic-subtitle-tail',
+                                               'phonetic-shared-boundary'}),
+                            len(fingerprints))
         cached_index, cached_context = self._longest_cached_context(
-            cache_digest,
-            fingerprints,
+            cache_digest, fingerprints[:review_index],
         )
         cache_message = (
             "complete-result-hit"
@@ -884,6 +896,29 @@ class SubtitlePipelineRunner:
 
         if self.optimizer is not None:
             stages.append(ReadabilityOptimizerStage(self.optimizer))
+
+        from jp_learning_platform.workflow.reviewed_subtitle_timing_stage import ReviewedSubtitleTimingStage
+
+        reviewed_timing = (ReviewedSubtitleTimingStage(self.reviewed_subtitle_timing_json)
+                           if self.reviewed_subtitle_timing_json is not None else None)
+        if self.automatic_subtitle_onset:
+            from jp_learning_platform.workflow.automatic_subtitle_onset_stage import AutomaticSubtitleOnsetStage
+
+            stages.append(AutomaticSubtitleOnsetStage(reviewed_timing))
+        if self.automatic_subtitle_tail:
+            from jp_learning_platform.workflow.automatic_subtitle_tail_stage import AutomaticSubtitleTailStage
+
+            stages.append(AutomaticSubtitleTailStage(reviewed_timing))
+        if self.phonetic_subtitle_tail:
+            from jp_learning_platform.workflow.phonetic_subtitle_tail_stage import PhoneticSubtitleTailStage
+
+            stages.append(PhoneticSubtitleTailStage(reviewed_timing))
+        if self.phonetic_shared_boundary:
+            from jp_learning_platform.workflow.phonetic_subtitle_tail_stage import PhoneticSharedBoundaryStage
+
+            stages.append(PhoneticSharedBoundaryStage(reviewed_timing))
+        if reviewed_timing is not None:
+            stages.append(reviewed_timing)
 
         if self.validator is not None:
             stages.append(SubtitleValidatorStage(self.validator))

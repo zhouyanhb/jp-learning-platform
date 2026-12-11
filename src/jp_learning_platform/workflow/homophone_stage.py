@@ -126,6 +126,11 @@ class HomophoneResolutionDecision:
     dependency_reason: str | None = None
     dependency_evidence: tuple[str, ...] = ()
     dependency_context_ratio: float | None = None
+    # True only when this decision's replacement was written into the transcript
+    # that continues down the pipeline. In review-only mode it is always False,
+    # even when ``accepted`` is True (``accepted`` then means the acceptance
+    # policy would have selected it).
+    applied: bool = False
 
     def __post_init__(self) -> None:
         object.__setattr__(
@@ -166,6 +171,10 @@ class HomophoneResolutionDecision:
             self.dependency_context_ratio,"dependency_context_ratio"))
         if not isinstance(self.accepted, bool):
             raise TypeError("accepted must be a bool.")
+        if not isinstance(self.applied, bool):
+            raise TypeError("applied must be a bool.")
+        if self.applied and not self.accepted:
+            raise ValueError("an applied decision must also be accepted.")
 
         object.__setattr__(self, "reason", _normalize_name(self.reason, "reason"))
         object.__setattr__(
@@ -290,8 +299,17 @@ class HomophoneResolution:
     candidate_generation_audits: tuple[HomophoneCandidateGenerationAudit, ...] = ()
     shadow_candidates: tuple[HomophoneShadowCandidate, ...] = ()
     independent_shadow_audit: dict | None = None
+    # (segment_position, sentence_index) pairs the dependency check marked for
+    # review. Kept here so the information survives review-only mode, where the
+    # transcript passed on is left exactly as it was received.
+    review_required_sentences: tuple[tuple[int, int], ...] = ()
 
     def __post_init__(self) -> None:
+        object.__setattr__(
+            self,
+            "review_required_sentences",
+            tuple((int(a), int(b)) for a, b in self.review_required_sentences),
+        )
         segments = _tuple_of_type(self.segments, Segment, "segments")
         if not segments:
             raise ValueError("segments must not be empty.")
@@ -414,6 +432,12 @@ class HomophoneResolutionStage:
             "decisions": resolution.decisions,
             "candidate_generation_audits": resolution.candidate_generation_audits,
             "shadow_candidates": resolution.shadow_candidates,
+            "application_mode": "review_only" if getattr(self.resolver, "apply_automatically", True) is False else "automatic",
+            "decision_acceptance_meaning": "candidate_only_not_applied" if getattr(self.resolver, "apply_automatically", True) is False else "applied_to_transcript",
+            "review_required_sentences": [
+                {"segment_position": position, "sentence_index": index}
+                for position, index in resolution.review_required_sentences
+            ],
         }
         if resolution.independent_shadow_audit is not None:
             data["independent_shadow_audit"] = resolution.independent_shadow_audit

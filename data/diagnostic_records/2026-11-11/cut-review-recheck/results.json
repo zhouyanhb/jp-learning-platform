@@ -1,0 +1,355 @@
+{
+  "probes": {
+    "bind": 1,
+    "connect": 1
+  },
+  "runtime": "0.3.34",
+  "model_sha256": "5ad529ff2b1b192f31c8a638fe8756a0c628904e2ded797c11f9194216976973",
+  "prompt_sha256": "59e42c34c7a71dd31db19ebaf86d7c242618de0be119f87ad110c7c2af983c51",
+  "cases_sha256": "ad69554a8b1d769e0c3ed6c9f0b0096e7d44cf2e94549cc941de7e6e1784f85a",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "cut_id": {
+        "type": "string"
+      },
+      "offset": {
+        "type": "integer"
+      },
+      "label": {
+        "enum": [
+          "suspected_broken",
+          "no_issue_found",
+          "unknown"
+        ]
+      },
+      "connection_type": {
+        "type": "string"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "cut_id",
+      "offset",
+      "label",
+      "connection_type",
+      "reason"
+    ],
+    "additionalProperties": false
+  },
+  "budgets": [
+    {
+      "cut_id": "K001",
+      "tokens": 667
+    },
+    {
+      "cut_id": "K002",
+      "tokens": 695
+    },
+    {
+      "cut_id": "K003",
+      "tokens": 660
+    },
+    {
+      "cut_id": "K004",
+      "tokens": 698
+    },
+    {
+      "cut_id": "K005",
+      "tokens": 700
+    },
+    {
+      "cut_id": "K006",
+      "tokens": 658
+    },
+    {
+      "cut_id": "K007",
+      "tokens": 661
+    },
+    {
+      "cut_id": "K008",
+      "tokens": 659
+    },
+    {
+      "cut_id": "K009",
+      "tokens": 674
+    },
+    {
+      "cut_id": "K010",
+      "tokens": 654
+    },
+    {
+      "cut_id": "K011",
+      "tokens": 644
+    },
+    {
+      "cut_id": "K012",
+      "tokens": 664
+    },
+    {
+      "cut_id": "K013",
+      "tokens": 643
+    },
+    {
+      "cut_id": "K014",
+      "tokens": 662
+    },
+    {
+      "cut_id": "K015",
+      "tokens": 705
+    },
+    {
+      "cut_id": "K016",
+      "tokens": 674
+    },
+    {
+      "cut_id": "K017",
+      "tokens": 690
+    },
+    {
+      "cut_id": "K018",
+      "tokens": 714
+    },
+    {
+      "cut_id": "K019",
+      "tokens": 661
+    },
+    {
+      "cut_id": "K020",
+      "tokens": 680
+    },
+    {
+      "cut_id": "K021",
+      "tokens": 671
+    },
+    {
+      "cut_id": "K022",
+      "tokens": 684
+    },
+    {
+      "cut_id": "K023",
+      "tokens": 669
+    },
+    {
+      "cut_id": "K024",
+      "tokens": 647
+    },
+    {
+      "cut_id": "K025",
+      "tokens": 643
+    },
+    {
+      "cut_id": "K026",
+      "tokens": 676
+    },
+    {
+      "cut_id": "K027",
+      "tokens": 669
+    },
+    {
+      "cut_id": "K028",
+      "tokens": 670
+    },
+    {
+      "cut_id": "K029",
+      "tokens": 687
+    },
+    {
+      "cut_id": "K030",
+      "tokens": 653
+    },
+    {
+      "cut_id": "K031",
+      "tokens": 696
+    },
+    {
+      "cut_id": "K032",
+      "tokens": 677
+    },
+    {
+      "cut_id": "K033",
+      "tokens": 647
+    },
+    {
+      "cut_id": "K034",
+      "tokens": 708
+    },
+    {
+      "cut_id": "K035",
+      "tokens": 646
+    },
+    {
+      "cut_id": "K036",
+      "tokens": 662
+    },
+    {
+      "cut_id": "K037",
+      "tokens": 648
+    },
+    {
+      "cut_id": "K038",
+      "tokens": 666
+    },
+    {
+      "cut_id": "K039",
+      "tokens": 689
+    },
+    {
+      "cut_id": "K040",
+      "tokens": 665
+    },
+    {
+      "cut_id": "K041",
+      "tokens": 700
+    },
+    {
+      "cut_id": "K042",
+      "tokens": 697
+    },
+    {
+      "cut_id": "K043",
+      "tokens": 690
+    },
+    {
+      "cut_id": "K044",
+      "tokens": 672
+    },
+    {
+      "cut_id": "K045",
+      "tokens": 697
+    },
+    {
+      "cut_id": "K046",
+      "tokens": 691
+    },
+    {
+      "cut_id": "K047",
+      "tokens": 641
+    },
+    {
+      "cut_id": "K048",
+      "tokens": 671
+    },
+    {
+      "cut_id": "K049",
+      "tokens": 649
+    },
+    {
+      "cut_id": "K050",
+      "tokens": 651
+    },
+    {
+      "cut_id": "K051",
+      "tokens": 708
+    },
+    {
+      "cut_id": "K052",
+      "tokens": 649
+    },
+    {
+      "cut_id": "K053",
+      "tokens": 655
+    },
+    {
+      "cut_id": "K054",
+      "tokens": 678
+    },
+    {
+      "cut_id": "K055",
+      "tokens": 668
+    },
+    {
+      "cut_id": "K056",
+      "tokens": 663
+    },
+    {
+      "cut_id": "K057",
+      "tokens": 704
+    },
+    {
+      "cut_id": "K058",
+      "tokens": 655
+    },
+    {
+      "cut_id": "K059",
+      "tokens": 696
+    },
+    {
+      "cut_id": "K060",
+      "tokens": 673
+    },
+    {
+      "cut_id": "K061",
+      "tokens": 650
+    },
+    {
+      "cut_id": "K062",
+      "tokens": 652
+    },
+    {
+      "cut_id": "K063",
+      "tokens": 634
+    },
+    {
+      "cut_id": "K064",
+      "tokens": 654
+    },
+    {
+      "cut_id": "K065",
+      "tokens": 667
+    },
+    {
+      "cut_id": "K066",
+      "tokens": 676
+    }
+  ],
+  "results": [
+    {
+      "case": {
+        "cut_id": "SYN101",
+        "left": "駅で古い",
+        "right": "切符を拾った。",
+        "expected": "suspected_broken"
+      },
+      "raw": "{\"cut_id\": \"SYN101\", \"offset\": 4, \"label\": \"suspected_broken\", \"connection_type\": \"連体修飾\", \"reason\": \"「駅で古い」は「切符」を修飾する形容詞節として機能しており、文法的にも意味的にも「切符」に直接つながる必要があります。現在の切れ目はこの修飾関係を切断しています。\"}",
+      "valid": true,
+      "label_matches": true
+    },
+    {
+      "case": {
+        "cut_id": "SYN102",
+        "left": "机の上に",
+        "right": "置いておいた。",
+        "expected": "suspected_broken"
+      },
+      "raw": "{\"cut_id\": \"SYN102\", \"offset\": 4, \"label\": \"suspected_broken\", \"connection_type\": \"連体修飾\", \"reason\": \"「机の上に」は置く場所を修飾する連体修飾節であり、その後に続く「置いておいた。」との文脈的つながりが切れ目で切断されている。この切れ目は文法的にも意味的にも独立した節として扱われず、削除することで文の自然な流れが損なわれる。\"}",
+      "valid": true,
+      "label_matches": true
+    },
+    {
+      "case": {
+        "cut_id": "SYN103",
+        "left": "雨がやんだ。",
+        "right": "散歩に出よう。",
+        "expected": "no_issue_found"
+      },
+      "raw": "{\"cut_id\": \"SYN103\", \"offset\": 6, \"label\": \"no_issue_found\", \"connection_type\": \"topic-shift\", \"reason\": \"「雨がやんだ。」と「散歩に出よう。」は独立した文で、前文の切れ目が話題の変更を示している。雨が止んだことをきっかけに行動を提案する流れとして自然。\"}",
+      "valid": true,
+      "label_matches": true
+    },
+    {
+      "case": {
+        "cut_id": "SYN104",
+        "left": "準備はできました。",
+        "right": "では、始めましょう。",
+        "expected": "no_issue_found"
+      },
+      "raw": "{\"cut_id\": \"SYN104\", \"offset\": 9, \"label\": \"no_issue_found\", \"connection_type\": \"独立した節\", \"reason\": \"「準備はできました。」と「では、始めましょう。」はそれぞれ独立した文で、前後の文脈からも自然な流れが確認できる。\"}",
+      "valid": true,
+      "label_matches": true
+    }
+  ],
+  "formal_inference_calls": 0
+}

@@ -1,0 +1,21 @@
+{
+  "labels": {
+    "K001": "no_issue_found"
+  },
+  "metrics": {
+    "calls": 3,
+    "complete_cuts": 1,
+    "invalid_calls": 0,
+    "unknown_cuts": 0,
+    "invalid_cuts": 0,
+    "identical_valid_cuts": 1,
+    "M_misses": 1,
+    "C_false_marks": 0
+  },
+  "failures": [
+    "M_misses"
+  ],
+  "status": "failed",
+  "error": null,
+  "manifest_sha256": "d5457c31a83e3156b9c9e10c545aa9c43d3c17c51168b9bbbfb7f23a052ecd06"
+}

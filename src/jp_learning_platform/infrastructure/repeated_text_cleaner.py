@@ -21,8 +21,17 @@ from jp_learning_platform.workflow.repeated_text_cleanup_stage import (
 class AuditableRepeatedTextCleaner:
     min_duplicate_characters: int = 2
     max_sequence_words: int = 12
+    # Retained for configuration compatibility; proximity no longer authorizes deletion.
     max_repetition_gap_seconds: float = 0.1
     morphological_analyzer: JapaneseMorphologicalAnalyzer | None = None
+
+    def cache_fingerprint_identity(self) -> str:
+        import hashlib
+        import inspect
+        return hashlib.sha256(''.join(inspect.getsource(helper) for helper in (
+            _longest_repeated_sequence, _preceding_alignment_is_an_outlier,
+            _words_text, _word_text,
+        )).encode('utf-8')).hexdigest()
 
     def clean(self, request: RepeatedTextCleanupRequest) -> RepeatedTextCleanup:
         segments: list[Segment] = []
@@ -100,6 +109,7 @@ class AuditableRepeatedTextCleaner:
                         - first[-1].time_range.end_seconds,
                         0.0,
                     ),
+                    reason='duplicate_word_records_same_audio_range',
                 )
             )
             del words[cursor + size : cursor + (2 * size)]
@@ -163,8 +173,11 @@ def _longest_repeated_sequence(
             "お疲れ様です", "お疲れ様でした",
         }:
             continue
-        gap = right[0].time_range.start_seconds - left[-1].time_range.end_seconds
-        if gap < 0 or gap > maximum_gap_seconds:
+        # Separate aligned intervals can contain real repeated speech, even
+        # with zero silence (headings, emphasis, or reciprocal utterances).
+        # Delete only duplicate records referring to the same audio samples.
+        # Text identity and proximity alone are not acoustic evidence.
+        if not all(a.time_range == b.time_range for a, b in zip(left, right)):
             continue
         return size
     return 0

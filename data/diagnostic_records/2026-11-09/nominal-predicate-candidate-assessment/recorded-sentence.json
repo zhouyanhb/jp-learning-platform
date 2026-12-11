@@ -1,0 +1,2049 @@
+{
+  "scope": "Development regression of display grouping only; no new audio or timing truth",
+  "source_artifact": "output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/06_word_normalization.json",
+  "source_sentence_sha256": "169182581bca50723cdb1a601e318d6f65c7b43ec0cdb97513d403d2a30bc253",
+  "sentence": {
+    "anomaly_kinds": [],
+    "asr_boundary_word_indexes": [
+      37,
+      52
+    ],
+    "excluded_from_language_evaluation": false,
+    "is_question": false,
+    "learning_words": [
+      {
+        "aligned_word_indexes": [
+          0,
+          1
+        ],
+        "end_char": 2,
+        "is_structure": false,
+        "lemma_candidates": [
+          "全国"
+        ],
+        "morphemes": [
+          {
+            "end_char": 2,
+            "lemma": "全国",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ゼンコク",
+            "start_char": 0,
+            "surface": "全国"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "一般",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ゼンコク",
+        "start_char": 0,
+        "text": "全国",
+        "time_range": {
+          "end_seconds": 1719.959,
+          "start_seconds": 1719.498
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          2
+        ],
+        "end_char": 3,
+        "is_structure": false,
+        "lemma_candidates": [
+          "の"
+        ],
+        "morphemes": [
+          {
+            "end_char": 3,
+            "lemma": "の",
+            "part_of_speech": [
+              "助詞",
+              "格助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ノ",
+            "start_char": 2,
+            "surface": "の"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "格助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ノ",
+        "start_char": 2,
+        "text": "の",
+        "time_range": {
+          "end_seconds": 1720.099,
+          "start_seconds": 1719.959
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          3
+        ],
+        "end_char": 4,
+        "is_structure": false,
+        "lemma_candidates": [
+          "例"
+        ],
+        "morphemes": [
+          {
+            "end_char": 4,
+            "lemma": "例",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "レイ",
+            "start_char": 3,
+            "surface": "例"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "一般",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "レイ",
+        "start_char": 3,
+        "text": "例",
+        "time_range": {
+          "end_seconds": 1720.28,
+          "start_seconds": 1720.099
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          4
+        ],
+        "end_char": 5,
+        "is_structure": false,
+        "lemma_candidates": [
+          "を"
+        ],
+        "morphemes": [
+          {
+            "end_char": 5,
+            "lemma": "を",
+            "part_of_speech": [
+              "助詞",
+              "格助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ヲ",
+            "start_char": 4,
+            "surface": "を"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "格助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ヲ",
+        "start_char": 4,
+        "text": "を",
+        "time_range": {
+          "end_seconds": 1720.42,
+          "start_seconds": 1720.28
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          5,
+          6,
+          7
+        ],
+        "end_char": 8,
+        "is_structure": false,
+        "lemma_candidates": [
+          "調べる"
+        ],
+        "morphemes": [
+          {
+            "end_char": 7,
+            "lemma": "調べる",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "下一段-バ行",
+              "連用形-一般"
+            ],
+            "reading": "シラベ",
+            "start_char": 5,
+            "surface": "調べ"
+          },
+          {
+            "end_char": 8,
+            "lemma": "て",
+            "part_of_speech": [
+              "助詞",
+              "接続助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "テ",
+            "start_char": 7,
+            "surface": "て"
+          }
+        ],
+        "part_of_speech": [
+          "動詞",
+          "一般",
+          "*",
+          "*",
+          "下一段-バ行",
+          "連用形-一般"
+        ],
+        "reading": "シラベテ",
+        "start_char": 5,
+        "text": "調べて",
+        "time_range": {
+          "end_seconds": 1720.881,
+          "start_seconds": 1720.42
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          8,
+          9,
+          10
+        ],
+        "end_char": 11,
+        "is_structure": false,
+        "lemma_candidates": [
+          "みる"
+        ],
+        "morphemes": [
+          {
+            "end_char": 9,
+            "lemma": "みる",
+            "part_of_speech": [
+              "動詞",
+              "非自立可能",
+              "*",
+              "*",
+              "上一段-マ行",
+              "連用形-一般"
+            ],
+            "reading": "ミ",
+            "start_char": 8,
+            "surface": "み"
+          },
+          {
+            "end_char": 11,
+            "lemma": "ます",
+            "part_of_speech": [
+              "助動詞",
+              "*",
+              "*",
+              "*",
+              "助動詞-マス",
+              "終止形-一般"
+            ],
+            "reading": "マス",
+            "start_char": 9,
+            "surface": "ます"
+          }
+        ],
+        "part_of_speech": [
+          "動詞",
+          "非自立可能",
+          "*",
+          "*",
+          "上一段-マ行",
+          "連用形-一般"
+        ],
+        "reading": "ミマス",
+        "start_char": 8,
+        "text": "みます",
+        "time_range": {
+          "end_seconds": 1721.241,
+          "start_seconds": 1720.881
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          11
+        ],
+        "end_char": 12,
+        "is_structure": false,
+        "lemma_candidates": [
+          "と"
+        ],
+        "morphemes": [
+          {
+            "end_char": 12,
+            "lemma": "と",
+            "part_of_speech": [
+              "助詞",
+              "接続助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ト",
+            "start_char": 11,
+            "surface": "と"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "接続助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ト",
+        "start_char": 11,
+        "text": "と",
+        "time_range": {
+          "end_seconds": 1721.943,
+          "start_seconds": 1721.241
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          12,
+          13,
+          14
+        ],
+        "end_char": 15,
+        "is_structure": false,
+        "lemma_candidates": [
+          "自治体"
+        ],
+        "morphemes": [
+          {
+            "end_char": 15,
+            "lemma": "自治体",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ジチタイ",
+            "start_char": 12,
+            "surface": "自治体"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "一般",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ジチタイ",
+        "start_char": 12,
+        "text": "自治体",
+        "time_range": {
+          "end_seconds": 1722.463,
+          "start_seconds": 1721.943
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          15
+        ],
+        "end_char": 16,
+        "is_structure": false,
+        "lemma_candidates": [
+          "が"
+        ],
+        "morphemes": [
+          {
+            "end_char": 16,
+            "lemma": "が",
+            "part_of_speech": [
+              "助詞",
+              "格助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ガ",
+            "start_char": 15,
+            "surface": "が"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "格助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ガ",
+        "start_char": 15,
+        "text": "が",
+        "time_range": {
+          "end_seconds": 1722.624,
+          "start_seconds": 1722.463
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          16,
+          17,
+          18
+        ],
+        "end_char": 19,
+        "is_structure": false,
+        "lemma_candidates": [
+          "空き家"
+        ],
+        "morphemes": [
+          {
+            "end_char": 19,
+            "lemma": "空き家",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "アキヤ",
+            "start_char": 16,
+            "surface": "空き家"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "一般",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "アキヤ",
+        "start_char": 16,
+        "text": "空き家",
+        "time_range": {
+          "end_seconds": 1723.044,
+          "start_seconds": 1722.624
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          19
+        ],
+        "end_char": 20,
+        "is_structure": false,
+        "lemma_candidates": [
+          "を"
+        ],
+        "morphemes": [
+          {
+            "end_char": 20,
+            "lemma": "を",
+            "part_of_speech": [
+              "助詞",
+              "格助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ヲ",
+            "start_char": 19,
+            "surface": "を"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "格助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ヲ",
+        "start_char": 19,
+        "text": "を",
+        "time_range": {
+          "end_seconds": 1723.165,
+          "start_seconds": 1723.044
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          20,
+          21,
+          22
+        ],
+        "end_char": 23,
+        "is_structure": false,
+        "lemma_candidates": [
+          "管理する",
+          "管理"
+        ],
+        "morphemes": [
+          {
+            "end_char": 22,
+            "lemma": "管理",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "カンリ",
+            "start_char": 20,
+            "surface": "管理"
+          },
+          {
+            "end_char": 23,
+            "lemma": "する",
+            "part_of_speech": [
+              "動詞",
+              "非自立可能",
+              "*",
+              "*",
+              "サ行変格",
+              "連用形-一般"
+            ],
+            "reading": "シ",
+            "start_char": 22,
+            "surface": "し"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "サ変可能",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "カンリシ",
+        "start_char": 20,
+        "text": "管理し",
+        "time_range": {
+          "end_seconds": 1724.166,
+          "start_seconds": 1723.165
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          23,
+          24
+        ],
+        "end_char": 25,
+        "is_structure": false,
+        "lemma_candidates": [
+          "商業"
+        ],
+        "morphemes": [
+          {
+            "end_char": 25,
+            "lemma": "商業",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ショウギョウ",
+            "start_char": 23,
+            "surface": "商業"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "一般",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ショウギョウ",
+        "start_char": 23,
+        "text": "商業",
+        "time_range": {
+          "end_seconds": 1724.667,
+          "start_seconds": 1724.166
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          25,
+          26
+        ],
+        "end_char": 27,
+        "is_structure": false,
+        "lemma_candidates": [
+          "施設"
+        ],
+        "morphemes": [
+          {
+            "end_char": 27,
+            "lemma": "施設",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "シセツ",
+            "start_char": 25,
+            "surface": "施設"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "サ変可能",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "シセツ",
+        "start_char": 25,
+        "text": "施設",
+        "time_range": {
+          "end_seconds": 1725.008,
+          "start_seconds": 1724.667
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          27
+        ],
+        "end_char": 28,
+        "is_structure": false,
+        "lemma_candidates": [
+          "と"
+        ],
+        "morphemes": [
+          {
+            "end_char": 28,
+            "lemma": "と",
+            "part_of_speech": [
+              "助詞",
+              "格助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ト",
+            "start_char": 27,
+            "surface": "と"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "格助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ト",
+        "start_char": 27,
+        "text": "と",
+        "time_range": {
+          "end_seconds": 1725.148,
+          "start_seconds": 1725.008
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          28,
+          29
+        ],
+        "end_char": 30,
+        "is_structure": false,
+        "lemma_candidates": [
+          "する"
+        ],
+        "morphemes": [
+          {
+            "end_char": 29,
+            "lemma": "する",
+            "part_of_speech": [
+              "動詞",
+              "非自立可能",
+              "*",
+              "*",
+              "サ行変格",
+              "連用形-一般"
+            ],
+            "reading": "シ",
+            "start_char": 28,
+            "surface": "し"
+          },
+          {
+            "end_char": 30,
+            "lemma": "て",
+            "part_of_speech": [
+              "助詞",
+              "接続助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "テ",
+            "start_char": 29,
+            "surface": "て"
+          }
+        ],
+        "part_of_speech": [
+          "動詞",
+          "非自立可能",
+          "*",
+          "*",
+          "サ行変格",
+          "連用形-一般"
+        ],
+        "reading": "シテ",
+        "start_char": 28,
+        "text": "して",
+        "time_range": {
+          "end_seconds": 1725.428,
+          "start_seconds": 1725.148
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "end_char": 35,
+        "is_structure": false,
+        "lemma_candidates": [
+          "再生する",
+          "再生"
+        ],
+        "morphemes": [
+          {
+            "end_char": 32,
+            "lemma": "再生",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "サ変可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "サイセイ",
+            "start_char": 30,
+            "surface": "再生"
+          },
+          {
+            "end_char": 33,
+            "lemma": "する",
+            "part_of_speech": [
+              "動詞",
+              "非自立可能",
+              "*",
+              "*",
+              "サ行変格",
+              "未然形-サ"
+            ],
+            "reading": "サ",
+            "start_char": 32,
+            "surface": "さ"
+          },
+          {
+            "end_char": 34,
+            "lemma": "せる",
+            "part_of_speech": [
+              "助動詞",
+              "*",
+              "*",
+              "*",
+              "下一段-サ行",
+              "連用形-一般"
+            ],
+            "reading": "セ",
+            "start_char": 33,
+            "surface": "せ"
+          },
+          {
+            "end_char": 35,
+            "lemma": "て",
+            "part_of_speech": [
+              "助詞",
+              "接続助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "テ",
+            "start_char": 34,
+            "surface": "て"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "サ変可能",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "サイセイサセテ",
+        "start_char": 30,
+        "text": "再生させて",
+        "time_range": {
+          "end_seconds": 1726.23,
+          "start_seconds": 1725.428
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          35,
+          36
+        ],
+        "end_char": 37,
+        "is_structure": false,
+        "lemma_candidates": [
+          "いる"
+        ],
+        "morphemes": [
+          {
+            "end_char": 37,
+            "lemma": "いる",
+            "part_of_speech": [
+              "動詞",
+              "非自立可能",
+              "*",
+              "*",
+              "上一段-ア行",
+              "連体形-一般"
+            ],
+            "reading": "イル",
+            "start_char": 35,
+            "surface": "いる"
+          }
+        ],
+        "part_of_speech": [
+          "動詞",
+          "非自立可能",
+          "*",
+          "*",
+          "上一段-ア行",
+          "連体形-一般"
+        ],
+        "reading": "イル",
+        "start_char": 35,
+        "text": "いる",
+        "time_range": {
+          "end_seconds": 1726.31,
+          "start_seconds": 1726.23
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          37,
+          38,
+          39
+        ],
+        "end_char": 40,
+        "is_structure": false,
+        "lemma_candidates": [
+          "ところ"
+        ],
+        "morphemes": [
+          {
+            "end_char": 40,
+            "lemma": "ところ",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "副詞可能",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "トコロ",
+            "start_char": 37,
+            "surface": "ところ"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "副詞可能",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "トコロ",
+        "start_char": 37,
+        "text": "ところ",
+        "time_range": {
+          "end_seconds": 1726.771,
+          "start_seconds": 1726.31
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          40
+        ],
+        "end_char": 41,
+        "is_structure": false,
+        "lemma_candidates": [
+          "も"
+        ],
+        "morphemes": [
+          {
+            "end_char": 41,
+            "lemma": "も",
+            "part_of_speech": [
+              "助詞",
+              "係助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "モ",
+            "start_char": 40,
+            "surface": "も"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "係助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "モ",
+        "start_char": 40,
+        "text": "も",
+        "time_range": {
+          "end_seconds": 1726.871,
+          "start_seconds": 1726.771
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          41,
+          42
+        ],
+        "end_char": 43,
+        "is_structure": false,
+        "lemma_candidates": [
+          "ある"
+        ],
+        "morphemes": [
+          {
+            "end_char": 43,
+            "lemma": "ある",
+            "part_of_speech": [
+              "動詞",
+              "非自立可能",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-一般"
+            ],
+            "reading": "アリ",
+            "start_char": 41,
+            "surface": "あり"
+          }
+        ],
+        "part_of_speech": [
+          "動詞",
+          "非自立可能",
+          "*",
+          "*",
+          "五段-ラ行",
+          "連用形-一般"
+        ],
+        "reading": "アリ",
+        "start_char": 41,
+        "text": "あり",
+        "time_range": {
+          "end_seconds": 1727.552,
+          "start_seconds": 1726.871
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          43
+        ],
+        "end_char": 44,
+        "is_structure": false,
+        "lemma_candidates": [
+          "人"
+        ],
+        "morphemes": [
+          {
+            "end_char": 44,
+            "lemma": "人",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ヒト",
+            "start_char": 43,
+            "surface": "人"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "一般",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ヒト",
+        "start_char": 43,
+        "text": "人",
+        "time_range": {
+          "end_seconds": 1727.833,
+          "start_seconds": 1727.552
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          44
+        ],
+        "end_char": 45,
+        "is_structure": false,
+        "lemma_candidates": [
+          "を"
+        ],
+        "morphemes": [
+          {
+            "end_char": 45,
+            "lemma": "を",
+            "part_of_speech": [
+              "助詞",
+              "格助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ヲ",
+            "start_char": 44,
+            "surface": "を"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "格助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ヲ",
+        "start_char": 44,
+        "text": "を",
+        "time_range": {
+          "end_seconds": 1727.993,
+          "start_seconds": 1727.833
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          45,
+          46,
+          47,
+          48
+        ],
+        "end_char": 49,
+        "is_structure": false,
+        "lemma_candidates": [
+          "呼び込む"
+        ],
+        "morphemes": [
+          {
+            "end_char": 49,
+            "lemma": "呼び込む",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-マ行",
+              "連体形-一般"
+            ],
+            "reading": "ヨビコム",
+            "start_char": 45,
+            "surface": "呼び込む"
+          }
+        ],
+        "part_of_speech": [
+          "動詞",
+          "一般",
+          "*",
+          "*",
+          "五段-マ行",
+          "連体形-一般"
+        ],
+        "reading": "ヨビコム",
+        "start_char": 45,
+        "text": "呼び込む",
+        "time_range": {
+          "end_seconds": 1728.494,
+          "start_seconds": 1727.993
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          49,
+          50
+        ],
+        "end_char": 51,
+        "is_structure": false,
+        "lemma_candidates": [
+          "こと"
+        ],
+        "morphemes": [
+          {
+            "end_char": 51,
+            "lemma": "こと",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "コト",
+            "start_char": 49,
+            "surface": "こと"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "一般",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "コト",
+        "start_char": 49,
+        "text": "こと",
+        "time_range": {
+          "end_seconds": 1728.755,
+          "start_seconds": 1728.494
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          51
+        ],
+        "end_char": 52,
+        "is_structure": false,
+        "lemma_candidates": [
+          "に"
+        ],
+        "morphemes": [
+          {
+            "end_char": 52,
+            "lemma": "に",
+            "part_of_speech": [
+              "助詞",
+              "格助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "ニ",
+            "start_char": 51,
+            "surface": "に"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "格助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "ニ",
+        "start_char": 51,
+        "text": "に",
+        "time_range": {
+          "end_seconds": 1728.915,
+          "start_seconds": 1728.755
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "end_char": 57,
+        "is_structure": false,
+        "lemma_candidates": [
+          "つながる"
+        ],
+        "morphemes": [
+          {
+            "end_char": 56,
+            "lemma": "つながる",
+            "part_of_speech": [
+              "動詞",
+              "一般",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-促音便"
+            ],
+            "reading": "ツナガッ",
+            "start_char": 52,
+            "surface": "つながっ"
+          },
+          {
+            "end_char": 57,
+            "lemma": "て",
+            "part_of_speech": [
+              "助詞",
+              "接続助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "テ",
+            "start_char": 56,
+            "surface": "て"
+          }
+        ],
+        "part_of_speech": [
+          "動詞",
+          "一般",
+          "*",
+          "*",
+          "五段-ラ行",
+          "連用形-促音便"
+        ],
+        "reading": "ツナガッテ",
+        "start_char": 52,
+        "text": "つながって",
+        "time_range": {
+          "end_seconds": 1729.476,
+          "start_seconds": 1728.915
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          57,
+          58
+        ],
+        "end_char": 59,
+        "is_structure": false,
+        "lemma_candidates": [
+          "いる"
+        ],
+        "morphemes": [
+          {
+            "end_char": 59,
+            "lemma": "いる",
+            "part_of_speech": [
+              "動詞",
+              "非自立可能",
+              "*",
+              "*",
+              "上一段-ア行",
+              "連体形-一般"
+            ],
+            "reading": "イル",
+            "start_char": 57,
+            "surface": "いる"
+          }
+        ],
+        "part_of_speech": [
+          "動詞",
+          "非自立可能",
+          "*",
+          "*",
+          "上一段-ア行",
+          "連体形-一般"
+        ],
+        "reading": "イル",
+        "start_char": 57,
+        "text": "いる",
+        "time_range": {
+          "end_seconds": 1729.636,
+          "start_seconds": 1729.476
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          59
+        ],
+        "end_char": 60,
+        "is_structure": false,
+        "lemma_candidates": [
+          "例"
+        ],
+        "morphemes": [
+          {
+            "end_char": 60,
+            "lemma": "例",
+            "part_of_speech": [
+              "名詞",
+              "普通名詞",
+              "一般",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "レイ",
+            "start_char": 59,
+            "surface": "例"
+          }
+        ],
+        "part_of_speech": [
+          "名詞",
+          "普通名詞",
+          "一般",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "レイ",
+        "start_char": 59,
+        "text": "例",
+        "time_range": {
+          "end_seconds": 1729.817,
+          "start_seconds": 1729.636
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          60
+        ],
+        "end_char": 61,
+        "is_structure": false,
+        "lemma_candidates": [
+          "も"
+        ],
+        "morphemes": [
+          {
+            "end_char": 61,
+            "lemma": "も",
+            "part_of_speech": [
+              "助詞",
+              "係助詞",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "reading": "モ",
+            "start_char": 60,
+            "surface": "も"
+          }
+        ],
+        "part_of_speech": [
+          "助詞",
+          "係助詞",
+          "*",
+          "*",
+          "*",
+          "*"
+        ],
+        "reading": "モ",
+        "start_char": 60,
+        "text": "も",
+        "time_range": {
+          "end_seconds": 1729.917,
+          "start_seconds": 1729.817
+        },
+        "timing_estimated": false
+      },
+      {
+        "aligned_word_indexes": [
+          61,
+          62,
+          63,
+          64
+        ],
+        "end_char": 65,
+        "is_structure": false,
+        "lemma_candidates": [
+          "ある"
+        ],
+        "morphemes": [
+          {
+            "end_char": 63,
+            "lemma": "ある",
+            "part_of_speech": [
+              "動詞",
+              "非自立可能",
+              "*",
+              "*",
+              "五段-ラ行",
+              "連用形-一般"
+            ],
+            "reading": "アリ",
+            "start_char": 61,
+            "surface": "あり"
+          },
+          {
+            "end_char": 65,
+            "lemma": "ます",
+            "part_of_speech": [
+              "助動詞",
+              "*",
+              "*",
+              "*",
+              "助動詞-マス",
+              "終止形-一般"
+            ],
+            "reading": "マス",
+            "start_char": 63,
+            "surface": "ます"
+          }
+        ],
+        "part_of_speech": [
+          "動詞",
+          "非自立可能",
+          "*",
+          "*",
+          "五段-ラ行",
+          "連用形-一般"
+        ],
+        "reading": "アリマス",
+        "start_char": 61,
+        "text": "あります",
+        "time_range": {
+          "end_seconds": 1730.777,
+          "start_seconds": 1729.917
+        },
+        "timing_estimated": false
+      }
+    ],
+    "learning_words_suppressed": false,
+    "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+    "time_range": {
+      "end_seconds": 1730.777,
+      "start_seconds": 1719.498
+    },
+    "words": [
+      {
+        "confidence": 0.977,
+        "text": "全",
+        "time_range": {
+          "end_seconds": 1719.739,
+          "start_seconds": 1719.498
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "国",
+        "time_range": {
+          "end_seconds": 1719.959,
+          "start_seconds": 1719.739
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "の",
+        "time_range": {
+          "end_seconds": 1720.099,
+          "start_seconds": 1719.959
+        }
+      },
+      {
+        "confidence": 0.944,
+        "text": "例",
+        "time_range": {
+          "end_seconds": 1720.28,
+          "start_seconds": 1720.099
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "を",
+        "time_range": {
+          "end_seconds": 1720.42,
+          "start_seconds": 1720.28
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "調",
+        "time_range": {
+          "end_seconds": 1720.66,
+          "start_seconds": 1720.42
+        }
+      },
+      {
+        "confidence": 0.999,
+        "text": "べ",
+        "time_range": {
+          "end_seconds": 1720.781,
+          "start_seconds": 1720.66
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "て",
+        "time_range": {
+          "end_seconds": 1720.881,
+          "start_seconds": 1720.781
+        }
+      },
+      {
+        "confidence": 0.975,
+        "text": "み",
+        "time_range": {
+          "end_seconds": 1721.001,
+          "start_seconds": 1720.881
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "ま",
+        "time_range": {
+          "end_seconds": 1721.141,
+          "start_seconds": 1721.001
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "す",
+        "time_range": {
+          "end_seconds": 1721.241,
+          "start_seconds": 1721.141
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "と",
+        "time_range": {
+          "end_seconds": 1721.943,
+          "start_seconds": 1721.241
+        }
+      },
+      {
+        "confidence": 0.963,
+        "text": "自",
+        "time_range": {
+          "end_seconds": 1722.083,
+          "start_seconds": 1721.943
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "治",
+        "time_range": {
+          "end_seconds": 1722.203,
+          "start_seconds": 1722.083
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "体",
+        "time_range": {
+          "end_seconds": 1722.463,
+          "start_seconds": 1722.203
+        }
+      },
+      {
+        "confidence": 0.995,
+        "text": "が",
+        "time_range": {
+          "end_seconds": 1722.624,
+          "start_seconds": 1722.463
+        }
+      },
+      {
+        "confidence": 0.873,
+        "text": "空",
+        "time_range": {
+          "end_seconds": 1722.784,
+          "start_seconds": 1722.624
+        }
+      },
+      {
+        "confidence": 0.833,
+        "text": "き",
+        "time_range": {
+          "end_seconds": 1722.904,
+          "start_seconds": 1722.784
+        }
+      },
+      {
+        "confidence": 0.858,
+        "text": "家",
+        "time_range": {
+          "end_seconds": 1723.044,
+          "start_seconds": 1722.904
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "を",
+        "time_range": {
+          "end_seconds": 1723.165,
+          "start_seconds": 1723.044
+        }
+      },
+      {
+        "confidence": 0.772,
+        "text": "管",
+        "time_range": {
+          "end_seconds": 1723.425,
+          "start_seconds": 1723.165
+        }
+      },
+      {
+        "confidence": 0.857,
+        "text": "理",
+        "time_range": {
+          "end_seconds": 1723.565,
+          "start_seconds": 1723.425
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "し",
+        "time_range": {
+          "end_seconds": 1724.166,
+          "start_seconds": 1723.565
+        }
+      },
+      {
+        "confidence": 0.928,
+        "text": "商",
+        "time_range": {
+          "end_seconds": 1724.427,
+          "start_seconds": 1724.166
+        }
+      },
+      {
+        "confidence": 0.997,
+        "text": "業",
+        "time_range": {
+          "end_seconds": 1724.667,
+          "start_seconds": 1724.427
+        }
+      },
+      {
+        "confidence": 0.848,
+        "text": "施",
+        "time_range": {
+          "end_seconds": 1724.767,
+          "start_seconds": 1724.667
+        }
+      },
+      {
+        "confidence": 0.962,
+        "text": "設",
+        "time_range": {
+          "end_seconds": 1725.008,
+          "start_seconds": 1724.767
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "と",
+        "time_range": {
+          "end_seconds": 1725.148,
+          "start_seconds": 1725.008
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "し",
+        "time_range": {
+          "end_seconds": 1725.228,
+          "start_seconds": 1725.148
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "て",
+        "time_range": {
+          "end_seconds": 1725.428,
+          "start_seconds": 1725.228
+        }
+      },
+      {
+        "confidence": 0.998,
+        "text": "再",
+        "time_range": {
+          "end_seconds": 1725.649,
+          "start_seconds": 1725.428
+        }
+      },
+      {
+        "confidence": 0.999,
+        "text": "生",
+        "time_range": {
+          "end_seconds": 1725.849,
+          "start_seconds": 1725.649
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "さ",
+        "time_range": {
+          "end_seconds": 1725.969,
+          "start_seconds": 1725.849
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "せ",
+        "time_range": {
+          "end_seconds": 1726.11,
+          "start_seconds": 1725.969
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "て",
+        "time_range": {
+          "end_seconds": 1726.23,
+          "start_seconds": 1726.11
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "い",
+        "time_range": {
+          "end_seconds": 1726.29,
+          "start_seconds": 1726.23
+        }
+      },
+      {
+        "confidence": 0.0,
+        "text": "る",
+        "time_range": {
+          "end_seconds": 1726.31,
+          "start_seconds": 1726.29
+        }
+      },
+      {
+        "confidence": 0.8,
+        "text": "と",
+        "time_range": {
+          "end_seconds": 1726.51,
+          "start_seconds": 1726.41
+        }
+      },
+      {
+        "confidence": 0.8,
+        "text": "こ",
+        "time_range": {
+          "end_seconds": 1726.611,
+          "start_seconds": 1726.51
+        }
+      },
+      {
+        "confidence": 0.876,
+        "text": "ろ",
+        "time_range": {
+          "end_seconds": 1726.771,
+          "start_seconds": 1726.611
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "も",
+        "time_range": {
+          "end_seconds": 1726.871,
+          "start_seconds": 1726.771
+        }
+      },
+      {
+        "confidence": 0.988,
+        "text": "あ",
+        "time_range": {
+          "end_seconds": 1726.971,
+          "start_seconds": 1726.871
+        }
+      },
+      {
+        "confidence": 0.997,
+        "text": "り",
+        "time_range": {
+          "end_seconds": 1727.552,
+          "start_seconds": 1726.971
+        }
+      },
+      {
+        "confidence": 0.929,
+        "text": "人",
+        "time_range": {
+          "end_seconds": 1727.833,
+          "start_seconds": 1727.552
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "を",
+        "time_range": {
+          "end_seconds": 1727.993,
+          "start_seconds": 1727.833
+        }
+      },
+      {
+        "confidence": 0.835,
+        "text": "呼",
+        "time_range": {
+          "end_seconds": 1728.113,
+          "start_seconds": 1727.993
+        }
+      },
+      {
+        "confidence": 0.858,
+        "text": "び",
+        "time_range": {
+          "end_seconds": 1728.254,
+          "start_seconds": 1728.113
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "込",
+        "time_range": {
+          "end_seconds": 1728.394,
+          "start_seconds": 1728.254
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "む",
+        "time_range": {
+          "end_seconds": 1728.494,
+          "start_seconds": 1728.394
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "こ",
+        "time_range": {
+          "end_seconds": 1728.634,
+          "start_seconds": 1728.494
+        }
+      },
+      {
+        "confidence": 0.999,
+        "text": "と",
+        "time_range": {
+          "end_seconds": 1728.755,
+          "start_seconds": 1728.634
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "に",
+        "time_range": {
+          "end_seconds": 1728.915,
+          "start_seconds": 1728.755
+        }
+      },
+      {
+        "confidence": 0.835,
+        "text": "つ",
+        "time_range": {
+          "end_seconds": 1729.035,
+          "start_seconds": 1728.915
+        }
+      },
+      {
+        "confidence": 0.859,
+        "text": "な",
+        "time_range": {
+          "end_seconds": 1729.175,
+          "start_seconds": 1729.035
+        }
+      },
+      {
+        "confidence": 0.891,
+        "text": "が",
+        "time_range": {
+          "end_seconds": 1729.356,
+          "start_seconds": 1729.175
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "っ",
+        "time_range": {
+          "end_seconds": 1729.376,
+          "start_seconds": 1729.356
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "て",
+        "time_range": {
+          "end_seconds": 1729.476,
+          "start_seconds": 1729.376
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "い",
+        "time_range": {
+          "end_seconds": 1729.536,
+          "start_seconds": 1729.476
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "る",
+        "time_range": {
+          "end_seconds": 1729.636,
+          "start_seconds": 1729.536
+        }
+      },
+      {
+        "confidence": 0.894,
+        "text": "例",
+        "time_range": {
+          "end_seconds": 1729.817,
+          "start_seconds": 1729.636
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "も",
+        "time_range": {
+          "end_seconds": 1729.917,
+          "start_seconds": 1729.817
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "あ",
+        "time_range": {
+          "end_seconds": 1730.017,
+          "start_seconds": 1729.917
+        }
+      },
+      {
+        "confidence": 1.0,
+        "text": "り",
+        "time_range": {
+          "end_seconds": 1730.117,
+          "start_seconds": 1730.017
+        }
+      },
+      {
+        "confidence": 0.875,
+        "text": "ま",
+        "time_range": {
+          "end_seconds": 1730.277,
+          "start_seconds": 1730.117
+        }
+      },
+      {
+        "confidence": 0.998,
+        "text": "す",
+        "time_range": {
+          "end_seconds": 1730.777,
+          "start_seconds": 1730.277
+        }
+      }
+    ]
+  },
+  "required_connection": "商業施設として再生させているところもあり"
+}

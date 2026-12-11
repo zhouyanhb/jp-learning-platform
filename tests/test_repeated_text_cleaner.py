@@ -33,9 +33,9 @@ def test_repeated_cleaner_removes_adjacent_aligned_sequence_with_audit() -> None
             _word("問", 0.0, 0.1),
             _word("題", 0.1, 0.2),
             _word("1", 0.2, 0.3),
-            _word("問", 0.3, 0.4),
-            _word("題", 0.4, 0.5),
-            _word("1", 0.5, 0.6),
+            _word("問", 0.0, 0.1),
+            _word("題", 0.1, 0.2),
+            _word("1", 0.2, 0.3),
             _word("で", 0.6, 0.7),
             _word("は", 0.7, 0.8),
         )
@@ -123,3 +123,32 @@ def test_reciprocal_greeting_is_not_deleted_without_pause():
     result = AuditableRepeatedTextCleaner().clean(_request(words))
     assert result.segments[0].text == '今日もよろしくお願いしますよろしくお願いします'
     assert not result.decisions
+
+
+def test_adjacent_numbered_heading_and_explanation_are_real_separate_intervals():
+    from jp_learning_platform.infrastructure.japanese_word_normalizer import SudachiMorphologicalAnalyzer
+    for text in ('問題2問題2ではまず質問を聞いてください',
+                 '第3章第3章では仕組みを説明します',
+                 '本当に本当にありがとうございました'):
+        words=tuple(_word(c,i*.1,(i+1)*.1) for i,c in enumerate(text))
+        request=_request(words)
+        result=AuditableRepeatedTextCleaner(morphological_analyzer=SudachiMorphologicalAnalyzer()).clean(request)
+        assert result.segments==request.segments
+        assert not result.decisions
+
+
+def test_recorded_repeated_heading_survives_cleanup_and_downstream(tmp_path):
+    import json
+    from jp_learning_platform.domain import Document,PipelineContext
+    from jp_learning_platform.infrastructure.pipeline_cache import _segment_from_payload
+    from jp_learning_platform.infrastructure.japanese_word_normalizer import SudachiMorphologicalAnalyzer
+    from experiments.replay_turn_dataset import build_stages
+    p=Path(__file__).parents[1]/'data/language_sentence_boundaries/n2_2025_07_repeated_heading.json'
+    segments=tuple(_segment_from_payload(s) for s in json.loads(p.read_text())['segments'])
+    result=AuditableRepeatedTextCleaner().clean(RepeatedTextCleanupRequest(Path('recorded.mp3'),segments))
+    assert not result.decisions
+    context=PipelineContext('repeated-heading',Document(Path('recorded.mp3'),result.segments),tmp_path)
+    for stage in build_stages(SudachiMorphologicalAnalyzer(),tmp_path):context=stage.run(context).context
+    text=''.join(c.text for c in context.document.subtitles)
+    assert text.count('問題2')==2
+    assert '問題2ではまず質問を聞いてください' in text

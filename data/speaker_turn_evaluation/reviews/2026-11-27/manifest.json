@@ -1,0 +1,429 @@
+{
+  "scope": "Diagnostic only. Cases overlap prior development; no holdout accuracy or deployment threshold claims.",
+  "cases": [
+    {
+      "id": "short-reply-different",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        533.63,
+        534.254
+      ],
+      "right_range": [
+        534.254,
+        536.75
+      ],
+      "expected_relation": "different",
+      "relation_evidence": "user confirmed speaker attribution; model times unverified",
+      "trim_seconds": 0,
+      "review_status": "user_confirmed_clean"
+    },
+    {
+      "id": "short-reply-different-trim80ms",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        533.71,
+        534.174
+      ],
+      "right_range": [
+        534.3340000000001,
+        536.67
+      ],
+      "expected_relation": "different",
+      "relation_evidence": "user confirmed speaker attribution; model times unverified",
+      "trim_seconds": 0.08,
+      "review_status": "unreviewed_inward_trim_of_user_confirmed_clean"
+    },
+    {
+      "id": "food-different",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1127.263,
+        1129.759
+      ],
+      "right_range": [
+        1130.282,
+        1133.38
+      ],
+      "expected_relation": "different",
+      "relation_evidence": "user confirmed speaker attribution; model times unverified",
+      "trim_seconds": 0,
+      "review_status": "user_confirmed_clean"
+    },
+    {
+      "id": "food-different-trim80ms",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1127.3429999999998,
+        1129.679
+      ],
+      "right_range": [
+        1130.3619999999999,
+        1133.3000000000002
+      ],
+      "expected_relation": "different",
+      "relation_evidence": "user confirmed speaker attribution; model times unverified",
+      "trim_seconds": 0.08,
+      "review_status": "unreviewed_inward_trim_of_user_confirmed_clean"
+    },
+    {
+      "id": "art-male-same",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        526.533,
+        532.81
+      ],
+      "right_range": [
+        534.254,
+        536.75
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "reference labels; crop cleanliness not independently reviewed",
+      "trim_seconds": 0,
+      "review_status": "needs_listening"
+    },
+    {
+      "id": "art-male-same-trim80ms",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        526.613,
+        532.7299999999999
+      ],
+      "right_range": [
+        534.3340000000001,
+        536.67
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "reference labels; crop cleanliness not independently reviewed",
+      "trim_seconds": 0.08,
+      "review_status": "unreviewed_inward_trim_of_needs_listening"
+    },
+    {
+      "id": "art-female-same-short",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        510.935,
+        512.289
+      ],
+      "right_range": [
+        533.63,
+        534.254
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "reference labels; crop cleanliness not independently reviewed",
+      "trim_seconds": 0,
+      "review_status": "needs_listening"
+    },
+    {
+      "id": "art-female-same-short-trim80ms",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        511.015,
+        512.209
+      ],
+      "right_range": [
+        533.71,
+        534.174
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "reference labels; crop cleanliness not independently reviewed",
+      "trim_seconds": 0.08,
+      "review_status": "unreviewed_inward_trim_of_needs_listening"
+    },
+    {
+      "id": "food-male-same",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1125.244,
+        1126.719
+      ],
+      "right_range": [
+        1127.263,
+        1129.759
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "reference labels; crop cleanliness not independently reviewed",
+      "trim_seconds": 0,
+      "review_status": "needs_listening"
+    },
+    {
+      "id": "food-male-same-trim80ms",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1125.3239999999998,
+        1126.6390000000001
+      ],
+      "right_range": [
+        1127.3429999999998,
+        1129.679
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "reference labels; crop cleanliness not independently reviewed",
+      "trim_seconds": 0.08,
+      "review_status": "unreviewed_inward_trim_of_needs_listening"
+    },
+    {
+      "id": "food-female-same",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1130.282,
+        1133.38
+      ],
+      "right_range": [
+        1141.641,
+        1143.945
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "reference labels; crop cleanliness not independently reviewed",
+      "trim_seconds": 0,
+      "review_status": "needs_listening"
+    },
+    {
+      "id": "food-female-same-trim80ms",
+      "audio": "input/source/2025年07月N2听力.mp3",
+      "audio_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "left_range": [
+        1130.3619999999999,
+        1133.3000000000002
+      ],
+      "right_range": [
+        1141.721,
+        1143.865
+      ],
+      "expected_relation": "same",
+      "relation_evidence": "reference labels; crop cleanliness not independently reviewed",
+      "trim_seconds": 0.08,
+      "review_status": "unreviewed_inward_trim_of_needs_listening"
+    },
+    {
+      "id": "reference-2025-12-04",
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "left_range": [
+        263.851,
+        264.713
+      ],
+      "right_range": [
+        264.713,
+        271.41
+      ],
+      "relation": "same",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": true,
+      "pyannote_observation": "uncertain",
+      "note": "same-person label conflicts with reference",
+      "expected_relation": "same",
+      "review_status": "user_confirmed_clean",
+      "trim_seconds": 0
+    },
+    {
+      "id": "reference-2025-12-04-trim80ms",
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "left_range": [
+        263.931,
+        264.63300000000004
+      ],
+      "right_range": [
+        264.793,
+        271.33000000000004
+      ],
+      "relation": "same",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": true,
+      "pyannote_observation": "uncertain",
+      "note": "same-person label conflicts with reference",
+      "expected_relation": "same",
+      "review_status": "unreviewed_inward_trim_of_user_confirmed_clean",
+      "trim_seconds": 0.08
+    },
+    {
+      "id": "reference-2025-12-05",
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "left_range": [
+        448.761,
+        449.523
+      ],
+      "right_range": [
+        449.523,
+        455.58
+      ],
+      "relation": "different",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": false,
+      "pyannote_observation": "same",
+      "note": "",
+      "expected_relation": "different",
+      "review_status": "user_confirmed_clean",
+      "trim_seconds": 0
+    },
+    {
+      "id": "reference-2025-12-05-trim80ms",
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "left_range": [
+        448.841,
+        449.44300000000004
+      ],
+      "right_range": [
+        449.603,
+        455.5
+      ],
+      "relation": "different",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": false,
+      "pyannote_observation": "same",
+      "note": "",
+      "expected_relation": "different",
+      "review_status": "unreviewed_inward_trim_of_user_confirmed_clean",
+      "trim_seconds": 0.08
+    },
+    {
+      "id": "holdout-episode2-85-86",
+      "audio": "input/source1/第2集 原来唱那首歌的是他！.mp4",
+      "audio_sha256": "03b21557ad805f08185c231f02d697458845aa971767eefb822a7214f7ed27a8",
+      "left_range": [
+        307.4,
+        309.84
+      ],
+      "right_range": [
+        309.84,
+        311.44
+      ],
+      "relation": "different",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": false,
+      "pyannote_observation": "same",
+      "note": "episode was not used in project rule design; model training data unknown",
+      "expected_relation": "different",
+      "review_status": "user_confirmed_clean",
+      "trim_seconds": 0
+    },
+    {
+      "id": "holdout-episode2-85-86-trim80ms",
+      "audio": "input/source1/第2集 原来唱那首歌的是他！.mp4",
+      "audio_sha256": "03b21557ad805f08185c231f02d697458845aa971767eefb822a7214f7ed27a8",
+      "left_range": [
+        307.47999999999996,
+        309.76
+      ],
+      "right_range": [
+        309.91999999999996,
+        311.36
+      ],
+      "relation": "different",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": false,
+      "pyannote_observation": "same",
+      "note": "episode was not used in project rule design; model training data unknown",
+      "expected_relation": "different",
+      "review_status": "unreviewed_inward_trim_of_user_confirmed_clean",
+      "trim_seconds": 0.08
+    },
+    {
+      "id": "2021-same-phone",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        213.76,
+        215.26
+      ],
+      "right_range": [
+        215.901,
+        217.401
+      ],
+      "relation": "same",
+      "relation_evidence": "reference speaker label only; windows not independently listened",
+      "reference_relation": "same_speaker",
+      "reference_conflict": false,
+      "pyannote_observation": "same_speaker",
+      "note": "provisional reference-only control, not a confirmed clean window",
+      "expected_relation": "same",
+      "review_status": "needs_listening",
+      "trim_seconds": 0
+    },
+    {
+      "id": "2021-same-phone-trim80ms",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        213.84,
+        215.17999999999998
+      ],
+      "right_range": [
+        215.98100000000002,
+        217.321
+      ],
+      "relation": "same",
+      "relation_evidence": "reference speaker label only; windows not independently listened",
+      "reference_relation": "same_speaker",
+      "reference_conflict": false,
+      "pyannote_observation": "same_speaker",
+      "note": "provisional reference-only control, not a confirmed clean window",
+      "expected_relation": "same",
+      "review_status": "unreviewed_inward_trim_of_needs_listening",
+      "trim_seconds": 0.08
+    },
+    {
+      "id": "2021-same-deictic",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        1433.24,
+        1434.74
+      ],
+      "right_range": [
+        1435.581,
+        1437.081
+      ],
+      "relation": "same",
+      "relation_evidence": "reference speaker label only; windows not independently listened",
+      "reference_relation": "same_speaker",
+      "reference_conflict": false,
+      "pyannote_observation": "same_speaker",
+      "note": "provisional reference-only control, not a confirmed clean window",
+      "expected_relation": "same",
+      "review_status": "needs_listening",
+      "trim_seconds": 0
+    },
+    {
+      "id": "2021-same-deictic-trim80ms",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        1433.32,
+        1434.66
+      ],
+      "right_range": [
+        1435.6609999999998,
+        1437.001
+      ],
+      "relation": "same",
+      "relation_evidence": "reference speaker label only; windows not independently listened",
+      "reference_relation": "same_speaker",
+      "reference_conflict": false,
+      "pyannote_observation": "same_speaker",
+      "note": "provisional reference-only control, not a confirmed clean window",
+      "expected_relation": "same",
+      "review_status": "unreviewed_inward_trim_of_needs_listening",
+      "trim_seconds": 0.08
+    }
+  ]
+}

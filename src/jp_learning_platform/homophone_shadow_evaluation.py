@@ -70,6 +70,7 @@ def evaluate_homophone_shadow_candidates(
     ]
     return {
         "schema_version": 1,
+        "evaluation_basis": "saved shadow generation/ranking and policy acceptance against supplied labels; not applied transcript quality",
         "dataset": str(dataset_path),
         "artifact_root": str(artifact_root),
         "metrics": {
@@ -170,6 +171,8 @@ def _evaluate_sample(
         return {**base, "status": "missing_artifact", "candidate_count": 0}
 
     artifact = json.loads(artifact_path.read_text(encoding="utf-8"))
+    from jp_learning_platform.homophone_artifact_mode import artifact_application_view
+    _, application = artifact_application_view(artifact)
     shadows = (artifact.get("data") or {}).get("shadow_candidates") or ()
     positions = _positions_in_time_range(artifact, sample["time_range"])
     matching = [
@@ -276,6 +279,8 @@ def _evaluate_sample(
         status = "candidate_missing"
     return {
         **base,
+        **application,
+        "evaluation_basis": "saved shadow candidates and policy scores; not applied text",
         "status": status,
         "artifact_directory": str(artifact_directory),
         "candidate_count": len(candidates),

@@ -37,6 +37,34 @@ Export SRT beside the structured JSON when a subtitle file is needed:
 python -m jp_learning_platform transcribe audio.mp3 --export-srt
 ```
 
+To apply individually reviewed playback boundaries, add
+`--reviewed-subtitle-timing data/reviewed_subtitle_timing/catalog.json`.
+
+For one recording with a UTF-8 speaker-labelled reference, add
+`--sentence-boundary-reference "<reference.md>"`. Stage 05 uses adjacent
+`女：` and `男：` lines (also `F:` and `M:`) to recover a uniquely matched
+handoff using unique matching text on both sides of an original ASR edge,
+including an edge between original segments. It does not require a specific
+reply or connective and does not infer speakers from text alone. The option
+requires morphological analysis and works with a single input file.
+Each catalog entry matches audio by SHA-256, then requires a unique exact cue
+text and original start/end within one millisecond. A mismatch is recorded and
+leaves the cue unchanged. Optional `reviewed_start_seconds` advances a reviewed
+start; optional `reviewed_end_seconds` shortens a reviewed ending. At least one
+is required, omitted edges remain unchanged, and overlapping another cue is
+rejected with a recorded reason. Sentence and word alignment times remain unchanged. Decisions are recorded in the run's
+`09a_reviewed_subtitle_timing.json` when stage artifacts are enabled. The
+catalog is opt-in and changing it invalidates this stage and later caches.
+Reviewed examples are tied to the saved audio and cue output; changed ASR or
+display formatting may require a new review rather than a forced match.
+The processing stage logs why a correction was not applied and is rerun even
+on a cache hit so that warnings and decisions are not lost. Earlier expensive
+stages remain cacheable. For video inputs, the reviewed stage sees the extracted
+audio, so a catalog hash for the original video will not match: an unmatched
+processing audio warning is emitted. A video-level identity mapping has not yet
+been implemented. Review the stage artifact and actual processed audio before
+creating any video entry.
+
 The command reports per-file stage progress while it runs. Progress is written
 to stderr so stdout can continue to list the final generated JSON paths.
 
@@ -221,3 +249,21 @@ Artifacts contain the source path, output path, file index, stage status,
 elapsed time, recorded timestamp, pipeline context, and stage data when the
 stage exposes additional data. The manifest records the current stage and the
 latest stage artifact path for that audio file.
+
+### 2025-12 おかげ 已确认修正（2026-11-08）
+
+`--reviewed-corrections data/reviewed_transcript_corrections/catalog.json`已包含完整上下文的「昨日ネットに店の紹介記事が出たお金かもね」→「昨日ネットに店の紹介記事が出たおかげかもね」，按文件名与唯一文本匹配，在强制对齐前应用。用户确认依据及当前音频摘要见data/reviewed_transcript_corrections/2025-12-okage-reference.md。匹配并非运行时SHA校验；不是所有お金的全局替换。阶段保留补丁外的空白，并清除目标片段旧词时间以便重新对齐。
+
+当前专项交付为output/jlpt-n2-2025-12-okage-reviewed/，保留最新旧输出的其他字幕，只替换真实重新对齐并生成的目标句/字幕；不是把整份当前代码重放结果直接覆盖旧输出。未处理其他错词、对齐时间或长度目标问题。
+
+### 2025-12 あの 已确认字幕起点（2026-11-08）
+
+已在时间目录中记录第32条「あの完成した花瓶を宅配で送っていただきたいんですが」：原135.881–138.920，用户确认直接截取135.000–138.920完整且无前句。仅提前该字幕起点，不重写句子和词模型时间，不增加统一句首补偿。证据及片段摘要见data/reviewed_subtitle_timing/2025-12-ano-start-review.json；目录按音频SHA、完整字幕文本及原始两端唯一匹配，匹配失败或与其他字幕重叠则不应用并告警。
+
+专项交付output/jlpt-n2-2025-12-okage-ano-reviewed/保留おかげ修正及其他416条字幕。最终JSON结构不增加字段；时间审计仍报告cue_starts_before_sentence，同时以已核验阶段产物标记人工审核，不能据此宣称模型词时间正确。
+
+### 2025-12 カフェ介绍句已确认结束（2026-11-08）
+
+时间目录新增「カフェで男の店員と女の店長が話しています」结束175.071→174.300，起点170.101不变；旧版cue37对应新版cue38，不按序号硬编码。用户确认直接A末尾有下一句，B句尾完整无串音；证据见data/reviewed_subtitle_timing/2025-12-cafe-tail-review.json。按SHA+完整文本+原起止唯一应用，不改下一句起点、句子或词时间，不扩展通用修复阈值。
+
+最新专项交付output/jlpt-n2-2025-12-reviewed/整合おかげ、あの起点和此结束点，417条字幕；与上一份okage-ano交付相比只有第38条结束/duration改变。重新从保存的时间修正前输出应用两条目录记录，审核产物同时保留第32/38条，避免丢失已有审核标识。不是整条ASR重跑或整份音频质量验收。

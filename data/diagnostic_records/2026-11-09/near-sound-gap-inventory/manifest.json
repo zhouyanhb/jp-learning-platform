@@ -1,0 +1,370 @@
+{
+  "status": "completed",
+  "started_at": "2026-11-09T11:40:46.221202+00:00",
+  "scope": "six development recordings; mechanical descriptive inventory only; no listening, no candidate lookup, no production change, no final JSON, no human confirmation layer",
+  "selection": "Reuse explicitly registered development run directories from display-short-piece ablation manifest; 02 input and 04 from same directory, not newest-output selection",
+  "threshold": 0.6,
+  "trace_targets": true,
+  "include_near_reading_rows": true,
+  "lookup_candidates": false,
+  "excluded": {
+    "2010-07": "local fixtures only",
+    "2013-07": "full reference not found",
+    "2010-12": "frozen/exposed; outside this task"
+  },
+  "git_commit": "59a5525916dde5e26dec679e156c2176d88b88e1",
+  "git_status": " M .ai/PROJECT_STATE.yaml\n M .ai/ROADMAP.md\n M .ai/SESSION_LOG.md\n M CHANGELOG.md\n M data/reviewed_transcript_corrections/catalog.json\n M docs/cross-speaker-merge-audit.md\n M docs/homophone-dependency-evaluation.md\n M docs/japanese-sentence-boundary-resolution.md\n M docs/local-audio-srt-cli.md\n M docs/subtitle-builder-stage.md\n D shadow-218.json\n M src/jp_learning_platform/__main__.py\n M src/jp_learning_platform/homophone_dependency_evaluation.py\n M src/jp_learning_platform/homophone_reference_diff.py\n M src/jp_learning_platform/homophone_shadow_evaluation.py\n M src/jp_learning_platform/homophone_shadow_replay.py\n M src/jp_learning_platform/infrastructure/alignment_tail_repairer.py\n M src/jp_learning_platform/infrastructure/artifact_store.py\n M src/jp_learning_platform/infrastructure/homophone_resolver.py\n M src/jp_learning_platform/infrastructure/homophone_shadow_audit.py\n M src/jp_learning_platform/infrastructure/japanese_display_syntax.py\n M src/jp_learning_platform/infrastructure/japanese_sentence_boundary_resolver.py\n M src/jp_learning_platform/infrastructure/short_response_timing.py\n M src/jp_learning_platform/infrastructure/word_subtitle_builder.py\n M src/jp_learning_platform/workflow/homophone_stage.py\n M src/jp_learning_platform/workflow/reviewed_transcript_stage.py\n M src/jp_learning_platform/workflow/subtitle_pipeline_runner.py\n M tests/test_conjunctive_turn_regressions.py\n M tests/test_homophone_reference_diff.py\n M tests/test_homophone_resolver.py\n M tests/test_homophone_stage.py\n M tests/test_japanese_display_syntax.py\n M tests/test_package.py\n M tests/test_reviewed_transcript_stage.py\n M tests/test_subtitle_pipeline_runner.py\n M tests/test_word_subtitle_builder.py\n?? data/language_sentence_boundaries/n2_2010_07_conjectural_continuation.json\n?? data/language_sentence_boundaries/n2_2021_turn_and_continuation.json\n?? data/language_sentence_boundaries/n2_2023_12_paused_nominalizer.json\n?? data/language_sentence_boundaries/n2_2024_12_tail_boundary_regression.json\n?? data/language_sentence_boundaries/n2_2025_07_reconstruction_regressions.json\n?? data/language_sentence_boundaries/n2_2025_12_cross_turn_regressions.json\n?? data/language_sentence_boundaries/n2_internal_question_turn_regressions.json\n?? data/reviewed_subtitle_timing/\n?? data/reviewed_transcript_corrections/2025-07-example-reference.md\n?? data/reviewed_transcript_corrections/2025-12-okage-aligned-segment.json\n?? data/reviewed_transcript_corrections/2025-12-okage-asr-segment.json\n?? data/reviewed_transcript_corrections/2025-12-okage-reference.md\n?? data/speaker_turn_evaluation/\n?? data/subtitle_display_regressions/n2_2010_07_reported_thought.json\n?? data/subtitle_display_regressions/n2_2010_07_temporal_frame.json\n?? data/subtitle_display_regressions/n2_2024_picturebook_topic.json\n?? data/subtitle_display_regressions/n2_2024_short_semantic.json\n?? docs/audio-boundary-bounded-scope-2026-11-08.md\n?? docs/char-limit-relaxation-preflight-2026-11-08.md\n?? docs/cue-sentence-time-audit.md\n?? docs/display-short-piece-ablation-protocol-2026-11-08.md\n?? docs/display-short-piece-ablation-results-2026-11-08.md\n?? docs/holdout-freeze-2010-12.md\n?? docs/holdout-selection-2026-11-07.md\n?? docs/holdout-validation-protocol.md\n?? docs/homophone-review-compatibility-contract.md\n?? docs/length-duration-cap-mechanism-table-2026-11-08.md\n?? docs/okane-okage-candidate-path-trace-2026-11-09.md\n?? docs/short-piece-evidence-usefulness-review-2026-11-08.md\n?? docs/subtitle-quality-repair-scope-2026-11-08.md\n?? docs/turn-replay-usage.md\n?? experiments/asr_reference_comparison.py\n?? experiments/audit_accepted_homophones.py\n?? experiments/audit_homophone_propagation.py\n?? experiments/compare_turn_replays.py\n?? experiments/consolidate_boundary_changes.py\n?? experiments/evaluate_reviewed_speaker_windows.py\n?? experiments/export_homophone_acceptances.py\n?? experiments/probe_display_boundaries.py\n?? experiments/replay_drama.py\n?? experiments/replay_short_piece_ablation.py\n?? experiments/replay_turn_dataset.py\n?? experiments/speaker_ecapa_comparison.py\n?? experiments/speaker_turn_sample_probe.py\n?? src/jp_learning_platform/cue_sentence_time_audit.py\n?? src/jp_learning_platform/homophone_artifact_mode.py\n?? src/jp_learning_platform/tail_repair_replay.py\n?? src/jp_learning_platform/workflow/reviewed_subtitle_timing_stage.py\n?? tests/test_asr_boundary_evidence.py\n?? tests/test_asr_reference_comparison.py\n?? tests/test_audit_accepted_homophones.py\n?? tests/test_audit_homophone_propagation.py\n?? tests/test_compare_turn_replays.py\n?? tests/test_consolidate_boundary_changes.py\n?? tests/test_cue_sentence_time_audit.py\n?? tests/test_export_homophone_acceptances.py\n?? tests/test_fixed_auxiliary_boundary.py\n?? tests/test_homophone_artifact_mode.py\n?? tests/test_homophone_mode_cache.py\n?? tests/test_internal_question_turn_regressions.py\n?? tests/test_n2_2025_12_cross_turns.py\n?? tests/test_n2_2025_sentence_reconstruction.py\n?? tests/test_paused_conjunctive_restart_nominalizer.py\n?? tests/test_probe_display_boundaries.py\n?? tests/test_recorded_conjectural_continuation.py\n?? tests/test_recorded_paused_nominalizer.py\n?? tests/test_recorded_reviewed_okage.py\n?? tests/test_recorded_temporal_display_frame.py\n?? tests/test_replay_short_piece_ablation.py\n?? tests/test_replay_turn_dataset.py\n?? tests/test_reviewed_speaker_windows.py\n?? tests/test_reviewed_subtitle_timing_stage.py\n?? tests/test_speaker_ecapa_comparison.py\n?? tests/test_speaker_turn_sample_probe.py\n?? tests/test_tail_repair_replay.py\n?? tests/test_temporal_modifier_spans.py\n?? tests/test_word_subtitle_builder_cache.py\n",
+  "inputs": [
+    {
+      "recording": "2018-07",
+      "input": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/02_align.json",
+        "sha256": "7a27f3d603660f1fa6924978d050606211b795c869d39339796e622fbd54e5dd",
+        "stage": "whisperx-alignment",
+        "status": "succeeded",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2018年07月N2听力.mp3"
+      },
+      "homophone": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/04_homophone_resolution.json",
+        "sha256": "28ed20a05253c3f9e850fdac54445a3d92404cded19723b337dcaff8a9993509",
+        "stage": "homophone-resolution",
+        "status": "succeeded",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2018年07月N2听力.mp3"
+      },
+      "reference": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md",
+        "sha256": "7a10c81141c96ca19458833953520dfb47ac285bccd02e3c173faefda5dc666d"
+      }
+    },
+    {
+      "recording": "2021-12",
+      "input": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/02_align.json",
+        "sha256": "73191465db042f2b0cadc24c31acad491546b11bee687082f39502b6015d8127",
+        "stage": "whisperx-alignment",
+        "status": "succeeded",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2021年12月N2听力.mp3"
+      },
+      "homophone": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/04_homophone_resolution.json",
+        "sha256": "3bdc523f6bb101b23dc2919a9570198a0eb2380b7e5ec1c58ac9615590d01a9b",
+        "stage": "homophone-resolution",
+        "status": "succeeded",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2021年12月N2听力.mp3"
+      },
+      "reference": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2021年12月N2听力.md",
+        "sha256": "74fc73936bc1f2b5bf6a0e183faaf1bbf900c0d2baf7445562a8eb429d22965b"
+      }
+    },
+    {
+      "recording": "2023-12",
+      "input": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/02_align.json",
+        "sha256": "e71065a451ff089c71dac1d91df105c97664eb80d65dd2e0206c9ff9431ad428",
+        "stage": "whisperx-alignment",
+        "status": "succeeded",
+        "run_name": "20261107_094821_958959",
+        "source_path": "input/source/2023年12月N2听力.mp3"
+      },
+      "homophone": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/04_homophone_resolution.json",
+        "sha256": "176c7e58e142bb34ceb47185ddad9f183d5a7387ed8cabc6e2a8ecb73dc1937f",
+        "stage": "homophone-resolution",
+        "status": "succeeded",
+        "run_name": "20261107_094821_958959",
+        "source_path": "input/source/2023年12月N2听力.mp3"
+      },
+      "reference": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2023年12月N2听力原文.md",
+        "sha256": "f882f93471d15d91785ac236fed3f390e337a20c3e3bd7d1c28cf2d84f602d87"
+      }
+    },
+    {
+      "recording": "2024-12",
+      "input": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/02_align.json",
+        "sha256": "eb241fd95cf2d699acaa138ef55ae90f3137dc84068e92f698d10fda4f86192c",
+        "stage": "whisperx-alignment",
+        "status": "succeeded",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2024年12月N2听力.mp3"
+      },
+      "homophone": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/04_homophone_resolution.json",
+        "sha256": "4c0826e1fc08d3e89463c8fb53a4f842e7afabf8165aba3145d812958a7053d6",
+        "stage": "homophone-resolution",
+        "status": "succeeded",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2024年12月N2听力.mp3"
+      },
+      "reference": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2024年12月日语N2听力.md",
+        "sha256": "307d07f4aa8e494e4444c24bf06f4d717f457c93fe89e4bbbb6a89bd1166443f"
+      }
+    },
+    {
+      "recording": "2025-07",
+      "input": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/02_align.json",
+        "sha256": "edeeb52cccab41228999fa611901d3b1f23605cf8bedb0aa82d77c1add77543d",
+        "stage": "whisperx-alignment",
+        "status": "succeeded",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2025年07月N2听力.mp3"
+      },
+      "homophone": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/04_homophone_resolution.json",
+        "sha256": "6ff5cec2a0420b65b62a99fb9bc33c28307fea1f51fc6aa7ce8ba2aefc41187c",
+        "stage": "homophone-resolution",
+        "status": "succeeded",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2025年07月N2听力.mp3"
+      },
+      "reference": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年07月N2听力.md",
+        "sha256": "44edd543ad43e7c8a2b5e80bd1528030fd9f6f6e623b9c5ccaadc9e89ad19813"
+      }
+    },
+    {
+      "recording": "2025-12",
+      "input": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/02_align.json",
+        "sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+        "stage": "whisperx-alignment",
+        "status": "succeeded",
+        "run_name": "20261108_110125_019792",
+        "source_path": "input/source/2025年12月N2听力.mp3"
+      },
+      "homophone": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/04_homophone_resolution.json",
+        "sha256": "e38b2e5bed62b694516871882da0411fecbcdbba47ce9eeeb972cc1275bcd8fe",
+        "stage": "homophone-resolution",
+        "status": "succeeded",
+        "run_name": "20261108_110125_019792",
+        "source_path": "input/source/2025年12月N2听力.mp3"
+      },
+      "reference": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+        "sha256": "e18f2903055a489d68fc1000bf76d6d8a72c1439d1d03060c6ebc509d2f2db86"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "recording": "2018-07",
+      "args": [
+        "/Users/vicky/code/language/jp-learning-platform/.venv/bin/python",
+        "-m",
+        "jp_learning_platform.homophone_reference_diff",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/02_align.json",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/04_homophone_resolution.json",
+        "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2018 年7 月日语能力考试 N2 听力文本.md",
+        "--output-csv",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2018-07/differences.csv",
+        "--output-summary",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2018-07/summary.json",
+        "--trace-targets",
+        "--include-near-reading-rows"
+      ],
+      "exit_code": 0
+    },
+    {
+      "recording": "2021-12",
+      "args": [
+        "/Users/vicky/code/language/jp-learning-platform/.venv/bin/python",
+        "-m",
+        "jp_learning_platform.homophone_reference_diff",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/02_align.json",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/04_homophone_resolution.json",
+        "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2021年12月N2听力.md",
+        "--output-csv",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2021-12/differences.csv",
+        "--output-summary",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2021-12/summary.json",
+        "--trace-targets",
+        "--include-near-reading-rows"
+      ],
+      "exit_code": 0
+    },
+    {
+      "recording": "2023-12",
+      "args": [
+        "/Users/vicky/code/language/jp-learning-platform/.venv/bin/python",
+        "-m",
+        "jp_learning_platform.homophone_reference_diff",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/02_align.json",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/04_homophone_resolution.json",
+        "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2023年12月N2听力原文.md",
+        "--output-csv",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2023-12/differences.csv",
+        "--output-summary",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2023-12/summary.json",
+        "--trace-targets",
+        "--include-near-reading-rows"
+      ],
+      "exit_code": 0
+    },
+    {
+      "recording": "2024-12",
+      "args": [
+        "/Users/vicky/code/language/jp-learning-platform/.venv/bin/python",
+        "-m",
+        "jp_learning_platform.homophone_reference_diff",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/02_align.json",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/04_homophone_resolution.json",
+        "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2024年12月日语N2听力.md",
+        "--output-csv",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2024-12/differences.csv",
+        "--output-summary",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2024-12/summary.json",
+        "--trace-targets",
+        "--include-near-reading-rows"
+      ],
+      "exit_code": 0
+    },
+    {
+      "recording": "2025-07",
+      "args": [
+        "/Users/vicky/code/language/jp-learning-platform/.venv/bin/python",
+        "-m",
+        "jp_learning_platform.homophone_reference_diff",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/02_align.json",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/04_homophone_resolution.json",
+        "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年07月N2听力.md",
+        "--output-csv",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2025-07/differences.csv",
+        "--output-summary",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2025-07/summary.json",
+        "--trace-targets",
+        "--include-near-reading-rows"
+      ],
+      "exit_code": 0
+    },
+    {
+      "recording": "2025-12",
+      "args": [
+        "/Users/vicky/code/language/jp-learning-platform/.venv/bin/python",
+        "-m",
+        "jp_learning_platform.homophone_reference_diff",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/02_align.json",
+        "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/04_homophone_resolution.json",
+        "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+        "--output-csv",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2025-12/differences.csv",
+        "--output-summary",
+        "/Users/vicky/code/language/jp-learning-platform/output/near-sound-gap-inventory-2026-11-09/2025-12/summary.json",
+        "--trace-targets",
+        "--include-near-reading-rows"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "code_snapshot": {
+    "path": "code-snapshot.zip",
+    "sha256": "ee9a5b88c2d01f96472665bbcc41d17011e4b2f6ebb083af200d6cdf73965ec1",
+    "scope": "all current src and experiments Python sources, including untracked/ignored .py files, plus this driver; not complete environment or model snapshot"
+  },
+  "source_hashes": {
+    "src/jp_learning_platform/__init__.py": "d764abbe8ac5b50d5a462a5a7aef3bbeb58e8c2fc7b00c616162793d0e47b1ab",
+    "src/jp_learning_platform/__main__.py": "710efb5a03f2e1c858e5928303b0bc40672390731defc431f4927ec23cc4bb67",
+    "src/jp_learning_platform/application/__init__.py": "a23af5c1c06a60d838bb027358288284f01a07f5d777a9727d4366638a99df34",
+    "src/jp_learning_platform/application/subtitle_pipeline.py": "6a69534d5fae0d17d89f5ef180477688d4980f2e6a945628b07f5fbced9d6110",
+    "src/jp_learning_platform/architecture.py": "ca82de96db1d36e233d4924361c1f643aa4ddf5a025b1214de9da60be6afda2e",
+    "src/jp_learning_platform/asr_omission_evaluation.py": "1c87f4743657564237cdfb1e449a552abe826a314af1fb2a0cf8babda5f6dcb8",
+    "src/jp_learning_platform/boundary_dataset.py": "b72fde8466a861b1d3fd9e98c10ee75baaa200fabf8315e174cee04f43fbddef",
+    "src/jp_learning_platform/boundary_error_attribution.py": "3c840e9d5e288ea4733eb74f69a676755b881eb4595695dc8e9cc580e7ba4efe",
+    "src/jp_learning_platform/boundary_evaluation.py": "80a13d124e3983eb73e537cad1bf34c3ddbab133f423399678d2a4a3554396f8",
+    "src/jp_learning_platform/cross_asr_boundary_dataset.py": "16c1e8359b0dcd095855b8e6deb0f203f20e4643673287e6f4f76a49ce38a497",
+    "src/jp_learning_platform/cross_asr_boundary_evaluation.py": "6baff8243145e1f438671c4a188a8e15395f6f7d5df676ee2b04ef0565be4c77",
+    "src/jp_learning_platform/cross_speaker_merge_audit.py": "dacdbc74558b8b63c120381409b728218e31bc62be10545e1599377bef7288ed",
+    "src/jp_learning_platform/cue_sentence_time_audit.py": "d4b7429c14414f9e723fbc4e4eb5b0ba46a42ebef76d1a3ea321af04e64e37c0",
+    "src/jp_learning_platform/domain/__init__.py": "2c6e4fa743e1d5d067544a69d15f3b3a6a29b283a28755f755f87777b82c183d",
+    "src/jp_learning_platform/domain/factory.py": "b5aedbc80e5f6d9b387f2c6bc0919d72706eefa82557320f5ff8ac20709b61cf",
+    "src/jp_learning_platform/domain/learning_word_mapping.py": "347967b9ed6ef25eaa9cb6ebe83ff7d09cef01a41a863d3bf9e6f2aea81af686",
+    "src/jp_learning_platform/domain/models.py": "28934798b469f0c0d38a71a93490b17bf0d3ba7dcd293133414979efd6f1b3c9",
+    "src/jp_learning_platform/domain/repositories.py": "fab82b0053d16c0bb1cf74511ae9535d07c266fccbd806008d4a9b1978248862",
+    "src/jp_learning_platform/domain/subtitle_source.py": "09be6a6676aa6012e52b6c092ddbd4d395688693ebf4b461b1a6bd709f3f7756",
+    "src/jp_learning_platform/domain/validation.py": "773127afa5efcdfe79a707cdea9729fe4fff7d75ddae8a00b72733768ac18c82",
+    "src/jp_learning_platform/homophone_artifact_mode.py": "40c63a4d9fd557161c794c57185f060a2b94fddf7f5ac40f141fa8ff0aef6804",
+    "src/jp_learning_platform/homophone_dependency_evaluation.py": "a197e92a988e011db55662305e48930a286641d74d374c89df582f337cc49767",
+    "src/jp_learning_platform/homophone_reference_diff.py": "99d138d0b76f07223b26cd397f1e521a255675411d8d173901c65e5a9067dcea",
+    "src/jp_learning_platform/homophone_review_evaluation.py": "1d66ccdc174d95184675547e9f75b341bb8b7b0f16857d4c393173980446ccdb",
+    "src/jp_learning_platform/homophone_shadow_batch.py": "f904bc468c5244665ccc124e91cd1fce195bff90c583f25e00db38edf54aff76",
+    "src/jp_learning_platform/homophone_shadow_evaluation.py": "e391b769205372e0dd4693ec787c43a66884a38953dd28f4b03222fad9bdce64",
+    "src/jp_learning_platform/homophone_shadow_replay.py": "c195a057858a7a231300dca0067cec1364321391479ed65d3ec07e2c7645f5c0",
+    "src/jp_learning_platform/infrastructure/__init__.py": "f1bcc69edce2f92b011f80623d839e249dc25ac96e7ba946f3a172916391554b",
+    "src/jp_learning_platform/infrastructure/alignment_tail_repairer.py": "d77bd718c72877e9ae2beb94a2c75d9ae458dbd734c9002d74263ad5a1352dff",
+    "src/jp_learning_platform/infrastructure/analysis_environment.py": "b1a955404aca0283185ca60c8830ab6c3e04cd31b0612eb5df2c62c96236538f",
+    "src/jp_learning_platform/infrastructure/artifact_store.py": "e98a9dcb2e01245e3f2bb81167219469db16334c91f3ef2bc742a33b9eb12ade",
+    "src/jp_learning_platform/infrastructure/audio_loader.py": "049097b01acea529142c397be3f6d4d780d1d59c4d172aa3c0656f2a43c217c2",
+    "src/jp_learning_platform/infrastructure/console_progress.py": "1c25d129669a6c45f1be479a65817892cb9a28a4bd7481d4ca4cc86d1b30f1cd",
+    "src/jp_learning_platform/infrastructure/dependency_homophone_verifier.py": "d3e7239614f1a9e6ae9322f9a14e88ed5b62222ef6379a390b0ec21380b39986",
+    "src/jp_learning_platform/infrastructure/faster_whisper_transcriber.py": "b2cda4815abf54ddb54d9e37c12461abae8f46dab7d74b6e6faaa354d61e212a",
+    "src/jp_learning_platform/infrastructure/homophone_compound_candidates.py": "7eb1c21e5f772cc38f9be6d54fae9427060b495c9f2d33a6cae74297f27ff85b",
+    "src/jp_learning_platform/infrastructure/homophone_context_candidates.py": "d0f1b24da8d97d97be3fdafff2ddaf29d62889a3cab98deb2e61e7e7c190735e",
+    "src/jp_learning_platform/infrastructure/homophone_resolver.py": "02bbeb0d5ed94f73c337ecd6d71ef2e7f00d3ee4f1c4744822fc4d6701406db9",
+    "src/jp_learning_platform/infrastructure/homophone_shadow_audit.py": "c380113f1b54464ce61415049137f343fb22498607b0b51b98fe370fbfc76de2",
+    "src/jp_learning_platform/infrastructure/japanese_display_syntax.py": "dd0b1f9ee4b18cbea51d94c74bca338c966c8ef81f8e8c14de0e96c05d35406f",
+    "src/jp_learning_platform/infrastructure/japanese_punctuation_restorer.py": "7f7dda5b4ae292ae323edaa3aa9710704f017b35e058fa653a7143420c76f15c",
+    "src/jp_learning_platform/infrastructure/japanese_question_punctuation_candidate_detector.py": "a18553a0a093a334050147015fd1f46f92530b6423212fba87d9680cf1ed4146",
+    "src/jp_learning_platform/infrastructure/japanese_sentence_boundary_resolver.py": "9dca472e02b59d6773a0018da9044a024490ea8ad96c0c7514558fcc5d8a7e3f",
+    "src/jp_learning_platform/infrastructure/japanese_word_normalizer.py": "60c82fe75a56059c9bc61f258a9d923298307fab9b64b7b9807789d4a90fa997",
+    "src/jp_learning_platform/infrastructure/learning_word_morphology.py": "3f2dc1974a3e88b0581edfae92186a7fffc096eea9140c362173d1d41c17322e",
+    "src/jp_learning_platform/infrastructure/listening_json_writer.py": "15151ce2fde061ae32e2964f1813c85a8f491ffdd3a0b496b73b420b80557982",
+    "src/jp_learning_platform/infrastructure/overlap_text_cleaner.py": "8ba5be791f99469b82781d3c249a30f2879eaed03a889ba5c4ba15c9dd5504f7",
+    "src/jp_learning_platform/infrastructure/pipeline_cache.py": "57174debf19b1a4ef189da0f6dfcc7bb1d24518cb15f71dede642bd452706f1b",
+    "src/jp_learning_platform/infrastructure/pipeline_config.py": "adf387f1e0a7bce2ee9b950975404c37cf6228c4b938ce41732840d1facf819f",
+    "src/jp_learning_platform/infrastructure/qwen_repairer.py": "92bc58654fcee77aa2213820207dbe961783404c6d3399e0ecf62691c36f9dbc",
+    "src/jp_learning_platform/infrastructure/repeated_text_cleaner.py": "157fee621db98bf5ce995eee2c54c3091438182095d7fcf98b30db0a17f4606d",
+    "src/jp_learning_platform/infrastructure/short_response_timing.py": "f68904b3d9cdad8604b7508a813aa136b3f0746f9d8101f6288e577a513c7a44",
+    "src/jp_learning_platform/infrastructure/srt_subtitle_writer.py": "99d0dc68a1f428b8b14aea2210484e091974d8ba54753d205620ecad55d5889f",
+    "src/jp_learning_platform/infrastructure/subtitle_quality.py": "6a403340b4b31e021bf6dacd2b93adddad5be27e966ede0ed05d7420ac5e0e1f",
+    "src/jp_learning_platform/infrastructure/tool_registry.py": "c6fe09aa9ae6ff571a4a0674871f2929b1cff2ee7b34a9ee4ed8af27807ed2c7",
+    "src/jp_learning_platform/infrastructure/transcript_anomaly_detector.py": "d3bb410347556dd5e7a99e091b641edced92f9f85e9512c0f160c5f9f34c28aa",
+    "src/jp_learning_platform/infrastructure/whisperx_aligner.py": "3c8b5b24a4ec08ce70305cfcbaa932db065eddd5993893ebff06f82032dd1941",
+    "src/jp_learning_platform/infrastructure/word_subtitle_builder.py": "248ba8d08f9c277bbb267c818e067c14066fa273149f57673453f7a77ca3870b",
+    "src/jp_learning_platform/layered_subtitle_evaluation.py": "4d6083ee8a6308810f1c1483f856b9a63d03e2037372bd2cd3cad3b417aeef7d",
+    "src/jp_learning_platform/local_asr_regression_evaluation.py": "4d01745d7a75285de1c202d4a4446527d16e2f817ec8eb0b7f6f408d8ed976db",
+    "src/jp_learning_platform/plugins/__init__.py": "9ba28217e28fc74e9bb22aaf20af60687ad84d69ee7e92471e8955ec87f7421e",
+    "src/jp_learning_platform/plugins/system.py": "471959fb197aa6234c92f2e96c3e62bc3b4580197246065b8e097c9a69a7219a",
+    "src/jp_learning_platform/question_punctuation_dataset.py": "c7ebaef23be23d40701ecc40dd9c12e691adbb5d3109b8717001648249f69dc6",
+    "src/jp_learning_platform/question_punctuation_evaluation.py": "37140bcc4e28870b04e9367d7cbd22fec8340d8015ec586d340d494ab18bbe78",
+    "src/jp_learning_platform/reviewed_asr_anomaly_evaluation.py": "1b308297fb8f853056ba3f376639bac86177405778d22786f9f2d25cdbd048b4",
+    "src/jp_learning_platform/tail_repair_replay.py": "132598d6456bac29041e7f4ef94dafcbca72fabfb9ff22a80bcc423e8f855b95",
+    "src/jp_learning_platform/transcript_anomaly_dataset.py": "d9899ca725fe9f3cbc37d7e2f0811beb089866db4cebcdea7a7dd34b3e0d269f",
+    "src/jp_learning_platform/transcript_anomaly_evaluation.py": "0834daeb6223a7111e56677c68fbf581afd34d4842feacf70e60c34e04de7e67",
+    "src/jp_learning_platform/transcript_omission_shadow_evaluation.py": "22f2ecf29062ba251401e04592c610dc25d3a20a4b581897387bd048866f280f",
+    "src/jp_learning_platform/transcript_stability_evaluation.py": "0824773fc0a495914e3a9ccc2f1317401a61d2d8180aee8305fef8681b8d9b9f",
+    "src/jp_learning_platform/workflow/__init__.py": "4cb41b67a952305371129902bbda2fc5da381d608408f8dccc950d9d6527c4ab",
+    "src/jp_learning_platform/workflow/alignment_tail_stage.py": "9cb018bd9190688fcca10cb773a2818763cf4df98fb217e6943e89df25dfb23d",
+    "src/jp_learning_platform/workflow/homophone_stage.py": "941227171496e6011d707970239d24869cad1ec901945b8b97485386d4fa4481",
+    "src/jp_learning_platform/workflow/overlap_text_cleanup_stage.py": "5105e2bc80d5100a6acd1c84fff7c7f6c9a62ab9813920a4890809d8a5bebf24",
+    "src/jp_learning_platform/workflow/progress.py": "233d32d481eb859c8ec4a9d641e7021d8c1720bc57a1c5e5e86172488a62b036",
+    "src/jp_learning_platform/workflow/punctuation_attribution_stage.py": "1444ede7b9c1c40c0d078f3a11bb7d2dad3a74c7785d7641f337de4b5a5b110c",
+    "src/jp_learning_platform/workflow/question_punctuation_candidate_stage.py": "d735c3973a2e3776a356cd60c0c4be9e33d57f71e2156ad02dcbae2e322dcf04",
+    "src/jp_learning_platform/workflow/qwen_repair_stage.py": "be97a32c66fe4792a87dd9e944488076bd5c99bc5040cd4c4e7f1a573e25e172",
+    "src/jp_learning_platform/workflow/readability_optimizer_stage.py": "babd048b5553d51cc69aa0060f9135a55aa009420a25693cefde65109230e318",
+    "src/jp_learning_platform/workflow/repeated_text_cleanup_stage.py": "b38f9a48ea9c270332b6722e357f49df63c85d1562e5c09a58196faf5a9a9201",
+    "src/jp_learning_platform/workflow/reviewed_subtitle_timing_stage.py": "53a92de23e54f53827046623320a56516a20e00305d61e34341c082692f686ac",
+    "src/jp_learning_platform/workflow/reviewed_transcript_stage.py": "9d2cb7896dbba982d158a722af2987db0ee614be950239e0582dd43d918a89fd",
+    "src/jp_learning_platform/workflow/runtime.py": "d49e7ed25c856e57916c0361f9971a6d80d4cd4a74299cfe5b0c196886780251",
+    "src/jp_learning_platform/workflow/sentence_boundary_stage.py": "85d56a4989eab87d5434367f4e5379d72bf7cb18a5650874b9d3763f1ca655b0",
+    "src/jp_learning_platform/workflow/subtitle_builder_stage.py": "ca5145353c87db0742e6b7902e0dd716fe6d537679deee7a0f9cb8e409a82b6d",
+    "src/jp_learning_platform/workflow/subtitle_display_normalization_stage.py": "b6b9ab46ea6486acb169cc3afef0c35395aba7658d01aa3b1d6cc2489ff326d3",
+    "src/jp_learning_platform/workflow/subtitle_merger_stage.py": "4e0ce8456bbf2110bfa8c0f190e2b87f7cb33002ecd00271832612146c7b98ab",
+    "src/jp_learning_platform/workflow/subtitle_pipeline_runner.py": "f39b78c0c6ddd9f69f37a2e6d687a8f3a6151957e8f5f620dafc9124c3960346",
+    "src/jp_learning_platform/workflow/subtitle_validator_stage.py": "241a6ebcf8582702d41ca22bcc388e7a46f85c00364acf78aa5526f7ab823066",
+    "src/jp_learning_platform/workflow/subtitle_writer_stage.py": "8782fb6b2688885e2230bbb3427e92657649dda778fea1dc4a3db3de67bce643",
+    "src/jp_learning_platform/workflow/transcript_anomaly_stage.py": "49a98a82910a2b65c18af8ba2bcfaed191cc454531878b0b3c06263ceb9699d8",
+    "src/jp_learning_platform/workflow/transcript_omission_shadow_stage.py": "67b53b45fc2b4a267f1ce87b6ed7afa963a7c943ee9991544e82bb40bbcabdaa",
+    "src/jp_learning_platform/workflow/whisper_stage.py": "27dfc9bd4a926ed0b568a894d5b9e0d14fba57a7335a7c8fbbd6f9bfb8fa9542",
+    "src/jp_learning_platform/workflow/whisperx_alignment_stage.py": "dc88db63ae24979c195fed5583e533d64b87df2c56cbde3bb85052e348a06525",
+    "src/jp_learning_platform/workflow/word_normalization_stage.py": "6fe3c546eb5ec608f2118585db25f2f47b24d7663103d4a3f9c166433f5d984b"
+  },
+  "finished_at": "2026-11-09T11:40:56.424162+00:00"
+}

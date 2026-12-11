@@ -1,0 +1,39 @@
+{
+  "audio": {
+    "path": "input/source/2025年07月N2听力.mp3",
+    "sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de"
+  },
+  "cues": [
+    {
+      "text": "文房具の会社で、課長と男の人が話しています。",
+      "original_range_seconds": [332.971, 337.303],
+      "reviewed_range_seconds": [332.971, 336.75],
+      "reviewed_clip_sha256": "737dd681bd6b5ee4c208a7f7f9b26111e1a4b3f09abd42a794f3c84a968770fe",
+      "original_issue": "尾部串入下一句",
+      "user_confirmation": "完整，无串音"
+    },
+    {
+      "text": "男の人は、この後まず何をしますか?",
+      "original_range_seconds": [337.303, 339.83],
+      "reviewed_range_seconds": [336.98, 339.83],
+      "reviewed_clip_sha256": "2551193c29e47f973422af1e49eb96fab581dce5ff2637b075d2794a37b7bf96",
+      "original_issue": "A开头不完整",
+      "user_confirmation": "B完整并且没有串音"
+    },
+    {
+      "text": "その時は相談してくれたらいいですよ。",
+      "original_range_seconds": [368.912, 371.636],
+      "reviewed_range_seconds": [368.912, 371.35],
+      "reviewed_clip_sha256": "48775b86d5ca99106d3071c67d825144561d59f600fed2b9f2e0fddfc746f11a",
+      "original_issue": "尾部串入下一句",
+      "user_confirmation": "完整，无串音"
+    }
+  ],
+  "following_cue_review": {
+    "text": "開発チームについて来週の会議で私が紹介するから、早速で悪いんだけど、",
+    "current_start_seconds": 371.636,
+    "comparison_start_seconds": 371.54,
+    "user_confirmation": "两个起点都完整、无串音",
+    "timing_change": false
+  }
+}

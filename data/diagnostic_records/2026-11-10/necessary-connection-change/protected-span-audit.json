@@ -1,0 +1,4203 @@
+{
+  "summary": {
+    "scope": "Actual protected character spans; planning time is not audio truth. No model transcription/alignment or listening.",
+    "builder_sha256": "42b5a4e315760a4f99212f11b3f8e97d73bc16c59d2960aece98b852270da8e4",
+    "recognized_sentences": 58,
+    "protected_spans": 62,
+    "span_routes": {
+      "forward": 61,
+      "reverse_dep": 1
+    },
+    "sentence_route_sets": {
+      "forward": 57,
+      "forward+reverse_dep": 1
+    },
+    "over_42_chars": 0,
+    "over_10_seconds_on_saved_planning_time": 0,
+    "time_mapping": {
+      "enclosing_planning_units": 59,
+      "exact_planning_boundaries": 3
+    },
+    "max_chars": 27,
+    "max_planning_duration": 5.7140000000000555,
+    "overlapping_union_over_42": 0,
+    "overlapping_union_over_10_seconds": 0
+  },
+  "spans": [
+    {
+      "recording": "2010-07",
+      "segment": 38,
+      "sentence_index": 0,
+      "sentence_text": "やっぱり怖いのは家具が倒れることだから本棚とか背の高い家具があったら壁に固定した方がいいよ",
+      "start_char": 19,
+      "end_char": 32,
+      "text": "本棚とか背の高い家具があっ",
+      "chars": 13,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            27,
+            29
+          ],
+          "predicate_range": [
+            30,
+            32
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 19,
+        "end_char": 34,
+        "start": 229.7,
+        "end": 233.194,
+        "duration": 3.4939999999999998,
+        "enclosing_chars": 15,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2010-07",
+      "segment": 87,
+      "sentence_index": 1,
+      "sentence_text": "読む時間があります",
+      "start_char": 0,
+      "end_char": 7,
+      "text": "読む時間があり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            2,
+            4
+          ],
+          "predicate_range": [
+            5,
+            7
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 9,
+        "start": 563.229,
+        "end": 564.53,
+        "duration": 1.3009999999999309,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2013-07",
+      "segment": 40,
+      "sentence_index": 1,
+      "sentence_text": "申請理由は選考の際に重要なポイントになりますのできちんと書いてください",
+      "start_char": 10,
+      "end_char": 20,
+      "text": "重要なポイントになり",
+      "chars": 10,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            13,
+            17
+          ],
+          "predicate_range": [
+            18,
+            20
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 10,
+        "end_char": 22,
+        "start": 258.205,
+        "end": 259.667,
+        "duration": 1.461999999999989,
+        "enclosing_chars": 12,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2013-07",
+      "segment": 43,
+      "sentence_index": 0,
+      "sentence_text": "通常は成績証明書も必要なのですが、皆さんにはすでに高校の時のものを出してもらってますから今回改めて出す必要はありません",
+      "start_char": 44,
+      "end_char": 56,
+      "text": "今回改めて出す必要はあり",
+      "chars": 12,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            51,
+            53
+          ],
+          "predicate_range": [
+            54,
+            56
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 44,
+        "end_char": 59,
+        "start": 287.48,
+        "end": 290.48,
+        "duration": 3.0,
+        "enclosing_chars": 15,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2013-07",
+      "segment": 215,
+      "sentence_index": 0,
+      "sentence_text": "1ちょっといいことがあってね",
+      "start_char": 1,
+      "end_char": 12,
+      "text": "ちょっといいことがあっ",
+      "chars": 11,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            7,
+            9
+          ],
+          "predicate_range": [
+            10,
+            12
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 1,
+        "end_char": 13,
+        "start": 1575.092,
+        "end": 1577.587,
+        "duration": 2.494999999999891,
+        "enclosing_chars": 12,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2013-07",
+      "segment": 302,
+      "sentence_index": 0,
+      "sentence_text": "特に夕方からは、雷を伴った激しい雨が降る恐れがあります。",
+      "start_char": 18,
+      "end_char": 25,
+      "text": "降る恐れがあり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            20,
+            22
+          ],
+          "predicate_range": [
+            23,
+            25
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 18,
+        "end_char": 28,
+        "start": 2078.226,
+        "end": 2079.17,
+        "duration": 0.94399999999996,
+        "enclosing_chars": 10,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 53,
+      "sentence_index": 0,
+      "sentence_text": "去年忘れた人がいて大変だったんだよ",
+      "start_char": 0,
+      "end_char": 8,
+      "text": "去年忘れた人がい",
+      "chars": 8,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            5,
+            6
+          ],
+          "predicate_range": [
+            7,
+            8
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 9,
+        "start": 308.983,
+        "end": 310.493,
+        "duration": 1.509999999999991,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 72,
+      "sentence_index": 0,
+      "sentence_text": "聞いたことのない材料があって取り寄せないといけないみたいなんですよ",
+      "start_char": 0,
+      "end_char": 13,
+      "text": "聞いたことのない材料があっ",
+      "chars": 13,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            8,
+            10
+          ],
+          "predicate_range": [
+            11,
+            13
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 14,
+        "start": 431.122,
+        "end": 433.172,
+        "duration": 2.0500000000000114,
+        "enclosing_chars": 14,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 90,
+      "sentence_index": 0,
+      "sentence_text": "読む時間があります",
+      "start_char": 0,
+      "end_char": 7,
+      "text": "読む時間があり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            2,
+            4
+          ],
+          "predicate_range": [
+            5,
+            7
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 9,
+        "start": 579.284,
+        "end": 580.58,
+        "duration": 1.2960000000000491,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 112,
+      "sentence_index": 0,
+      "sentence_text": "和菓子職人を目指していた時期もありましたが昨年食品メーカーに就職し 平日は仕事週末は日本語教室に通う日々です",
+      "start_char": 0,
+      "end_char": 17,
+      "text": "和菓子職人を目指していた時期もあり",
+      "chars": 17,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            12,
+            14
+          ],
+          "predicate_range": [
+            15,
+            17
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "acl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 20,
+        "start": 883.581,
+        "end": 885.705,
+        "duration": 2.1240000000000236,
+        "enclosing_chars": 20,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 113,
+      "sentence_index": 0,
+      "sentence_text": "毎日の暮らしの中で言葉で不自由を感じることはありませんが職場ではまだまだ力が足りないなぁと感じる場面があり日本語教室で学ぶことはたくさんあると感じています",
+      "start_char": 0,
+      "end_char": 24,
+      "text": "毎日の暮らしの中で言葉で不自由を感じることはあり",
+      "chars": 24,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            19,
+            21
+          ],
+          "predicate_range": [
+            22,
+            24
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 27,
+        "start": 894.17,
+        "end": 898.0,
+        "duration": 3.830000000000041,
+        "enclosing_chars": 27,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 113,
+      "sentence_index": 0,
+      "sentence_text": "毎日の暮らしの中で言葉で不自由を感じることはありませんが職場ではまだまだ力が足りないなぁと感じる場面があり日本語教室で学ぶことはたくさんあると感じています",
+      "start_char": 45,
+      "end_char": 53,
+      "text": "感じる場面があり",
+      "chars": 8,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            48,
+            50
+          ],
+          "predicate_range": [
+            51,
+            53
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "exact_planning_boundaries",
+        "start_char": 45,
+        "end_char": 53,
+        "start": 900.988,
+        "end": 901.91,
+        "duration": 0.9219999999999118,
+        "enclosing_chars": 8,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 167,
+      "sentence_index": 0,
+      "sentence_text": "そうですね着るのを嫌がってそれなら自分で作ろうと思いまして 柔らかい生地で動きを邪魔しないようなデザインにしたら白も嫌がらずに着てくれたんです",
+      "start_char": 30,
+      "end_char": 54,
+      "text": "柔らかい生地で動きを邪魔しないようなデザインにし",
+      "chars": 24,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            48,
+            52
+          ],
+          "predicate_range": [
+            53,
+            54
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 30,
+        "end_char": 56,
+        "start": 1410.685,
+        "end": 1414.788,
+        "duration": 4.1030000000000655,
+        "enclosing_chars": 26,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 179,
+      "sentence_index": 0,
+      "sentence_text": "雨の粒が強い風で飛ばされて雲から離れたところに降ることで発生する場合もあります",
+      "start_char": 13,
+      "end_char": 37,
+      "text": "雲から離れたところに降ることで発生する場合もあり",
+      "chars": 24,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            32,
+            34
+          ],
+          "predicate_range": [
+            35,
+            37
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 13,
+        "end_char": 39,
+        "start": 1519.26,
+        "end": 1524.949,
+        "duration": 5.689000000000078,
+        "enclosing_chars": 26,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 197,
+      "sentence_index": 0,
+      "sentence_text": "火災の発見が遅れたり建物が古くなって崩れたりする危険もあります",
+      "start_char": 22,
+      "end_char": 29,
+      "text": "する危険もあり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            24,
+            26
+          ],
+          "predicate_range": [
+            27,
+            29
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 22,
+        "end_char": 31,
+        "start": 1708.004,
+        "end": 1710.246,
+        "duration": 2.242000000000189,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 198,
+      "sentence_index": 1,
+      "sentence_text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+      "start_char": 23,
+      "end_char": 43,
+      "text": "商業施設として再生させているところもあり",
+      "chars": 20,
+      "over_42_chars": false,
+      "route": "reverse_dep",
+      "witnesses": [
+        {
+          "noun_range": [
+            37,
+            40
+          ],
+          "predicate_range": [
+            41,
+            43
+          ],
+          "forward": false,
+          "reverse_dep": true,
+          "noun_relation": "obl",
+          "predicate_relation": "dep",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "exact_planning_boundaries",
+        "start_char": 23,
+        "end_char": 43,
+        "start": 1724.166,
+        "end": 1727.552,
+        "duration": 3.3859999999999673,
+        "enclosing_chars": 20,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 198,
+      "sentence_index": 1,
+      "sentence_text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+      "start_char": 43,
+      "end_char": 63,
+      "text": "人を呼び込むことにつながっている例もあり",
+      "chars": 20,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            59,
+            60
+          ],
+          "predicate_range": [
+            61,
+            63
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 43,
+        "end_char": 65,
+        "start": 1727.552,
+        "end": 1730.777,
+        "duration": 3.2250000000001364,
+        "enclosing_chars": 22,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2018-07",
+      "segment": 299,
+      "sentence_index": 0,
+      "sentence_text": "練習の場所を変えるにしても少し先のことになりそうだから すぐ始められることからやってみましょう",
+      "start_char": 28,
+      "end_char": 41,
+      "text": "すぐ始められることからやっ",
+      "chars": 13,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            35,
+            37
+          ],
+          "predicate_range": [
+            39,
+            41
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 28,
+        "end_char": 42,
+        "start": 2486.884,
+        "end": 2488.609,
+        "duration": 1.724999999999909,
+        "enclosing_chars": 14,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2021-12",
+      "segment": 92,
+      "sentence_index": 0,
+      "sentence_text": "読む時間があります",
+      "start_char": 0,
+      "end_char": 7,
+      "text": "読む時間があり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            2,
+            4
+          ],
+          "predicate_range": [
+            5,
+            7
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 9,
+        "start": 684.921,
+        "end": 687.786,
+        "duration": 2.8649999999998954,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2021-12",
+      "segment": 141,
+      "sentence_index": 0,
+      "sentence_text": "前回は決められた文字数を超える人がいましたが今回は皆さん決められた文字数の中でうまくまとめられていました",
+      "start_char": 3,
+      "end_char": 18,
+      "text": "決められた文字数を超える人がい",
+      "chars": 15,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            15,
+            16
+          ],
+          "predicate_range": [
+            17,
+            18
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 3,
+        "end_char": 21,
+        "start": 1113.402,
+        "end": 1115.688,
+        "duration": 2.286000000000058,
+        "enclosing_chars": 18,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2021-12",
+      "segment": 218,
+      "sentence_index": 0,
+      "sentence_text": "3映画が良くなかったので暗い気持ちになった",
+      "start_char": 12,
+      "end_char": 20,
+      "text": "暗い気持ちになっ",
+      "chars": 8,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            14,
+            17
+          ],
+          "predicate_range": [
+            18,
+            20
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 12,
+        "end_char": 21,
+        "start": 1843.267,
+        "end": 1844.57,
+        "duration": 1.3029999999998836,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2021-12",
+      "segment": 315,
+      "sentence_index": 0,
+      "sentence_text": "でもそれだと読んだことがある本が入ってるってこともありますよね",
+      "start_char": 16,
+      "end_char": 27,
+      "text": "入ってるってこともあり",
+      "chars": 11,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            22,
+            24
+          ],
+          "predicate_range": [
+            25,
+            27
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 16,
+        "end_char": 29,
+        "start": 2616.177,
+        "end": 2617.541,
+        "duration": 1.3640000000000327,
+        "enclosing_chars": 13,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2021-12",
+      "segment": 332,
+      "sentence_index": 1,
+      "sentence_text": "先着10名の方は実際にヘリコプターに乗ることもできます",
+      "start_char": 8,
+      "end_char": 25,
+      "text": "実際にヘリコプターに乗ることもでき",
+      "chars": 17,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            20,
+            22
+          ],
+          "predicate_range": [
+            23,
+            25
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 8,
+        "end_char": 27,
+        "start": 2769.196,
+        "end": 2771.34,
+        "duration": 2.144000000000233,
+        "enclosing_chars": 19,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 11,
+      "sentence_index": 0,
+      "sentence_text": "それでもう少し内容を追加できそうなんですが説明が足りていない部分はありますか",
+      "start_char": 24,
+      "end_char": 35,
+      "text": "足りていない部分はあり",
+      "chars": 11,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            30,
+            32
+          ],
+          "predicate_range": [
+            33,
+            35
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 24,
+        "end_char": 37,
+        "start": 133.364,
+        "end": 134.83,
+        "duration": 1.4660000000000082,
+        "enclosing_chars": 13,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 61,
+      "sentence_index": 1,
+      "sentence_text": "読む時間があります",
+      "start_char": 0,
+      "end_char": 7,
+      "text": "読む時間があり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            2,
+            4
+          ],
+          "predicate_range": [
+            5,
+            7
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 9,
+        "start": 576.628,
+        "end": 577.75,
+        "duration": 1.1219999999999573,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 74,
+      "sentence_index": 0,
+      "sentence_text": "企画書では会場は駅から近いところにしたんですね",
+      "start_char": 8,
+      "end_char": 18,
+      "text": "駅から近いところにし",
+      "chars": 10,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            13,
+            16
+          ],
+          "predicate_range": [
+            17,
+            18
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 8,
+        "end_char": 19,
+        "start": 759.846,
+        "end": 761.089,
+        "duration": 1.2430000000000518,
+        "enclosing_chars": 11,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 74,
+      "sentence_index": 1,
+      "sentence_text": "はい駅に近い方が来やすいと思いましてそれはいいんですが駐車場が子供連れだと車で来ようとする人も少なくないと思いますよ",
+      "start_char": 2,
+      "end_char": 9,
+      "text": "駅に近い方が来",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            6,
+            7
+          ],
+          "predicate_range": [
+            8,
+            9
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ccomp",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "exact_planning_boundaries",
+        "start_char": 2,
+        "end_char": 9,
+        "start": 763.054,
+        "end": 764.338,
+        "duration": 1.2839999999999918,
+        "enclosing_chars": 7,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 126,
+      "sentence_index": 0,
+      "sentence_text": "そうしていても病気になることはありますから 定期的に健康診断を受けることを強くお勧めします",
+      "start_char": 7,
+      "end_char": 17,
+      "text": "病気になることはあり",
+      "chars": 10,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            12,
+            14
+          ],
+          "predicate_range": [
+            15,
+            17
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 7,
+        "end_char": 19,
+        "start": 1424.994,
+        "end": 1426.618,
+        "duration": 1.6240000000000236,
+        "enclosing_chars": 12,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 159,
+      "sentence_index": 0,
+      "sentence_text": "またこちらのロボットスーツは介護する人の動きを電動でサポートする機能がついています",
+      "start_char": 14,
+      "end_char": 37,
+      "text": "介護する人の動きを電動でサポートする機能がつい",
+      "chars": 23,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            32,
+            34
+          ],
+          "predicate_range": [
+            35,
+            37
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-イ音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 14,
+        "end_char": 38,
+        "start": 1723.418,
+        "end": 1727.289,
+        "duration": 3.8710000000000946,
+        "enclosing_chars": 24,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 169,
+      "sentence_index": 0,
+      "sentence_text": "和紙を作る職人になって10年になりますが、職人になる前は和紙について特に興味はありませんでした",
+      "start_char": 0,
+      "end_char": 10,
+      "text": "和紙を作る職人になっ",
+      "chars": 10,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            5,
+            7
+          ],
+          "predicate_range": [
+            8,
+            10
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 11,
+        "start": 1800.372,
+        "end": 1802.243,
+        "duration": 1.8709999999998672,
+        "enclosing_chars": 11,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 241,
+      "sentence_index": 1,
+      "sentence_text": "場所はうちの大ホールで子供たちが見て楽しめるものにしたいと思います",
+      "start_char": 18,
+      "end_char": 26,
+      "text": "楽しめるものにし",
+      "chars": 8,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            22,
+            24
+          ],
+          "predicate_range": [
+            25,
+            26
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "ccomp",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 18,
+        "end_char": 28,
+        "start": 2360.687,
+        "end": 2361.929,
+        "duration": 1.2420000000001892,
+        "enclosing_chars": 10,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 242,
+      "sentence_index": 0,
+      "sentence_text": "初めての試みですが何かいいアイデアはありますか",
+      "start_char": 11,
+      "end_char": 20,
+      "text": "いいアイデアはあり",
+      "chars": 9,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            13,
+            17
+          ],
+          "predicate_range": [
+            18,
+            20
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 11,
+        "end_char": 22,
+        "start": 2366.174,
+        "end": 2367.415,
+        "duration": 1.2409999999999854,
+        "enclosing_chars": 11,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 249,
+      "sentence_index": 0,
+      "sentence_text": "会場の子供たちとやりとりしたりみんなで一緒に歌ったりする人形劇をやっている団体がありますよ",
+      "start_char": 26,
+      "end_char": 42,
+      "text": "する人形劇をやっている団体があり",
+      "chars": 16,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            37,
+            39
+          ],
+          "predicate_range": [
+            40,
+            42
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 26,
+        "end_char": 44,
+        "start": 2409.588,
+        "end": 2411.913,
+        "duration": 2.324999999999818,
+        "enclosing_chars": 18,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 268,
+      "sentence_index": 0,
+      "sentence_text": "大学から遠い場合もありますが生活や文化を体験するには最適ですし 宿泊費も寮の次に安いです",
+      "start_char": 0,
+      "end_char": 11,
+      "text": "大学から遠い場合もあり",
+      "chars": 11,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            6,
+            8
+          ],
+          "predicate_range": [
+            9,
+            11
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 13,
+        "start": 2552.621,
+        "end": 2554.485,
+        "duration": 1.8640000000000327,
+        "enclosing_chars": 13,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 273,
+      "sentence_index": 0,
+      "sentence_text": "僕はせっかくだし現地の一般の家庭で過ごしたいけど いい経験になりそうだよね",
+      "start_char": 25,
+      "end_char": 32,
+      "text": "いい経験になり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            27,
+            29
+          ],
+          "predicate_range": [
+            30,
+            32
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 25,
+        "end_char": 35,
+        "start": 2602.705,
+        "end": 2604.029,
+        "duration": 1.3240000000000691,
+        "enclosing_chars": 10,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2023-12",
+      "segment": 274,
+      "sentence_index": 0,
+      "sentence_text": "でも大学から遠いところになったらちょっと大変そう それは平気なんだけどただ",
+      "start_char": 2,
+      "end_char": 14,
+      "text": "大学から遠いところになっ",
+      "chars": 12,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            8,
+            11
+          ],
+          "predicate_range": [
+            12,
+            14
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 2,
+        "end_char": 16,
+        "start": 2605.872,
+        "end": 2607.979,
+        "duration": 2.106999999999971,
+        "enclosing_chars": 14,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2024-12",
+      "segment": 30,
+      "sentence_index": 0,
+      "sentence_text": "市役所の国際課から日本に来たばかりの小学生に国の言葉で日本語を教えてくれる人はいないかって話が来たんです",
+      "start_char": 39,
+      "end_char": 48,
+      "text": "いないかって話が来",
+      "chars": 9,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            45,
+            46
+          ],
+          "predicate_range": [
+            47,
+            48
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 39,
+        "end_char": 49,
+        "start": 301.806,
+        "end": 303.25,
+        "duration": 1.4440000000000168,
+        "enclosing_chars": 10,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2024-12",
+      "segment": 54,
+      "sentence_index": 1,
+      "sentence_text": "読む時間があります",
+      "start_char": 0,
+      "end_char": 7,
+      "text": "読む時間があり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            2,
+            4
+          ],
+          "predicate_range": [
+            5,
+            7
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 9,
+        "start": 527.676,
+        "end": 528.78,
+        "duration": 1.1039999999999281,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2024-12",
+      "segment": 71,
+      "sentence_index": 1,
+      "sentence_text": "話す内容を忘れないようにポイントを書いたメモを作っておく人もいますが、その際にも相手の立場に立った視点を欠かすことはできません",
+      "start_char": 12,
+      "end_char": 31,
+      "text": "ポイントを書いたメモを作っておく人もい",
+      "chars": 19,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            28,
+            29
+          ],
+          "predicate_range": [
+            30,
+            31
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 12,
+        "end_char": 33,
+        "start": 838.296,
+        "end": 840.98,
+        "duration": 2.683999999999969,
+        "enclosing_chars": 21,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2024-12",
+      "segment": 71,
+      "sentence_index": 1,
+      "sentence_text": "話す内容を忘れないようにポイントを書いたメモを作っておく人もいますが、その際にも相手の立場に立った視点を欠かすことはできません",
+      "start_char": 40,
+      "end_char": 60,
+      "text": "相手の立場に立った視点を欠かすことはでき",
+      "chars": 20,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            55,
+            57
+          ],
+          "predicate_range": [
+            58,
+            60
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 40,
+        "end_char": 63,
+        "start": 842.682,
+        "end": 846.387,
+        "duration": 3.7049999999999272,
+        "enclosing_chars": 23,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2024-12",
+      "segment": 88,
+      "sentence_index": 0,
+      "sentence_text": "始まる時間はもう少し余裕を持って参加できる設定にした方が良かったと思うよ",
+      "start_char": 16,
+      "end_char": 25,
+      "text": "参加できる設定にし",
+      "chars": 9,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            21,
+            23
+          ],
+          "predicate_range": [
+            24,
+            25
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "acl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 16,
+        "end_char": 26,
+        "start": 1139.046,
+        "end": 1140.349,
+        "duration": 1.3029999999998836,
+        "enclosing_chars": 10,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2024-12",
+      "segment": 88,
+      "sentence_index": 1,
+      "sentence_text": "授業が伸びたとかで遅れてくる人もいたから",
+      "start_char": 12,
+      "end_char": 17,
+      "text": "くる人もい",
+      "chars": 5,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            14,
+            15
+          ],
+          "predicate_range": [
+            16,
+            17
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 12,
+        "end_char": 18,
+        "start": 1144.058,
+        "end": 1144.74,
+        "duration": 0.6820000000000164,
+        "enclosing_chars": 6,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2024-12",
+      "segment": 193,
+      "sentence_index": 0,
+      "sentence_text": "何かいい案はありませんか",
+      "start_char": 2,
+      "end_char": 8,
+      "text": "いい案はあり",
+      "chars": 6,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            4,
+            5
+          ],
+          "predicate_range": [
+            6,
+            8
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 2,
+        "end_char": 11,
+        "start": 2249.252,
+        "end": 2250.196,
+        "duration": 0.94399999999996,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-07",
+      "segment": 27,
+      "sentence_index": 0,
+      "sentence_text": "新しい本に抜けてるページがないかどうか、今加藤さんが確認しているとこでそれが終わったらパソコンに本のデータを登録してくれる",
+      "start_char": 0,
+      "end_char": 7,
+      "text": "新しい本に抜け",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            3,
+            4
+          ],
+          "predicate_range": [
+            5,
+            7
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "acl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 9,
+        "start": 199.092,
+        "end": 200.382,
+        "duration": 1.289999999999992,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-07",
+      "segment": 71,
+      "sentence_index": 0,
+      "sentence_text": "前の打ち合わせで花を飾って明るい雰囲気にしたいとは言ったけど",
+      "start_char": 13,
+      "end_char": 21,
+      "text": "明るい雰囲気にし",
+      "chars": 8,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            16,
+            19
+          ],
+          "predicate_range": [
+            20,
+            21
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "ccomp",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 13,
+        "end_char": 23,
+        "start": 522.285,
+        "end": 523.508,
+        "duration": 1.22300000000007,
+        "enclosing_chars": 10,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-07",
+      "segment": 76,
+      "sentence_index": 1,
+      "sentence_text": "読む時間があります",
+      "start_char": 0,
+      "end_char": 7,
+      "text": "読む時間があり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            2,
+            4
+          ],
+          "predicate_range": [
+            5,
+            7
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 9,
+        "start": 574.076,
+        "end": 575.18,
+        "duration": 1.1039999999999281,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-07",
+      "segment": 102,
+      "sentence_index": 0,
+      "sentence_text": "うん植物の図鑑とか植物専門の本を作ってる出版社があってそこに入りたいんだ",
+      "start_char": 2,
+      "end_char": 26,
+      "text": "植物の図鑑とか植物専門の本を作ってる出版社があっ",
+      "chars": 24,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            20,
+            23
+          ],
+          "predicate_range": [
+            24,
+            26
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 2,
+        "end_char": 27,
+        "start": 747.233,
+        "end": 752.947,
+        "duration": 5.7140000000000555,
+        "enclosing_chars": 25,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-07",
+      "segment": 132,
+      "sentence_index": 0,
+      "sentence_text": "スタンプを集めるレクリエーションとか、農業に関するクイズに答えるグループワークがあったんだけど",
+      "start_char": 19,
+      "end_char": 42,
+      "text": "農業に関するクイズに答えるグループワークがあっ",
+      "chars": 23,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            32,
+            39
+          ],
+          "predicate_range": [
+            40,
+            42
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 19,
+        "end_char": 43,
+        "start": 924.104,
+        "end": 927.826,
+        "duration": 3.72199999999998,
+        "enclosing_chars": 24,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-07",
+      "segment": 149,
+      "sentence_index": 1,
+      "sentence_text": "味付けが全体的に薄い気がしましたけど中高年の会社員がターゲットですよね",
+      "start_char": 8,
+      "end_char": 13,
+      "text": "薄い気がし",
+      "chars": 5,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            10,
+            11
+          ],
+          "predicate_range": [
+            12,
+            13
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "acl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 8,
+        "end_char": 16,
+        "start": 1107.89,
+        "end": 1108.892,
+        "duration": 1.0019999999999527,
+        "enclosing_chars": 8,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-07",
+      "segment": 204,
+      "sentence_index": 1,
+      "sentence_text": "睡眠時間は長いのに昼間眠くてしょうがないという方はいらっしゃいませんか",
+      "start_char": 9,
+      "end_char": 31,
+      "text": "昼間眠くてしょうがないという方はいらっしゃい",
+      "chars": 22,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            23,
+            24
+          ],
+          "predicate_range": [
+            25,
+            31
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-イ音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 9,
+        "end_char": 34,
+        "start": 1698.405,
+        "end": 1701.551,
+        "duration": 3.145999999999958,
+        "enclosing_chars": 25,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 61,
+      "sentence_index": 0,
+      "sentence_text": "印刷をする前に直してもう一度見せてください",
+      "start_char": 0,
+      "end_char": 9,
+      "text": "印刷をする前に直し",
+      "chars": 9,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            5,
+            6
+          ],
+          "predicate_range": [
+            7,
+            9
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 10,
+        "start": 415.623,
+        "end": 417.714,
+        "duration": 2.091000000000008,
+        "enclosing_chars": 10,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 71,
+      "sentence_index": 1,
+      "sentence_text": "読む時間があります",
+      "start_char": 0,
+      "end_char": 7,
+      "text": "読む時間があり",
+      "chars": 7,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            2,
+            4
+          ],
+          "predicate_range": [
+            5,
+            7
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 9,
+        "start": 489.896,
+        "end": 491.02,
+        "duration": 1.1239999999999668,
+        "enclosing_chars": 9,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 88,
+      "sentence_index": 0,
+      "sentence_text": "上田さんは普段の生活で息抜きにしていらっしゃることはありますか?",
+      "start_char": 17,
+      "end_char": 28,
+      "text": "いらっしゃることはあり",
+      "chars": 11,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            23,
+            25
+          ],
+          "predicate_range": [
+            26,
+            28
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 17,
+        "end_char": 30,
+        "start": 661.154,
+        "end": 662.3,
+        "duration": 1.1459999999999582,
+        "enclosing_chars": 13,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 121,
+      "sentence_index": 2,
+      "sentence_text": "登場人物の人生を体験したかのような気持ちになれるから映画が好きだという人がいますが、僕は主人公の感情に自分を重ねるより映画を通して多種多様な知識を習得できること",
+      "start_char": 29,
+      "end_char": 38,
+      "text": "好きだという人がい",
+      "chars": 9,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            35,
+            36
+          ],
+          "predicate_range": [
+            37,
+            38
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "acl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 29,
+        "end_char": 40,
+        "start": 1102.597,
+        "end": 1103.82,
+        "duration": 1.2229999999999563,
+        "enclosing_chars": 11,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 142,
+      "sentence_index": 0,
+      "sentence_text": "後半はグループに分かれていろいろな所属の人と意見交換をしたんですけど活発な話し合いができていろいろな気づきがありました",
+      "start_char": 34,
+      "end_char": 44,
+      "text": "活発な話し合いができ",
+      "chars": 10,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            37,
+            41
+          ],
+          "predicate_range": [
+            42,
+            44
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 34,
+        "end_char": 45,
+        "start": 1325.78,
+        "end": 1327.579,
+        "duration": 1.7989999999999782,
+        "enclosing_chars": 11,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 142,
+      "sentence_index": 0,
+      "sentence_text": "後半はグループに分かれていろいろな所属の人と意見交換をしたんですけど活発な話し合いができていろいろな気づきがありました",
+      "start_char": 45,
+      "end_char": 56,
+      "text": "いろいろな気づきがあり",
+      "chars": 11,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            50,
+            53
+          ],
+          "predicate_range": [
+            54,
+            56
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 45,
+        "end_char": 59,
+        "start": 1327.579,
+        "end": 1329.56,
+        "duration": 1.9809999999999945,
+        "enclosing_chars": 14,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 143,
+      "sentence_index": 0,
+      "sentence_text": "参加した甲斐があったと思います",
+      "start_char": 0,
+      "end_char": 9,
+      "text": "参加した甲斐があっ",
+      "chars": 9,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            4,
+            6
+          ],
+          "predicate_range": [
+            7,
+            9
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ccomp",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 10,
+        "start": 1330.085,
+        "end": 1331.217,
+        "duration": 1.1320000000000618,
+        "enclosing_chars": 10,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 152,
+      "sentence_index": 0,
+      "sentence_text": "ちゃんと勉強しなさいと注意する者の子供がなかなか動かないと相談を受けることがあります",
+      "start_char": 29,
+      "end_char": 40,
+      "text": "相談を受けることがあり",
+      "chars": 11,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            35,
+            37
+          ],
+          "predicate_range": [
+            38,
+            40
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "nsubj",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 29,
+        "end_char": 42,
+        "start": 1394.425,
+        "end": 1395.79,
+        "duration": 1.365000000000009,
+        "enclosing_chars": 13,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 153,
+      "sentence_index": 0,
+      "sentence_text": "注意するときはできているところも伝えてできないところに目を向けさせると いいでしょ",
+      "start_char": 0,
+      "end_char": 9,
+      "text": "注意するときはでき",
+      "chars": 9,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            4,
+            6
+          ],
+          "predicate_range": [
+            7,
+            9
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "acl",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 0,
+        "end_char": 10,
+        "start": 1396.431,
+        "end": 1397.675,
+        "duration": 1.2439999999999145,
+        "enclosing_chars": 10,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 225,
+      "sentence_index": 0,
+      "sentence_text": "1本社に行かれる前にやったほうがいいんですね",
+      "start_char": 1,
+      "end_char": 12,
+      "text": "本社に行かれる前にやっ",
+      "chars": 11,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            8,
+            9
+          ],
+          "predicate_range": [
+            10,
+            12
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "acl",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 1,
+        "end_char": 13,
+        "start": 1908.201,
+        "end": 1911.514,
+        "duration": 3.3129999999998745,
+        "enclosing_chars": 12,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 261,
+      "sentence_index": 0,
+      "sentence_text": "うん、やっぱりうちのお客さんに受け入れてもらえそうな方法にしてみよう。",
+      "start_char": 3,
+      "end_char": 30,
+      "text": "やっぱりうちのお客さんに受け入れてもらえそうな方法にし",
+      "chars": 27,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            26,
+            28
+          ],
+          "predicate_range": [
+            29,
+            30
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "ROOT",
+          "predicate_form": "連用形-一般"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 3,
+        "end_char": 31,
+        "start": 2150.4835,
+        "end": 2154.059,
+        "duration": 3.5755000000003747,
+        "enclosing_chars": 28,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    },
+    {
+      "recording": "2025-12",
+      "segment": 275,
+      "sentence_index": 1,
+      "sentence_text": "値段が少し高いのですがその分しっかりとした作りになっていて三夜川へ出かけたりとアウトドアが好きな方に人気の商品です",
+      "start_char": 11,
+      "end_char": 26,
+      "text": "その分しっかりとした作りになっ",
+      "chars": 15,
+      "over_42_chars": false,
+      "route": "forward",
+      "witnesses": [
+        {
+          "noun_range": [
+            21,
+            23
+          ],
+          "predicate_range": [
+            24,
+            26
+          ],
+          "forward": true,
+          "reverse_dep": false,
+          "noun_relation": "obl",
+          "predicate_relation": "advcl",
+          "predicate_form": "連用形-促音便"
+        }
+      ],
+      "planning_time": {
+        "status": "enclosing_planning_units",
+        "start_char": 11,
+        "end_char": 27,
+        "start": 2269.376,
+        "end": 2271.42,
+        "duration": 2.043999999999869,
+        "enclosing_chars": 16,
+        "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+      },
+      "over_10_seconds_on_saved_planning_time": false
+    }
+  ],
+  "sentences": [
+    {
+      "recording": "2010-07",
+      "segment": 38,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            19,
+            32
+          ],
+          "chars": 13,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 19,
+            "end_char": 34,
+            "start": 229.7,
+            "end": 233.194,
+            "duration": 3.4939999999999998,
+            "enclosing_chars": 15,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2010-07",
+      "segment": 87,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            7
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 9,
+            "start": 563.229,
+            "end": 564.53,
+            "duration": 1.3009999999999309,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2013-07",
+      "segment": 40,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            10,
+            20
+          ],
+          "chars": 10,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 10,
+            "end_char": 22,
+            "start": 258.205,
+            "end": 259.667,
+            "duration": 1.461999999999989,
+            "enclosing_chars": 12,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2013-07",
+      "segment": 43,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            44,
+            56
+          ],
+          "chars": 12,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 44,
+            "end_char": 59,
+            "start": 287.48,
+            "end": 290.48,
+            "duration": 3.0,
+            "enclosing_chars": 15,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2013-07",
+      "segment": 215,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            1,
+            12
+          ],
+          "chars": 11,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 1,
+            "end_char": 13,
+            "start": 1575.092,
+            "end": 1577.587,
+            "duration": 2.494999999999891,
+            "enclosing_chars": 12,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2013-07",
+      "segment": 302,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            18,
+            25
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 18,
+            "end_char": 28,
+            "start": 2078.226,
+            "end": 2079.17,
+            "duration": 0.94399999999996,
+            "enclosing_chars": 10,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 53,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            8
+          ],
+          "chars": 8,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 9,
+            "start": 308.983,
+            "end": 310.493,
+            "duration": 1.509999999999991,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 72,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            13
+          ],
+          "chars": 13,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 14,
+            "start": 431.122,
+            "end": 433.172,
+            "duration": 2.0500000000000114,
+            "enclosing_chars": 14,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 90,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            7
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 9,
+            "start": 579.284,
+            "end": 580.58,
+            "duration": 1.2960000000000491,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 112,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            17
+          ],
+          "chars": 17,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 20,
+            "start": 883.581,
+            "end": 885.705,
+            "duration": 2.1240000000000236,
+            "enclosing_chars": 20,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 113,
+      "sentence_index": 0,
+      "span_count": 2,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            24
+          ],
+          "chars": 24,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 27,
+            "start": 894.17,
+            "end": 898.0,
+            "duration": 3.830000000000041,
+            "enclosing_chars": 27,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        },
+        {
+          "range": [
+            45,
+            53
+          ],
+          "chars": 8,
+          "planning_time": {
+            "status": "exact_planning_boundaries",
+            "start_char": 45,
+            "end_char": 53,
+            "start": 900.988,
+            "end": 901.91,
+            "duration": 0.9219999999999118,
+            "enclosing_chars": 8,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 167,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            30,
+            54
+          ],
+          "chars": 24,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 30,
+            "end_char": 56,
+            "start": 1410.685,
+            "end": 1414.788,
+            "duration": 4.1030000000000655,
+            "enclosing_chars": 26,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 179,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            13,
+            37
+          ],
+          "chars": 24,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 13,
+            "end_char": 39,
+            "start": 1519.26,
+            "end": 1524.949,
+            "duration": 5.689000000000078,
+            "enclosing_chars": 26,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 197,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            22,
+            29
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 22,
+            "end_char": 31,
+            "start": 1708.004,
+            "end": 1710.246,
+            "duration": 2.242000000000189,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 198,
+      "sentence_index": 1,
+      "span_count": 2,
+      "routes": [
+        "forward",
+        "reverse_dep"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            23,
+            43
+          ],
+          "chars": 20,
+          "planning_time": {
+            "status": "exact_planning_boundaries",
+            "start_char": 23,
+            "end_char": 43,
+            "start": 1724.166,
+            "end": 1727.552,
+            "duration": 3.3859999999999673,
+            "enclosing_chars": 20,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        },
+        {
+          "range": [
+            43,
+            63
+          ],
+          "chars": 20,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 43,
+            "end_char": 65,
+            "start": 1727.552,
+            "end": 1730.777,
+            "duration": 3.2250000000001364,
+            "enclosing_chars": 22,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2018-07",
+      "segment": 299,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            28,
+            41
+          ],
+          "chars": 13,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 28,
+            "end_char": 42,
+            "start": 2486.884,
+            "end": 2488.609,
+            "duration": 1.724999999999909,
+            "enclosing_chars": 14,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2021-12",
+      "segment": 92,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            7
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 9,
+            "start": 684.921,
+            "end": 687.786,
+            "duration": 2.8649999999998954,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2021-12",
+      "segment": 141,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            3,
+            18
+          ],
+          "chars": 15,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 3,
+            "end_char": 21,
+            "start": 1113.402,
+            "end": 1115.688,
+            "duration": 2.286000000000058,
+            "enclosing_chars": 18,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2021-12",
+      "segment": 218,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            12,
+            20
+          ],
+          "chars": 8,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 12,
+            "end_char": 21,
+            "start": 1843.267,
+            "end": 1844.57,
+            "duration": 1.3029999999998836,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2021-12",
+      "segment": 315,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            16,
+            27
+          ],
+          "chars": 11,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 16,
+            "end_char": 29,
+            "start": 2616.177,
+            "end": 2617.541,
+            "duration": 1.3640000000000327,
+            "enclosing_chars": 13,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2021-12",
+      "segment": 332,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            8,
+            25
+          ],
+          "chars": 17,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 8,
+            "end_char": 27,
+            "start": 2769.196,
+            "end": 2771.34,
+            "duration": 2.144000000000233,
+            "enclosing_chars": 19,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 11,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            24,
+            35
+          ],
+          "chars": 11,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 24,
+            "end_char": 37,
+            "start": 133.364,
+            "end": 134.83,
+            "duration": 1.4660000000000082,
+            "enclosing_chars": 13,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 61,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            7
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 9,
+            "start": 576.628,
+            "end": 577.75,
+            "duration": 1.1219999999999573,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 74,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            8,
+            18
+          ],
+          "chars": 10,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 8,
+            "end_char": 19,
+            "start": 759.846,
+            "end": 761.089,
+            "duration": 1.2430000000000518,
+            "enclosing_chars": 11,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 74,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            2,
+            9
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "exact_planning_boundaries",
+            "start_char": 2,
+            "end_char": 9,
+            "start": 763.054,
+            "end": 764.338,
+            "duration": 1.2839999999999918,
+            "enclosing_chars": 7,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 126,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            7,
+            17
+          ],
+          "chars": 10,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 7,
+            "end_char": 19,
+            "start": 1424.994,
+            "end": 1426.618,
+            "duration": 1.6240000000000236,
+            "enclosing_chars": 12,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 159,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            14,
+            37
+          ],
+          "chars": 23,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 14,
+            "end_char": 38,
+            "start": 1723.418,
+            "end": 1727.289,
+            "duration": 3.8710000000000946,
+            "enclosing_chars": 24,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 169,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            10
+          ],
+          "chars": 10,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 11,
+            "start": 1800.372,
+            "end": 1802.243,
+            "duration": 1.8709999999998672,
+            "enclosing_chars": 11,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 241,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            18,
+            26
+          ],
+          "chars": 8,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 18,
+            "end_char": 28,
+            "start": 2360.687,
+            "end": 2361.929,
+            "duration": 1.2420000000001892,
+            "enclosing_chars": 10,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 242,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            11,
+            20
+          ],
+          "chars": 9,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 11,
+            "end_char": 22,
+            "start": 2366.174,
+            "end": 2367.415,
+            "duration": 1.2409999999999854,
+            "enclosing_chars": 11,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 249,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            26,
+            42
+          ],
+          "chars": 16,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 26,
+            "end_char": 44,
+            "start": 2409.588,
+            "end": 2411.913,
+            "duration": 2.324999999999818,
+            "enclosing_chars": 18,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 268,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            11
+          ],
+          "chars": 11,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 13,
+            "start": 2552.621,
+            "end": 2554.485,
+            "duration": 1.8640000000000327,
+            "enclosing_chars": 13,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 273,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            25,
+            32
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 25,
+            "end_char": 35,
+            "start": 2602.705,
+            "end": 2604.029,
+            "duration": 1.3240000000000691,
+            "enclosing_chars": 10,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 274,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            2,
+            14
+          ],
+          "chars": 12,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 2,
+            "end_char": 16,
+            "start": 2605.872,
+            "end": 2607.979,
+            "duration": 2.106999999999971,
+            "enclosing_chars": 14,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2024-12",
+      "segment": 30,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            39,
+            48
+          ],
+          "chars": 9,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 39,
+            "end_char": 49,
+            "start": 301.806,
+            "end": 303.25,
+            "duration": 1.4440000000000168,
+            "enclosing_chars": 10,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2024-12",
+      "segment": 54,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            7
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 9,
+            "start": 527.676,
+            "end": 528.78,
+            "duration": 1.1039999999999281,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2024-12",
+      "segment": 71,
+      "sentence_index": 1,
+      "span_count": 2,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            12,
+            31
+          ],
+          "chars": 19,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 12,
+            "end_char": 33,
+            "start": 838.296,
+            "end": 840.98,
+            "duration": 2.683999999999969,
+            "enclosing_chars": 21,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        },
+        {
+          "range": [
+            40,
+            60
+          ],
+          "chars": 20,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 40,
+            "end_char": 63,
+            "start": 842.682,
+            "end": 846.387,
+            "duration": 3.7049999999999272,
+            "enclosing_chars": 23,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2024-12",
+      "segment": 88,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            16,
+            25
+          ],
+          "chars": 9,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 16,
+            "end_char": 26,
+            "start": 1139.046,
+            "end": 1140.349,
+            "duration": 1.3029999999998836,
+            "enclosing_chars": 10,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2024-12",
+      "segment": 88,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            12,
+            17
+          ],
+          "chars": 5,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 12,
+            "end_char": 18,
+            "start": 1144.058,
+            "end": 1144.74,
+            "duration": 0.6820000000000164,
+            "enclosing_chars": 6,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2024-12",
+      "segment": 193,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            2,
+            8
+          ],
+          "chars": 6,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 2,
+            "end_char": 11,
+            "start": 2249.252,
+            "end": 2250.196,
+            "duration": 0.94399999999996,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-07",
+      "segment": 27,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            7
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 9,
+            "start": 199.092,
+            "end": 200.382,
+            "duration": 1.289999999999992,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-07",
+      "segment": 71,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            13,
+            21
+          ],
+          "chars": 8,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 13,
+            "end_char": 23,
+            "start": 522.285,
+            "end": 523.508,
+            "duration": 1.22300000000007,
+            "enclosing_chars": 10,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-07",
+      "segment": 76,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            7
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 9,
+            "start": 574.076,
+            "end": 575.18,
+            "duration": 1.1039999999999281,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-07",
+      "segment": 102,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            2,
+            26
+          ],
+          "chars": 24,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 2,
+            "end_char": 27,
+            "start": 747.233,
+            "end": 752.947,
+            "duration": 5.7140000000000555,
+            "enclosing_chars": 25,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-07",
+      "segment": 132,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            19,
+            42
+          ],
+          "chars": 23,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 19,
+            "end_char": 43,
+            "start": 924.104,
+            "end": 927.826,
+            "duration": 3.72199999999998,
+            "enclosing_chars": 24,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-07",
+      "segment": 149,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            8,
+            13
+          ],
+          "chars": 5,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 8,
+            "end_char": 16,
+            "start": 1107.89,
+            "end": 1108.892,
+            "duration": 1.0019999999999527,
+            "enclosing_chars": 8,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-07",
+      "segment": 204,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            9,
+            31
+          ],
+          "chars": 22,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 9,
+            "end_char": 34,
+            "start": 1698.405,
+            "end": 1701.551,
+            "duration": 3.145999999999958,
+            "enclosing_chars": 25,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 61,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            9
+          ],
+          "chars": 9,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 10,
+            "start": 415.623,
+            "end": 417.714,
+            "duration": 2.091000000000008,
+            "enclosing_chars": 10,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 71,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            7
+          ],
+          "chars": 7,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 9,
+            "start": 489.896,
+            "end": 491.02,
+            "duration": 1.1239999999999668,
+            "enclosing_chars": 9,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 88,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            17,
+            28
+          ],
+          "chars": 11,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 17,
+            "end_char": 30,
+            "start": 661.154,
+            "end": 662.3,
+            "duration": 1.1459999999999582,
+            "enclosing_chars": 13,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 121,
+      "sentence_index": 2,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            29,
+            38
+          ],
+          "chars": 9,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 29,
+            "end_char": 40,
+            "start": 1102.597,
+            "end": 1103.82,
+            "duration": 1.2229999999999563,
+            "enclosing_chars": 11,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 142,
+      "sentence_index": 0,
+      "span_count": 2,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            34,
+            44
+          ],
+          "chars": 10,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 34,
+            "end_char": 45,
+            "start": 1325.78,
+            "end": 1327.579,
+            "duration": 1.7989999999999782,
+            "enclosing_chars": 11,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        },
+        {
+          "range": [
+            45,
+            56
+          ],
+          "chars": 11,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 45,
+            "end_char": 59,
+            "start": 1327.579,
+            "end": 1329.56,
+            "duration": 1.9809999999999945,
+            "enclosing_chars": 14,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 143,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            9
+          ],
+          "chars": 9,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 10,
+            "start": 1330.085,
+            "end": 1331.217,
+            "duration": 1.1320000000000618,
+            "enclosing_chars": 10,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 152,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            29,
+            40
+          ],
+          "chars": 11,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 29,
+            "end_char": 42,
+            "start": 1394.425,
+            "end": 1395.79,
+            "duration": 1.365000000000009,
+            "enclosing_chars": 13,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 153,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            0,
+            9
+          ],
+          "chars": 9,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 0,
+            "end_char": 10,
+            "start": 1396.431,
+            "end": 1397.675,
+            "duration": 1.2439999999999145,
+            "enclosing_chars": 10,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 225,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            1,
+            12
+          ],
+          "chars": 11,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 1,
+            "end_char": 13,
+            "start": 1908.201,
+            "end": 1911.514,
+            "duration": 3.3129999999998745,
+            "enclosing_chars": 12,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 261,
+      "sentence_index": 0,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            3,
+            30
+          ],
+          "chars": 27,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 3,
+            "end_char": 31,
+            "start": 2150.4835,
+            "end": 2154.059,
+            "duration": 3.5755000000003747,
+            "enclosing_chars": 28,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    },
+    {
+      "recording": "2025-12",
+      "segment": 275,
+      "sentence_index": 1,
+      "span_count": 1,
+      "routes": [
+        "forward"
+      ],
+      "overlapping_union": [
+        {
+          "range": [
+            11,
+            26
+          ],
+          "chars": 15,
+          "planning_time": {
+            "status": "enclosing_planning_units",
+            "start_char": 11,
+            "end_char": 27,
+            "start": 2269.376,
+            "end": 2271.42,
+            "duration": 2.043999999999869,
+            "enclosing_chars": 16,
+            "description": "Saved planning endpoints, not audible speech duration; enclosing units may include characters outside the protected span."
+          }
+        }
+      ]
+    }
+  ]
+}

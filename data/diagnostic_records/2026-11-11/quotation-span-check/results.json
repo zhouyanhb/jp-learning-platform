@@ -1,0 +1,150 @@
+[
+  {
+    "recording": "2018-07",
+    "segment": 113,
+    "sentence_index": 0,
+    "offset": 45,
+    "marked": "毎日の暮らしの中で言葉で不自由を感じることはありませんが職場ではまだまだ力が足りないなぁと｜感じる場面があり日本語教室で学ぶことはたくさんあると感じています",
+    "expected_protection": true,
+    "protected": true,
+    "reference_left": 28,
+    "spans": [
+      {
+        "start": 28,
+        "end": 48,
+        "text": "職場ではまだまだ力が足りないなぁと感じる",
+        "reporter": "感じる",
+        "lemma": "感じる",
+        "relation": "advcl"
+      }
+    ]
+  },
+  {
+    "recording": "2021-12",
+    "segment": 176,
+    "sentence_index": 0,
+    "offset": 32,
+    "marked": "買い物をするときは店に行って自分の目で確かめてからしか買わないと｜言っていた 人も最近この方法を利用するようになってきたそうです",
+    "expected_protection": true,
+    "protected": true,
+    "reference_left": 0,
+    "spans": [
+      {
+        "start": 0,
+        "end": 37,
+        "text": "買い物をするときは店に行って自分の目で確かめてからしか買わないと言っていた",
+        "reporter": "言っ",
+        "lemma": "言う",
+        "relation": "ccomp"
+      }
+    ]
+  },
+  {
+    "recording": "2023-12",
+    "segment": 255,
+    "sentence_index": 0,
+    "offset": 29,
+    "marked": "一部の子供だけ舞台に上がるより、客席からみんなが声を出して｜参加できるっていうのがいいですね",
+    "expected_protection": true,
+    "protected": true,
+    "reference_left": 0,
+    "spans": [
+      {
+        "start": 0,
+        "end": 38,
+        "text": "一部の子供だけ舞台に上がるより、客席からみんなが声を出して参加できるっていう",
+        "reporter": "いう",
+        "lemma": "いう",
+        "relation": "advcl"
+      }
+    ]
+  },
+  {
+    "recording": "2025-07",
+    "segment": 186,
+    "sentence_index": 0,
+    "offset": 20,
+    "marked": "一緒に食事したり会話をする相手がいないと｜寂しいでしょうと言われることもありますが訪れる街を自分のペースで巡り美しい景色を静かに眺めていると穏やかな気分で過ごすことができるんです",
+    "expected_protection": true,
+    "protected": true,
+    "reference_left": 0,
+    "spans": [
+      {
+        "start": 0,
+        "end": 39,
+        "text": "一緒に食事したり会話をする相手がいないと寂しいでしょうと言われることもあります",
+        "reporter": "言わ",
+        "lemma": "言う",
+        "relation": "ccomp"
+      }
+    ]
+  },
+  {
+    "recording": "2024-12",
+    "segment": 70,
+    "sentence_index": 1,
+    "offset": 43,
+    "marked": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われますが｜まずは聞き手の立場に意識を向けましょう",
+    "expected_protection": false,
+    "protected": false,
+    "reference_left": 20,
+    "spans": [
+      {
+        "start": 0,
+        "end": 42,
+        "text": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われます",
+        "reporter": "言わ",
+        "lemma": "言う",
+        "relation": "advcl"
+      },
+      {
+        "start": 23,
+        "end": 42,
+        "text": "簡潔な言葉で示すべきだとよく言われます",
+        "reporter": "言わ",
+        "lemma": "言う",
+        "relation": "ccomp"
+      }
+    ]
+  },
+  {
+    "recording": "2010-07",
+    "segment": 37,
+    "sentence_index": 0,
+    "offset": 30,
+    "marked": "地震が来た時のために何かしとかなくちゃって思ってるんだけど、｜実際にどういうことをすればいいのかな",
+    "expected_protection": false,
+    "protected": false,
+    "reference_left": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "地震が来た時のために何かしとかなくちゃって思ってる",
+        "reporter": "思っ",
+        "lemma": "思う",
+        "relation": "advcl"
+      }
+    ]
+  },
+  {
+    "recording": "2025-12",
+    "segment": 101,
+    "sentence_index": 1,
+    "offset": 23,
+    "marked": "もともと将来は指導者になりたいと思っていたので｜昨年大学院に入り競技を続けながらスポーツ心理学などを学んでいました",
+    "expected_protection": false,
+    "protected": false,
+    "reference_left": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "もともと将来は指導者になりたいと思っていた",
+        "reporter": "思っ",
+        "lemma": "思う",
+        "relation": "ccomp"
+      }
+    ]
+  }
+]

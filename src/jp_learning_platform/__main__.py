@@ -161,9 +161,13 @@ def build_parser() -> ArgumentParser:
         "--enable-homophone-resolver",
         action="store_true",
         help=(
-            "Enable constrained same-reading semantic word correction with "
-            "Sudachi and a Japanese masked language model. Disabled by default."
+            "Generate same-reading candidate decisions for review without changing "
+            "transcript text. Disabled by default."
         ),
+    )
+    transcribe_parser.add_argument(
+        "--apply-homophone-corrections", action="store_true",
+        help="Experimentally apply model-selected homophone candidates to the transcript; requires --enable-homophone-resolver.",
     )
     transcribe_parser.add_argument(
         "--enable-homophone-context-probe-audit",
@@ -199,9 +203,9 @@ def build_parser() -> ArgumentParser:
             "requires --enable-homophone-resolver. off (default): not used. "
             "audit: record evidence for corrections that were already "
             "accepted, never changing the result. enforce: also generate "
-            "inflected-form candidates, require dependency support before "
-            "replacing text, and tag sentences left unresolved with "
-            "homophone_review_required. Compare against a run without it "
+            "inflected-form candidates and require dependency support for "
+            "acceptance. Replacements are only applied when "
+            "--apply-homophone-corrections is also set. Compare against a run without it "
             "in a separate output directory."
         ),
     )
@@ -258,6 +262,39 @@ def build_parser() -> ArgumentParser:
         "--reviewed-corrections", type=Path,
         help="Reviewed source-scoped correction catalog, applied before forced alignment.",
     )
+    transcribe_parser.add_argument(
+        "--reviewed-subtitle-timing", type=Path,
+        help="Reviewed cue timing catalog; applies only to matching audio and subtitle identities.",
+    )
+    automatic_tail_options = transcribe_parser.add_mutually_exclusive_group()
+    automatic_tail_options.add_argument(
+        "--automatic-subtitle-tail", action="store_true", default=True,
+        help="Extend subtitle playback into sustained low-energy gaps (on by default).",
+    )
+    automatic_tail_options.add_argument(
+        "--disable-automatic-subtitle-tail", dest="automatic_subtitle_tail", action="store_false",
+        help="Keep original subtitle endings unless changed by reviewed timing corrections.",
+    )
+    transcribe_parser.add_argument(
+        "--phonetic-shared-boundary", action="store_true",
+        help="Move clearly late shared subtitle boundaries using local MFA (off by default).",
+    )
+    transcribe_parser.add_argument(
+        "--phonetic-subtitle-tail", action="store_true",
+        help="Extend subtitle tails using agreement between two local MFA alignments (off by default).",
+    )
+    transcribe_parser.add_argument(
+        "--automatic-subtitle-onset", action="store_true",
+        help="Try earlier playback starts at separated boundaries using local MFA (off by default).",
+    )
+    transcribe_parser.add_argument(
+        "--acoustic-merge-veto", action="store_true",
+        help="Preserve cross-ASR boundaries when local speaker models agree on a handoff.",
+    )
+    transcribe_parser.add_argument(
+        "--sentence-boundary-reference", type=Path,
+        help="UTF-8 speaker-labelled reference for a single input file, used only for sentence boundaries.",
+    )
     return parser
 
 
@@ -277,6 +314,16 @@ def _write_status(output: TextIO) -> None:
 
 
 def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> int:
+    if args.automatic_subtitle_onset or args.phonetic_subtitle_tail or args.phonetic_shared_boundary:
+        from jp_learning_platform.workflow.automatic_subtitle_onset_stage import (
+            check_automatic_subtitle_onset_dependencies,
+        )
+
+        try:
+            check_automatic_subtitle_onset_dependencies()
+        except RuntimeError as error:
+            error_output.write(f"{error}\n")
+            return 1
     selectors = (args.homophone_shadow_audit_sentence, args.homophone_shadow_audit_offset,
                  args.homophone_shadow_audit_surface)
     if any(x is not None and x < 0 for x in selectors[:2]) or args.homophone_shadow_audit_surface == "":
@@ -308,6 +355,44 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
             "--homophone-dependency-mode requires --enable-homophone-resolver.\n"
         )
         return 1
+    if args.apply_homophone_corrections and not args.enable_homophone_resolver:
+        error_output.write("--apply-homophone-corrections requires --enable-homophone-resolver.\n")
+        return 1
+    if args.enable_homophone_resolver:
+        error_output.write(
+            "Homophone resolver: automatic application ENABLED (experimental); "
+            "accepted candidates are written into the transcript.\n"
+            if args.apply_homophone_corrections else
+            "Homophone resolver: review-only; candidates are recorded in the "
+            "stage artifact and the transcript is not changed. "
+            "Add --apply-homophone-corrections for the experimental automatic mode.\n"
+        )
+    acoustic_merge_veto = None
+    if args.acoustic_merge_veto:
+        from jp_learning_platform.infrastructure.acoustic_merge_veto import LocalAcousticMergeVeto
+
+        if not _morphological_analysis_enabled(args):
+            error_output.write("--acoustic-merge-veto requires morphological analysis.\n")
+            return 1
+        acoustic_merge_veto = LocalAcousticMergeVeto()
+        try:
+            acoustic_merge_veto.cache_fingerprint_identity()
+        except (ImportError, OSError, ValueError) as error:
+            error_output.write(f"Could not load local speaker model files: {error}\n")
+            return 1
+    speaker_reference_text = None
+    if args.sentence_boundary_reference is not None:
+        if not args.input_path.is_file():
+            error_output.write("--sentence-boundary-reference requires a single input file.\n")
+            return 1
+        if not _morphological_analysis_enabled(args):
+            error_output.write("--sentence-boundary-reference requires morphological analysis.\n")
+            return 1
+        try:
+            speaker_reference_text = args.sentence_boundary_reference.read_text(encoding="utf-8")
+        except (OSError, UnicodeError) as error:
+            error_output.write(f"Could not read sentence boundary reference: {error}\n")
+            return 1
     from jp_learning_platform.infrastructure.alignment_tail_repairer import AudioAlignmentTailRepairer
     writer = _build_writer(args)
     try:
@@ -333,6 +418,12 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
         aligner=_build_aligner(args),
         reviewed_corrections_json=(args.reviewed_corrections.read_text(encoding="utf-8")
                                    if args.reviewed_corrections else None),
+        reviewed_subtitle_timing_json=(args.reviewed_subtitle_timing.read_text(encoding="utf-8")
+                                      if args.reviewed_subtitle_timing else None),
+        automatic_subtitle_tail=args.automatic_subtitle_tail,
+        automatic_subtitle_onset=args.automatic_subtitle_onset,
+        phonetic_subtitle_tail=args.phonetic_subtitle_tail,
+        phonetic_shared_boundary=args.phonetic_shared_boundary,
         homophone_resolver=_build_homophone_resolver(args),
         overlap_text_cleaner=AuditableOverlapTextCleaner(
             morphological_analyzer=morphological_analyzer
@@ -343,7 +434,9 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
         transcript_anomaly_detector=ConservativeTranscriptAnomalyDetector(),
         word_normalizer=_build_word_normalizer(args, morphological_analyzer),
         sentence_boundary_resolver=JapaneseSentenceBoundaryResolver(
-            morphological_analyzer=morphological_analyzer
+            morphological_analyzer=morphological_analyzer,
+            speaker_reference_text=speaker_reference_text,
+            acoustic_merge_veto=acoustic_merge_veto,
         ),
         punctuation_restorer=(
             PauseAwareJapaneseCommaRestorer(morphological_analyzer)
@@ -457,6 +550,7 @@ def _build_homophone_resolver(args: Namespace) -> BertHomophoneResolver | None:
         independent_shadow_target_model_calls=args.homophone_shadow_audit_target_model_calls,
         syntax_verifier=syntax_verifier,
         dependency_audit_only=dependency_mode != "enforce",
+        apply_automatically=args.apply_homophone_corrections,
     )
 
 

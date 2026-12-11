@@ -1,0 +1,699 @@
+{
+  "seed": 20261110,
+  "eligible_sentences": 191,
+  "excluded_sentences": [
+    [
+      "2018-07",
+      198,
+      1
+    ],
+    [
+      "2021-12",
+      193,
+      0
+    ],
+    [
+      "2023-12",
+      113,
+      0
+    ],
+    [
+      "2024-12",
+      96,
+      0
+    ],
+    [
+      "2025-07",
+      320,
+      1
+    ],
+    [
+      "2025-12",
+      109,
+      0
+    ]
+  ],
+  "selection": "single rng; sample sorted sentences; re-sort selected; choice sorted cuts",
+  "selected": [
+    {
+      "recording": "2013-07",
+      "segment": 43,
+      "sentence_index": 0,
+      "text_sha256": "2b648eb0239cd04cf8f5afe5e5344981b3169837c10c5783a6ff281661ee9f46",
+      "offset": 17,
+      "left_export_cue_index": 213,
+      "right_export_cue_index": 214,
+      "left_end_seconds": 283.21500000000003,
+      "right_start_seconds": 283.21500000000003
+    },
+    {
+      "recording": "2013-07",
+      "segment": 87,
+      "sentence_index": 0,
+      "text_sha256": "5b24cde29a2c471713bc864655896339090fdfa96aa5dfcac1c3a87cdbd8cd89",
+      "offset": 25,
+      "left_export_cue_index": 273,
+      "right_export_cue_index": 274,
+      "left_end_seconds": 676.599,
+      "right_start_seconds": 676.599
+    },
+    {
+      "recording": "2013-07",
+      "segment": 113,
+      "sentence_index": 0,
+      "text_sha256": "c2ca245121b1a661e87bdd649b85e33e85de319018d535b42e595e600c15161c",
+      "offset": 28,
+      "left_export_cue_index": 303,
+      "right_export_cue_index": 304,
+      "left_end_seconds": 858.99,
+      "right_start_seconds": 858.99
+    },
+    {
+      "recording": "2013-07",
+      "segment": 117,
+      "sentence_index": 0,
+      "text_sha256": "056f957a3929f66c1e4097f63291836f1c3143833d89cd826e4f47ab1fe69986",
+      "offset": 13,
+      "left_export_cue_index": 309,
+      "right_export_cue_index": 310,
+      "left_end_seconds": 883.559,
+      "right_start_seconds": 883.559
+    },
+    {
+      "recording": "2013-07",
+      "segment": 152,
+      "sentence_index": 0,
+      "text_sha256": "8e001745925b7d8539559144c9019e5b7e8eb885adccd7739e60dee7ae60a1e4",
+      "offset": 21,
+      "left_export_cue_index": 349,
+      "right_export_cue_index": 350,
+      "left_end_seconds": 1118.052,
+      "right_start_seconds": 1118.052
+    },
+    {
+      "recording": "2013-07",
+      "segment": 165,
+      "sentence_index": 0,
+      "text_sha256": "f8c6a6542f8e7b0b19fce25bb73da83de69ac94e44df3152ee349ed0f426355b",
+      "offset": 20,
+      "left_export_cue_index": 366,
+      "right_export_cue_index": 367,
+      "left_end_seconds": 1220.39,
+      "right_start_seconds": 1220.39
+    },
+    {
+      "recording": "2013-07",
+      "segment": 169,
+      "sentence_index": 0,
+      "text_sha256": "5fa8af1980257764ef1e5f2bc0d70f2773762a7e9b21de4ebf749120acd9c5ce",
+      "offset": 34,
+      "left_export_cue_index": 371,
+      "right_export_cue_index": 372,
+      "left_end_seconds": 1246.091,
+      "right_start_seconds": 1246.091
+    },
+    {
+      "recording": "2018-07",
+      "segment": 106,
+      "sentence_index": 0,
+      "text_sha256": "80de20ee52c1899cac92503e492326801a67c3a0a9ce8fe4a71ea354c9e07e49",
+      "offset": 19,
+      "left_export_cue_index": 668,
+      "right_export_cue_index": 669,
+      "left_end_seconds": 788.388,
+      "right_start_seconds": 788.388
+    },
+    {
+      "recording": "2018-07",
+      "segment": 112,
+      "sentence_index": 0,
+      "text_sha256": "006d195db34619ac2e885e48ce697d8c6a9c937d426d682a68b59a8d1b98f47e",
+      "offset": 21,
+      "left_export_cue_index": 679,
+      "right_export_cue_index": 680,
+      "left_end_seconds": 886.487,
+      "right_start_seconds": 886.487
+    },
+    {
+      "recording": "2018-07",
+      "segment": 116,
+      "sentence_index": 0,
+      "text_sha256": "71664c7c75ce02bf63c62b8856def5d855dfe06ab28c6b8a87edd3dc29672030",
+      "offset": 26,
+      "left_export_cue_index": 688,
+      "right_export_cue_index": 689,
+      "left_end_seconds": 978.931,
+      "right_start_seconds": 978.931
+    },
+    {
+      "recording": "2018-07",
+      "segment": 137,
+      "sentence_index": 0,
+      "text_sha256": "69aec711cd78ff5e98528becba62ce83c0ebe1e9ea962ae4e0e39f0354b2089c",
+      "offset": 23,
+      "left_export_cue_index": 712,
+      "right_export_cue_index": 713,
+      "left_end_seconds": 1119.03475,
+      "right_start_seconds": 1119.03475
+    },
+    {
+      "recording": "2018-07",
+      "segment": 166,
+      "sentence_index": 0,
+      "text_sha256": "d0fc749134193ed1adf08ca87402f3cc0bc9d3edeeab816bfc51ae28347c3bf9",
+      "offset": 35,
+      "left_export_cue_index": 750,
+      "right_export_cue_index": 751,
+      "left_end_seconds": 1400.172,
+      "right_start_seconds": 1400.172
+    },
+    {
+      "recording": "2018-07",
+      "segment": 187,
+      "sentence_index": 0,
+      "text_sha256": "93faac4956eb98b882898688782642104377bb9b6397c2ba64c7b40627ab96dc",
+      "offset": 21,
+      "left_export_cue_index": 780,
+      "right_export_cue_index": 781,
+      "left_end_seconds": 1594.821,
+      "right_start_seconds": 1594.821
+    },
+    {
+      "recording": "2018-07",
+      "segment": 190,
+      "sentence_index": 0,
+      "text_sha256": "5e17766b3dae197a993fcd8e9cb27d924262eff8a1466c0985979c64fbb75318",
+      "offset": 30,
+      "left_export_cue_index": 786,
+      "right_export_cue_index": 787,
+      "left_end_seconds": 1629.474,
+      "right_start_seconds": 1629.474
+    },
+    {
+      "recording": "2018-07",
+      "segment": 195,
+      "sentence_index": 0,
+      "text_sha256": "66e7a841dac48583ce806bfd1eafe4f2c738b92d77c703f9de48792148e85699",
+      "offset": 17,
+      "left_export_cue_index": 793,
+      "right_export_cue_index": 794,
+      "left_end_seconds": 1691.639,
+      "right_start_seconds": 1691.639
+    },
+    {
+      "recording": "2018-07",
+      "segment": 315,
+      "sentence_index": 0,
+      "text_sha256": "516a4317cecef247666e1e69f5339aac59f039aa700aaf14c65f7d29257c59c9",
+      "offset": 22,
+      "left_export_cue_index": 946,
+      "right_export_cue_index": 947,
+      "left_end_seconds": 2619.82,
+      "right_start_seconds": 2619.82
+    },
+    {
+      "recording": "2021-12",
+      "segment": 43,
+      "sentence_index": 0,
+      "text_sha256": "d719c4c55692d86144ab24c1983025dd9c52d80f8a3b98568be976a0c77a4e29",
+      "offset": 17,
+      "left_export_cue_index": 1018,
+      "right_export_cue_index": 1019,
+      "left_end_seconds": 312.74,
+      "right_start_seconds": 312.74
+    },
+    {
+      "recording": "2021-12",
+      "segment": 70,
+      "sentence_index": 0,
+      "text_sha256": "8643cc6cb1f38eb8d832033bbce99033b2dd1f0f02cca8bb86a5e3bab6b2ff0f",
+      "offset": 23,
+      "left_export_cue_index": 1056,
+      "right_export_cue_index": 1057,
+      "left_end_seconds": 503.831,
+      "right_start_seconds": 503.831
+    },
+    {
+      "recording": "2021-12",
+      "segment": 74,
+      "sentence_index": 0,
+      "text_sha256": "b96ce889cd703c18bcd0152af18d082290ae1abdc0a6e7f8acd907e616819c57",
+      "offset": 23,
+      "left_export_cue_index": 1064,
+      "right_export_cue_index": 1065,
+      "left_end_seconds": 535.56475,
+      "right_start_seconds": 535.56475
+    },
+    {
+      "recording": "2021-12",
+      "segment": 139,
+      "sentence_index": 0,
+      "text_sha256": "c40f5e5bc9e97adceb314076bf78741f6ef9bd97fb6df0d0a2347171429a159d",
+      "offset": 27,
+      "left_export_cue_index": 1157,
+      "right_export_cue_index": 1158,
+      "left_end_seconds": 1099.201,
+      "right_start_seconds": 1099.201
+    },
+    {
+      "recording": "2021-12",
+      "segment": 167,
+      "sentence_index": 4,
+      "text_sha256": "954b0fd022e486cf457f5e1ad28e157ad75b2a5b072cb5a695668e4baf1da6fd",
+      "offset": 50,
+      "left_export_cue_index": 1201,
+      "right_export_cue_index": 1202,
+      "left_end_seconds": 1423.067,
+      "right_start_seconds": 1423.067
+    },
+    {
+      "recording": "2021-12",
+      "segment": 178,
+      "sentence_index": 0,
+      "text_sha256": "958f9050bcb4309cd275b774f2b4ba4c2b5a1db748f654a0d8cdd5fa29a7a2e9",
+      "offset": 35,
+      "left_export_cue_index": 1224,
+      "right_export_cue_index": 1225,
+      "left_end_seconds": 1588.615,
+      "right_start_seconds": 1588.615
+    },
+    {
+      "recording": "2023-12",
+      "segment": 21,
+      "sentence_index": 0,
+      "text_sha256": "1b9e1cbb80adaaf42c61cf6871d2893350bbaf066ca434e1a70308fbf2e1a6bb",
+      "offset": 38,
+      "left_export_cue_index": 1472,
+      "right_export_cue_index": 1473,
+      "left_end_seconds": 203.6215,
+      "right_start_seconds": 203.6215
+    },
+    {
+      "recording": "2023-12",
+      "segment": 27,
+      "sentence_index": 0,
+      "text_sha256": "4ee996045b1a89a84eb3c5e5c6741c5ca80d70450f0d011968146c0fe52c0a58",
+      "offset": 44,
+      "left_export_cue_index": 1480,
+      "right_export_cue_index": 1481,
+      "left_end_seconds": 244.235,
+      "right_start_seconds": 244.235
+    },
+    {
+      "recording": "2023-12",
+      "segment": 32,
+      "sentence_index": 0,
+      "text_sha256": "83978a529ba543600bfe5904d78871476bb819b0a60f417a93fc9ece6df720d7",
+      "offset": 37,
+      "left_export_cue_index": 1489,
+      "right_export_cue_index": 1490,
+      "left_end_seconds": 311.075,
+      "right_start_seconds": 311.075
+    },
+    {
+      "recording": "2023-12",
+      "segment": 68,
+      "sentence_index": 0,
+      "text_sha256": "b9b53b383275665eef75c4c92ad941eb477244ef016ee75d77f2192c35434fc0",
+      "offset": 26,
+      "left_export_cue_index": 1546,
+      "right_export_cue_index": 1547,
+      "left_end_seconds": 666.749,
+      "right_start_seconds": 666.749
+    },
+    {
+      "recording": "2023-12",
+      "segment": 82,
+      "sentence_index": 1,
+      "text_sha256": "89578243123b97efe3e9c89f4909bf2ef1248a5a3316aade11826108a10c4d7b",
+      "offset": 31,
+      "left_export_cue_index": 1572,
+      "right_export_cue_index": 1573,
+      "left_end_seconds": 882.875,
+      "right_start_seconds": 882.875
+    },
+    {
+      "recording": "2023-12",
+      "segment": 149,
+      "sentence_index": 0,
+      "text_sha256": "f7026090dad1f1e142285f359ab515f927660bffed8a1c6c5a59adf0bac758b8",
+      "offset": 19,
+      "left_export_cue_index": 1666,
+      "right_export_cue_index": 1667,
+      "left_end_seconds": 1612.04,
+      "right_start_seconds": 1612.04
+    },
+    {
+      "recording": "2023-12",
+      "segment": 243,
+      "sentence_index": 0,
+      "text_sha256": "0d034cb89cd8f0b8f8e57e958e0014a3fa52aa2f244e4e4f56c005c5fc34ed8e",
+      "offset": 13,
+      "left_export_cue_index": 1776,
+      "right_export_cue_index": 1777,
+      "left_end_seconds": 2374.047,
+      "right_start_seconds": 2374.047
+    },
+    {
+      "recording": "2023-12",
+      "segment": 265,
+      "sentence_index": 0,
+      "text_sha256": "e285dbdcd66e38ecad8108275224c831e66947828eafabd5317233e2b0d401dd",
+      "offset": 29,
+      "left_export_cue_index": 1807,
+      "right_export_cue_index": 1808,
+      "left_end_seconds": 2530.684,
+      "right_start_seconds": 2530.684
+    },
+    {
+      "recording": "2024-12",
+      "segment": 32,
+      "sentence_index": 0,
+      "text_sha256": "93c9d2f9acc5c60e7139c8f1dc96db438f9bfeb0fb2abd0c57548f3770842365",
+      "offset": 46,
+      "left_export_cue_index": 1889,
+      "right_export_cue_index": 1890,
+      "left_end_seconds": 317.348,
+      "right_start_seconds": 317.348
+    },
+    {
+      "recording": "2024-12",
+      "segment": 40,
+      "sentence_index": 0,
+      "text_sha256": "b443b93bf0a1df1ed41ee740596c7b487eb74ce7784c103d04b5c59eeb065a12",
+      "offset": 28,
+      "left_export_cue_index": 1902,
+      "right_export_cue_index": 1903,
+      "left_end_seconds": 389.615,
+      "right_start_seconds": 389.615
+    },
+    {
+      "recording": "2024-12",
+      "segment": 71,
+      "sentence_index": 1,
+      "text_sha256": "6bd02ed1f57b596124e8497d6c200c454efc557a2f89a61b15af1273be6e2ab8",
+      "offset": 35,
+      "left_export_cue_index": 1965,
+      "right_export_cue_index": 1966,
+      "left_end_seconds": 840.995,
+      "right_start_seconds": 840.995
+    },
+    {
+      "recording": "2024-12",
+      "segment": 75,
+      "sentence_index": 0,
+      "text_sha256": "cebcd9c3e072b887ebfe5cf6d0a8840256d34813084c9c32312498906b3714f8",
+      "offset": 24,
+      "left_export_cue_index": 1977,
+      "right_export_cue_index": 1978,
+      "left_end_seconds": 934.75,
+      "right_start_seconds": 934.75
+    },
+    {
+      "recording": "2024-12",
+      "segment": 105,
+      "sentence_index": 0,
+      "text_sha256": "669ae06b005bf9d58dc668a4325a28c03f7c6b26b066384b261eef412be3e520",
+      "offset": 26,
+      "left_export_cue_index": 2037,
+      "right_export_cue_index": 2038,
+      "left_end_seconds": 1376.731,
+      "right_start_seconds": 1376.731
+    },
+    {
+      "recording": "2024-12",
+      "segment": 106,
+      "sentence_index": 0,
+      "text_sha256": "15b96cadd063851565b42ed0d6bce8bfb9c8d70abe1911ec53306ad4033ea47c",
+      "offset": 35,
+      "left_export_cue_index": 2039,
+      "right_export_cue_index": 2040,
+      "left_end_seconds": 1387.59,
+      "right_start_seconds": 1387.59
+    },
+    {
+      "recording": "2024-12",
+      "segment": 115,
+      "sentence_index": 0,
+      "text_sha256": "91f78b9252ef5020dd0882b17e4243986a3f2a9a38451dfdabbcb9d72c0f2428",
+      "offset": 28,
+      "left_export_cue_index": 2049,
+      "right_export_cue_index": 2050,
+      "left_end_seconds": 1462.478,
+      "right_start_seconds": 1462.478
+    },
+    {
+      "recording": "2024-12",
+      "segment": 117,
+      "sentence_index": 0,
+      "text_sha256": "4542b88fa7d31ca3b1520785e3e3a91318f52d441225aaa98c3b58b10723eff0",
+      "offset": 33,
+      "left_export_cue_index": 2054,
+      "right_export_cue_index": 2055,
+      "left_end_seconds": 1490.778,
+      "right_start_seconds": 1490.778
+    },
+    {
+      "recording": "2024-12",
+      "segment": 135,
+      "sentence_index": 1,
+      "text_sha256": "78bcda9817342e07523982755f1c67c663adece8b650fb199fbba8b04a9ac254",
+      "offset": 20,
+      "left_export_cue_index": 2080,
+      "right_export_cue_index": 2081,
+      "left_end_seconds": 1670.6950000000002,
+      "right_start_seconds": 1670.6950000000002
+    },
+    {
+      "recording": "2025-07",
+      "segment": 32,
+      "sentence_index": 0,
+      "text_sha256": "ec02628a72e8d10354da11ce34d4b611af6765f6f20f2585c8b9c4426e8926d0",
+      "offset": 67,
+      "left_export_cue_index": 2261,
+      "right_export_cue_index": 2262,
+      "left_end_seconds": 228.625,
+      "right_start_seconds": 228.625
+    },
+    {
+      "recording": "2025-07",
+      "segment": 56,
+      "sentence_index": 0,
+      "text_sha256": "46928b1a3add85b2be4e13b39aa0b5bf4b4ea8b7898d93fb8e6f4f45bd8d7a36",
+      "offset": 34,
+      "left_export_cue_index": 2297,
+      "right_export_cue_index": 2298,
+      "left_end_seconds": 389.2555,
+      "right_start_seconds": 389.2555
+    },
+    {
+      "recording": "2025-07",
+      "segment": 132,
+      "sentence_index": 0,
+      "text_sha256": "3c81f15c697747c3e78c31a1d735b780b83eb3cab4ed70883777a93e47a7f8e7",
+      "offset": 19,
+      "left_export_cue_index": 2393,
+      "right_export_cue_index": 2394,
+      "left_end_seconds": 924.104,
+      "right_start_seconds": 924.104
+    },
+    {
+      "recording": "2025-07",
+      "segment": 150,
+      "sentence_index": 0,
+      "text_sha256": "f55e6e95479aea1548d6482d361743941c886e70e6f6bc746c52f25d7f228f10",
+      "offset": 24,
+      "left_export_cue_index": 2423,
+      "right_export_cue_index": 2424,
+      "left_end_seconds": 1117.22,
+      "right_start_seconds": 1117.22
+    },
+    {
+      "recording": "2025-07",
+      "segment": 157,
+      "sentence_index": 1,
+      "text_sha256": "5e7a568339be7ee42585cacff11d8cf15ce7f5d36502c1757ca278ba40f414dd",
+      "offset": 24,
+      "left_export_cue_index": 2432,
+      "right_export_cue_index": 2433,
+      "left_end_seconds": 1147.5615,
+      "right_start_seconds": 1147.5615
+    },
+    {
+      "recording": "2025-07",
+      "segment": 198,
+      "sentence_index": 0,
+      "text_sha256": "cb4f23561d795e46fe96910c75ac814dc53d5943a9e0f292633616a2615354e9",
+      "offset": 51,
+      "left_export_cue_index": 2505,
+      "right_export_cue_index": 2506,
+      "left_end_seconds": 1633.583,
+      "right_start_seconds": 1633.583
+    },
+    {
+      "recording": "2025-12",
+      "segment": 11,
+      "sentence_index": 1,
+      "text_sha256": "b9fbf3c30d1fb2a5f46fab6af3882266a3e50fcf4634d428a0dff770dda7c88c",
+      "offset": 9,
+      "left_export_cue_index": 2689,
+      "right_export_cue_index": 2690,
+      "left_end_seconds": 76.205,
+      "right_start_seconds": 76.205
+    },
+    {
+      "recording": "2025-12",
+      "segment": 27,
+      "sentence_index": 0,
+      "text_sha256": "9120219c3ebf9c6bcb019933c97601153a9bd7f07481dad9042dd3ba6b86b5c6",
+      "offset": 10,
+      "left_export_cue_index": 2715,
+      "right_export_cue_index": 2716,
+      "left_end_seconds": 191.106,
+      "right_start_seconds": 191.106
+    },
+    {
+      "recording": "2025-12",
+      "segment": 37,
+      "sentence_index": 1,
+      "text_sha256": "e8e039e8114db8bcbbb534ca72df490723867c090f67f056199b111a4c4e7666",
+      "offset": 40,
+      "left_export_cue_index": 2731,
+      "right_export_cue_index": 2732,
+      "left_end_seconds": 278.79,
+      "right_start_seconds": 278.79
+    },
+    {
+      "recording": "2025-12",
+      "segment": 54,
+      "sentence_index": 0,
+      "text_sha256": "a6dd4d86e484c6fab212d7ce081649ae8bf9c4866a96eecbd85ef2195bda196e",
+      "offset": 36,
+      "left_export_cue_index": 2749,
+      "right_export_cue_index": 2750,
+      "left_end_seconds": 363.594,
+      "right_start_seconds": 363.594
+    },
+    {
+      "recording": "2025-12",
+      "segment": 101,
+      "sentence_index": 1,
+      "text_sha256": "468757af994ff1a01c0a0fba81ce63197fda99287af19e470e0ea0e8e281f95e",
+      "offset": 23,
+      "left_export_cue_index": 2815,
+      "right_export_cue_index": 2816,
+      "left_end_seconds": 771.597,
+      "right_start_seconds": 771.597
+    },
+    {
+      "recording": "2025-12",
+      "segment": 101,
+      "sentence_index": 3,
+      "text_sha256": "f1e5e668fe2668de09615852d9f4883d708bc3e95f191a44f3327dec21c7e507",
+      "offset": 41,
+      "left_export_cue_index": 2818,
+      "right_export_cue_index": 2819,
+      "left_end_seconds": 789.974,
+      "right_start_seconds": 789.974
+    },
+    {
+      "recording": "2025-12",
+      "segment": 118,
+      "sentence_index": 0,
+      "text_sha256": "03aaa1a32a8ff1ae299872a30108bff2742346f86d2e989b91e2048cc630d7fb",
+      "offset": 16,
+      "left_export_cue_index": 2855,
+      "right_export_cue_index": 2856,
+      "left_end_seconds": 1022.94,
+      "right_start_seconds": 1022.94
+    },
+    {
+      "recording": "2025-12",
+      "segment": 121,
+      "sentence_index": 1,
+      "text_sha256": "8c134e01c5c1a023da22cbd1b8bdb2de7476af25b5aedf329c82d03f1e8efef0",
+      "offset": 34,
+      "left_export_cue_index": 2862,
+      "right_export_cue_index": 2863,
+      "left_end_seconds": 1094.935,
+      "right_start_seconds": 1094.935
+    },
+    {
+      "recording": "2025-12",
+      "segment": 142,
+      "sentence_index": 0,
+      "text_sha256": "3cb40c3a8fe2b5f8acae79ad9fe0970cd9ff8a7643470ce2ca2622f60f50800c",
+      "offset": 34,
+      "left_export_cue_index": 2898,
+      "right_export_cue_index": 2899,
+      "left_end_seconds": 1325.78,
+      "right_start_seconds": 1325.78
+    },
+    {
+      "recording": "2025-12",
+      "segment": 155,
+      "sentence_index": 1,
+      "text_sha256": "ffe65eb89044de95569c8dbc95d4d1c4e770469866a933941657a39b030833c2",
+      "offset": 33,
+      "left_export_cue_index": 2914,
+      "right_export_cue_index": 2915,
+      "left_end_seconds": 1418.43,
+      "right_start_seconds": 1418.43
+    },
+    {
+      "recording": "2025-12",
+      "segment": 174,
+      "sentence_index": 1,
+      "text_sha256": "92b0f01bf3c05ceb641c5242659fe3e3f807a5a3383a3faa6cf783a0b9ce1a11",
+      "offset": 15,
+      "left_export_cue_index": 2943,
+      "right_export_cue_index": 2944,
+      "left_end_seconds": 1595.094,
+      "right_start_seconds": 1595.094
+    },
+    {
+      "recording": "2025-12",
+      "segment": 268,
+      "sentence_index": 0,
+      "text_sha256": "54c9d9bb1086e00915abeb983d0086f3a8e96334efdd95fbc49397e64ccbb8ea",
+      "offset": 14,
+      "left_export_cue_index": 3052,
+      "right_export_cue_index": 3053,
+      "left_end_seconds": 2200.167,
+      "right_start_seconds": 2200.167
+    },
+    {
+      "recording": "2025-12",
+      "segment": 273,
+      "sentence_index": 1,
+      "text_sha256": "4fc5fc868f696674883e62bbadc9a2b15c917d7b90df5714069f290e8b21be8f",
+      "offset": 34,
+      "left_export_cue_index": 3060,
+      "right_export_cue_index": 3061,
+      "left_end_seconds": 2244.5950000000003,
+      "right_start_seconds": 2244.5950000000003
+    },
+    {
+      "recording": "2025-12",
+      "segment": 275,
+      "sentence_index": 1,
+      "text_sha256": "184e17367b693af47f8c30c13cc392ef6ecd0a776db13bdb747555ef08da925b",
+      "offset": 39,
+      "left_export_cue_index": 3066,
+      "right_export_cue_index": 3067,
+      "left_end_seconds": 2274.142,
+      "right_start_seconds": 2274.142
+    },
+    {
+      "recording": "2025-12",
+      "segment": 282,
+      "sentence_index": 0,
+      "text_sha256": "7b1a0b7ce7b134ae717b0a3e8da7757c43b4674ec5c6af0a6d6df858a67a37b5",
+      "offset": 34,
+      "left_export_cue_index": 3077,
+      "right_export_cue_index": 3078,
+      "left_end_seconds": 2313.165,
+      "right_start_seconds": 2313.165
+    }
+  ]
+}

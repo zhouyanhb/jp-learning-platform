@@ -1,0 +1,53 @@
+{
+  "checked_date": "2026-11-10",
+  "files": [
+    {
+      "source": "Kaikki zhwiktionary raw",
+      "filename": "raw-wiktextract-data.jsonl.gz",
+      "version": "zhwiktionary dump2026-11-01 / extraction2026-11-02; mutable URL",
+      "bytes": 240275899,
+      "sha256": null,
+      "subset": "all languages; Japanese must be filtered after download",
+      "deprecated": false,
+      "page": "https://kaikki.org/zhwiktionary/rawdata.html",
+      "url": "https://kaikki.org/zhwiktionary/raw-wiktextract-data.jsonl.gz"
+    },
+    {
+      "source": "Kaikki zhwiktionary 日语",
+      "filename": "kaikki.org-dictionary-日语.jsonl",
+      "version": "dump2026-11-01 / extraction2026-11-02; mutable URL",
+      "bytes": 36216746,
+      "sha256": null,
+      "subset": "Japanese display-language group 日语; not complete combined Japanese corpus",
+      "deprecated": true,
+      "page": "https://kaikki.org/zhwiktionary/%E6%97%A5%E8%AF%AD/index.html",
+      "url": "https://kaikki.org/zhwiktionary/%E6%97%A5%E8%AF%AD/kaikki.org-dictionary-%E6%97%A5%E8%AF%AD.jsonl"
+    },
+    {
+      "source": "Kaikki zhwiktionary 日語",
+      "filename": "kaikki.org-dictionary-日語.jsonl",
+      "version": "dump2026-11-01 / extraction2026-11-02; mutable URL",
+      "bytes": 90547237,
+      "sha256": null,
+      "subset": "Japanese display-language group 日語; overlaps with other display-language group unknown",
+      "deprecated": true,
+      "page": "https://kaikki.org/zhwiktionary/%E6%97%A5%E8%AA%9E/index.html",
+      "url": "https://kaikki.org/zhwiktionary/%E6%97%A5%E8%AA%9E/kaikki.org-dictionary-%E6%97%A5%E8%AA%9E.jsonl"
+    },
+    {
+      "source": "Jitendex Chinese community release",
+      "filename": "jitendex-yomitan-zh-full-review-dedup-20260927.zip",
+      "version": "v2026.08.11-zh.4; released2026-09-27; upstreamJitendex2026-08-11",
+      "bytes": 36703585,
+      "sha256": "9872fc32d05e3f7ea9b5b70a253610e49d99b6eef7db519b96faad1bbec2b678",
+      "subset": "Japanese dictionary with community machine-translated Chinese; actual internal structure not opened",
+      "page": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/download/v2026.08.11-zh.4/jitendex-yomitan-zh-full-review-dedup-20260927.zip"
+    }
+  ],
+  "scope": "Pages, release API, HTTP HEAD, and225-byte published checksum text only. No dictionary payload downloaded.",
+  "kaikki_checksum": "Not found in reviewed pages/HEAD; ETag not treated as SHA256. A locally computed digest after future download would not independently verify upstream authenticity.",
+  "optional_audit_zip_bytes": 7972139,
+  "optional_audit_zip_name": "jitendex-zh-review-details-20260927.zip",
+  "optional_audit_zip_sha256": "944c632bed454039f6b578efe1bae527e71edb736bc71e06a21d80d0817f41c9"
+}

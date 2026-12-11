@@ -250,6 +250,10 @@ deterministically extracted audio identity before starting new model work.
 - [x] Investigate two conjunctive-tail merge errors against recorded same-speaker
   continuations; preserve unresolved cases and controls as regression fixtures.
 
+- [x] Separate the two reference-labelled conjunctive-turn examples through
+  final JSON/SRT while preserving recorded same-speaker continuation controls;
+  speaker identity and acoustic boundary accuracy remain independent work.
+
 - [x] Narrow expected-failure handling and unify quotation tracking in speaker
   reference audits; preserve unresolved cross-speaker cases as known limitations.
 
@@ -263,6 +267,12 @@ deterministically extracted audio identity before starting new model work.
 
 - [x] Small-scale exploratory measurement of candidate pre-ranking
 
+- [x] Audit cue timing coverage against mapped learning words, including
+  cross-cue endpoints and explicitly unchecked data; keep audio verification separate.
+
+- [x] Avoid hard duration truncation of text-bearing cues; prefer supported
+  cuts and retain long aligned spans as auditable timing candidates.
+
 - [x] Prepare a 24-target shadow-audit sample and candidate review worksheet
 
 - [ ] Obtain human labels for the sample and measure coverage, disagreements,
@@ -275,6 +285,67 @@ deterministically extracted audio identity before starting new model work.
   decision chain before enabling automatic dependency-based replacements.
 
 - [ ] Validate naturally occurring cross-cue learning words and improve
-  evidence-backed speaker attribution and dictionary lookup. Speaker evidence
-  needs reviewed same-speaker, short-response, overlap and unknown cases before
-  use in sentence reconstruction or subtitle merging.
+  evidence-backed speaker attribution and dictionary lookup. Speaker identity
+  methods remain offline: contextual ECAPA gate stopped at 29.2% development
+  coverage, so the new gate is not integrated and role-purity expansion is
+  paused. Any future proposal requires a new preregistered cross-recording
+  evaluation; see docs/speaker-identity-evidence-trials-2026-12-01.md.
+
+
+## Current quality-repair scope (2026-11-08)
+
+- [x] Reproduce and preserve dependency-confirmed grammatical continuation across sentence
+  resolution using 2010-07 development evidence and independent language
+  controls; verify downstream JSON/SRT and source intervals. Do not use
+  2010-12 descriptive observations to design or tune the fix.
+- [x] Separately preserve necessary modifier/head connections in display
+  planning, with legal-clause and complete-short-sentence controls.
+
+Stop additional 2010-12 manual review at 75 labelled / 88 unlabelled cues;
+no full-range pass claim. General automatic audio-boundary repair and new
+speaker-turn conditions remain unvalidated and outside this narrow change.
+See docs/subtitle-quality-repair-scope-2026-11-08.md for completion/stop criteria.
+
+Grammar continuation implementation: 287 related regressions passed; recorded
+July replay changes only the target grouping. Raw word times unchanged; final
+cue loses the old short-fragment padding, so playback precision remains
+unverified. Modifier/head display planning is completed below.
+
+Display modifier-frame implementation: 335 relevant tests pass; July-2010
+replay keeps sentence payloads and outer timing unchanged and moves only the
+target cut between enumeration items. Acoustic precision remains unverified.
+Both bounded text-grouping items are complete; no additional human audit.
+
+
+## Audio boundary decision (2026-11-08)
+
+- [x] Finish one bounded joint-context experiment using eight already reviewed
+  development cases and explicit stop conditions. Result: reject this route;
+  three normal controls selected, one clipped case moved far from its reviewed
+  endpoint. No parameter rescue, production time changes or more listening.
+- [ ] General precise playback-boundary repair remains unresolved and is not
+  approved for automatic application. Any new approach needs a distinct
+  evidence source and separately bounded validation scope.
+
+See docs/audio-boundary-bounded-scope-2026-11-08.md.
+
+## Short-piece development diagnosis (2026-11-08)
+
+- [x] Freeze eight-recording scope, classification/use limits and input/code identities before running; exclude Dec-2010 and batch-only unexplored materials.
+- [x] Run current/default builder single-term ablation:2886 sentences,0 harness mismatches,5 changed sentences; record not-planned branches and July-2010 first15m coverage.
+- [x] Text/dependency A/B review before key disclosure; keep uncertainty and known-target recognition. Ten boundary events; no audio tasks or quality rates.
+
+Do not delete the global short-character penalty or tune on this batch. Any structure-specific follow-up is only a candidate requiring separately scoped independent validation. No production rules/weights changed. See docs/display-short-piece-ablation-results-2026-11-08.md.
+
+## Character-limit experiment preflight (2026-11-08)
+
+- [x] Read-only check of the v3 admission requirements against existing helper return values.
+- Stop: existing evidence cannot certify all necessary-connection-safe alternatives or independent-expression boundaries. No new judgment rules, ablation, parsing/audio, or listening tasks. The general soft character/duration target is still unresolved, not implemented or rejected globally. See docs/char-limit-relaxation-preflight-2026-11-08.md.
+
+## Subtitle-builder cache dependencies (2026-11-08)
+
+- [x] Declare current active module-level builder helpers and invoked default parser/audio-detection dependencies; exclude inactive legacy helpers.
+- [x] Verify actual disk-cache prefix reuse, suffix recomputation and changed SRT under a test-only helper mutation; verify shared dependencies invalidate earlier true consumers.
+- [x] 246 related tests pass; non-cache output logic and existing delivery hashes unchanged. No recordings, thresholds or listening.
+
+This closes the builder-scoped cache task. Other components and mutable/native environments are not a blanket audited dependency graph. See docs/subtitle-builder-stage.md.

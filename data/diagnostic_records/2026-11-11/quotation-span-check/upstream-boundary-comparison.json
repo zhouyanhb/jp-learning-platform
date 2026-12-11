@@ -1,0 +1,103 @@
+{
+  "historical_spans": [
+    {
+      "start": 2,
+      "end": 18,
+      "text": "駅に近い方が来やすいと思いまして"
+    },
+    {
+      "start": 0,
+      "end": 57,
+      "text": "はい駅に近い方が来やすいと思いましてそれはいいんですが駐車場が子供連れだと車で来ようとする人も少なくないと思います"
+    }
+  ],
+  "resolved_sentences": [
+    "はい駅に近い方が来やすいと思いまして",
+    "それはいいんですが駐車場が子供連れだと車で来ようとする人も少なくないと思いますよ"
+  ],
+  "resolved_spans_in_original_coordinates": [
+    {
+      "start": 2,
+      "end": 18,
+      "text": "駅に近い方が来やすいと思いまして"
+    },
+    {
+      "start": 18,
+      "end": 57,
+      "text": "それはいいんですが駐車場が子供連れだと車で来ようとする人も少なくないと思います"
+    }
+  ],
+  "turn_offset": 18,
+  "controls": [
+    {
+      "recording": "2018-07",
+      "segment": 113,
+      "offset": 45,
+      "protected": true,
+      "spans": [
+        {
+          "start": 28,
+          "end": 48,
+          "text": "職場ではまだまだ力が足りないなぁと感じる"
+        }
+      ]
+    },
+    {
+      "recording": "2021-12",
+      "segment": 176,
+      "offset": 32,
+      "protected": true,
+      "spans": [
+        {
+          "start": 0,
+          "end": 37,
+          "text": "買い物をするときは店に行って自分の目で確かめてからしか買わないと言っていた"
+        }
+      ]
+    },
+    {
+      "recording": "2023-12",
+      "segment": 255,
+      "offset": 29,
+      "protected": true,
+      "spans": [
+        {
+          "start": 0,
+          "end": 38,
+          "text": "一部の子供だけ舞台に上がるより、客席からみんなが声を出して参加できるっていう"
+        }
+      ]
+    },
+    {
+      "recording": "2025-07",
+      "segment": 186,
+      "offset": 20,
+      "protected": true,
+      "spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "text": "一緒に食事したり会話をする相手がいないと寂しいでしょうと言われる"
+        }
+      ]
+    },
+    {
+      "recording": "2024-12",
+      "segment": 70,
+      "offset": 43,
+      "protected": false,
+      "spans": [
+        {
+          "start": 0,
+          "end": 42,
+          "text": "資料を作るときは大きめの文字にするとか、内容は簡潔な言葉で示すべきだとよく言われます"
+        },
+        {
+          "start": 23,
+          "end": 42,
+          "text": "簡潔な言葉で示すべきだとよく言われます"
+        }
+      ]
+    }
+  ]
+}

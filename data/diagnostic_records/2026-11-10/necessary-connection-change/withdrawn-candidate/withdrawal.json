@@ -1,0 +1,31 @@
+{
+  "status": "withdrawn_from_normal_execution_archived_not_accepted",
+  "archived_files": [
+    {
+      "original_path": "src/jp_learning_platform/infrastructure/word_subtitle_builder.py",
+      "archived_path": "data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/builder-candidate.py",
+      "sha256": "42b5a4e315760a4f99212f11b3f8e97d73bc16c59d2960aece98b852270da8e4"
+    },
+    {
+      "original_path": "tests/test_necessary_nominal_connections.py",
+      "archived_path": "data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/candidate-tests.py",
+      "sha256": "3ec2157cb30e989508c5d79dab878dc527c062a6acafe6de6e07c7e6ef48609b"
+    },
+    {
+      "original_path": "data/subtitle_display_regressions/necessary_connection_controls.json",
+      "archived_path": "data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/candidate-controls.json",
+      "sha256": "14dab9752b316eb3ec4fd55d3aa684c1a08ce35f544e4277f3454d67dd544fb6"
+    }
+  ],
+  "restored_builder_sha256": "05aff9b5bc2307e599066582481ae1956b4fccfa709abeafc4e8386861ab6d4c",
+  "baseline": "This round saved builder-before.py, not Git HEAD",
+  "candidate_active_tests_removed": true,
+  "other_worktree_files_reset": false,
+  "final_outputs_regenerated": false,
+  "restored_related_tests": {
+    "passed": 136,
+    "failed": 0,
+    "full_suite": false
+  },
+  "candidate_test_cases_archived_not_skipped": true
+}

@@ -412,6 +412,7 @@ def test_runner_reuses_complete_result_for_identical_audio_and_configuration(
     normalizer = RecordingAudioNormalizer(requests=[])
     reporter = RecordingProgressReporter(events=[])
     runner = SubtitlePipelineRunner(
+        automatic_subtitle_tail=False,
         audio_loader=AudioLoader(),
         transcriber=transcriber,
         builder=WordSubtitleBuilder(),
@@ -752,6 +753,7 @@ def test_subtitle_pipeline_runner_records_progress_and_stage_artifacts(
         "07_build.json",
         "08_merge.json",
         "09_readability.json",
+        "09_auto_subtitle_tail.json",
         "10_validate.json",
         "11_write.json",
     )
@@ -772,6 +774,7 @@ def test_subtitle_pipeline_runner_records_progress_and_stage_artifacts(
         "subtitle-builder",
         "subtitle-merger",
         "readability-optimizer",
+        "automatic-subtitle-tail",
         "subtitle-validator",
         "subtitle-writer",
         "pipeline-total",
@@ -780,6 +783,23 @@ def test_subtitle_pipeline_runner_records_progress_and_stage_artifacts(
     assert reporter.events[-1].status.value == "succeeded"
     assert all(event.file_index == 1 for event in reporter.events)
     assert all(event.file_total == 1 for event in reporter.events)
+
+
+def test_transcribe_defaults_to_automatic_tail_and_can_disable_it() -> None:
+    from jp_learning_platform.__main__ import build_parser
+
+    parser = build_parser()
+    assert parser.parse_args(["transcribe", "lesson.mp4"]).automatic_subtitle_tail
+    assert parser.parse_args(
+        ["transcribe", "lesson.mp4", "--automatic-subtitle-tail"]
+    ).automatic_subtitle_tail
+    assert not parser.parse_args(
+        ["transcribe", "lesson.mp4", "--disable-automatic-subtitle-tail"]
+    ).automatic_subtitle_tail
+    assert not parser.parse_args(["transcribe", "lesson.mp4"]).automatic_subtitle_onset
+    assert parser.parse_args(
+        ["transcribe", "lesson.mp4", "--automatic-subtitle-onset"]
+    ).automatic_subtitle_onset
 
 
 def test_runner_reports_alignment_phase_timings(tmp_path: Path) -> None:
@@ -860,6 +880,7 @@ def test_runner_extracts_and_reuses_video_audio_before_transcription(
     reporter = RecordingProgressReporter(events=[])
     artifact_store = StageArtifactStore(root_directory=output_directory / ".work")
     runner = SubtitlePipelineRunner(
+        automatic_subtitle_tail=False,
         audio_loader=AudioLoader(),
         transcriber=transcriber,
         builder=WordSubtitleBuilder(),
@@ -908,6 +929,7 @@ def test_runner_reuses_audio_stage_result_across_different_videos(
     extractor = ExtractingAudioNormalizer(requests=[])
     reporter = RecordingProgressReporter(events=[])
     runner = SubtitlePipelineRunner(
+        automatic_subtitle_tail=False,
         audio_loader=AudioLoader(),
         transcriber=transcriber,
         builder=WordSubtitleBuilder(),
@@ -997,3 +1019,133 @@ def test_shadow_selection_failure_does_not_change_final_subtitle(tmp_path, monke
     assert after['independent_shadow_audit']['error']['type'] == 'ShadowSelectionError'
     assert {k: v for k, v in after.items() if k != 'independent_shadow_audit'} == before
     assert 'selection_error' in caplog.text
+
+
+@pytest.mark.parametrize('video', [False, True])
+def test_reviewed_timing_warnings_repeat_even_when_prefix_is_cached(tmp_path, caplog, video):
+    source = tmp_path / ('lesson.mp4' if video else 'lesson.mp3')
+    source.write_bytes(b'audio')
+    output = tmp_path / 'output'
+    transcriber = FakeTranscriber(requests=[])
+    extractor = ExtractingAudioNormalizer(requests=[]) if video else None
+    catalog = json.dumps({'version': 1, 'recordings': [
+        {'filename': 'elsewhere.mp3', 'sha256': 'a' * 64, 'corrections': []}]})
+    runner = SubtitlePipelineRunner(audio_loader=AudioLoader(), transcriber=transcriber,
+        builder=WordSubtitleBuilder(), writer=SrtSubtitleWriter(output_directory=output),
+        cache=LocalPipelineContextCache(output / '.cache'), audio_normalizer=extractor,
+        reviewed_subtitle_timing_json=catalog)
+    request = SubtitlePipelineRequest(source, output)
+    runner.run(request)
+    assert 'audio_not_in_catalog' in caplog.text
+    caplog.clear()
+    runner.run(request)
+    assert 'audio_not_in_catalog' in caplog.text
+    assert len(transcriber.requests) == 1
+
+
+def test_video_catalog_hash_is_not_silently_applied_to_extracted_audio(tmp_path, caplog):
+    import hashlib
+    video = tmp_path / 'lesson.mp4'
+    video.write_bytes(b'video with audio')
+    output = tmp_path / 'output'
+    catalog = json.dumps({'version': 1, 'recordings': [{
+        'filename': video.name, 'sha256': hashlib.sha256(video.read_bytes()).hexdigest(),
+        'corrections': [{'text': 'lessonです。', 'original_start_seconds': 0.,
+                         'original_end_seconds': 1.1, 'reviewed_end_seconds': .9}]}]})
+    runner = SubtitlePipelineRunner(audio_loader=AudioLoader(), transcriber=FakeTranscriber(requests=[]),
+        builder=WordSubtitleBuilder(), writer=SrtSubtitleWriter(output_directory=output),
+        audio_normalizer=ExtractingAudioNormalizer(requests=[]), reviewed_subtitle_timing_json=catalog)
+    runner.run(SubtitlePipelineRequest(video, output))
+    assert 'audio_not_in_catalog' in caplog.text
+    assert '00:00:01,100' in (output / 'lesson.srt').read_text()
+
+
+def test_homophone_application_mode_reuses_prefix_in_real_cache_runner(tmp_path):
+    @dataclass
+    class ModeResolver:
+        apply_automatically: bool
+        requests: list
+
+        def resolve(self, request):
+            self.requests.append(request)
+            return HomophoneResolution(source_path=request.source_path, segments=request.segments)
+
+    audio = tmp_path / 'lesson.mp3'
+    _write_audio(audio)
+    output = tmp_path / 'output'
+    cache = LocalPipelineContextCache(output / '.cache')
+    transcriber = FakeTranscriber(requests=[])
+    aligner = RecordingAligner(requests=[])
+    optimizer = RecordingOptimizer(requests=[])
+    first, second = ModeResolver(False, []), ModeResolver(True, [])
+    def run(resolver):
+        SubtitlePipelineRunner(audio_loader=AudioLoader(), transcriber=transcriber,
+            aligner=aligner, builder=WordSubtitleBuilder(), writer=SrtSubtitleWriter(output),
+            homophone_resolver=resolver, optimizer=optimizer, cache=cache).run(
+                SubtitlePipelineRequest(input_path=audio, output_directory=output))
+    run(first)
+    run(first)
+    assert len(first.requests) == 1
+    assert len(optimizer.requests) == 1
+    run(second)
+    assert len(second.requests) == 1
+    assert len(optimizer.requests) == 2
+    assert len(transcriber.requests) == len(aligner.requests) == 1
+    run(second)
+    assert len(second.requests) == 1
+    assert len(optimizer.requests) == 2
+
+
+def test_builder_helper_change_reuses_prefix_and_rebuilds_suffix_in_real_cache(tmp_path, monkeypatch):
+    """A helper-only edit must reach the exported SRT, not leave a stale hit."""
+    from dataclasses import replace
+    from jp_learning_platform.infrastructure import word_subtitle_builder as rules
+
+    built = []
+
+    class RecordingBuilder(WordSubtitleBuilder):
+        def build(self, request):
+            built.append(request)
+            return super().build(request)
+
+    audio = tmp_path/'lesson.mp3'
+    _write_audio(audio)
+    output = tmp_path/'output'
+    transcriber = FakeTranscriber(requests=[])
+    aligner = RecordingAligner(requests=[])
+    normalizer = RecordingWordNormalizer(requests=[])
+    merger = RecordingMerger(requests=[])
+    optimizer = RecordingOptimizer(requests=[])
+    validator = RecordingValidator(requests=[])
+    runner = SubtitlePipelineRunner(
+        automatic_subtitle_tail=False,
+        audio_loader=AudioLoader(), transcriber=transcriber, aligner=aligner,
+        word_normalizer=normalizer, builder=RecordingBuilder(), merger=merger,
+        optimizer=optimizer, validator=validator,
+        writer=SrtSubtitleWriter(output_directory=output),
+        cache=LocalPipelineContextCache(output/'.cache'),
+    )
+    request = SubtitlePipelineRequest(input_path=audio, output_directory=output)
+    runner.run(request)
+    first = (output/'lesson.srt').read_text()
+    runner.run(request)
+    assert (len(transcriber.requests), len(aligner.requests), len(normalizer.requests),
+            len(built), len(merger.requests), len(optimizer.requests), len(validator.requests)) == (1, 1, 1, 1, 1, 1, 1)
+
+    original = rules._pad_brief_subtitles
+
+    def changed_padding(subtitles, minimum_seconds=.65):
+        padded = original(subtitles, minimum_seconds)
+        return tuple(replace(cue, time_range=TimeRange(
+            cue.time_range.start_seconds, cue.time_range.end_seconds + .125)) for cue in padded)
+
+    monkeypatch.setattr(rules, '_pad_brief_subtitles', changed_padding)
+    runner.run(request)
+    second = (output/'lesson.srt').read_text()
+    assert first != second
+    assert '00:00:01,100' in first and '00:00:01,225' in second
+    assert (len(transcriber.requests), len(aligner.requests), len(normalizer.requests),
+            len(built), len(merger.requests), len(optimizer.requests), len(validator.requests)) == (1, 1, 1, 2, 2, 2, 2)
+    runner.run(request)
+    assert (len(transcriber.requests), len(aligner.requests), len(normalizer.requests),
+            len(built), len(merger.requests), len(optimizer.requests), len(validator.requests)) == (1, 1, 1, 2, 2, 2, 2)

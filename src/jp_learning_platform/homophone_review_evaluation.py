@@ -239,12 +239,16 @@ def main(argv=None):
     if source.get('status') != 'succeeded' or stage.get('status') != 'succeeded' or stage.get('stage') != 'homophone-resolution':
         parser.error('Expected successful input and homophone stage artifacts')
     try:
-        _validate_input_matches_output(source, stage)
+        _validate_input_matches_output(source, stage, allow_review_only=True)
         with args.review_table.open(encoding='utf-8-sig', newline='') as file:
             rows = list(csv.DictReader(file))
         report = evaluate_review_rows(rows, shadow, source, label_column=args.label_column)
     except (ReviewEvaluationError, ValueError) as error:
         parser.error(str(error))
+    from jp_learning_platform.homophone_artifact_mode import artifact_application_view
+    _, application = artifact_application_view(stage)
+    report.update(application)
+    report['evaluation_basis'] = 'labelled shadow evidence; not applied transcript correctness'
     report['provenance'] = {'review_table': str(args.review_table), 'review_table_sha256': _digest(args.review_table),
                             'shadow_report': str(args.shadow_report), 'shadow_report_sha256': _digest(args.shadow_report),
                             'input_artifact_sha256': _digest(args.input_artifact), 'homophone_artifact_sha256': _digest(args.homophone_artifact)}

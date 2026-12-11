@@ -1,0 +1,162 @@
+[
+  {
+    "segment": 2,
+    "sentence_index": 0,
+    "source_start_seconds": 33.891,
+    "source_end_seconds": 37.879,
+    "original": "懲戒",
+    "selected": "聴解",
+    "original_sentence": "日本語能力試験 懲戒 N2",
+    "expected_replacement_context": "日本語能力試験 懲戒 N2",
+    "prospective_policy_context": "日本語能力試験 聴解 N2",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "日本語能力試験 懲戒 N2",
+    "target_start": 8,
+    "target_end": 10,
+    "reason": "accepted_high_asr_confidence_with_strong_context",
+    "score_ratio": 922.102399910898,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2024-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2024年12月日语N2听力-考试说明补充.md",
+    "reference_source_type": "existing_2024_exam_instruction_supplement_only"
+  },
+  {
+    "segment": 3,
+    "sentence_index": 0,
+    "source_start_seconds": 40.091,
+    "source_end_seconds": 43.39,
+    "original": "懲戒",
+    "selected": "聴解",
+    "original_sentence": "これからN2の懲戒試験を始めます。",
+    "expected_replacement_context": "これからN2の懲戒試験を始めます。",
+    "prospective_policy_context": "これからN2の聴解試験を始めます。",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "これからN2の懲戒試験を始めます。",
+    "target_start": 7,
+    "target_end": 9,
+    "reason": "accepted_document_consistency",
+    "score_ratio": 2.7080276853709395,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "reference_supports_selected_candidate",
+      "source_evidence": [],
+      "selected_evidence": [
+        {
+          "unique_context": true,
+          "context_occurrences": 1,
+          "normalized_context": "これからN2の聴解試験を始めます",
+          "reference_context": "これからN2の聴解試験を始めます",
+          "reference_target": "聴解",
+          "reference_start_char": 7,
+          "reference_end_char": 9,
+          "reference_first_line": 1,
+          "reference_last_line": 1
+        }
+      ],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2024-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2024年12月日语N2听力-考试说明补充.md",
+    "reference_source_type": "existing_2024_exam_instruction_supplement_only"
+  },
+  {
+    "segment": 102,
+    "sentence_index": 0,
+    "source_start_seconds": 1113.6,
+    "source_end_seconds": 1124.4,
+    "original": "読ん",
+    "selected": "呼ん",
+    "original_sentence": "そうだね講師は一人じゃなくて何人か読んだ方が良かったかな いや一人の先輩の話だからこそじっくり話が聞けたんだと思うよ",
+    "expected_replacement_context": "そうだね講師は一人じゃなくて何人か読んだ方が良かったかな いや一人の先輩の話だからこそじっくり話が聞けたんだと思うよ",
+    "prospective_policy_context": "そうだね講師は一人じゃなくて何人か呼んだ方が良かったかな いや一人の先輩の話だからこそじっくり話が聞けたんだと思うよ",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "そうだね講師は一人じゃなくて何人か読んだ方が良かったかな いや一人の先輩の話だからこそじっくり話が聞けたんだと思うよ",
+    "target_start": 17,
+    "target_end": 19,
+    "reason": "accepted_same_reading_context",
+    "score_ratio": 22.590362444024457,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "mixed_or_numeric",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2024-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2024年12月日语N2听力-考试说明补充.md",
+    "reference_source_type": "existing_2024_exam_instruction_supplement_only"
+  },
+  {
+    "segment": 113,
+    "sentence_index": 0,
+    "source_start_seconds": 1272.63,
+    "source_end_seconds": 1282.79,
+    "original": "先行",
+    "selected": "選考",
+    "original_sentence": "えー今年度は実務経験のある方の採用を大幅に増やす予定ですが 応募者数がかなり多いのでしっかり先行してください",
+    "expected_replacement_context": "えー今年度は実務経験のある方の採用を大幅に増やす予定ですが 応募者数がかなり多いのでしっかり先行してください",
+    "prospective_policy_context": "えー今年度は実務経験のある方の採用を大幅に増やす予定ですが 応募者数がかなり多いのでしっかり選考してください",
+    "application_mode": "review_only",
+    "applied": false,
+    "actual_output_sentence": "えー今年度は実務経験のある方の採用を大幅に増やす予定ですが 応募者数がかなり多いのでしっかり先行してください",
+    "target_start": 46,
+    "target_end": 48,
+    "reason": "accepted_high_asr_confidence_with_strong_context",
+    "score_ratio": 273.71622280757754,
+    "reference_status": "unreviewed",
+    "reference_line": "",
+    "reference_text": "",
+    "audio_review": "not_reviewed",
+    "review_note": "",
+    "reference_control": {
+      "status": "unresolved_reference_mapping",
+      "source_evidence": [],
+      "selected_evidence": [],
+      "surface_relation": "kanji_vs_kanji",
+      "counterexample_candidate": false,
+      "meaning": "Mechanical reference consistency only, not an ASR error, harmful replacement or human confirmation. A same-reading/writing difference is not automatically harmless. The original input and single-target alternative are compared, not an actual output claim."
+    },
+    "confirmation": {
+      "status": "not_connected"
+    },
+    "recording": "2024-12",
+    "reference_path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2024年12月日语N2听力-考试说明补充.md",
+    "reference_source_type": "existing_2024_exam_instruction_supplement_only"
+  }
+]

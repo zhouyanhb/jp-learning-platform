@@ -1,0 +1,37 @@
+{
+  "scope": "Existing feature and field-presence preflight only, no dictionary import or production/JSON change.",
+  "related_tests_passed": 33,
+  "full_suite": false,
+  "existing_output": {
+    "path": "output/jlpt-n2-2025-12-reviewed/2025年12月N2听力.json",
+    "sha256": "926fdfe823cfbcd81853fc217a303a65e3d1e310c86aaeb01ed56a9459e11b03",
+    "schema_version": "1.8",
+    "cues": 417,
+    "cues_with_clickable_field": 417,
+    "learning_words": 3948,
+    "nonempty_reading": 3808,
+    "nonempty_lemma_candidates": 3948,
+    "interpretation": "Presence, not semantic correctness or complete mapping validation"
+  },
+  "source_sha256": {
+    "src/jp_learning_platform/domain/models.py": "28934798b469f0c0d38a71a93490b17bf0d3ba7dcd293133414979efd6f1b3c9",
+    "src/jp_learning_platform/domain/learning_word_mapping.py": "347967b9ed6ef25eaa9cb6ebe83ff7d09cef01a41a863d3bf9e6f2aea81af686",
+    "src/jp_learning_platform/infrastructure/learning_word_morphology.py": "3f2dc1974a3e88b0581edfae92186a7fffc096eea9140c362173d1d41c17322e",
+    "src/jp_learning_platform/infrastructure/listening_json_writer.py": "15151ce2fde061ae32e2964f1813c85a8f491ffdd3a0b496b73b420b80557982",
+    "src/jp_learning_platform/infrastructure/pipeline_cache.py": "57174debf19b1a4ef189da0f6dfcc7bb1d24518cb15f71dede642bd452706f1b",
+    "tests/test_learning_word_morphology.py": "8d3a289f1e85f60dfe9ddb2604728c9b91c95ed68460884079fa5b94cff37b6f",
+    "tests/test_learning_word_mapping.py": "021684a7cbf5f315e67cc0a6e85f22bb1644e3a2778fa9c6c9317eb8c8c716c7",
+    "tests/test_listening_json_writer.py": "7fba1e76d71cb6ed662d5b049579c58270d2c18262594ba4618e1ff473241203"
+  },
+  "primary_source_urls": [
+    "https://www.edrdg.org/edrdg/licence.html",
+    "https://www.edrdg.org/jmdict/j_jmdict.html",
+    "https://www.jlpt.jp/e/faq/",
+    "https://github.com/stephenmk/yomitan-jlpt-vocab",
+    "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/LICENSE.txt"
+  ],
+  "checked_date": "2026-11-10",
+  "dictionary_or_jlpt_data_downloaded": false,
+  "gloss_language": "not_selected",
+  "client_verified": false
+}

@@ -1019,6 +1019,7 @@ class BertHomophoneResolver:
     min_token_chars: int = DEFAULT_HOMOPHONE_MIN_TOKEN_CHARS
     max_targets_per_sentence: int = DEFAULT_HOMOPHONE_MAX_TARGETS_PER_SENTENCE
     require_original_score: bool = True
+    apply_automatically: bool = False
     enable_context_probe_audit: bool = False
     independent_shadow_limit: int = 0
     independent_shadow_positions: tuple[int, ...] = ()
@@ -1048,6 +1049,8 @@ class BertHomophoneResolver:
         return f"{sha256(source).hexdigest()}:{ginza_environment_identity()}"
 
     def __post_init__(self) -> None:
+        if not isinstance(self.apply_automatically, bool):
+            raise TypeError("apply_automatically must be a bool.")
         if self.candidate_generator is None:
             self.candidate_generator = BertMaskedLanguageHomophoneCandidateGenerator(
                 model_id=self.model_id,
@@ -1142,14 +1145,26 @@ class BertHomophoneResolver:
                 )
             )
 
-        if self.syntax_verifier is not None and not self.dependency_audit_only:
-            pending = {(d.segment_position,d.sentence_index) for d in propagated_decisions
-                       if d.review_required or (not d.accepted and d.candidates)}
+        pending = frozenset(
+            (d.segment_position, d.sentence_index) for d in propagated_decisions
+            if self.syntax_verifier is not None and not self.dependency_audit_only
+            and (d.review_required or (not d.accepted and d.candidates))
+        )
+        if not self.apply_automatically:
+            # Review-only: the transcript goes on exactly as received. The
+            # review information is reported separately instead of being
+            # written into sentence anomaly kinds (which reach the final JSON).
+            resolved_segments = list(request.segments)
+        elif pending:
             resolved_segments = [replace(seg, sentences=tuple(
                 replace(sentence,anomaly_kinds=tuple(dict.fromkeys((
                     *sentence.anomaly_kinds,"homophone_review_required"))))
                 if (seg.position,index) in pending else sentence
                 for index,sentence in enumerate(seg.sentences))) for seg in resolved_segments]
+        propagated_decisions = _record_applied_decisions(
+            request.segments, tuple(resolved_segments), propagated_decisions,
+            self.apply_automatically,
+        )
         independent_audit = None
         if self.independent_shadow_limit:
             import random
@@ -1220,6 +1235,7 @@ class BertHomophoneResolver:
             candidate_generation_audits=tuple(generation_audits),
             shadow_candidates=tuple(shadow_candidates),
             independent_shadow_audit=independent_audit,
+            review_required_sentences=tuple(sorted(pending)),
         )
 
     def _score_shadow_candidates(
@@ -2309,6 +2325,58 @@ def _requires_external_person_name_evidence(
     return not following_text.startswith(_PLACE_NAME_CONTINUATIONS)
 
 
+def _would_apply(decision: HomophoneResolutionDecision) -> bool:
+    """Whether automatic mode writes this decision into the transcript."""
+    return (
+        decision.accepted
+        and decision.selected_text != decision.original_text
+        and decision.target_start is not None
+        and decision.target_end is not None
+    )
+
+
+def _record_applied_decisions(before, after, decisions, automatic):
+    """Verify the actual returned text before marking any decision applied."""
+    if not automatic:
+        if before != after:
+            raise ValueError('Review-only resolution changed the input segments')
+        return tuple(replace(d, applied=False) for d in decisions)
+    def sentences(segments):
+        return {(s.position, i): sentence.text
+                for s in segments for i, sentence in enumerate(s.sentences)}
+    old, new = sentences(before), sentences(after)
+    # Segments without pre-existing sentences are represented by their text.
+    for segments, mapping in ((before, old), (after, new)):
+        for segment in segments:
+            if not segment.sentences:
+                mapping[(segment.position, 0)] = segment.text
+    groups = {}
+    for decision in decisions:
+        if decision.accepted and decision.selected_text != decision.original_text:
+            if not _would_apply(decision):
+                raise ValueError('Accepted edit has no target range')
+            key = (decision.segment_position, decision.sentence_index)
+            groups.setdefault(key, []).append(decision)
+    for key, changes in groups.items():
+        if key not in old or key not in new:
+            raise ValueError('Applied decision refers to a missing sentence')
+        original = old[key]
+        cursor = 0
+        ordered = sorted(changes, key=lambda d: d.target_start)
+        for d in ordered:
+            if (not 0 <= d.target_start < d.target_end <= len(original)
+                    or d.target_start < cursor
+                    or original[d.target_start:d.target_end] != d.original_text):
+                raise ValueError('Applied decision has invalid or overlapping target range')
+            cursor = d.target_end
+        expected = original
+        for d in reversed(ordered):
+            expected = expected[:d.target_start] + d.selected_text + expected[d.target_end:]
+        if new[key] != expected:
+            raise ValueError('Returned sentence does not contain the recorded edits')
+    return tuple(replace(d, applied=_would_apply(d)) for d in decisions)
+
+
 def _apply_accepted_decisions(
     segments: tuple[Segment, ...],
     decisions: tuple[HomophoneResolutionDecision, ...],
@@ -2318,7 +2386,7 @@ def _apply_accepted_decisions(
         list[HomophoneResolutionDecision],
     ] = {}
     for decision in decisions:
-        if not decision.accepted or decision.selected_text == decision.original_text:
+        if not _would_apply(decision):
             continue
         decisions_by_sentence.setdefault(
             (decision.segment_position, decision.sentence_index),

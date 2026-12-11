@@ -4,8 +4,8 @@ import subprocess
 import numpy as np
 
 
-def detect_short_response_end(source_path: Path, start: float, end: float, earliest_end: float | None = None) -> float | None:
-    """Require a stable quiet tail after audible speech; never extend timing."""
+def decode_audio_window(source_path: Path, start: float, end: float):
+    """16 kHz mono samples of ``[start, end]``, or ``None`` when decoding is impossible."""
     if not source_path.is_file() or end - start > 30:
         return None
     try:
@@ -14,7 +14,15 @@ def detect_short_response_end(source_path: Path, start: float, end: float, earli
             capture_output=True, check=True, timeout=20)
     except (OSError, subprocess.SubprocessError):
         return None
-    return quiet_tail_end(np.frombuffer(result.stdout, dtype='<f4'), start, end, earliest_end)
+    return np.frombuffer(result.stdout, dtype='<f4')
+
+
+def detect_short_response_end(source_path: Path, start: float, end: float, earliest_end: float | None = None) -> float | None:
+    """Require a stable quiet tail after audible speech; never extend timing."""
+    samples = decode_audio_window(source_path, start, end)
+    if samples is None:
+        return None
+    return quiet_tail_end(samples, start, end, earliest_end)
 
 
 def quiet_tail_end(samples, start, end, earliest_end=None):

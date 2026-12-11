@@ -1,0 +1,4750 @@
+[
+  {
+    "id": "ref-15-0-11-13",
+    "segment": 15,
+    "sentence_index": 0,
+    "start_char": 11,
+    "source_sentence": "2時からガラスの花瓶の製作体験を予約した中山です 中山様ですねお待ちしてました",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "6",
+    "reference_text": "女：こんにちは。2時からガラスの花瓶の制作体験を予約した中山です。",
+    "target_surface": "製作",
+    "candidate": "制作",
+    "category": "same_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "せいさく",
+    "reference_reading": "せいさく",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "candidate_score_ratio_too_low",
+    "formal_application": "",
+    "alignment_coverage": "0.974",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.901,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "サ変可能",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "せいさく",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "製作",
+          "range_match": "exact",
+          "reason": "candidate_score_ratio_too_low",
+          "selected_text": "製作",
+          "target_end": 13,
+          "target_start": 11
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        11,
+        13
+      ],
+      "surface": "製作"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-23-0-0-3",
+    "segment": 23,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "わかりました",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "14",
+    "reference_text": "女：分かりました。あのー、完成した花瓶を宅配で送っていただきたいんですが。",
+    "target_surface": "わかり",
+    "candidate": "分かり",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "わかり",
+    "reference_reading": "わかり",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.833",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.833,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "一般",
+        "*",
+        "*",
+        "五段-ラ行",
+        "連用形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "わかり",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "わかり",
+          "target_end": 3,
+          "target_start": 0
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "わかり",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "わかり",
+          "target_end": 3,
+          "target_start": 0
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        3
+      ],
+      "surface": "わかり"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-28-0-30-32",
+    "segment": 28,
+    "sentence_index": 0,
+    "start_char": 30,
+    "source_sentence": "カフェで男の店員と女の店長が話しています 男の店員はこれからます何をしなければなりませんか",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "22",
+    "reference_text": "カフェで男の店員と女の店長が話しています。男の店員はこれからまず、何をしなければなりませんか？",
+    "target_surface": "ます",
+    "candidate": "まず",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "ます",
+    "reference_reading": "まず",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.977",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.834,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "助動詞",
+        "*",
+        "*",
+        "*",
+        "助動詞-マス",
+        "終止形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ます",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        30,
+        32
+      ],
+      "surface": "ます"
+    },
+    "near_reading_distance": "0",
+    "near_reading_units_transcript": "ます",
+    "near_reading_units_reference": "ます",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-29-0-37-39",
+    "segment": 29,
+    "sentence_index": 0,
+    "start_char": 37,
+    "source_sentence": "店長ランチのお客様まだたくさんお並びですね 昨日ネットに店の紹介記事が出たお金かもね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "24",
+    "reference_text": "女：昨日、ネットに店の紹介記事が出たおかげかもね。",
+    "target_surface": "お金",
+    "candidate": "おかげ",
+    "category": "near_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "おかね",
+    "reference_reading": "おかげ",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.976",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.89,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "おかね",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        37,
+        39
+      ],
+      "surface": "お金"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "おかね",
+    "near_reading_units_reference": "おかけ",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "supports_reference_candidate",
+      "evidence": [
+        {
+          "id": "2025-12-okage-wording",
+          "confirmed_text": "おかげ",
+          "confirmation_scope": "wording",
+          "evidence": {
+            "source": "data/reviewed_transcript_corrections/2025-12-okage-reference.md",
+            "quote": "确认，按「おかげ」修正",
+            "limitation": "This is human text evidence only, not timing/speaker confirmation. Current input binding is explicit by saved context; historical audio byte identity is not independently proven."
+          }
+        }
+      ],
+      "note": "Diagnostic evidence only; no text/time change or automatic application. Evidence scope and historical audio identity limitations remain applicable."
+    }
+  },
+  {
+    "id": "ref-32-0-19-21",
+    "segment": 32,
+    "sentence_index": 0,
+    "start_char": 19,
+    "source_sentence": "ランチセットに出すサラダを小さいお皿に持ってほしいんだ",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "26",
+    "reference_text": "女：そうだね。えっと、今調理が追いついていないから、キッチンの手伝いを優先してくれる？ランチセットに出すサラダを小さいお皿に盛って欲しいんだ。空いた席のお皿を下げるのは、私がお客様の案内をしながらするから。",
+    "target_surface": "持っ",
+    "candidate": "盛っ",
+    "category": "same_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "もっ",
+    "reference_reading": "もっ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "candidate_score_too_low",
+    "formal_application": "",
+    "alignment_coverage": "0.926",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.5,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "一般",
+        "*",
+        "*",
+        "五段-タ行",
+        "連用形-促音便"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "もっ",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "持っ",
+          "range_match": "exact",
+          "reason": "candidate_score_too_low",
+          "selected_text": "持っ",
+          "target_end": 21,
+          "target_start": 19
+        }
+      ],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "洩っ",
+            "漏っ",
+            "盛っ"
+          ],
+          "generated_candidates": [
+            "立っ",
+            "待っ",
+            "打っ",
+            "保っ",
+            "勝っ",
+            "建っ",
+            "撃っ",
+            "以っ",
+            "洩っ",
+            "漏っ",
+            "盛っ"
+          ],
+          "range_match": "exact",
+          "strategy": "inflected",
+          "surface": "持っ",
+          "target_end": 21,
+          "target_start": 19
+        }
+      ],
+      "requested": true,
+      "span": [
+        19,
+        21
+      ],
+      "surface": "持っ"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-32-0-22-25",
+    "segment": 32,
+    "sentence_index": 0,
+    "start_char": 22,
+    "source_sentence": "ランチセットに出すサラダを小さいお皿に持ってほしいんだ",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "26",
+    "reference_text": "女：そうだね。えっと、今調理が追いついていないから、キッチンの手伝いを優先してくれる？ランチセットに出すサラダを小さいお皿に盛って欲しいんだ。空いた席のお皿を下げるのは、私がお客様の案内をしながらするから。",
+    "target_surface": "ほしい",
+    "candidate": "欲しい",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "ほしい",
+    "reference_reading": "ほしい",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.926",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.801,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "形容詞",
+        "非自立可能",
+        "*",
+        "*",
+        "形容詞",
+        "連体形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ほしい",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "ほしい",
+          "target_end": 25,
+          "target_start": 22
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "ほしい",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "ほしい",
+          "target_end": 25,
+          "target_start": 22
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        22,
+        25
+      ],
+      "surface": "ほしい"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-34-0-0-3",
+    "segment": 34,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "わかりました",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "14",
+    "reference_text": "女：分かりました。あのー、完成した花瓶を宅配で送っていただきたいんですが。",
+    "target_surface": "わかり",
+    "candidate": "分かり",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "わかり",
+    "reference_reading": "わかり",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.833",
+    "alignment_lines": "1",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.8,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "一般",
+        "*",
+        "*",
+        "五段-ラ行",
+        "連用形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "わかり",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "わかり",
+          "target_end": 3,
+          "target_start": 0
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "わかり",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "わかり",
+          "target_end": 3,
+          "target_start": 0
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        3
+      ],
+      "surface": "わかり"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-38-0-26-30",
+    "segment": 38,
+    "sentence_index": 0,
+    "start_char": 26,
+    "source_sentence": "今年も定期演奏会が近づいてきたね吉田さん副部長としていろいろよろしくね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "33",
+    "reference_text": "男：今年も定期演奏会が近づいてきたね。吉田さん、副部長として色々よろしくね。",
+    "target_surface": "いろいろ",
+    "candidate": "色々",
+    "category": "same_reading",
+    "orthography": "mixed_or_numeric",
+    "transcript_reading": "いろいろ",
+    "reference_reading": "いろいろ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.886",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.946,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "副詞",
+        "*",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "いろいろ",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "いろいろ",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "いろいろ",
+          "target_end": 30,
+          "target_start": 26
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        26,
+        30
+      ],
+      "surface": "いろいろ"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-40-0-38-39",
+    "segment": 40,
+    "sentence_index": 0,
+    "start_char": 38,
+    "source_sentence": "そうだねそれから先生と卒業した先輩にメッセージを書いてもらって表紙のデザインを選ばなきゃ",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "35",
+    "reference_text": "男：そうだね。それから、先生と卒業した先輩にメッセージを書いてもらって、表紙のデザインも選ばなきゃ。メッセージの原稿は3週間以内にもらいたいんだけど。吉田さん、先輩に依頼してくれる？先生の方は僕がやるよ。分かった。",
+    "target_surface": "を",
+    "candidate": "も",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "を",
+    "reference_reading": "も",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.977",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 1.0,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "助詞",
+        "格助詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "を",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        38,
+        39
+      ],
+      "surface": "を"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "を",
+    "near_reading_units_reference": "も",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-43-0-0-3",
+    "segment": 43,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "わかった",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "35",
+    "reference_text": "男：そうだね。それから、先生と卒業した先輩にメッセージを書いてもらって、表紙のデザインも選ばなきゃ。メッセージの原稿は3週間以内にもらいたいんだけど。吉田さん、先輩に依頼してくれる？先生の方は僕がやるよ。分かった。",
+    "target_surface": "わかっ",
+    "candidate": "分かっ",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "わかっ",
+    "reference_reading": "わかっ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.75",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.497,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "一般",
+        "*",
+        "*",
+        "五段-ラ行",
+        "連用形-促音便"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "わかっ",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "わかっ",
+          "target_end": 3,
+          "target_start": 0
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "わかっ",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "わかっ",
+          "target_end": 3,
+          "target_start": 0
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        3
+      ],
+      "surface": "わかっ"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-48-0-0-2",
+    "segment": 48,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "ああそれは印刷会社が何パターンか持っているから",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "38",
+    "reference_text": "女：あー、それは印刷会社が何パターンか持っているから、そこから選ぶよ。女の学生はパンフレットを作るために何をしますか？",
+    "target_surface": "ああ",
+    "candidate": "あー",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "ああ",
+    "reference_reading": "あー",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.913",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 1.0,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "感動詞",
+        "一般",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ああ",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "ああ"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "ああ",
+    "near_reading_units_reference": "あー",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-54-0-3-5",
+    "segment": 54,
+    "sentence_index": 0,
+    "start_char": 3,
+    "source_sentence": "今日は青橋夏祭りの準備のお手伝いありがとうございます",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "42",
+    "reference_text": "今日は青葉市夏祭りの準備のお手伝いありがとうございます。皆さんには、調理器具やゲームで使う道具、ゴミ箱などを今いる倉庫から広場に運んでいただきます。焼きそばや焼き鳥を作るための道具の移動からお願いします。すぐに別のグループが机を設置していますので、その机の上に置いてください。その後で、ゲームで使う風船やおもちゃの釣りの道具などを運んでいただき、ゴミ箱を指定の場所に設置してください。",
+    "target_surface": "青橋",
+    "candidate": "青葉市",
+    "category": "near_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "あおはし",
+    "reference_reading": "あおばし",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "no_same_reading_lexical_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.962",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.8,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": true,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "固有名詞",
+        "人名",
+        "姓",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "あおはし",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "no_same_reading_lexical_candidate",
+          "status": "skipped",
+          "surface": "青橋",
+          "target_end": 5,
+          "target_start": 3
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        3,
+        5
+      ],
+      "surface": "青橋"
+    },
+    "near_reading_distance": "0",
+    "near_reading_units_transcript": "あおはし",
+    "near_reading_units_reference": "あおはし",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-62-0-10-11",
+    "segment": 62,
+    "sentence_index": 0,
+    "start_char": 10,
+    "source_sentence": "会社で女の人と男の人はセミナーの準備について話しています 男の人はこの後",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "46",
+    "reference_text": "会社で、女の人と男の人がセミナーの準備について話しています。男の人はこの後、まず何をしますか？",
+    "target_surface": "は",
+    "candidate": "が",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "は",
+    "reference_reading": "が",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.971",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 1.0,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "助詞",
+        "係助詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "は",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        10,
+        11
+      ],
+      "surface": "は"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "は",
+    "near_reading_units_reference": "か",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-63-0-20-22",
+    "segment": 63,
+    "sentence_index": 0,
+    "start_char": 20,
+    "source_sentence": "まず何をしますか 森田さん明日やる交流会付きの転職セミナーのことだけど",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "47",
+    "reference_text": "女：森田さん、明日やる交流会つきの転職セミナーのことだけど、参加者に配る資料のデータが違っていますよ。",
+    "target_surface": "付き",
+    "candidate": "つき",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "つき",
+    "reference_reading": "つき",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.971",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.8,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "接尾辞",
+        "名詞的",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "つき",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        20,
+        22
+      ],
+      "surface": "付き"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-72-0-3-4",
+    "segment": 72,
+    "sentence_index": 0,
+    "start_char": 3,
+    "source_sentence": "追加で4名認めたんです",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "51",
+    "reference_text": "女：それから、締め切った後で、どうしてももって申し込みがあって、追加で四名認めたんです。参加者名簿に加えておいたので、すみませんが、その人たちの名札を作っておいてくれますか？",
+    "target_surface": "4",
+    "candidate": "四",
+    "category": "same_reading",
+    "orthography": "mixed_or_numeric",
+    "transcript_reading": "よん",
+    "reference_reading": "よん",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.909",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.875,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "数詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "よん",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        3,
+        4
+      ],
+      "surface": "4"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-75-0-16-18",
+    "segment": 75,
+    "sentence_index": 0,
+    "start_char": 16,
+    "source_sentence": "はいではセミナー終了後に隣の店である交流会の人数も変わりますか",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "52",
+    "reference_text": "男：はい。では、セミナー終了後に隣の店でやる交流会の人数も変わりますか？",
+    "target_surface": "ある",
+    "candidate": "やる",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "ある",
+    "reference_reading": "やる",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.968",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.903,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "非自立可能",
+        "*",
+        "*",
+        "五段-ラ行",
+        "連体形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ある",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        16,
+        18
+      ],
+      "surface": "ある"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "ある",
+    "near_reading_units_reference": "やる",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-76-0-0-2",
+    "segment": 76,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "ああそうですね交流会に参加する人数をもう一度確認して店に連絡してください",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "53",
+    "reference_text": "女：あー、そうですね。交流会に参加する人数をもう一度確認して、店に連絡してください。",
+    "target_surface": "ああ",
+    "candidate": "あー",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "ああ",
+    "reference_reading": "あー",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.944",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.811,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "感動詞",
+        "一般",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ああ",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "ああ"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "ああ",
+    "near_reading_units_reference": "あー",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-77-0-11-13",
+    "segment": 77,
+    "sentence_index": 0,
+    "start_char": 11,
+    "source_sentence": "はい資料の印刷は教授に追えなければならないので表を直すのを最優先でお願いしますね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "55",
+    "reference_text": "女：資料の印刷は今日中に終えなければならないので、表を直すのを最優先でお願いしますね。",
+    "target_surface": "追え",
+    "candidate": "終え",
+    "category": "same_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "おえ",
+    "reference_reading": "おえ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.9",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.873,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "一般",
+        "*",
+        "*",
+        "下一段-ア行",
+        "未然形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "おえ",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "追え",
+          "target_end": 13,
+          "target_start": 11
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "追え",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "追え",
+          "target_end": 13,
+          "target_start": 11
+        }
+      ],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "言え",
+            "思え",
+            "負え",
+            "会え",
+            "買え",
+            "問え",
+            "覆え",
+            "襲え",
+            "遭え",
+            "趁え",
+            "逐え"
+          ],
+          "generated_candidates": [
+            "言え",
+            "思え",
+            "負え",
+            "会え",
+            "買え",
+            "問え",
+            "覆え",
+            "襲え",
+            "遭え",
+            "趁え",
+            "逐え"
+          ],
+          "range_match": "exact",
+          "strategy": "inflected",
+          "surface": "追え",
+          "target_end": 13,
+          "target_start": 11
+        }
+      ],
+      "requested": true,
+      "span": [
+        11,
+        13
+      ],
+      "surface": "追え"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-85-0-0-2",
+    "segment": 85,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "ジムの女の人が話しています 男の人が新しい先生に一番必要だと考えている条件は何ですか",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "63",
+    "reference_text": "絵画教室で、経営者の男の人と事務の女の人が話しています。男の人が新しい先生に一番必要だと考えている条件は何ですか？**",
+    "target_surface": "ジム",
+    "candidate": "事務",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "じむ",
+    "reference_reading": "じむ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.951",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.857,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "じむ",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "ジム",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "ジム",
+          "target_end": 2,
+          "target_start": 0
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "ジム"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-91-0-8-9",
+    "segment": 91,
+    "sentence_index": 0,
+    "start_char": 8,
+    "source_sentence": "学校や絵画教室でも指導経験がない人はちょっとね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "69",
+    "reference_text": "男：うん、一学期の間しかできなくても構わないんだ。あと、美術大学を卒業したかどうかもこだわらないよ。例えば、専門学校でデザインなんかを専攻してもいいけど、学校や絵画教室での指導経験がない人はちょっとね。",
+    "target_surface": "も",
+    "candidate": "の",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "も",
+    "reference_reading": "の",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.957",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.985,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "助詞",
+        "係助詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "も",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        8,
+        9
+      ],
+      "surface": "も"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "も",
+    "near_reading_units_reference": "の",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-97-0-49-51",
+    "segment": 97,
+    "sentence_index": 0,
+    "start_char": 49,
+    "source_sentence": "社長は家の庭で野菜を作るようになってよかったことは何だと言っていますか 今日のゲストは先週に続いて青いソフトの上田社長です",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "81",
+    "reference_text": "女：今日のゲストは先週に続いて、あおいソフトの上田社長です。今日はプライベートについて伺います。上田さんは普段の生活で息抜きにしていらっしゃることはありますか？",
+    "target_surface": "青い",
+    "candidate": "あおい",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "あおい",
+    "reference_reading": "あおい",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "candidate_score_too_low",
+    "formal_application": "",
+    "alignment_coverage": "0.983",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.934,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "形容詞",
+        "一般",
+        "*",
+        "*",
+        "形容詞",
+        "連体形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "あおい",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "青い",
+          "range_match": "exact",
+          "reason": "candidate_score_too_low",
+          "selected_text": "青い",
+          "target_end": 51,
+          "target_start": 49
+        }
+      ],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "多い",
+            "赤い",
+            "厚い",
+            "甘い",
+            "遠い",
+            "浅い",
+            "熱い",
+            "碧い",
+            "蒼い"
+          ],
+          "generated_candidates": [
+            "多い",
+            "赤い",
+            "厚い",
+            "甘い",
+            "遠い",
+            "浅い",
+            "熱い",
+            "碧い",
+            "蒼い"
+          ],
+          "range_match": "exact",
+          "strategy": "inflected",
+          "surface": "青い",
+          "target_end": 51,
+          "target_start": 49
+        }
+      ],
+      "requested": true,
+      "span": [
+        49,
+        51
+      ],
+      "surface": "青い"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-103-0-0-2",
+    "segment": 103,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "施設に合わせて育てる野菜も変えてるんですよ。",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "87",
+    "reference_text": "男：季節に合わせて育てる野菜も変えてるんですよ。",
+    "target_surface": "施設",
+    "candidate": "季節",
+    "category": "near_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "しせつ",
+    "reference_reading": "きせつ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "candidate_score_too_low",
+    "formal_application": "",
+    "alignment_coverage": "0.905",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.838,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "サ変可能",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "しせつ",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "施設",
+          "range_match": "exact",
+          "reason": "candidate_score_too_low",
+          "selected_text": "施設",
+          "target_end": 2,
+          "target_start": 0
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "施設"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "しせつ",
+    "near_reading_units_reference": "きせつ",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-108-0-0-2",
+    "segment": 108,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "おや、さすがにそこまでは、時間や体力にも限界がありますから。",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "95",
+    "reference_text": "男：いや、さすがにそこまでは。時間や体力にも限界がありますから。 **社長は家の庭で野菜を作るようになってよかったことは何だと言っていますか？",
+    "target_surface": "おや",
+    "candidate": "いや",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "おや",
+    "reference_reading": "いや",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.963",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.875,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "感動詞",
+        "一般",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "おや",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "おや"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "おや",
+    "near_reading_units_reference": "いや",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-124-0-29-30",
+    "segment": 124,
+    "sentence_index": 0,
+    "start_char": 29,
+    "source_sentence": "ええそうなんですか 私の友達は海外で働くチャンスをもらえるので選んでたなぁ",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "111",
+    "reference_text": "女：私の友達は海外で働くチャンスをもらえるかで選んでたな。あと、趣味とか仕事以外の生活を充実させたいからって、休みが柔軟に取れるかどうかを基準にしていた人もいたよ。",
+    "target_surface": "の",
+    "candidate": "か",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "の",
+    "reference_reading": "か",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.889",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.996,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "助詞",
+        "準体助詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "の",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        29,
+        30
+      ],
+      "surface": "の"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "の",
+    "near_reading_units_reference": "か",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-127-0-8-10",
+    "segment": 127,
+    "sentence_index": 0,
+    "start_char": 8,
+    "source_sentence": "うんイメージした通りのペースで仕事ができて満足してるよ 女の先輩はどんな点から今の会社を選んだと言っていますか",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "113",
+    "reference_text": "女：うん。イメージしたとおりのペースで仕事ができて満足してるよ。女の先輩はどんな点から今の会社を選んだと言っていますか？",
+    "target_surface": "通り",
+    "candidate": "とおり",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "とおり",
+    "reference_reading": "とおり",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "prefilter_target_limit",
+    "formal_application": "",
+    "alignment_coverage": "0.981",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 1.0,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "助数詞可能",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "とおり",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "prefilter_target_limit",
+          "status": "skipped",
+          "surface": "通り",
+          "target_end": 10,
+          "target_start": 8
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        8,
+        10
+      ],
+      "surface": "通り"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-132-0-49-51",
+    "segment": 132,
+    "sentence_index": 0,
+    "start_char": 49,
+    "source_sentence": "ただスタッフには人気があったのでお客様にまずは食べてみてもらいたいと 無料のドリンクをつけようとか色々意見は出たんですが",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "126",
+    "reference_text": "女：ただ、スタッフには人気があったので、お客様にまずは食べてみてもらいたいと。無料のドリンクをつけようとか、いろいろ意見は出たんですが、インパクトがある広告じゃなきゃ注文をしてもらえないと思いまして。",
+    "target_surface": "色々",
+    "candidate": "いろいろ",
+    "category": "same_reading",
+    "orthography": "mixed_or_numeric",
+    "transcript_reading": "いろいろ",
+    "reference_reading": "いろいろ",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "prefilter_target_limit",
+    "formal_application": "",
+    "alignment_coverage": "0.966",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.784,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "副詞",
+        "*",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "いろいろ",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "prefilter_target_limit",
+          "status": "skipped",
+          "surface": "色々",
+          "target_end": 51,
+          "target_start": 49
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        49,
+        51
+      ],
+      "surface": "色々"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-133-0-52-55",
+    "segment": 133,
+    "sentence_index": 0,
+    "start_char": 52,
+    "source_sentence": "インパクトがある広告じゃなきゃ注文をしてもらえないと思いまして それで消滅の危機として紹介して売上が5位いないじゃなかったらもう売りませんと広告に入れたん",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "128",
+    "reference_text": "男：それで消滅の危機、売り上げが5位以内じゃなかったら、もう売りませんと広告に入れたんですね。",
+    "target_surface": "いない",
+    "candidate": "以内",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "いない",
+    "reference_reading": "いない",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "single_character_filtered",
+    "formal_application": "",
+    "alignment_coverage": "0.842",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": null,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_unique_mapping"
+      },
+      "eligible": null,
+      "mapping": "not_unique",
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "recorded_audits": [
+        {
+          "range_match": "overlap_only",
+          "reason": "single_character_filtered",
+          "status": "skipped",
+          "surface": "い",
+          "target_end": 53,
+          "target_start": 52
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        52,
+        55
+      ]
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-152-0-7-9",
+    "segment": 152,
+    "sentence_index": 0,
+    "start_char": 7,
+    "source_sentence": "そうですねまたものを整理しておくと仕事や勉強により集中できて時間の無駄が減ります それに必要なものが見つからず同じものをまた買ってしまうなんてこともなくなります",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "151",
+    "reference_text": "部屋を片付けるのが苦手だ。つい、後回しにしてしまうという人は多いですよね。私もそうです。でも、部屋を整えるとすっきりして気持ちを切り替えられることありますよね。また、物を整理しておくと、仕事や勉強により集中できて、時間の無駄が減ります。それに、必要なものが見つからず、同じものをまた買ってしまうなんてこともなくなります。片付け一つで、自分の気持ちや仕事の能率などが変わるんですね。",
+    "target_surface": "もの",
+    "candidate": "物",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "もの",
+    "reference_reading": "もの",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.975",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.768,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "サ変可能",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "もの",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "different_reading_candidate_filtered",
+          "status": "skipped",
+          "surface": "もの",
+          "target_end": 9,
+          "target_start": 7
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "もの",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "もの",
+          "target_end": 9,
+          "target_start": 7
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        7,
+        9
+      ],
+      "surface": "もの"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-181-0-15-16",
+    "segment": 181,
+    "sentence_index": 0,
+    "start_char": 15,
+    "source_sentence": "ちゃんと勉強しなさいと注意する者の子供がなかなか動かないと相談を受けることがあります",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "181",
+    "reference_text": "小学生のお子さんを持つ方からゲームする前に宿題しなさい、ちゃんと勉強しなさいと注意するものの、子供がなかなか動かないと相談を受けることがあります。注意する時は、できているところも伝えて、できないところに目を向けさせるといいでしょう。例えば、勉強についての取り組みに注目して、ちゃんと宿題やってたから、ここはできるようになったね。次はここ頑張ろうねという具合です。注意する際に、本人の頑張りを認めることで、子供が肯定感を持つことができ、徐々に行動するようになりますよ。専門家は何について話していますか？",
+    "target_surface": "者",
+    "candidate": "もの",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "もの",
+    "reference_reading": "もの",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "single_character_filtered",
+    "formal_application": "",
+    "alignment_coverage": "0.976",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.74,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "もの",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "single_character_filtered",
+          "status": "skipped",
+          "surface": "者",
+          "target_end": 16,
+          "target_start": 15
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "物",
+            "もの",
+            "モノ"
+          ],
+          "generated_candidates": [
+            "物",
+            "もの",
+            "モノ"
+          ],
+          "range_match": "exact",
+          "strategy": "single_character",
+          "surface": "者",
+          "target_end": 16,
+          "target_start": 15
+        }
+      ],
+      "requested": true,
+      "span": [
+        15,
+        16
+      ],
+      "surface": "者"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-186-0-7-9",
+    "segment": 186,
+    "sentence_index": 0,
+    "start_char": 7,
+    "source_sentence": "1 親と子供がともに学ぶ必要性",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "183",
+    "reference_text": "1.親と子供が共に学ぶ必要性。",
+    "target_surface": "とも",
+    "candidate": "共",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "とも",
+    "reference_reading": "とも",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.857",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.998,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "とも",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "とも",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "とも",
+          "target_end": 9,
+          "target_start": 7
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        7,
+        9
+      ],
+      "surface": "とも"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-189-0-11-13",
+    "segment": 189,
+    "sentence_index": 0,
+    "start_char": 11,
+    "source_sentence": "4 親が子供を注意するとき気をつけること",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "186",
+    "reference_text": "4.親が子供を注意する時、気をつけること。",
+    "target_surface": "とき",
+    "candidate": "時",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "とき",
+    "reference_reading": "とき",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.895",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.959,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "副詞可能",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "とき",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "とき",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "とき",
+          "target_end": 13,
+          "target_start": 11
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        11,
+        13
+      ],
+      "surface": "とき"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-195-0-0-1",
+    "segment": 195,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "え?女の人は何について話していますか?",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "193",
+    "reference_text": "石鹸(せっけん)には液体石鹸や固形石鹸、泡タイプなどがありますよね。皆さんはどんな石鹸を使ってますか？私は以前は液体石鹸を使っていたんですが、最近は固形のものを使ってます。四角や丸、動物の形など、様々な形や色があって、見た目も楽しめます。固形石鹸は純石鹸分という成分が多く含まれていて、洗浄力が高いそうです。それにプラスチックの容器がいらないので、環境にも優しいですよね。",
+    "target_surface": "え",
+    "candidate": "ね",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "え",
+    "reference_reading": "ね",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.941",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.0,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "感動詞",
+        "一般",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "え",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        1
+      ],
+      "surface": "え"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "え",
+    "near_reading_units_reference": "ね",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-202-0-5-6",
+    "segment": 202,
+    "sentence_index": 0,
+    "start_char": 5,
+    "source_sentence": "山本さんは桜村で10年前に農業を始められ 今は農業体験会も行っていて人気があると伺っています",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "206",
+    "reference_text": "女：山本さんは佐倉村で10年前に農業を始められ、今は農業体験会も行っていて、人気があると伺っています。",
+    "target_surface": "桜",
+    "candidate": "佐倉",
+    "category": "same_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "さくら",
+    "reference_reading": "さくら",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "single_character_filtered",
+    "formal_application": "",
+    "alignment_coverage": "0.978",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.983,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "さくら",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "single_character_filtered",
+          "status": "skipped",
+          "surface": "桜",
+          "target_end": 6,
+          "target_start": 5
+        },
+        {
+          "range_match": "overlap_only",
+          "reason": "cross_morpheme_target_not_generated",
+          "status": "diagnostic_only",
+          "surface": "桜村",
+          "target_end": 7,
+          "target_start": 5
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "さくら",
+            "サクラ",
+            "佐倉"
+          ],
+          "generated_candidates": [
+            "櫻",
+            "さくら",
+            "サクラ",
+            "佐倉"
+          ],
+          "range_match": "exact",
+          "strategy": "single_character",
+          "surface": "桜",
+          "target_end": 6,
+          "target_start": 5
+        },
+        {
+          "filtered_out_candidates": [],
+          "generated_candidates": [],
+          "range_match": "overlap_only",
+          "strategy": "cross_morpheme",
+          "surface": "桜村",
+          "target_end": 7,
+          "target_start": 5
+        }
+      ],
+      "requested": true,
+      "span": [
+        5,
+        6
+      ],
+      "surface": "桜"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-214-0-2-3",
+    "segment": 214,
+    "sentence_index": 0,
+    "start_char": 2,
+    "source_sentence": "まず文を聞いてください",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "41",
+    "reference_text": "市民センターで、職員がボランティアのスタッフに話しています。スタッフはまず何をしますか？",
+    "target_surface": "文",
+    "candidate": "何",
+    "category": "near_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "ぶん",
+    "reference_reading": "なん",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "single_character_filtered",
+    "formal_application": "",
+    "alignment_coverage": "0.727",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.856,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ぶん",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "single_character_filtered",
+          "status": "skipped",
+          "surface": "文",
+          "target_end": 3,
+          "target_start": 2
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "分",
+            "ブン",
+            "ぶん"
+          ],
+          "generated_candidates": [
+            "分",
+            "ブン",
+            "ぶん"
+          ],
+          "range_match": "exact",
+          "strategy": "single_character",
+          "surface": "文",
+          "target_end": 3,
+          "target_start": 2
+        }
+      ],
+      "requested": true,
+      "span": [
+        2,
+        3
+      ],
+      "surface": "文"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "ふん",
+    "near_reading_units_reference": "なん",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-223-0-10-12",
+    "segment": 223,
+    "sentence_index": 0,
+    "start_char": 10,
+    "source_sentence": "え?本屋は行かなくて良くなったの?",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "233",
+    "reference_text": "2.え？本屋は行かなくてよくなったの？",
+    "target_surface": "良く",
+    "candidate": "よく",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "よく",
+    "reference_reading": "よく",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.933",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.875,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "形容詞",
+        "非自立可能",
+        "*",
+        "*",
+        "形容詞",
+        "連用形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "よく",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "良く",
+          "target_end": 12,
+          "target_start": 10
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "良く",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "良く",
+          "target_end": 12,
+          "target_start": 10
+        }
+      ],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [],
+          "generated_candidates": [
+            "無く",
+            "失く",
+            "佳く",
+            "善く",
+            "好く",
+            "悦く"
+          ],
+          "range_match": "exact",
+          "strategy": "inflected",
+          "surface": "良く",
+          "target_end": 12,
+          "target_start": 10
+        }
+      ],
+      "requested": true,
+      "span": [
+        10,
+        12
+      ],
+      "surface": "良く"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-225-0-10-11",
+    "segment": 225,
+    "sentence_index": 0,
+    "start_char": 10,
+    "source_sentence": "うん本屋の近くでいい点知っている",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "235",
+    "reference_text": "3.うん、本屋の近くでいい店知ってる？",
+    "target_surface": "点",
+    "candidate": "店",
+    "category": "dictionary_alternative_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "てん",
+    "reference_reading": "みせ",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "single_character_filtered",
+    "formal_application": "",
+    "alignment_coverage": "0.812",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.899,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "助数詞可能",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "てん",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "single_character_filtered",
+          "status": "skipped",
+          "surface": "点",
+          "target_end": 11,
+          "target_start": 10
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        10,
+        11
+      ],
+      "surface": "点"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-250-0-2-4",
+    "segment": 250,
+    "sentence_index": 0,
+    "start_char": 2,
+    "source_sentence": "結局漏れなかったんですね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "268",
+    "reference_text": "2.結局乗れなかったんですね。",
+    "target_surface": "漏れ",
+    "candidate": "乗れ",
+    "category": "near_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "もれ",
+    "reference_reading": "のれ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.917",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.801,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "一般",
+        "*",
+        "*",
+        "下一段-ラ行",
+        "未然形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "もれ",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "漏れ",
+          "target_end": 4,
+          "target_start": 2
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "漏れ",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "漏れ",
+          "target_end": 4,
+          "target_start": 2
+        }
+      ],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "盛れ"
+          ],
+          "generated_candidates": [
+            "盛れ"
+          ],
+          "range_match": "exact",
+          "strategy": "inflected",
+          "surface": "漏れ",
+          "target_end": 4,
+          "target_start": 2
+        }
+      ],
+      "requested": true,
+      "span": [
+        2,
+        4
+      ],
+      "surface": "漏れ"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "もれ",
+    "near_reading_units_reference": "のれ",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-265-0-10-12",
+    "segment": 265,
+    "sentence_index": 0,
+    "start_char": 10,
+    "source_sentence": "来週って言ってたよねなんとかなりそう",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "280",
+    "reference_text": "小野さん、小野さんの卒業論文の締め切り、来週って言ってたよね。何とかなりそう？",
+    "target_surface": "なん",
+    "candidate": "何",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "なん",
+    "reference_reading": "なん",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.889",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.911,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "代名詞",
+        "*",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "なん",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        10,
+        12
+      ],
+      "surface": "なん"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-271-0-3-6",
+    "segment": 271,
+    "sentence_index": 0,
+    "start_char": 3,
+    "source_sentence": "え期限伸ばしてもらえたの",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "283",
+    "reference_text": "3.え？期限延ばしてもらえたの？",
+    "target_surface": "伸ばし",
+    "candidate": "延ばし",
+    "category": "same_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "のばし",
+    "reference_reading": "のばし",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "inflected_candidate_not_generated",
+    "formal_application": "",
+    "alignment_coverage": "0.917",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.806,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "一般",
+        "*",
+        "*",
+        "五段-サ行",
+        "連用形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "のばし",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "伸ばし",
+          "target_end": 6,
+          "target_start": 3
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [],
+          "generated_candidates": [
+            "延ばし"
+          ],
+          "range_match": "exact",
+          "strategy": "inflected",
+          "surface": "伸ばし",
+          "target_end": 6,
+          "target_start": 3
+        }
+      ],
+      "requested": true,
+      "span": [
+        3,
+        6
+      ],
+      "surface": "伸ばし"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-276-0-12-14",
+    "segment": 276,
+    "sentence_index": 0,
+    "start_char": 12,
+    "source_sentence": "本社に行かれる前にやったほうがいいんですね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "288",
+    "reference_text": "1.あ、本社に行かれる前にやった方がいいんですね。",
+    "target_surface": "ほう",
+    "candidate": "方",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "ほう",
+    "reference_reading": "ほう",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.905",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.75,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ほう",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "different_reading_candidate_filtered",
+          "status": "skipped",
+          "surface": "ほう",
+          "target_end": 14,
+          "target_start": 12
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "ほう",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "ほう",
+          "target_end": 14,
+          "target_start": 12
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        12,
+        14
+      ],
+      "surface": "ほう"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-282-0-22-24",
+    "segment": 282,
+    "sentence_index": 0,
+    "start_char": 22,
+    "source_sentence": "今度の市民マラソン大会年齢を問わず参加できるようですね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "294",
+    "reference_text": "今度の市民マラソン大会、年齢を問わず参加できるそうですね。",
+    "target_surface": "よう",
+    "candidate": "そう",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "よう",
+    "reference_reading": "そう",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.963",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.667,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "形状詞",
+        "助動詞語幹",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "よう",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        22,
+        24
+      ],
+      "surface": "よう"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "よう",
+    "near_reading_units_reference": "そう",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-284-0-0-2",
+    "segment": 284,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "ああ年齢に制限があるんですね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "295",
+    "reference_text": "1.あー、年齢に制限があるんですね。",
+    "target_surface": "ああ",
+    "candidate": "あー",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "ああ",
+    "reference_reading": "あー",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.857",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.817,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "感動詞",
+        "一般",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ああ",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "ああ"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "ああ",
+    "near_reading_units_reference": "あー",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-292-0-13-15",
+    "segment": 292,
+    "sentence_index": 0,
+    "start_char": 13,
+    "source_sentence": "安くて美味しいなら毎日でもいけそうね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "303",
+    "reference_text": "1.安くて美味しいなら、毎日でも行けそうだね。",
+    "target_surface": "いけ",
+    "candidate": "行け",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "いけ",
+    "reference_reading": "いけ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.889",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.835,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "非自立可能",
+        "*",
+        "*",
+        "下一段-カ行",
+        "連用形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "いけ",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "いけ",
+          "target_end": 15,
+          "target_start": 13
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "いけ",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "いけ",
+          "target_end": 15,
+          "target_start": 13
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        13,
+        15
+      ],
+      "surface": "いけ"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-292-0-17-18",
+    "segment": 292,
+    "sentence_index": 0,
+    "start_char": 17,
+    "source_sentence": "安くて美味しいなら毎日でもいけそうね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "303",
+    "reference_text": "1.安くて美味しいなら、毎日でも行けそうだね。",
+    "target_surface": "ね",
+    "candidate": "だ",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "ね",
+    "reference_reading": "だ",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.889",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 1.0,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "助詞",
+        "終助詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ね",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        17,
+        18
+      ],
+      "surface": "ね"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "ね",
+    "near_reading_units_reference": "た",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-296-0-5-7",
+    "segment": 296,
+    "sentence_index": 0,
+    "start_char": 5,
+    "source_sentence": "値段と味が合ってたんだね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "305",
+    "reference_text": "3.値段と味があってたんだね。",
+    "target_surface": "合っ",
+    "candidate": "あっ",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "あっ",
+    "reference_reading": "あっ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.917",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.667,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "非自立可能",
+        "*",
+        "*",
+        "五段-ワア行",
+        "連用形-促音便"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "あっ",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "inflected_candidate_not_generated",
+          "status": "skipped",
+          "surface": "合っ",
+          "target_end": 7,
+          "target_start": 5
+        }
+      ],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "合っ",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "合っ",
+          "target_end": 7,
+          "target_start": 5
+        }
+      ],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "在っ",
+            "有っ"
+          ],
+          "generated_candidates": [
+            "在っ",
+            "有っ"
+          ],
+          "range_match": "exact",
+          "strategy": "inflected",
+          "surface": "合っ",
+          "target_end": 7,
+          "target_start": 5
+        }
+      ],
+      "requested": true,
+      "span": [
+        5,
+        7
+      ],
+      "surface": "合っ"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-298-0-0-2",
+    "segment": 298,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "重大がターゲットの新発売のゲーム、予想に反して、各年代に受けていますね。",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "309",
+    "reference_text": "十代がターゲットの新発売のゲーム、予想に反して各年代に受けていますね。",
+    "target_surface": "重大",
+    "candidate": "十代",
+    "category": "same_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "じゅうだい",
+    "reference_reading": "じゅうだい",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.939",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.991,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "形状詞",
+        "一般",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "じゅうだい",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "重大"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-311-0-0-2",
+    "segment": 311,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "番屋の店長と店員2人が話しています",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "319",
+    "reference_text": "1番：パン屋の店長と店員2人が話しています。",
+    "target_surface": "番屋",
+    "candidate": "パン屋",
+    "category": "near_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "ばんや",
+    "reference_reading": "ぱんや",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "candidate_not_better_than_original",
+    "formal_application": "",
+    "alignment_coverage": "0.941",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.874,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "ばんや",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "番屋",
+          "range_match": "exact",
+          "reason": "candidate_not_better_than_original",
+          "selected_text": "番屋",
+          "target_end": 2,
+          "target_start": 0
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "番屋"
+    },
+    "near_reading_distance": "0",
+    "near_reading_units_transcript": "はんや",
+    "near_reading_units_reference": "はんや",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-313-0-0-2",
+    "segment": 313,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "うつみたいな小さな店には厳しくなってきてね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "321",
+    "reference_text": "店長：このところ小麦粉の価格が上がって、うちみたいな小さな店には厳しくなってきてね、値上げせざるを得ないかな。",
+    "target_surface": "うつ",
+    "candidate": "うち",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "うつ",
+    "reference_reading": "うち",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.905",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.919,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "うつ",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "うつ",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "うつ",
+          "target_end": 2,
+          "target_start": 0
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "うつ"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "うつ",
+    "near_reading_units_reference": "うち",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-314-0-0-3",
+    "segment": 314,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "見上げざるを得ないかな",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "321",
+    "reference_text": "店長：このところ小麦粉の価格が上がって、うちみたいな小さな店には厳しくなってきてね、値上げせざるを得ないかな。",
+    "target_surface": "見上げ",
+    "candidate": "値上げ",
+    "category": "near_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "みあげ",
+    "reference_reading": "ねあげ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "candidate_not_better_than_original",
+    "formal_application": "",
+    "alignment_coverage": "0.909",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 1.0,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "一般",
+        "*",
+        "*",
+        "下一段-ガ行",
+        "未然形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "みあげ",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "見上げ",
+          "range_match": "exact",
+          "reason": "candidate_not_better_than_original",
+          "selected_text": "見上げ",
+          "target_end": 3,
+          "target_start": 0
+        }
+      ],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "向上げ"
+          ],
+          "generated_candidates": [
+            "向上げ"
+          ],
+          "range_match": "exact",
+          "strategy": "inflected",
+          "surface": "見上げ",
+          "target_end": 3,
+          "target_start": 0
+        }
+      ],
+      "requested": true,
+      "span": [
+        0,
+        3
+      ],
+      "surface": "見上げ"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "みあけ",
+    "near_reading_units_reference": "ねあけ",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-325-0-0-2",
+    "segment": 325,
+    "sentence_index": 0,
+    "start_char": 0,
+    "source_sentence": "うん、やっぱりうちのお客さんに受け入れてもらえそうな方法にしてみよう。",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "337",
+    "reference_text": "店長：高いんだけど、あの小麦粉じゃないと、うちの味は出せないんだよ。うーん、やっぱりうちのお客さんに受け入れてもらえそうな方法にしてみよう。",
+    "target_surface": "うん",
+    "candidate": "うーん",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "うん",
+    "reference_reading": "うーん",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.97",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.75,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "感動詞",
+        "一般",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "うん",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        0,
+        2
+      ],
+      "surface": "うん"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "うん",
+    "near_reading_units_reference": "うーん",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-326-0-10-13",
+    "segment": 326,
+    "sentence_index": 0,
+    "start_char": 10,
+    "source_sentence": "この店では、サニーを買えることにしましたか?",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "339",
+    "reference_text": "この店では何を変えることにしましたか？",
+    "target_surface": "買える",
+    "candidate": "変える",
+    "category": "same_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "かえる",
+    "reference_reading": "かえる",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "candidate_score_ratio_too_low",
+    "formal_application": "",
+    "alignment_coverage": "0.75",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.76,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": true,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "動詞",
+        "一般",
+        "*",
+        "*",
+        "下一段-ア行",
+        "連体形-一般"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "かえる",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "買える",
+          "range_match": "exact",
+          "reason": "candidate_score_ratio_too_low",
+          "selected_text": "買える",
+          "target_end": 13,
+          "target_start": 10
+        }
+      ],
+      "recorded_shadow_candidates": [
+        {
+          "filtered_out_candidates": [
+            "見える",
+            "超える",
+            "言える",
+            "迎える",
+            "変える",
+            "使える",
+            "増える",
+            "仕える",
+            "替える",
+            "越える",
+            "換える",
+            "抱える",
+            "構える",
+            "消える",
+            "数える",
+            "生える",
+            "代える",
+            "帰える",
+            "改える",
+            "易える",
+            "飼える"
+          ],
+          "generated_candidates": [
+            "見える",
+            "超える",
+            "言える",
+            "迎える",
+            "変える",
+            "使える",
+            "増える",
+            "仕える",
+            "替える",
+            "越える",
+            "換える",
+            "抱える",
+            "構える",
+            "消える",
+            "数える",
+            "生える",
+            "代える",
+            "帰える",
+            "改える",
+            "易える",
+            "飼える"
+          ],
+          "range_match": "exact",
+          "strategy": "inflected",
+          "surface": "買える",
+          "target_end": 13,
+          "target_start": 10
+        }
+      ],
+      "requested": true,
+      "span": [
+        10,
+        13
+      ],
+      "surface": "買える"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-335-0-15-16",
+    "segment": 335,
+    "sentence_index": 0,
+    "start_char": 15,
+    "source_sentence": "皆様 これから新しく発売された4つのタイプの自転車をご紹介します",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "347",
+    "reference_text": "皆様、これから新しく発売された四つのタイプの自転車をご紹介します。まず、1番の自転車はお買い物にぴったりです。自転車自体が軽く使いやすいですよ。大きな籠(かご)もついていますし、価格も安く一番売れています。次に、こちらの2番は小さく畳めますから、手で持って運ぶことができますし、車にも乗せられます。コンパクトな割にはアウトドアでも使えます。それから、3番は長い距離を走るのに適しています。こちらの四つの中では最も安定性に優れています。最後にこちらの4番ですが、これは凹凸（でこぼこ）道などの振動に強いのが特徴ですね。値段が少し高いのですが、その分しっかりとした作りになっていて、山や川へ出かけたりと、アウトドアが好きな方に人気の商品です。",
+    "target_surface": "4",
+    "candidate": "四",
+    "category": "same_reading",
+    "orthography": "mixed_or_numeric",
+    "transcript_reading": "よん",
+    "reference_reading": "よん",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.968",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.875,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "数詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "よん",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        15,
+        16
+      ],
+      "surface": "4"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-337-0-3-5",
+    "segment": 337,
+    "sentence_index": 0,
+    "start_char": 3,
+    "source_sentence": "大きなカゴもついていますし価格も安く一番売れています 次にこちらの2番は小さく畳めますから手で持って運ぶことができますし",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "347",
+    "reference_text": "皆様、これから新しく発売された四つのタイプの自転車をご紹介します。まず、1番の自転車はお買い物にぴったりです。自転車自体が軽く使いやすいですよ。大きな籠(かご)もついていますし、価格も安く一番売れています。次に、こちらの2番は小さく畳めますから、手で持って運ぶことができますし、車にも乗せられます。コンパクトな割にはアウトドアでも使えます。それから、3番は長い距離を走るのに適しています。こちらの四つの中では最も安定性に優れています。最後にこちらの4番ですが、これは凹凸（でこぼこ）道などの振動に強いのが特徴ですね。値段が少し高いのですが、その分しっかりとした作りになっていて、山や川へ出かけたりと、アウトドアが好きな方に人気の商品です。",
+    "target_surface": "カゴ",
+    "candidate": "籠(かご)",
+    "category": "same_reading",
+    "orthography": "mixed_or_numeric",
+    "transcript_reading": "かご",
+    "reference_reading": "かご",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.966",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.833,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "かご",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "カゴ",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "カゴ",
+          "target_end": 5,
+          "target_start": 3
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        3,
+        5
+      ],
+      "surface": "カゴ"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-339-0-27-28",
+    "segment": 339,
+    "sentence_index": 0,
+    "start_char": 27,
+    "source_sentence": "それから3番は長い距離を走るのに適しています こちらの4つの中では最も安定性に優れています",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "347",
+    "reference_text": "皆様、これから新しく発売された四つのタイプの自転車をご紹介します。まず、1番の自転車はお買い物にぴったりです。自転車自体が軽く使いやすいですよ。大きな籠(かご)もついていますし、価格も安く一番売れています。次に、こちらの2番は小さく畳めますから、手で持って運ぶことができますし、車にも乗せられます。コンパクトな割にはアウトドアでも使えます。それから、3番は長い距離を走るのに適しています。こちらの四つの中では最も安定性に優れています。最後にこちらの4番ですが、これは凹凸（でこぼこ）道などの振動に強いのが特徴ですね。値段が少し高いのですが、その分しっかりとした作りになっていて、山や川へ出かけたりと、アウトドアが好きな方に人気の商品です。",
+    "target_surface": "4",
+    "candidate": "四",
+    "category": "same_reading",
+    "orthography": "mixed_or_numeric",
+    "transcript_reading": "よん",
+    "reference_reading": "よん",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.977",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.9,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "数詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "よん",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        27,
+        28
+      ],
+      "surface": "4"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-345-0-7-9",
+    "segment": 345,
+    "sentence_index": 0,
+    "start_char": 7,
+    "source_sentence": "ああでも大きなカゴがついてる方がスーパーに行くときにも使えてね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "353",
+    "reference_text": "女：大丈夫よ。最近運動不足が気になってたんだ。長い距離を走っても疲れないのがいいわね。あ、でも、大きな籠がついてる方がスーパーに行く時にも使えて便利か？",
+    "target_surface": "カゴ",
+    "candidate": "籠",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "かご",
+    "reference_reading": "かご",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.806",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.835,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "一般",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "かご",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "カゴ",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "カゴ",
+          "target_end": 9,
+          "target_start": 7
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        7,
+        9
+      ],
+      "surface": "カゴ"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-345-0-23-25",
+    "segment": 345,
+    "sentence_index": 0,
+    "start_char": 23,
+    "source_sentence": "ああでも大きなカゴがついてる方がスーパーに行くときにも使えてね",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "353",
+    "reference_text": "女：大丈夫よ。最近運動不足が気になってたんだ。長い距離を走っても疲れないのがいいわね。あ、でも、大きな籠がついてる方がスーパーに行く時にも使えて便利か？",
+    "target_surface": "とき",
+    "candidate": "時",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "とき",
+    "reference_reading": "とき",
+    "formal_outcome": "formal_audit_only",
+    "formal_detail": "prefilter_target_limit",
+    "formal_application": "",
+    "alignment_coverage": "0.806",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.857,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "副詞可能",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "とき",
+      "recorded_audits": [
+        {
+          "range_match": "exact",
+          "reason": "prefilter_target_limit",
+          "status": "skipped",
+          "surface": "とき",
+          "target_end": 25,
+          "target_start": 23
+        }
+      ],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        23,
+        25
+      ],
+      "surface": "とき"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-348-0-5-7",
+    "segment": 348,
+    "sentence_index": 0,
+    "start_char": 5,
+    "source_sentence": "釣りに行くとき車と違って自転車なら川沿いも細い道にも入っていけるし",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "355",
+    "reference_text": "男：うん。僕も買おうかな。釣りに行く時、車と違って、自転車なら川沿いの細い道にも入っていけるし、この間釣り仲間から聞いたんだけど、細い道のずっと奥に魚がよく釣れる場所があるらしいんだ。",
+    "target_surface": "とき",
+    "candidate": "時",
+    "category": "same_reading",
+    "orthography": "kana_vs_kanji",
+    "transcript_reading": "とき",
+    "reference_reading": "とき",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "no_same_reading_candidate",
+    "formal_application": "",
+    "alignment_coverage": "0.909",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.989,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "副詞可能",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "とき",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "とき",
+          "range_match": "exact",
+          "reason": "no_same_reading_candidate",
+          "selected_text": "とき",
+          "target_end": 7,
+          "target_start": 5
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        5,
+        7
+      ],
+      "surface": "とき"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-348-0-20-21",
+    "segment": 348,
+    "sentence_index": 0,
+    "start_char": 20,
+    "source_sentence": "釣りに行くとき車と違って自転車なら川沿いも細い道にも入っていけるし",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "355",
+    "reference_text": "男：うん。僕も買おうかな。釣りに行く時、車と違って、自転車なら川沿いの細い道にも入っていけるし、この間釣り仲間から聞いたんだけど、細い道のずっと奥に魚がよく釣れる場所があるらしいんだ。",
+    "target_surface": "も",
+    "candidate": "の",
+    "category": "near_reading",
+    "orthography": "kana_vs_kana",
+    "transcript_reading": "も",
+    "reference_reading": "の",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.909",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 1.0,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "助詞",
+        "係助詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "も",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        20,
+        21
+      ],
+      "surface": "も"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "も",
+    "near_reading_units_reference": "の",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-349-0-2-4",
+    "segment": 349,
+    "sentence_index": 0,
+    "start_char": 2,
+    "source_sentence": "この井田釣り仲間から聞いたんだけど",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "355",
+    "reference_text": "男：うん。僕も買おうかな。釣りに行く時、車と違って、自転車なら川沿いの細い道にも入っていけるし、この間釣り仲間から聞いたんだけど、細い道のずっと奥に魚がよく釣れる場所があるらしいんだ。",
+    "target_surface": "井田",
+    "candidate": "間",
+    "category": "near_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "いだ",
+    "reference_reading": "あいだ",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "candidate_score_too_low",
+    "formal_application": "",
+    "alignment_coverage": "0.882",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.725,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": true,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "固有名詞",
+        "地名",
+        "一般",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "いだ",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "井田",
+          "range_match": "exact",
+          "reason": "candidate_score_too_low",
+          "selected_text": "井田",
+          "target_end": 4,
+          "target_start": 2
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        2,
+        4
+      ],
+      "surface": "井田"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "いた",
+    "near_reading_units_reference": "あいた",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-351-0-29-31",
+    "segment": 351,
+    "sentence_index": 0,
+    "start_char": 29,
+    "source_sentence": "だったら凸凹道に強いのがいいんじゃない 川沿いの道ちゃんと整理されてないところもあるし",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "357",
+    "reference_text": "女：だったら、凸凹道に強いのがいいんじゃない？川沿いの道、ちゃんと整備されてないところもあるし。",
+    "target_surface": "整理",
+    "candidate": "整備",
+    "category": "near_reading",
+    "orthography": "kanji_vs_kanji",
+    "transcript_reading": "せいり",
+    "reference_reading": "せいび",
+    "formal_outcome": "formal_kept",
+    "formal_detail": "candidate_score_too_low",
+    "formal_application": "",
+    "alignment_coverage": "0.976",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.867,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": false,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_requested"
+      },
+      "eligible": true,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "普通名詞",
+        "サ変可能",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "せいり",
+      "recorded_audits": [],
+      "recorded_decisions": [
+        {
+          "accepted": false,
+          "applied": false,
+          "original_text": "整理",
+          "range_match": "exact",
+          "reason": "candidate_score_too_low",
+          "selected_text": "整理",
+          "target_end": 31,
+          "target_start": 29
+        }
+      ],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        29,
+        31
+      ],
+      "surface": "整理"
+    },
+    "near_reading_distance": "1",
+    "near_reading_units_transcript": "せいり",
+    "near_reading_units_reference": "せいひ",
+    "near_reading_basis": "resolver reading units: hiragana, NFD, voicing marks removed (_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 (_plausible_asr_reading_variant)",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  },
+  {
+    "id": "ref-356-0-2-3",
+    "segment": 356,
+    "sentence_index": 0,
+    "start_char": 2,
+    "source_sentence": "質問1",
+    "reference_source": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "365",
+    "reference_text": "質問一：女の人はどの自転車を買いますか？　　質問二：男の人はどの自転車を買いますか？",
+    "target_surface": "1",
+    "candidate": "一",
+    "category": "same_reading",
+    "orthography": "mixed_or_numeric",
+    "transcript_reading": "いち",
+    "reference_reading": "いち",
+    "formal_outcome": "no_formal_record",
+    "formal_detail": "",
+    "formal_application": "",
+    "alignment_coverage": "0.667",
+    "alignment_lines": "3",
+    "alignment_method": "surface",
+    "target_trace": {
+      "asr_confidence": 0.0,
+      "asr_confidence_source": "_surface_confidence over the words of the saved input sentence",
+      "audit_gate_confidence_condition_met": true,
+      "audit_gate_inflected_content_word": false,
+      "audit_gate_note": "production records a no-candidate audit when ANY of the three conditions holds; they are reported separately and not combined",
+      "audit_gate_proper_noun": false,
+      "candidate_lookup": {
+        "candidates": null,
+        "state": "not_eligible"
+      },
+      "eligible": false,
+      "eligible_basis": "current _should_consider with min_token_chars=2",
+      "mapping": "unique_morpheme",
+      "part_of_speech": [
+        "名詞",
+        "数詞",
+        "*",
+        "*",
+        "*",
+        "*"
+      ],
+      "provenance": "recomputed with the current code and configuration on the saved input; not a restoration of the candidates or decisions of the historical run",
+      "reading": "いち",
+      "recorded_audits": [],
+      "recorded_decisions": [],
+      "recorded_shadow_candidates": [],
+      "requested": true,
+      "span": [
+        2,
+        3
+      ],
+      "surface": "1"
+    },
+    "near_reading_distance": "",
+    "near_reading_units_transcript": "",
+    "near_reading_units_reference": "",
+    "near_reading_basis": "",
+    "human_label": "",
+    "review_note": "",
+    "confirmation": {
+      "status": "not_connected"
+    }
+  }
+]

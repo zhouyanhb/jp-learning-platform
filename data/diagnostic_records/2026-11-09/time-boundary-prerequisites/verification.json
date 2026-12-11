@@ -1,0 +1,51 @@
+{
+  "scope": "Static current implementation and saved metadata prerequisite check only; no decoding, model call, audio activity estimate, timing repair or listening.",
+  "P1": {
+    "current_convention": "absolute seconds on the full loaded audio",
+    "adapter": "_to_whisperx_segments passes absolute segment starts/ends; align loads full source audio; _to_domain_word preserves returned timestamps without rebasing",
+    "whisperx_version": "3.7.9",
+    "loaded_alignment_file": "/Users/vicky/code/language/jp-learning-platform/.venv/lib/python3.12/site-packages/whisperx/alignment.py",
+    "loaded_alignment_file_sha256": "2c84cef2adc264700d45ee7f0b1e3c6a8e70b3aad4237ebd526da94a47192e6a",
+    "adapter_file_sha256": "3c8b5b24a4ec08ce70305cfcbaa932db065eddd5993893ebff06f82032dd1941",
+    "current_align_source_excerpts": [
+      {
+        "line_in_align_function": 93,
+        "text": "t1 = segment[\"start\"]"
+      },
+      {
+        "line_in_align_function": 94,
+        "text": "t2 = segment[\"end\"]"
+      },
+      {
+        "line_in_align_function": 121,
+        "text": "f1 = int(t1 * SAMPLE_RATE)"
+      },
+      {
+        "line_in_align_function": 122,
+        "text": "f2 = int(t2 * SAMPLE_RATE)"
+      },
+      {
+        "line_in_align_function": 184,
+        "text": "start = round(char_seg.start * ratio + t1, 3)"
+      },
+      {
+        "line_in_align_function": 185,
+        "text": "end = round(char_seg.end * ratio + t1, 3)"
+      }
+    ],
+    "limitation": "Current code convention verified; historical code/environment identity for saved artifacts is not fully established. No acoustic timing correctness conclusion."
+  },
+  "P2": {
+    "current_audio_path": "input/source/2025年12月N2听力.mp3",
+    "current_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+    "matches_reviewed_timing_catalog_sha": true,
+    "current_size_bytes": 96769248,
+    "saved_audio_load_size_bytes": 96769248,
+    "saved_audio_load_has_content_sha256": false,
+    "historical_audio_identity": "not_fully_proven_by_the_supplied_stage_metadata",
+    "limitation": "Current content hash is not retroactively a hash of the historical decoded input."
+  },
+  "cue_identity": "old cue37 cafe introduction corresponds to current reviewed cue38, not current cue37 2番",
+  "decision": "retain existing explicit human timing correction; no automatic boundary rule inferred or expanded",
+  "existing_review_record": "data/reviewed_subtitle_timing/2025-12-cafe-tail-review.json"
+}

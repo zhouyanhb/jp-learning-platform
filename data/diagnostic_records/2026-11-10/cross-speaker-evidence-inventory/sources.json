@@ -1,0 +1,97 @@
+{
+  "scope": "Static source and saved artifact review only; no new model inference, audio decoding/listening, replay or rule change. Historical source interpretations may be superseded as stated in docs.",
+  "copied_historical_evidence": [
+    {
+      "source": "output/speaker-turn-evaluation-samples/acoustic-v1/README.md",
+      "snapshot": "saved-evidence/speaker-turn-evaluation-samples/acoustic-v1/README.md",
+      "sha256": "b98dfe5656155a8648b26796476bfd4cf9968a3b9759a4534069c55e48e9a48d",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-evaluation-samples/acoustic-v1/results.json",
+      "snapshot": "saved-evidence/speaker-turn-evaluation-samples/acoustic-v1/results.json",
+      "sha256": "5b52a4596838a3cf37c6b766ff373a0e61941f9ab592b373c2570f0fabc33da3",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-evaluation-samples/ecapa-comparison/README.md",
+      "snapshot": "saved-evidence/speaker-turn-evaluation-samples/ecapa-comparison/README.md",
+      "sha256": "6e1f76a5fb03add24d4226aefea87cfb88659fa6ffaf67d99f6b9442b5ea5ef1",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-evaluation-samples/ecapa-comparison/manifest.json",
+      "snapshot": "saved-evidence/speaker-turn-evaluation-samples/ecapa-comparison/manifest.json",
+      "sha256": "c7555325bf67276cef4a2fb17c327e1ec39b5585d5b54b65dfbb292b1963ecf6",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-evaluation-samples/ecapa-comparison/run/results.json",
+      "snapshot": "saved-evidence/speaker-turn-evaluation-samples/ecapa-comparison/run/results.json",
+      "sha256": "0c6aa3d7e3725d6c36cda410049e2ca4aed8f08b3bae175cadb0b7772251018d",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-evaluation-samples/utterance-window-review/assessed/review-notes.md",
+      "snapshot": "saved-evidence/speaker-turn-evaluation-samples/utterance-window-review/assessed/review-notes.md",
+      "sha256": "8a48d3e3351d0461f60c91b5183960ee0b1c1ebcadc25480892fa64b35e0e448",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-evaluation-samples/utterance-window-review/assessed/verified-window-recalculation.json",
+      "snapshot": "saved-evidence/speaker-turn-evaluation-samples/utterance-window-review/assessed/verified-window-recalculation.json",
+      "sha256": "46c0e654d60553d8840650450969d07602fec4687abc3ddc0e01967bf31e59dc",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-evaluation-samples/holdout-episode2/README.md",
+      "snapshot": "saved-evidence/speaker-turn-evaluation-samples/holdout-episode2/README.md",
+      "sha256": "97fd98d3265e667460502ba1267d10ee5b9ea5112c1ad95ff4369ce0519146fa",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-evaluation-samples/holdout-episode2/verified-window-recalculation.json",
+      "snapshot": "saved-evidence/speaker-turn-evaluation-samples/holdout-episode2/verified-window-recalculation.json",
+      "sha256": "c54a55e4809d2d480f60adc392c1fe1a6f1190661b494ce11d11954b68a04f7f",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-overall-evaluation/group-listening-review/assessment.md",
+      "snapshot": "saved-evidence/speaker-turn-overall-evaluation/group-listening-review/assessment.md",
+      "sha256": "2ed53990b4746ecb34c55461cf2c1a008440154a102128068fd47f4a18c089c9",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-overall-evaluation/group-listening-review/e021-user-confirmation.md",
+      "snapshot": "saved-evidence/speaker-turn-overall-evaluation/group-listening-review/e021-user-confirmation.md",
+      "sha256": "6c3d7ac3b5643942be9de6035e6ecaaa35df14abcc14e51f7ff6492155f30ab8",
+      "historical_not_current_model_evaluation": true
+    },
+    {
+      "source": "output/speaker-turn-overall-evaluation/README.md",
+      "snapshot": "saved-evidence/speaker-turn-overall-evaluation/README.md",
+      "sha256": "cdb06f473288000f20e83f5c37cb514eeaef5819337ac0c1a30cd1ecb78d95a1",
+      "historical_not_current_model_evaluation": true
+    }
+  ],
+  "current_source_sha256": {
+    "data/speaker_turn_evaluation/diagnostic-v1.json": "78f95a65330df4b46df9672c6f8afc6640e0db93cd77fbcffe261a115959fcd6",
+    "data/speaker_turn_evaluation/README.md": "4067ab5b1dfeda3857bcd97d4b24b3feebb5bf85abf7764ef0b999456f50d5e2",
+    "docs/cross-speaker-merge-audit.md": "3a3cef3a0c2fbab4c32d2ca4fa2eeca013497377bbec506616f4ed13bc58d7c0",
+    "docs/speaker-turn-shadow-evaluation.md": "2db392ad029a0f4676ea754782cd44358d0a096ac82b8da27926bfe9d491b351",
+    "experiments/speaker_turn_shadow.py": "1c050acc03d7ae533bccb6a9fde3b3e96fbba37f159e781b62a326f07d33bfc8",
+    "experiments/evaluate_speaker_shadow.py": "6d63c770e024cdd8b0548b3dac0e14d9e3984f76311037e7d5be16e3f1da1892",
+    "experiments/speaker_turn_sample_probe.py": "51225676b3d8710bc2b9fb82183524f752f05718eb6d7101cbf0524bb9bd68e2",
+    "experiments/evaluate_reviewed_speaker_windows.py": "111a21a4b6d76e2ec3da3aa8f810f9c2b387d9b28f09aea4432b1977f7b04b37",
+    "experiments/speaker_ecapa_comparison.py": "b2905cd51c96f4f211d22858087d9a3aa701f6ab2b6887051e75ca54e7aca00c",
+    "experiments/compare_turn_replays.py": "05a1d975d08a55e95d775cc05943747017c0e9fbadcbd10e6e09b53ac293b3e0",
+    "experiments/replay_turn_dataset.py": "6b7b080562c5c2acda8388055121a60fff544d817bb5b56aad6491c0a1224e55",
+    "src/jp_learning_platform/infrastructure/whisperx_aligner.py": "3c8b5b24a4ec08ce70305cfcbaa932db065eddd5993893ebff06f82032dd1941",
+    "src/jp_learning_platform/domain/models.py": "28934798b469f0c0d38a71a93490b17bf0d3ba7dcd293133414979efd6f1b3c9",
+    "src/jp_learning_platform/infrastructure/japanese_sentence_boundary_resolver.py": "9dca472e02b59d6773a0018da9044a024490ea8ad96c0c7514558fcc5d8a7e3f",
+    "src/jp_learning_platform/workflow/sentence_boundary_stage.py": "85d56a4989eab87d5434367f4e5379d72bf7cb18a5650874b9d3763f1ca655b0",
+    "src/jp_learning_platform/cross_speaker_merge_audit.py": "dacdbc74558b8b63c120381409b728218e31bc62be10545e1599377bef7288ed",
+    "tests/test_recorded_paused_nominalizer.py": "daa26f37b9acb662dd19f92bdf8fa9ac7df26b9816e6574b8cc04fe1fca11f6f",
+    "data/language_sentence_boundaries/n2_2023_12_paused_nominalizer.json": "eb8d2e82d512ea433b9433fc3d498df3fbed92da23c6084d7dcef487e9aaee50"
+  }
+}

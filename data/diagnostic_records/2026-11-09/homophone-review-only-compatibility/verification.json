@@ -1,0 +1,65 @@
+{
+  "scope": "Read existing 2025-12 artifacts only; no model inference/audio/new listening. Dependency case labels copied from saved policy solely for compatibility assertions, NOT human correctness labels or effectiveness evidence.",
+  "input_sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+  "homophone_sha256": "e38b2e5bed62b694516871882da0411fecbcdbba47ce9eeeb972cc1275bcd8fe",
+  "inventory_metadata": {
+    "application_mode": "review_only",
+    "application_mode_basis": "recorded",
+    "decision_application_basis": {
+      "recorded": 643
+    },
+    "accepted_meaning": "policy selected; not evidence of correctness or application",
+    "context_meaning": "expected_replacement_context is the validated actual sentence including all applied edits; prospective_policy_context includes all policy selections, not applied text or verified correction",
+    "applied_count": 0,
+    "input_artifact": "output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/02_align.json",
+    "input_sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+    "homophone_artifact": "output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/04_homophone_resolution.json",
+    "homophone_sha256": "e38b2e5bed62b694516871882da0411fecbcdbba47ce9eeeb972cc1275bcd8fe",
+    "run_name": "20261108_110125_019792",
+    "source_path": "input/source/2025年12月N2听力.mp3",
+    "decision_count": 643,
+    "accepted_count": 1
+  },
+  "policy_application_assertions": [
+    {
+      "case_id": "saved-policy-self-consistency",
+      "expected": "replace",
+      "passed": false,
+      "status": "decided",
+      "stage": "selected_not_applied",
+      "accepted": true,
+      "selected_text": "全年",
+      "reason": "accepted_same_reading_context",
+      "review_required": false,
+      "dependency_checked": false,
+      "dependency_reason": null,
+      "audit_reason": null,
+      "shadow_status": null,
+      "shadow_candidate": null,
+      "shadow_reason": null,
+      "shadow_reference_agreement": null,
+      "known_gap": null,
+      "applied": false,
+      "policy_passed": true,
+      "application_mode": "review_only",
+      "application_mode_basis": "recorded"
+    }
+  ],
+  "shadow_sample_mode": "review_only",
+  "shadow_sample_status": "candidate_missing",
+  "implementation_sha256": {
+    "src/jp_learning_platform/homophone_artifact_mode.py": "5dcd93a2950db9e7a306e9e6c2e70aa3b48f4999dfbfd8ba17947896b0850560",
+    "src/jp_learning_platform/homophone_dependency_evaluation.py": "56aee5fd6d5b5045626acd2f73783748eb210249f2f46454a7f7cb790dd6e369",
+    "src/jp_learning_platform/homophone_shadow_evaluation.py": "3b3b3859ad34ea0a7098e258428b26f701a223555f4bf9ef1ef1d17705d11936",
+    "src/jp_learning_platform/homophone_shadow_replay.py": "bc7d7750f4026ae9625dda7ccd51b44e24a5da52835f6b503fa551701bbfffb9",
+    "src/jp_learning_platform/homophone_shadow_batch.py": "df1d1e9eaaba611c5824c1dcf53b29c568ba416b72812592b8e12b7df5ba0977",
+    "src/jp_learning_platform/homophone_review_evaluation.py": "af2eef877fd7cfa4718a409e6aa11a8c66d11ced4edd813f6a9c057c1f69d204",
+    "experiments/audit_accepted_homophones.py": "ac07bb462f22ad40bd2d793a001fe2a7c670b4898e4eeae6d956d94acc481d8b"
+  },
+  "tests": {
+    "passed": 164,
+    "preexisting_failures": 2,
+    "reason": "Missing data/homophone_shadow_candidates/20260816/baseline.json; reproduced with pre-change implementation",
+    "scope": "Relevant tests, not full suite"
+  }
+}

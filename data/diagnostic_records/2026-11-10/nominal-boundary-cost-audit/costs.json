@@ -1,0 +1,477 @@
+{
+  "scope": "One existing development sentence; live production planner inputs. Arithmetic explanation only; no rules or weights changed. Component formula copied for audit, not a production cost API.",
+  "planner_sha256": "080f7fa58b682a019a3ceca3235bd8140a5fd944fb18c8fe7c8bccb64cf52a4f",
+  "input_sha256": "becc62977a37282b021a421410b2e56bde9d00e6c892e0a9ac661cc681f2d9e9",
+  "actual": {
+    "path": [
+      0,
+      20,
+      31
+    ],
+    "offsets": [
+      0,
+      41,
+      65
+    ],
+    "first_pass_feasible": true,
+    "total": 51.353741496598644,
+    "parts": [
+      {
+        "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところも",
+        "chars": 41,
+        "duration": 7.373000000000047,
+        "first_pass_feasible": true,
+        "terms": {
+          "base": 10,
+          "boundary": 16.0,
+          "short": 0.0,
+          "balance": 11.435374149659863,
+          "overflow": 0
+        },
+        "total": 37.435374149659864
+      },
+      {
+        "text": "あり人を呼び込むことにつながっている例もあります",
+        "chars": 24,
+        "duration": 3.905999999999949,
+        "first_pass_feasible": true,
+        "terms": {
+          "base": 10,
+          "boundary": 0.0,
+          "short": 0.0,
+          "balance": 3.9183673469387754,
+          "overflow": 0
+        },
+        "total": 13.918367346938776
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "path": [
+        0,
+        31
+      ],
+      "offsets": [
+        0,
+        65
+      ],
+      "first_pass_feasible": false,
+      "total": 2850.341496598638,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+          "chars": 65,
+          "duration": 11.278999999999996,
+          "first_pass_feasible": false,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 28.741496598639458,
+            "overflow": 2811.5999999999985
+          },
+          "total": 2850.341496598638
+        }
+      ]
+    },
+    {
+      "path": [
+        0,
+        7,
+        31
+      ],
+      "offsets": [
+        0,
+        12,
+        65
+      ],
+      "first_pass_feasible": false,
+      "total": 1146.0884353741496,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと",
+          "chars": 12,
+          "duration": 2.4449999999999363,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 6.0,
+            "short": 0.0,
+            "balance": 0.9795918367346939,
+            "overflow": 0.0
+          },
+          "total": 16.979591836734695
+        },
+        {
+          "text": "自治体が空き家を管理し商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+          "chars": 53,
+          "duration": 8.83400000000006,
+          "first_pass_feasible": false,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 19.108843537414963,
+            "overflow": 1100
+          },
+          "total": 1129.108843537415
+        }
+      ]
+    },
+    {
+      "path": [
+        0,
+        12,
+        31
+      ],
+      "offsets": [
+        0,
+        23,
+        65
+      ],
+      "first_pass_feasible": true,
+      "total": 52.59863945578231,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと自治体が空き家を管理し",
+          "chars": 23,
+          "duration": 4.667999999999893,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 17.0,
+            "short": 0.0,
+            "balance": 3.5986394557823136,
+            "overflow": 0
+          },
+          "total": 30.598639455782312
+        },
+        {
+          "text": "商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+          "chars": 42,
+          "duration": 6.611000000000104,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 12.0,
+            "overflow": 0
+          },
+          "total": 22.0
+        }
+      ]
+    },
+    {
+      "path": [
+        0,
+        18,
+        31
+      ],
+      "offsets": [
+        0,
+        37,
+        65
+      ],
+      "first_pass_feasible": true,
+      "total": 51.646258503401356,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させている",
+          "chars": 37,
+          "duration": 6.811999999999898,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 17.0,
+            "short": 0.0,
+            "balance": 9.312925170068027,
+            "overflow": 0
+          },
+          "total": 36.31292517006803
+        },
+        {
+          "text": "ところもあり人を呼び込むことにつながっている例もあります",
+          "chars": 28,
+          "duration": 4.467000000000098,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 5.333333333333333,
+            "overflow": 0
+          },
+          "total": 15.333333333333332
+        }
+      ]
+    },
+    {
+      "path": [
+        0,
+        21,
+        31
+      ],
+      "offsets": [
+        0,
+        43,
+        65
+      ],
+      "first_pass_feasible": false,
+      "total": 149.8707482993197,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところもあり",
+          "chars": 43,
+          "duration": 8.05399999999986,
+          "first_pass_feasible": false,
+          "terms": {
+            "base": 10,
+            "boundary": 14.0,
+            "short": 0.0,
+            "balance": 12.578231292517007,
+            "overflow": 100
+          },
+          "total": 136.578231292517
+        },
+        {
+          "text": "人を呼び込むことにつながっている例もあります",
+          "chars": 22,
+          "duration": 3.2250000000001364,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 3.292517006802721,
+            "overflow": 0
+          },
+          "total": 13.292517006802722
+        }
+      ]
+    }
+  ],
+  "best_two_piece": [
+    {
+      "path": [
+        0,
+        20,
+        31
+      ],
+      "offsets": [
+        0,
+        41,
+        65
+      ],
+      "first_pass_feasible": true,
+      "total": 51.353741496598644,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させているところも",
+          "chars": 41,
+          "duration": 7.373000000000047,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 16.0,
+            "short": 0.0,
+            "balance": 11.435374149659863,
+            "overflow": 0
+          },
+          "total": 37.435374149659864
+        },
+        {
+          "text": "あり人を呼び込むことにつながっている例もあります",
+          "chars": 24,
+          "duration": 3.905999999999949,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 3.9183673469387754,
+            "overflow": 0
+          },
+          "total": 13.918367346938776
+        }
+      ]
+    },
+    {
+      "path": [
+        0,
+        18,
+        31
+      ],
+      "offsets": [
+        0,
+        37,
+        65
+      ],
+      "first_pass_feasible": true,
+      "total": 51.646258503401356,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させている",
+          "chars": 37,
+          "duration": 6.811999999999898,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 17.0,
+            "short": 0.0,
+            "balance": 9.312925170068027,
+            "overflow": 0
+          },
+          "total": 36.31292517006803
+        },
+        {
+          "text": "ところもあり人を呼び込むことにつながっている例もあります",
+          "chars": 28,
+          "duration": 4.467000000000098,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 5.333333333333333,
+            "overflow": 0
+          },
+          "total": 15.333333333333332
+        }
+      ]
+    },
+    {
+      "path": [
+        0,
+        12,
+        31
+      ],
+      "offsets": [
+        0,
+        23,
+        65
+      ],
+      "first_pass_feasible": true,
+      "total": 52.59863945578231,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと自治体が空き家を管理し",
+          "chars": 23,
+          "duration": 4.667999999999893,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 17.0,
+            "short": 0.0,
+            "balance": 3.5986394557823136,
+            "overflow": 0
+          },
+          "total": 30.598639455782312
+        },
+        {
+          "text": "商業施設として再生させているところもあり人を呼び込むことにつながっている例もあります",
+          "chars": 42,
+          "duration": 6.611000000000104,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 12.0,
+            "overflow": 0
+          },
+          "total": 22.0
+        }
+      ]
+    },
+    {
+      "path": [
+        0,
+        16,
+        31
+      ],
+      "offsets": [
+        0,
+        30,
+        65
+      ],
+      "first_pass_feasible": true,
+      "total": 53.45578231292517,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として",
+          "chars": 30,
+          "duration": 5.930000000000064,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 19.0,
+            "short": 0.0,
+            "balance": 6.122448979591837,
+            "overflow": 0
+          },
+          "total": 35.12244897959184
+        },
+        {
+          "text": "再生させているところもあり人を呼び込むことにつながっている例もあります",
+          "chars": 35,
+          "duration": 5.348999999999933,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 8.333333333333334,
+            "overflow": 0
+          },
+          "total": 18.333333333333336
+        }
+      ]
+    },
+    {
+      "path": [
+        0,
+        17,
+        31
+      ],
+      "offsets": [
+        0,
+        35,
+        65
+      ],
+      "first_pass_feasible": true,
+      "total": 56.45578231292517,
+      "parts": [
+        {
+          "text": "全国の例を調べてみますと自治体が空き家を管理し商業施設として再生させて",
+          "chars": 35,
+          "duration": 6.731999999999971,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 22.0,
+            "short": 0.0,
+            "balance": 8.333333333333334,
+            "overflow": 0
+          },
+          "total": 40.333333333333336
+        },
+        {
+          "text": "いるところもあり人を呼び込むことにつながっている例もあります",
+          "chars": 30,
+          "duration": 4.5470000000000255,
+          "first_pass_feasible": true,
+          "terms": {
+            "base": 10,
+            "boundary": 0.0,
+            "short": 0.0,
+            "balance": 6.122448979591837,
+            "overflow": 0
+          },
+          "total": 16.122448979591837
+        }
+      ]
+    }
+  ]
+}

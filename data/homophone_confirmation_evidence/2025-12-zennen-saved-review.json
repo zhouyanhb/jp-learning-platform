@@ -1,0 +1,27 @@
+{
+  "source_path": "output/homophone-accepted-review/reviewed.csv",
+  "source_sha256": "58abcf1191c5e1e3dffdba3c5894eb552bf77f8fc1550526817f3cdc52a64ae7",
+  "row": {
+    "recording": "2025-12",
+    "segment": "67",
+    "sentence_index": "0",
+    "source_start_seconds": "412.904",
+    "source_end_seconds": "414.899",
+    "original": "前年",
+    "selected": "全年",
+    "original_sentence": "前年のデータが含まれていませんね",
+    "actual_output_sentence": "全年のデータが含まれていませんね",
+    "target_start": "0",
+    "target_end": "2",
+    "reason": "accepted_same_reading_context",
+    "score_ratio": "174.4189974284898",
+    "reference_status": "conflicts_reference",
+    "reference_path": "input/source-text1/2025年12月日语N2听力.md",
+    "reference_line": "52",
+    "reference_text": "昨年のデータが含まれていませんね。",
+    "audio_review": "user_confirmed_前年",
+    "review_note": "User listened to original 06:50.900–06:57.400 audio and confirmed 前年 (ぜんねん). Original ASR matches audio; accepted 全年 is a wrong replacement. Reference says 昨年 and conflicts with audio.",
+    "actual_matches_single_replacement": "True"
+  },
+  "scope": "existing saved human-review record excerpt, not new listening"
+}

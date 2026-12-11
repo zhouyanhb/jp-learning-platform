@@ -1,0 +1,75 @@
+{
+  "review_type": "原 A–D 片段听辨，已知参考文和目标；不是乱序盲听",
+  "source_message": "A: 换人 / B: 换人 / C: 换人 / D：换人",
+  "blind_controls": "盲听未做（未收到 01–07 判断），编号映射未揭盲",
+  "records": [
+    {
+      "case": "A",
+      "recording": "2013-07",
+      "category": "跨 ASR 短应答",
+      "clip": "A-2013-07.wav",
+      "clip_sha256": "f20663d8a7006ec10ed87fd2fceac5eceb9fe8c95f26983663187e9e4c3d1208",
+      "source_sha256": "3c2c4d43ae503c224790b675fa392a27f0e01ffbdf0002291642df5d134f9dd9",
+      "window": [
+        119.5,
+        126.0
+      ],
+      "judgment": "换人",
+      "evidence": "用户按原 A–D 片段报告",
+      "alignment_locator": 123.862,
+      "heard_boundary": null,
+      "historical_audio_identity": "未确认"
+    },
+    {
+      "case": "B",
+      "recording": "2013-07",
+      "category": "跨 ASR 短应答",
+      "clip": "B-2013-07.wav",
+      "clip_sha256": "a72939ca40dd4a68755ef74206f6dd18cfbc4f153faf30527b263c8239a33e69",
+      "source_sha256": "3c2c4d43ae503c224790b675fa392a27f0e01ffbdf0002291642df5d134f9dd9",
+      "window": [
+        189.5,
+        195.0
+      ],
+      "judgment": "换人",
+      "evidence": "用户按原 A–D 片段报告",
+      "alignment_locator": 193.013,
+      "heard_boundary": null,
+      "historical_audio_identity": "未确认"
+    },
+    {
+      "case": "C",
+      "recording": "2018-07",
+      "category": "ASR 段内零间隔",
+      "clip": "C-2018-07.wav",
+      "clip_sha256": "4f51d63989ff5d9c4da91b0e2b313fc245fdc0b8a173c718b5172256c617b4f3",
+      "source_sha256": "fb547a0e7f9cc7f237a2d5ea19b31a591027c2744f1b76eefa8293e69f489ea8",
+      "window": [
+        780.5,
+        788.0
+      ],
+      "judgment": "换人",
+      "evidence": "用户按原 A–D 片段报告",
+      "alignment_locator": 784.004,
+      "heard_boundary": null,
+      "historical_audio_identity": "未确认"
+    },
+    {
+      "case": "D",
+      "recording": "2023-12",
+      "category": "ASR 段内零间隔",
+      "clip": "D-2023-12.wav",
+      "clip_sha256": "dc7fc4fe8dfac9f5029ac22c5183458ab49f2ebb063d135662371c7d3386b3dd",
+      "source_sha256": "ef0334642c4e4652c2eb81bd1f526ab6f225b2bd45d3add6d2a12b4832630de9",
+      "window": [
+        488.75,
+        496.25
+      ],
+      "judgment": "换人",
+      "evidence": "用户按原 A–D 片段报告",
+      "alignment_locator": 492.365,
+      "heard_boundary": null,
+      "historical_audio_identity": "未确认"
+    }
+  ]
+}

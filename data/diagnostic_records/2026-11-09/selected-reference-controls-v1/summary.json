@@ -1,0 +1,300 @@
+{
+  "scope": "Only policy-selected decisions in six registered development recordings. Text-only reference controls, not correction effectiveness, error counts or new listening. No ASR/alignment/candidate-scoring rerun. Reference consistency is not human confirmation.",
+  "reference_method": "NFKC/whitespace/punctuation normalizer shared with reference_diff. Exact matching block must contain the full target and context on both sides unless at a source-sentence edge; context must occur uniquely in reference. Ambiguous, both-supported and unresolved mappings remain separate. Single-target alternative does not claim to rebuild applied output.",
+  "registered_input_manifest_sha256": "158d15861a06c7b20bfb7ec9a43bed4611556a6cad98dfc86ab6e2538e30b1e7",
+  "confirmation_catalog_sha256": "437f0a59f2d8d9fe88ea42a3ab346354b939f820aa70e7978fa3f3884e6fbb8b",
+  "recordings": [
+    {
+      "recording": "2018-07",
+      "selected": 10,
+      "applied": 0,
+      "reference_controls": {
+        "unresolved_reference_mapping": 4,
+        "reference_supports_source_candidate": 6
+      },
+      "human_evidence": {
+        "not_connected": 10
+      },
+      "input_metadata": {
+        "application_mode": "review_only",
+        "application_mode_basis": "recorded",
+        "decision_application_basis": {
+          "recorded_mode": 672
+        },
+        "accepted_meaning": "policy selected; not evidence of correctness or application",
+        "context_meaning": "expected_replacement_context is the validated actual sentence including all applied edits; prospective_policy_context includes all policy selections, not applied text or verified correction",
+        "applied_count": 0,
+        "input_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/02_align.json",
+        "input_sha256": "7a27f3d603660f1fa6924978d050606211b795c869d39339796e622fbd54e5dd",
+        "homophone_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2018年07月N2听力/04_homophone_resolution.json",
+        "homophone_sha256": "28ed20a05253c3f9e850fdac54445a3d92404cded19723b337dcaff8a9993509",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2018年07月N2听力.mp3",
+        "decision_count": 672,
+        "accepted_count": 10
+      },
+      "reference_sha256": "7a10c81141c96ca19458833953520dfb47ac285bccd02e3c173faefda5dc666d",
+      "confirmation_layer": {
+        "record_statuses": [
+          {
+            "id": "2025-12-okage-wording",
+            "status": "different_input_artifact"
+          },
+          {
+            "id": "2025-12-zennen-heard-word",
+            "status": "different_input_artifact"
+          }
+        ],
+        "candidate_role": "policy_selected",
+        "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+      }
+    },
+    {
+      "recording": "2021-12",
+      "selected": 4,
+      "applied": 0,
+      "reference_controls": {
+        "unresolved_reference_mapping": 3,
+        "reference_supports_selected_candidate": 1
+      },
+      "human_evidence": {
+        "not_connected": 4
+      },
+      "input_metadata": {
+        "application_mode": "review_only",
+        "application_mode_basis": "recorded",
+        "decision_application_basis": {
+          "recorded_mode": 736
+        },
+        "accepted_meaning": "policy selected; not evidence of correctness or application",
+        "context_meaning": "expected_replacement_context is the validated actual sentence including all applied edits; prospective_policy_context includes all policy selections, not applied text or verified correction",
+        "applied_count": 0,
+        "input_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/02_align.json",
+        "input_sha256": "73191465db042f2b0cadc24c31acad491546b11bee687082f39502b6015d8127",
+        "homophone_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2021年12月N2听力/04_homophone_resolution.json",
+        "homophone_sha256": "3bdc523f6bb101b23dc2919a9570198a0eb2380b7e5ec1c58ac9615590d01a9b",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2021年12月N2听力.mp3",
+        "decision_count": 736,
+        "accepted_count": 4
+      },
+      "reference_sha256": "74fc73936bc1f2b5bf6a0e183faaf1bbf900c0d2baf7445562a8eb429d22965b",
+      "confirmation_layer": {
+        "record_statuses": [
+          {
+            "id": "2025-12-okage-wording",
+            "status": "different_input_artifact"
+          },
+          {
+            "id": "2025-12-zennen-heard-word",
+            "status": "different_input_artifact"
+          }
+        ],
+        "candidate_role": "policy_selected",
+        "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+      }
+    },
+    {
+      "recording": "2023-12",
+      "selected": 3,
+      "applied": 0,
+      "reference_controls": {
+        "reference_supports_source_candidate": 3
+      },
+      "human_evidence": {
+        "not_connected": 3
+      },
+      "input_metadata": {
+        "application_mode": "review_only",
+        "application_mode_basis": "recorded",
+        "decision_application_basis": {
+          "recorded": 651
+        },
+        "accepted_meaning": "policy selected; not evidence of correctness or application",
+        "context_meaning": "expected_replacement_context is the validated actual sentence including all applied edits; prospective_policy_context includes all policy selections, not applied text or verified correction",
+        "applied_count": 0,
+        "input_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/02_align.json",
+        "input_sha256": "e71065a451ff089c71dac1d91df105c97664eb80d65dd2e0206c9ff9431ad428",
+        "homophone_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202312/.work/20261107_094821_958959/2023年12月N2听力/04_homophone_resolution.json",
+        "homophone_sha256": "176c7e58e142bb34ceb47185ddad9f183d5a7387ed8cabc6e2a8ecb73dc1937f",
+        "run_name": "20261107_094821_958959",
+        "source_path": "input/source/2023年12月N2听力.mp3",
+        "decision_count": 651,
+        "accepted_count": 3
+      },
+      "reference_sha256": "f882f93471d15d91785ac236fed3f390e337a20c3e3bd7d1c28cf2d84f602d87",
+      "confirmation_layer": {
+        "record_statuses": [
+          {
+            "id": "2025-12-okage-wording",
+            "status": "different_input_artifact"
+          },
+          {
+            "id": "2025-12-zennen-heard-word",
+            "status": "different_input_artifact"
+          }
+        ],
+        "candidate_role": "policy_selected",
+        "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+      }
+    },
+    {
+      "recording": "2024-12",
+      "selected": 4,
+      "applied": 0,
+      "reference_controls": {
+        "unresolved_reference_mapping": 2,
+        "reference_supports_selected_candidate": 2
+      },
+      "human_evidence": {
+        "not_connected": 4
+      },
+      "input_metadata": {
+        "application_mode": "review_only",
+        "application_mode_basis": "recorded",
+        "decision_application_basis": {
+          "recorded_mode": 579
+        },
+        "accepted_meaning": "policy selected; not evidence of correctness or application",
+        "context_meaning": "expected_replacement_context is the validated actual sentence including all applied edits; prospective_policy_context includes all policy selections, not applied text or verified correction",
+        "applied_count": 0,
+        "input_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/02_align.json",
+        "input_sha256": "eb241fd95cf2d699acaa138ef55ae90f3137dc84068e92f698d10fda4f86192c",
+        "homophone_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2024年12月N2听力/04_homophone_resolution.json",
+        "homophone_sha256": "4c0826e1fc08d3e89463c8fb53a4f842e7afabf8165aba3145d812958a7053d6",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2024年12月N2听力.mp3",
+        "decision_count": 579,
+        "accepted_count": 4
+      },
+      "reference_sha256": "307d07f4aa8e494e4444c24bf06f4d717f457c93fe89e4bbbb6a89bd1166443f",
+      "confirmation_layer": {
+        "record_statuses": [
+          {
+            "id": "2025-12-okage-wording",
+            "status": "different_input_artifact"
+          },
+          {
+            "id": "2025-12-zennen-heard-word",
+            "status": "different_input_artifact"
+          }
+        ],
+        "candidate_role": "policy_selected",
+        "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+      }
+    },
+    {
+      "recording": "2025-07",
+      "selected": 0,
+      "applied": 0,
+      "reference_controls": {},
+      "human_evidence": {},
+      "input_metadata": {
+        "application_mode": "review_only",
+        "application_mode_basis": "recorded",
+        "decision_application_basis": {
+          "recorded_mode": 710
+        },
+        "accepted_meaning": "policy selected; not evidence of correctness or application",
+        "context_meaning": "expected_replacement_context is the validated actual sentence including all applied edits; prospective_policy_context includes all policy selections, not applied text or verified correction",
+        "applied_count": 0,
+        "input_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/02_align.json",
+        "input_sha256": "edeeb52cccab41228999fa611901d3b1f23605cf8bedb0aa82d77c1add77543d",
+        "homophone_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261106_222800_946972/2025年07月N2听力/04_homophone_resolution.json",
+        "homophone_sha256": "6ff5cec2a0420b65b62a99fb9bc33c28307fea1f51fc6aa7ce8ba2aefc41187c",
+        "run_name": "20261106_222800_946972",
+        "source_path": "input/source/2025年07月N2听力.mp3",
+        "decision_count": 710,
+        "accepted_count": 0
+      },
+      "reference_sha256": "44edd543ad43e7c8a2b5e80bd1528030fd9f6f6e623b9c5ccaadc9e89ad19813",
+      "confirmation_layer": {
+        "record_statuses": [
+          {
+            "id": "2025-12-okage-wording",
+            "status": "different_input_artifact"
+          },
+          {
+            "id": "2025-12-zennen-heard-word",
+            "status": "different_input_artifact"
+          }
+        ],
+        "candidate_role": "policy_selected",
+        "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+      }
+    },
+    {
+      "recording": "2025-12",
+      "selected": 1,
+      "applied": 0,
+      "reference_controls": {
+        "reference_supports_source_candidate": 1
+      },
+      "human_evidence": {
+        "supports_source": 1
+      },
+      "input_metadata": {
+        "application_mode": "review_only",
+        "application_mode_basis": "recorded",
+        "decision_application_basis": {
+          "recorded": 643
+        },
+        "accepted_meaning": "policy selected; not evidence of correctness or application",
+        "context_meaning": "expected_replacement_context is the validated actual sentence including all applied edits; prospective_policy_context includes all policy selections, not applied text or verified correction",
+        "applied_count": 0,
+        "input_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/02_align.json",
+        "input_sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+        "homophone_artifact": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/04_homophone_resolution.json",
+        "homophone_sha256": "e38b2e5bed62b694516871882da0411fecbcdbba47ce9eeeb972cc1275bcd8fe",
+        "run_name": "20261108_110125_019792",
+        "source_path": "input/source/2025年12月N2听力.mp3",
+        "decision_count": 643,
+        "accepted_count": 1
+      },
+      "reference_sha256": "e18f2903055a489d68fc1000bf76d6d8a72c1439d1d03060c6ebc509d2f2db86",
+      "confirmation_layer": {
+        "record_statuses": [
+          {
+            "id": "2025-12-okage-wording",
+            "status": "validated_source_no_listed_difference"
+          },
+          {
+            "id": "2025-12-zennen-heard-word",
+            "status": "attached_to_listed_difference"
+          }
+        ],
+        "candidate_role": "policy_selected",
+        "meaning": "Only explicitly connected human evidence. Unlisted/unconfirmed differences are not labelled errors; source-artifact matching does not establish historical audio identity or evidence correctness."
+      }
+    }
+  ],
+  "supplementary_reference": {
+    "path": "/Users/vicky/code/language/jp-learning-platform/input/source-text1/2024年12月日语N2听力-考试说明补充.md",
+    "sha256": "1bd93e16382ab0602795527fcfbed335e3f0e14d971eef74e0b1aa35dfcb224f",
+    "scope": "Existing 2024 exam supplement, only compared against 2024 decisions; not merged into primary table",
+    "statuses": {
+      "unresolved_reference_mapping": 3,
+      "reference_supports_selected_candidate": 1
+    }
+  },
+  "reference_version_note": "Current Dec-2025 reference line49 says 前年. Earlier saved human review cited 昨年 at line52. The provenance of this text/version discrepancy was not traced here; current agreement is not independent new evidence. Human confirmation 前年 is retained separately.",
+  "implementation_sha256": {
+    "experiments/audit_accepted_homophones.py": "5583e24456aa514f14853fcf1ab55f74cb990985f6e42aa392120fd8c9814db5",
+    "src/jp_learning_platform/homophone_confirmation_layer.py": "555add54d838217e4c0f5d13a2f4883dafc8958ac0dad2fc825ef2e1927d21b0",
+    "src/jp_learning_platform/homophone_reference_diff.py": "73792ef3f1b4376f3f308232850eb7bec5b61faedbdc3f5618ec917a266ba674",
+    "src/jp_learning_platform/homophone_artifact_mode.py": "5dcd93a2950db9e7a306e9e6c2e70aa3b48f4999dfbfd8ba17947896b0850560",
+    "src/jp_learning_platform/homophone_shadow_replay.py": "bc7d7750f4026ae9625dda7ccd51b44e24a5da52835f6b503fa551701bbfffb9"
+  },
+  "driver_sha256": "c72bc50bc09cfabeaf7361f0378e44c793a760c90a87b85d214ef8a15144f4a2",
+  "code_evidence": {
+    "python": "3.12.0 (main, May 14 2026, 08:19:07) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "git_commit": "59a5525916dde5e26dec679e156c2176d88b88e1",
+    "git_status": " M .ai/PROJECT_STATE.yaml\n M .ai/ROADMAP.md\n M .ai/SESSION_LOG.md\n M CHANGELOG.md\n M data/display_subtitle_blocks/semantic_boundary_regressions.json\n M data/reviewed_transcript_corrections/catalog.json\n M docs/cross-speaker-merge-audit.md\n M docs/homophone-dependency-evaluation.md\n M docs/japanese-sentence-boundary-resolution.md\n M docs/local-audio-srt-cli.md\n M docs/subtitle-builder-stage.md\n D shadow-218.json\n M src/jp_learning_platform/__main__.py\n M src/jp_learning_platform/homophone_dependency_evaluation.py\n M src/jp_learning_platform/homophone_reference_diff.py\n M src/jp_learning_platform/homophone_review_evaluation.py\n M src/jp_learning_platform/homophone_shadow_batch.py\n M src/jp_learning_platform/homophone_shadow_evaluation.py\n M src/jp_learning_platform/homophone_shadow_replay.py\n M src/jp_learning_platform/infrastructure/alignment_tail_repairer.py\n M src/jp_learning_platform/infrastructure/artifact_store.py\n M src/jp_learning_platform/infrastructure/homophone_resolver.py\n M src/jp_learning_platform/infrastructure/homophone_shadow_audit.py\n M src/jp_learning_platform/infrastructure/japanese_display_syntax.py\n M src/jp_learning_platform/infrastructure/japanese_sentence_boundary_resolver.py\n M src/jp_learning_platform/infrastructure/short_response_timing.py\n M src/jp_learning_platform/infrastructure/word_subtitle_builder.py\n M src/jp_learning_platform/workflow/homophone_stage.py\n M src/jp_learning_platform/workflow/reviewed_transcript_stage.py\n M src/jp_learning_platform/workflow/subtitle_pipeline_runner.py\n M tests/test_conjunctive_turn_regressions.py\n M tests/test_display_plan_regressions.py\n M tests/test_homophone_reference_diff.py\n M tests/test_homophone_resolver.py\n M tests/test_homophone_review_evaluation.py\n M tests/test_homophone_shadow_batch.py\n M tests/test_homophone_stage.py\n M tests/test_japanese_display_syntax.py\n M tests/test_package.py\n M tests/test_reviewed_transcript_stage.py\n M tests/test_subtitle_pipeline_runner.py\n M tests/test_word_subtitle_builder.py\n?? data/diagnostic_records/\n?? data/homophone_confirmation_evidence/\n?? data/language_sentence_boundaries/n2_2010_07_conjectural_continuation.json\n?? data/language_sentence_boundaries/n2_2021_turn_and_continuation.json\n?? data/language_sentence_boundaries/n2_2023_12_paused_nominalizer.json\n?? data/language_sentence_boundaries/n2_2024_12_tail_boundary_regression.json\n?? data/language_sentence_boundaries/n2_2025_07_reconstruction_regressions.json\n?? data/language_sentence_boundaries/n2_2025_12_cross_turn_regressions.json\n?? data/language_sentence_boundaries/n2_internal_question_turn_regressions.json\n?? data/reviewed_subtitle_timing/\n?? data/reviewed_transcript_corrections/2025-07-example-reference.md\n?? data/reviewed_transcript_corrections/2025-12-okage-aligned-segment.json\n?? data/reviewed_transcript_corrections/2025-12-okage-asr-segment.json\n?? data/reviewed_transcript_corrections/2025-12-okage-reference.md\n?? data/speaker_turn_evaluation/\n?? data/subtitle_display_regressions/n2_2010_07_reported_thought.json\n?? data/subtitle_display_regressions/n2_2010_07_temporal_frame.json\n?? data/subtitle_display_regressions/n2_2024_picturebook_topic.json\n?? data/subtitle_display_regressions/n2_2024_short_semantic.json\n?? docs/audio-boundary-bounded-scope-2026-11-08.md\n?? docs/char-limit-relaxation-preflight-2026-11-08.md\n?? docs/cue-sentence-time-audit.md\n?? docs/diagnostic-inventory-status-2026-11-09.md\n?? docs/display-regression-reconciliation-2026-11-09.md\n?? docs/display-short-piece-ablation-protocol-2026-11-08.md\n?? docs/display-short-piece-ablation-results-2026-11-08.md\n?? docs/holdout-freeze-2010-12.md\n?? docs/holdout-selection-2026-11-07.md\n?? docs/holdout-validation-protocol.md\n?? docs/homophone-review-compatibility-contract.md\n?? docs/length-duration-cap-mechanism-table-2026-11-08.md\n?? docs/nominal-predicate-boundary-assessment-2026-11-09.md\n?? docs/okane-okage-candidate-path-trace-2026-11-09.md\n?? docs/onset-alignment-scope-definition-2026-11-09.md\n?? docs/onset-e-method-definition-2026-11-09.md\n?? docs/selected-homophone-reference-controls-2026-11-09.md\n?? docs/separate-subtitle-issues-status-2026-11-09.md\n?? docs/short-piece-evidence-usefulness-review-2026-11-08.md\n?? docs/subtitle-quality-repair-scope-2026-11-08.md\n?? docs/turn-replay-usage.md\n?? experiments/asr_reference_comparison.py\n?? experiments/audit_accepted_homophones.py\n?? experiments/audit_homophone_propagation.py\n?? experiments/compare_turn_replays.py\n?? experiments/consolidate_boundary_changes.py\n?? experiments/evaluate_reviewed_speaker_windows.py\n?? experiments/export_homophone_acceptances.py\n?? experiments/probe_display_boundaries.py\n?? experiments/replay_drama.py\n?? experiments/replay_short_piece_ablation.py\n?? experiments/replay_turn_dataset.py\n?? experiments/speaker_ecapa_comparison.py\n?? experiments/speaker_turn_sample_probe.py\n?? src/jp_learning_platform/cue_sentence_time_audit.py\n?? src/jp_learning_platform/homophone_artifact_mode.py\n?? src/jp_learning_platform/homophone_confirmation_layer.py\n?? src/jp_learning_platform/tail_repair_replay.py\n?? src/jp_learning_platform/workflow/reviewed_subtitle_timing_stage.py\n?? tests/test_asr_boundary_evidence.py\n?? tests/test_asr_reference_comparison.py\n?? tests/test_audit_accepted_homophones.py\n?? tests/test_audit_homophone_propagation.py\n?? tests/test_compare_turn_replays.py\n?? tests/test_conjunction_restart_display.py\n?? tests/test_consolidate_boundary_changes.py\n?? tests/test_cue_sentence_time_audit.py\n?? tests/test_export_homophone_acceptances.py\n?? tests/test_fixed_auxiliary_boundary.py\n?? tests/test_homophone_artifact_mode.py\n?? tests/test_homophone_confirmation_layer.py\n?? tests/test_homophone_mode_cache.py\n?? tests/test_homophone_review_only_consumers.py\n?? tests/test_internal_question_turn_regressions.py\n?? tests/test_n2_2025_12_cross_turns.py\n?? tests/test_n2_2025_sentence_reconstruction.py\n?? tests/test_paused_conjunctive_restart_nominalizer.py\n?? tests/test_probe_display_boundaries.py\n?? tests/test_recorded_conjectural_continuation.py\n?? tests/test_recorded_paused_nominalizer.py\n?? tests/test_recorded_reviewed_okage.py\n?? tests/test_recorded_temporal_display_frame.py\n?? tests/test_replay_short_piece_ablation.py\n?? tests/test_replay_turn_dataset.py\n?? tests/test_reviewed_speaker_windows.py\n?? tests/test_reviewed_subtitle_timing_stage.py\n?? tests/test_selected_homophone_reference_controls.py\n?? tests/test_speaker_ecapa_comparison.py\n?? tests/test_speaker_turn_sample_probe.py\n?? tests/test_tail_repair_replay.py\n?? tests/test_temporal_modifier_spans.py\n?? tests/test_word_subtitle_builder_cache.py\n",
+    "snapshot": "implementation/",
+    "scope": "Current disk sources of five diagnostic modules only, not full environment, native dependencies or proof of loaded bytes; no model inference"
+  },
+  "tests": {
+    "passed": 118,
+    "scope": "Relevant reference control, accepted inventory, confirmation, artifact mode, reference_diff and review-only consumer tests; not full suite"
+  }
+}

@@ -1,0 +1,717 @@
+{
+  "source_audio": "input/source/2025年07月N2听力.mp3",
+  "source_asr_artifact": "output/jlpt-n2/.work/20261121_181747_446561/2025年07月N2听力/01_whisper.json",
+  "status": "unresolved; no production correction or output edit applied",
+  "cases": [
+    {
+      "kind": "near_sound_content_word",
+      "expected_text": "新しく出たイヤホン、人気があるだけに、どの店にも残ってなかったよ。",
+      "expected_text_evidence": "User-confirmed correction in this session; validation label only, not a production replacement rule.",
+      "asr_segment": {
+        "position": 310,
+        "sentences": [
+          {
+            "anomaly_kinds": [],
+            "asr_boundary_word_indexes": [],
+            "excluded_from_language_evaluation": false,
+            "is_question": false,
+            "learning_words": [],
+            "learning_words_suppressed": false,
+            "text": "新しく出たイヤホン、認知があるだけにどの店にも残ってなかったよ",
+            "time_range": {
+              "end_seconds": 2138.11,
+              "start_seconds": 2133.21
+            },
+            "words": [
+              {
+                "confidence": 0.9492622017860413,
+                "text": "新",
+                "time_range": {
+                  "end_seconds": 2133.57,
+                  "start_seconds": 2133.21
+                }
+              },
+              {
+                "confidence": 0.9997884631156921,
+                "text": "しく",
+                "time_range": {
+                  "end_seconds": 2133.87,
+                  "start_seconds": 2133.57
+                }
+              },
+              {
+                "confidence": 0.9978682994842529,
+                "text": "出",
+                "time_range": {
+                  "end_seconds": 2134.01,
+                  "start_seconds": 2133.87
+                }
+              },
+              {
+                "confidence": 0.993599534034729,
+                "text": "た",
+                "time_range": {
+                  "end_seconds": 2134.17,
+                  "start_seconds": 2134.01
+                }
+              },
+              {
+                "confidence": 0.9984350800514221,
+                "text": "イ",
+                "time_range": {
+                  "end_seconds": 2134.33,
+                  "start_seconds": 2134.17
+                }
+              },
+              {
+                "confidence": 0.9993246793746948,
+                "text": "ヤ",
+                "time_range": {
+                  "end_seconds": 2134.41,
+                  "start_seconds": 2134.33
+                }
+              },
+              {
+                "confidence": 0.9951137900352478,
+                "text": "ホ",
+                "time_range": {
+                  "end_seconds": 2134.57,
+                  "start_seconds": 2134.41
+                }
+              },
+              {
+                "confidence": 0.9971893429756165,
+                "text": "ン、",
+                "time_range": {
+                  "end_seconds": 2134.67,
+                  "start_seconds": 2134.57
+                }
+              },
+              {
+                "confidence": 0.7197300791740417,
+                "text": "認",
+                "time_range": {
+                  "end_seconds": 2135.17,
+                  "start_seconds": 2135.01
+                }
+              },
+              {
+                "confidence": 0.998838484287262,
+                "text": "知",
+                "time_range": {
+                  "end_seconds": 2135.33,
+                  "start_seconds": 2135.17
+                }
+              },
+              {
+                "confidence": 0.9952754974365234,
+                "text": "が",
+                "time_range": {
+                  "end_seconds": 2135.47,
+                  "start_seconds": 2135.33
+                }
+              },
+              {
+                "confidence": 0.9999033212661743,
+                "text": "ある",
+                "time_range": {
+                  "end_seconds": 2135.63,
+                  "start_seconds": 2135.47
+                }
+              },
+              {
+                "confidence": 0.999943733215332,
+                "text": "だけ",
+                "time_range": {
+                  "end_seconds": 2135.85,
+                  "start_seconds": 2135.63
+                }
+              },
+              {
+                "confidence": 0.999930739402771,
+                "text": "に",
+                "time_range": {
+                  "end_seconds": 2136.09,
+                  "start_seconds": 2135.85
+                }
+              },
+              {
+                "confidence": 0.9297093152999878,
+                "text": "ど",
+                "time_range": {
+                  "end_seconds": 2136.51,
+                  "start_seconds": 2136.09
+                }
+              },
+              {
+                "confidence": 0.9999083280563354,
+                "text": "の",
+                "time_range": {
+                  "end_seconds": 2136.63,
+                  "start_seconds": 2136.51
+                }
+              },
+              {
+                "confidence": 0.9994781613349915,
+                "text": "店",
+                "time_range": {
+                  "end_seconds": 2136.79,
+                  "start_seconds": 2136.63
+                }
+              },
+              {
+                "confidence": 0.999782145023346,
+                "text": "に",
+                "time_range": {
+                  "end_seconds": 2136.97,
+                  "start_seconds": 2136.79
+                }
+              },
+              {
+                "confidence": 0.9998880624771118,
+                "text": "も",
+                "time_range": {
+                  "end_seconds": 2137.07,
+                  "start_seconds": 2136.97
+                }
+              },
+              {
+                "confidence": 0.9998470842838287,
+                "text": "残",
+                "time_range": {
+                  "end_seconds": 2137.33,
+                  "start_seconds": 2137.07
+                }
+              },
+              {
+                "confidence": 0.9999704360961914,
+                "text": "って",
+                "time_range": {
+                  "end_seconds": 2137.49,
+                  "start_seconds": 2137.33
+                }
+              },
+              {
+                "confidence": 0.9988021850585938,
+                "text": "な",
+                "time_range": {
+                  "end_seconds": 2137.63,
+                  "start_seconds": 2137.49
+                }
+              },
+              {
+                "confidence": 0.9999459981918335,
+                "text": "かった",
+                "time_range": {
+                  "end_seconds": 2137.91,
+                  "start_seconds": 2137.63
+                }
+              },
+              {
+                "confidence": 0.9999139308929443,
+                "text": "よ",
+                "time_range": {
+                  "end_seconds": 2138.11,
+                  "start_seconds": 2137.91
+                }
+              }
+            ]
+          }
+        ],
+        "text": "新しく出たイヤホン、認知があるだけにどの店にも残ってなかったよ",
+        "time_range": {
+          "end_seconds": 2138.11,
+          "start_seconds": 2133.21
+        }
+      },
+      "aligned_segment": {
+        "position": 310,
+        "sentences": [
+          {
+            "anomaly_kinds": [],
+            "asr_boundary_word_indexes": [],
+            "excluded_from_language_evaluation": false,
+            "is_question": false,
+            "learning_words": [],
+            "learning_words_suppressed": false,
+            "text": "新しく出たイヤホン、認知があるだけにどの店にも残ってなかったよ",
+            "time_range": {
+              "end_seconds": 2138.03,
+              "start_seconds": 2133.471
+            },
+            "words": [
+              {
+                "confidence": 1.0,
+                "text": "新",
+                "time_range": {
+                  "end_seconds": 2133.732,
+                  "start_seconds": 2133.471
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "し",
+                "time_range": {
+                  "end_seconds": 2133.833,
+                  "start_seconds": 2133.732
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "く",
+                "time_range": {
+                  "end_seconds": 2133.933,
+                  "start_seconds": 2133.833
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "出",
+                "time_range": {
+                  "end_seconds": 2134.094,
+                  "start_seconds": 2133.933
+                }
+              },
+              {
+                "confidence": 0.991,
+                "text": "た",
+                "time_range": {
+                  "end_seconds": 2134.234,
+                  "start_seconds": 2134.094
+                }
+              },
+              {
+                "confidence": 0.802,
+                "text": "イ",
+                "time_range": {
+                  "end_seconds": 2134.335,
+                  "start_seconds": 2134.234
+                }
+              },
+              {
+                "confidence": 0.989,
+                "text": "ヤ",
+                "time_range": {
+                  "end_seconds": 2134.475,
+                  "start_seconds": 2134.335
+                }
+              },
+              {
+                "confidence": 0.808,
+                "text": "ホ",
+                "time_range": {
+                  "end_seconds": 2134.576,
+                  "start_seconds": 2134.475
+                }
+              },
+              {
+                "confidence": 0.015,
+                "text": "ン",
+                "time_range": {
+                  "end_seconds": 2134.596,
+                  "start_seconds": 2134.576
+                }
+              },
+              {
+                "confidence": 0.957,
+                "text": "、",
+                "time_range": {
+                  "end_seconds": 2135.058,
+                  "start_seconds": 2134.596
+                }
+              },
+              {
+                "confidence": 0.814,
+                "text": "認",
+                "time_range": {
+                  "end_seconds": 2135.278,
+                  "start_seconds": 2135.058
+                }
+              },
+              {
+                "confidence": 0.833,
+                "text": "知",
+                "time_range": {
+                  "end_seconds": 2135.399,
+                  "start_seconds": 2135.278
+                }
+              },
+              {
+                "confidence": 0.956,
+                "text": "が",
+                "time_range": {
+                  "end_seconds": 2135.499,
+                  "start_seconds": 2135.399
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "あ",
+                "time_range": {
+                  "end_seconds": 2135.58,
+                  "start_seconds": 2135.499
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "る",
+                "time_range": {
+                  "end_seconds": 2135.68,
+                  "start_seconds": 2135.58
+                }
+              },
+              {
+                "confidence": 0.998,
+                "text": "だ",
+                "time_range": {
+                  "end_seconds": 2135.821,
+                  "start_seconds": 2135.68
+                }
+              },
+              {
+                "confidence": 0.995,
+                "text": "け",
+                "time_range": {
+                  "end_seconds": 2135.981,
+                  "start_seconds": 2135.821
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "に",
+                "time_range": {
+                  "end_seconds": 2136.443,
+                  "start_seconds": 2135.981
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "ど",
+                "time_range": {
+                  "end_seconds": 2136.564,
+                  "start_seconds": 2136.443
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "の",
+                "time_range": {
+                  "end_seconds": 2136.704,
+                  "start_seconds": 2136.564
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "店",
+                "time_range": {
+                  "end_seconds": 2136.905,
+                  "start_seconds": 2136.704
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "に",
+                "time_range": {
+                  "end_seconds": 2137.005,
+                  "start_seconds": 2136.905
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "も",
+                "time_range": {
+                  "end_seconds": 2137.267,
+                  "start_seconds": 2137.005
+                }
+              },
+              {
+                "confidence": 0.876,
+                "text": "残",
+                "time_range": {
+                  "end_seconds": 2137.427,
+                  "start_seconds": 2137.267
+                }
+              },
+              {
+                "confidence": 0.999,
+                "text": "っ",
+                "time_range": {
+                  "end_seconds": 2137.447,
+                  "start_seconds": 2137.427
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "て",
+                "time_range": {
+                  "end_seconds": 2137.548,
+                  "start_seconds": 2137.447
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "な",
+                "time_range": {
+                  "end_seconds": 2137.708,
+                  "start_seconds": 2137.548
+                }
+              },
+              {
+                "confidence": 0.983,
+                "text": "か",
+                "time_range": {
+                  "end_seconds": 2137.869,
+                  "start_seconds": 2137.708
+                }
+              },
+              {
+                "confidence": 0.928,
+                "text": "っ",
+                "time_range": {
+                  "end_seconds": 2137.909,
+                  "start_seconds": 2137.869
+                }
+              },
+              {
+                "confidence": 0.978,
+                "text": "た",
+                "time_range": {
+                  "end_seconds": 2138.01,
+                  "start_seconds": 2137.909
+                }
+              },
+              {
+                "confidence": 0.981,
+                "text": "よ",
+                "time_range": {
+                  "end_seconds": 2138.03,
+                  "start_seconds": 2138.01
+                }
+              }
+            ]
+          }
+        ],
+        "text": "新しく出たイヤホン、認知があるだけにどの店にも残ってなかったよ",
+        "time_range": {
+          "end_seconds": 2138.03,
+          "start_seconds": 2133.471
+        }
+      },
+      "probe": {
+        "window_seconds": [
+          2132,
+          2140
+        ],
+        "model": "same cached turbo model as production",
+        "settings": {
+          "beam_sizes": [
+            5,
+            1
+          ],
+          "temperature": 0,
+          "language": "ja",
+          "vad_filter": false,
+          "condition_on_previous_text": false,
+          "initial_prompt": null
+        },
+        "observed_error_both_profiles": "新しく出たイヤホン認知があるだけにどの店にも残ってなかったよ",
+        "conclusion": "Error persists. Same-model decode agreement does not establish independent acoustic correctness."
+      }
+    },
+    {
+      "kind": "function_word_sequence",
+      "expected_text": "人気じゃないのにね。",
+      "expected_text_evidence": "User-confirmed correction in this session; validation label only, not a production replacement rule.",
+      "asr_segment": {
+        "position": 314,
+        "sentences": [
+          {
+            "anomaly_kinds": [],
+            "asr_boundary_word_indexes": [],
+            "excluded_from_language_evaluation": false,
+            "is_question": false,
+            "learning_words": [],
+            "learning_words_suppressed": false,
+            "text": "人気じゃないロリね",
+            "time_range": {
+              "end_seconds": 2150.35,
+              "start_seconds": 2149.09
+            },
+            "words": [
+              {
+                "confidence": 0.9995887875556946,
+                "text": "人",
+                "time_range": {
+                  "end_seconds": 2149.45,
+                  "start_seconds": 2149.09
+                }
+              },
+              {
+                "confidence": 0.999958872795105,
+                "text": "気",
+                "time_range": {
+                  "end_seconds": 2149.63,
+                  "start_seconds": 2149.45
+                }
+              },
+              {
+                "confidence": 0.9449396133422852,
+                "text": "じゃない",
+                "time_range": {
+                  "end_seconds": 2149.87,
+                  "start_seconds": 2149.63
+                }
+              },
+              {
+                "confidence": 0.3390936255455017,
+                "text": "ロ",
+                "time_range": {
+                  "end_seconds": 2150.05,
+                  "start_seconds": 2149.87
+                }
+              },
+              {
+                "confidence": 0.9522510170936584,
+                "text": "リ",
+                "time_range": {
+                  "end_seconds": 2150.15,
+                  "start_seconds": 2150.05
+                }
+              },
+              {
+                "confidence": 0.9128133058547974,
+                "text": "ね",
+                "time_range": {
+                  "end_seconds": 2150.35,
+                  "start_seconds": 2150.15
+                }
+              }
+            ]
+          }
+        ],
+        "text": "人気じゃないロリね",
+        "time_range": {
+          "end_seconds": 2150.35,
+          "start_seconds": 2149.09
+        }
+      },
+      "aligned_segment": {
+        "position": 314,
+        "sentences": [
+          {
+            "anomaly_kinds": [],
+            "asr_boundary_word_indexes": [],
+            "excluded_from_language_evaluation": false,
+            "is_question": false,
+            "learning_words": [],
+            "learning_words_suppressed": false,
+            "text": "人気じゃないロリね",
+            "time_range": {
+              "end_seconds": 2150.228,
+              "start_seconds": 2149.354
+            },
+            "words": [
+              {
+                "confidence": 0.933,
+                "text": "人",
+                "time_range": {
+                  "end_seconds": 2149.578,
+                  "start_seconds": 2149.354
+                }
+              },
+              {
+                "confidence": 0.985,
+                "text": "気",
+                "time_range": {
+                  "end_seconds": 2149.679,
+                  "start_seconds": 2149.578
+                }
+              },
+              {
+                "confidence": 0.445,
+                "text": "じ",
+                "time_range": {
+                  "end_seconds": 2149.72,
+                  "start_seconds": 2149.679
+                }
+              },
+              {
+                "confidence": 0.786,
+                "text": "ゃ",
+                "time_range": {
+                  "end_seconds": 2149.801,
+                  "start_seconds": 2149.72
+                }
+              },
+              {
+                "confidence": 0.975,
+                "text": "な",
+                "time_range": {
+                  "end_seconds": 2149.923,
+                  "start_seconds": 2149.801
+                }
+              },
+              {
+                "confidence": 0.928,
+                "text": "い",
+                "time_range": {
+                  "end_seconds": 2149.984,
+                  "start_seconds": 2149.923
+                }
+              },
+              {
+                "confidence": 0.803,
+                "text": "ロ",
+                "time_range": {
+                  "end_seconds": 2150.086,
+                  "start_seconds": 2149.984
+                }
+              },
+              {
+                "confidence": 0.833,
+                "text": "リ",
+                "time_range": {
+                  "end_seconds": 2150.208,
+                  "start_seconds": 2150.086
+                }
+              },
+              {
+                "confidence": 1.0,
+                "text": "ね",
+                "time_range": {
+                  "end_seconds": 2150.228,
+                  "start_seconds": 2150.208
+                }
+              }
+            ]
+          }
+        ],
+        "text": "人気じゃないロリね",
+        "time_range": {
+          "end_seconds": 2150.228,
+          "start_seconds": 2149.354
+        }
+      },
+      "probe": {
+        "window_seconds": [
+          2147.5,
+          2151.3
+        ],
+        "model": "same cached turbo model as production",
+        "settings": {
+          "beam_sizes": [
+            5,
+            1
+          ],
+          "temperature": 0,
+          "language": "ja",
+          "vad_filter": false,
+          "condition_on_previous_text": false,
+          "initial_prompt": null
+        },
+        "observed_error_both_profiles": "人気じゃないろりね",
+        "conclusion": "Error persists. Same-model decode agreement does not establish independent acoustic correctness."
+      }
+    }
+  ]
+}

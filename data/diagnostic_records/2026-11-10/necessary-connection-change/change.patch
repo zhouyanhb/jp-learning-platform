@@ -1,0 +1,111 @@
+--- a/src/jp_learning_platform/infrastructure/word_subtitle_builder.py
++++ b/src/jp_learning_platform/infrastructure/word_subtitle_builder.py
+@@ -49,6 +49,7 @@
+     "_select_display_plan",
+     "_short_main_clause_plan",
+     "_temporal_modifier_spans",
++    "_necessary_nominal_connection_spans",
+     "_timed_boundaries",
+ )
+ 
+@@ -736,6 +737,83 @@
+     return tuple(sorted(spans))
+ 
+ 
++def _necessary_nominal_connection_spans(text, morphemes, tokens):
++    """Protect local attributive nominal + non-independent continuative chains.
++
++    Finite/question predicates and bare nominal topics remain outside scope.
++    Require original-text morphology and a direct dependency connection in
++    either direction. This also covers a parser's local reversed ``dep`` edge,
++    without assuming every subject or crossed dependency must remain uncut.
++    Punctuation, unrelated predicates and analysis disagreement abstain.
++    """
++    spans = []
++    cursor = 0
++    for morpheme in morphemes:
++        surface = morpheme.surface
++        if not surface or surface.isspace():
++            continue
++        start = text.find(surface, cursor)
++        if start < 0 or (text[cursor:start] and not text[cursor:start].isspace()):
++            return ()
++        end = start + len(surface)
++        spans.append((start, end, morpheme))
++        cursor = end
++    if text[cursor:] and not text[cursor:].isspace():
++        return ()
++    syntax = {(t.start, t.end): t for t in tokens}
++    protected = set()
++    for left, marker, right in zip(spans, spans[1:], spans[2:]):
++        lo, le, noun_morph = left
++        ms, me, particle = marker
++        ps, pe, predicate_morph = right
++        if (noun_morph.part_of_speech[:1] != ("名詞",)
++                or particle.part_of_speech[:2] not in {("助詞", "格助詞"), ("助詞", "係助詞")}
++                or predicate_morph.part_of_speech[:2] != ("動詞", "非自立可能")
++                or len(predicate_morph.part_of_speech) < 6
++                or not predicate_morph.part_of_speech[5].startswith("連用形")):
++            continue
++        noun = syntax.get((lo, le))
++        case = syntax.get((ms, me))
++        predicate = syntax.get((ps, pe))
++        if not (noun and case and predicate
++                and noun.part_of_speech == "NOUN"
++                and case.relation == "case" and case.head_start == lo
++                and predicate.part_of_speech == "VERB"):
++            continue
++        forward = noun.head_start == ps and noun.relation in {"nsubj", "csubj", "obl"}
++        reversed_local = predicate.head_start == lo and predicate.relation == "dep"
++        if not (forward or reversed_local):
++            continue
++        # Require an attributive clause: a bare nominal subject can be a
++        # legitimate topic boundary. Never absorb another subject/clause.
++        closure = {t.start for t in tokens if t.head_start == lo
++                   and t.relation == "acl" and t.end <= lo
++                   and t.part_of_speech in {"VERB", "ADJ"}}
++        if not closure:
++            continue
++        while closure:
++            children = {t.start for t in tokens if t.head_start in closure
++                        and t.end <= lo
++                        and t.relation not in {"advcl", "conj", "parataxis", "discourse", "punct", "nsubj", "csubj"}}
++            if children <= closure:
++                break
++            closure |= children
++        start = min({lo, *closure})
++        # A disconnected token inside the proposed envelope signals that
++        # dependency attachment has jumped across another expression. Abstain
++        # rather than protecting a broad subtree (the previous failed design).
++        members = closure | {lo, ms, ps}
++        if any(t.start not in members for t in tokens if start <= t.start < pe):
++            continue
++        if any(start <= a < lo and m.part_of_speech[:2] == ("助詞", "係助詞")
++               for a, _, m in spans):
++            continue
++        if any(t.part_of_speech == "PUNCT" and start <= t.start < pe for t in tokens):
++            continue
++        protected.add((start, pe))
++    return tuple(sorted(protected))
++
++
+ def _safe_display_boundary_indexes(
+     sentence: Sentence,
+     boundaries: tuple[tuple[int, float], ...],
+@@ -770,6 +848,7 @@
+ 
+     conjunction_starts = {start for start, _ in _independent_conjunction_spans(sentence.text)}
+     temporal_spans = _temporal_modifier_spans(sentence.text, morphemes, syntax_tokens)
++    necessary_spans = _necessary_nominal_connection_spans(sentence.text, morphemes, syntax_tokens)
+     safe = [0]
+     for boundary_index in range(1, len(units)):
+         left = units[boundary_index - 1]
+@@ -780,6 +859,8 @@
+             continue
+         char_position = unit_offsets[boundary_index - 1]
+         if any(start < char_position <= end for start, end in temporal_spans):
++            continue
++        if any(start < char_position < end for start, end in necessary_spans):
+             continue
+         if ((char_position in functional_starts or char_position in temporal_edges)
+                 and not any(char_position == start or sentence.text[char_position:start].isspace()

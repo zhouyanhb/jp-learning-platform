@@ -130,7 +130,11 @@ class SubtitleValidationFailedError(SubtitleValidatorStageError):
             raise ValueError("issues must not be empty.")
 
         self.issues = issues
-        super().__init__("Subtitle validation failed.")
+        details = "; ".join(
+            f"{issue.code.value} at {issue.location}: {issue.message}"
+            for issue in issues
+        )
+        super().__init__(f"Subtitle validation failed: {details}")
 
 
 @dataclass(frozen=True, slots=True)

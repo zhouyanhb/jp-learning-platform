@@ -1,0 +1,142 @@
+{
+  "2010-07": {
+    "input_sha256": "a79f4050ade75a1dd64aaaa516a989548f26c709eaa333b7af95df3c84193823",
+    "before_cues": 440,
+    "after_cues": 440,
+    "srt_byte_identical": true,
+    "before_fragment_counts": {},
+    "after_fragment_counts": {},
+    "text_changes": [],
+    "adjacent_timing_changes": []
+  },
+  "2013-07": {
+    "input_sha256": "3deed28c84a8964154f6b5ef42e89d2c5435be9c83d93bb0f68988dab3ae0170",
+    "before_cues": 381,
+    "after_cues": 381,
+    "srt_byte_identical": true,
+    "before_fragment_counts": {},
+    "after_fragment_counts": {},
+    "text_changes": [],
+    "adjacent_timing_changes": []
+  },
+  "2018-07": {
+    "input_sha256": "aaa4ae59c300a2a27ce1834a289e40bcffe1075b154d15958352bfebfe4ba80a",
+    "before_cues": 442,
+    "after_cues": 442,
+    "srt_byte_identical": true,
+    "before_fragment_counts": {
+      "独立或重复数字": 3
+    },
+    "after_fragment_counts": {
+      "独立或重复数字": 3
+    },
+    "text_changes": [],
+    "adjacent_timing_changes": []
+  },
+  "2021-12": {
+    "input_sha256": "bc43dc41a5f8a33ad285e4582bc103a862634e0f48b533ea1c77e4c011a1e2d2",
+    "before_cues": 494,
+    "after_cues": 494,
+    "srt_byte_identical": true,
+    "before_fragment_counts": {
+      "尾随或重复数字": 2,
+      "独立或重复数字": 1
+    },
+    "after_fragment_counts": {
+      "尾随或重复数字": 2,
+      "独立或重复数字": 1
+    },
+    "text_changes": [],
+    "adjacent_timing_changes": []
+  },
+  "2023-12": {
+    "input_sha256": "c04f712370ffab6f9dd36b045a5b59b746f35fee42e9a467d59150e6986be41a",
+    "before_cues": 406,
+    "after_cues": 406,
+    "srt_byte_identical": true,
+    "before_fragment_counts": {
+      "尾随或重复数字": 1,
+      "独立或重复数字": 2
+    },
+    "after_fragment_counts": {
+      "尾随或重复数字": 1,
+      "独立或重复数字": 2
+    },
+    "text_changes": [],
+    "adjacent_timing_changes": []
+  },
+  "2024-12": {
+    "input_sha256": "cc2032c521829b2d84569d9957b53e1f8948e9b9335272fdff382b3ec73e06d5",
+    "before_cues": 402,
+    "after_cues": 402,
+    "srt_byte_identical": true,
+    "before_fragment_counts": {},
+    "after_fragment_counts": {},
+    "text_changes": [],
+    "adjacent_timing_changes": []
+  },
+  "2025-07": {
+    "input_sha256": "6c0b3e28cdf315c6953768f275406fd7a96ad587edf1a7a094d6c92843ca6adc",
+    "before_cues": 480,
+    "after_cues": 480,
+    "srt_byte_identical": true,
+    "before_fragment_counts": {},
+    "after_fragment_counts": {},
+    "text_changes": [],
+    "adjacent_timing_changes": []
+  },
+  "2025-12": {
+    "input_sha256": "93e1d6544504115f4925674071f416472a62961be51869dfaa4574fc8e6d5546",
+    "before_cues": 426,
+    "after_cues": 424,
+    "srt_byte_identical": false,
+    "before_fragment_counts": {
+      "跨静音拆字": 2
+    },
+    "after_fragment_counts": {},
+    "text_changes": [
+      {
+        "before": [
+          "質",
+          "問1"
+        ],
+        "after": [
+          "質問1"
+        ]
+      },
+      {
+        "before": [
+          "質",
+          "問2"
+        ],
+        "after": [
+          "質問2"
+        ]
+      }
+    ],
+    "adjacent_timing_changes": [
+      {
+        "text": "じゃあ決まりだね",
+        "before": [
+          2350.794,
+          2351.768
+        ],
+        "after": [
+          2350.794,
+          2352.048
+        ]
+      },
+      {
+        "text": "女の人はどの自転車を買いますか？",
+        "before": [
+          2360.661,
+          2363.819
+        ],
+        "after": [
+          2360.661,
+          2364.109
+        ]
+      }
+    ]
+  }
+}

@@ -47,6 +47,85 @@ def _request(segment: Segment) -> SentenceBoundaryResolutionRequest:
     )
 
 
+@pytest.mark.parametrize(("reference", "has_asr_edge", "expect_cut"), [
+    ("女：はい。\n男：じゃあ、さっきのところだけ調整してくれる？", True, True),
+    ("F：はい。\nM：じゃあ、さっきのところだけ調整してくれる？", True, True),
+    ("女：はい、じゃあ、さっきのところだけ調整してくれる？", True, False),
+    ("女：はい。\n女：じゃあ、さっきのところだけ調整してくれる？", True, False),
+    ("女：はい。\nじゃあ、さっきのところだけ調整してくれる？", True, False),
+    ("女：はい。\n男：じゃあ、明日のところだけ調整してくれる？", True, False),
+    ("女：はい。\n男：じゃあ、さっきのところだけ確認してくれる？", True, False),
+    ("女：はい。\n男：じゃあ、さっきのところだけ調整してくれる？\n"
+     "女：はい、じゃあ、さっきのところだけ調整してくれる？", True, False),
+    ("女：はい。\n男：じゃあ、さっきのところだけ調整してくれる？", False, False),
+    (None, True, False),
+])
+def test_reference_speaker_handoff_requires_unique_labelled_change(reference, has_asr_edge, expect_cut):
+    from dataclasses import replace
+
+    right = "じゃあさっきのところだけ調整してくれる"
+    words = (_word("は", 0., .04), _word("い", .04, .624), _word(right, .624, 3.12))
+    segment = _segment(words)
+    if has_asr_edge:
+        segment = replace(segment, sentences=(replace(segment.sentences[0], asr_boundary_word_indexes=(2,)),))
+    resolver = JapaneseSentenceBoundaryResolver(
+        morphological_analyzer=SudachiMorphologicalAnalyzer(), speaker_reference_text=reference,
+    )
+    result = resolver.resolve(_request(segment))
+    sentences = [item for current in result.segments for item in current.sentences]
+
+    assert [item.text for item in sentences] == (["はい", right] if expect_cut else ["はい" + right])
+    assert tuple(word for item in sentences for word in item.words) == words
+    assert any(item.reason == "reference_speaker_handoff" for item in result.decisions) is expect_cut
+
+
+@pytest.mark.parametrize(("has_asr_edge", "quiet_start", "has_rise", "expect_cut"), [
+    (True, 1.1, True, True),
+    (True, 1.1, False, False),
+    (True, None, True, False),
+    (False, 1.1, True, False),
+])
+def test_acoustic_request_requires_original_edge_and_rise_at_attributive_conflict(
+    tmp_path, monkeypatch, has_asr_edge, quiet_start, has_rise, expect_cut,
+):
+    from dataclasses import replace
+
+    from jp_learning_platform.infrastructure import japanese_sentence_boundary_resolver as module
+
+    left = "資料を確認してくれる"
+    right = "担当者にはあとでこちらから連絡します"
+    segment = _segment((_word(left[:-1], 0., 1.), _word("る", 1., 1.7), _word(right, 1.7, 3.)))
+    sentence = replace(segment.sentences[0], asr_boundary_word_indexes=(2,) if has_asr_edge else ())
+    segment = replace(segment, sentences=(sentence,))
+    source = tmp_path / "sample.wav"
+    source.touch()
+    monkeypatch.setattr(module, "request_pause", lambda *_: quiet_start)
+    monkeypatch.setattr(module, "has_terminal_rise", lambda *_: has_rise)
+
+    resolver = JapaneseSentenceBoundaryResolver(morphological_analyzer=SudachiMorphologicalAnalyzer())
+    result = resolver.resolve(replace(_request(segment), source_path=source))
+
+    texts = [s.text for seg in result.segments for s in seg.sentences]
+    assert texts == ([left, right] if expect_cut else [left + right])
+    assert any(d.reason == "acoustic_request_boundary" for d in result.decisions) is expect_cut
+
+
+@pytest.mark.parametrize(("left", "right", "continuation", "expected"), [
+    ("二人で行ってきてくれる", "展示会は四日間で", "えっと、木曜日は招待者のみに公開。", True),
+    ("3人で向かってくれる", "研修は2日間で", "初日は説明会があります。", True),
+    ("二人で行ってから確認してくれる", "研修は2日間で", "初日は説明会があります。", False),
+    ("資料を確認してくれる", "担当者にはあとで連絡します", "初日は説明会があります。", False),
+    ("二人で行ってきてくれる", "展示会は四日間で", "はい。木曜日は公開します。", False),
+])
+def test_request_followed_by_schedule_requires_a_group_and_linked_time_topic(left, right, continuation, expected):
+    from jp_learning_platform.infrastructure import japanese_sentence_boundary_resolver as module
+
+    analyzer = SudachiMorphologicalAnalyzer()
+    assert module._has_schedule_after_group_request(
+        analyzer.analyze(left), right, analyzer.analyze(right), continuation, analyzer,
+    ) is expected
+
+
 def _sentence_segment(
     position: int,
     text: str,
@@ -2459,6 +2538,18 @@ def test_resolver_rejoins_cross_segment_dependencies_without_losing_response(lef
     ('ただね', False), ('ね', False),
     ('私はまだそこまでは考えてないよ', False),
     ('ポスターに入れるかどうか考えます', False),
+    ('新しい教材も来年から利用できるでしょう', False),
+    ('誰か来るでしょう', False),
+    ('いつ届くかはすぐに分かるでしょう', False),
+    ('いつ届くでしょう', True),
+    ('いかがでしょう', True),
+    ('大丈夫でしょうか', True),
+    ('大丈夫でしょう？', True),
+    ('来週には届くだろう', False),
+    ('いつ届くだろう', True),
+    ('なんででしょう。', True),
+    ('なんで遅れたのでしょう', True),
+    ('なんで遅れたかは後で分かるでしょう', False),
 ])
 def test_completed_sentence_question_classification(text, expected):
     from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _classify_sentence_question
@@ -2629,3 +2720,207 @@ def test_confirmation_and_temporal_clause_boundaries(text,expected):
     assert tuple(w for s in result[0].sentences for w in s.words)==words
     if text.startswith('うんいいんじゃない'):
         assert _classify_sentence_question(result[0].sentences[0],analyzer)
+
+
+@pytest.mark.parametrize(("parts", "expected"), [
+    (("もう終わった", "か", "なあ。", "では帰ります。"), ("もう終わったかなあ。", "では帰ります。")),
+    (("雨が降る", "かも", "しれません。", "傘を持っていきます。"),
+     ("雨が降るかもしれません。", "傘を持っていきます。")),
+    (("もう終わりました", "か？", "もう出ます。"), ("もう終わりましたか?", "もう出ます。")),
+    (("いつ届きます", "か？", "確認して折り返します。"),
+     ("いつ届きますか?", "確認して折り返します。")),
+])
+def test_resolver_preserves_full_ending_and_accepts_terminal_boundary(parts, expected):
+    words = tuple(_word(text, index, index + 0.5) for index, text in enumerate(parts))
+    result = JapaneseSentenceBoundaryResolver(
+        morphological_analyzer=SudachiMorphologicalAnalyzer()
+    ).resolve(_request(_segment(words)))
+
+    assert tuple(sentence.text for segment in result.segments for sentence in segment.sentences) == expected
+
+
+@pytest.mark.parametrize(("left", "right"), [
+    ("行こうかな", "と思って"),
+    ("行こうかな", "と思うんだけど"),
+    ("行こうかなと思うんだ", "けど"),
+    ("雨かもしれない", "けど"),
+    ("終わったか", "と思ったら"),
+    ("終わったかと思っ", "たら"),
+    ("簡単か", "というと"),
+    ("好きか", "っていうと"),
+    ("いつ発送してくれるか", "分からない。"),
+    ("何時に来るか", "教えて。"),
+    ("使えるか", "確認する。"),
+    ("正しいか", "どうか分からない。"),
+    ("正しいかどうか", "分からない。"),
+    ("大丈夫か", "と思う。"),
+    ("大丈夫か", "とおもいました。"),
+    ("いつ届くか", "分かりません。"),
+    ("いつ届くか", "判りません。"),
+    ("いつ届くか", "解りました。"),
+    ("いつ来るか", "教わりました。"),
+    ("何時に来るか", "教えてください。"),
+    ("使えるか", "確認している。"),
+    ("行くかどうか", "確認している。"),
+    ("食べて", "いる。"),
+    ("忘れて", "しまった。"),
+    ("手伝って", "くれる。"),
+    ("教えて", "もらう。"),
+    ("用意して", "おく。"),
+    ("大丈夫だと", "思う。"),
+    ("来ると", "決まった。"),
+    ("来ると", "決めた。"),
+    ("来るって", "決まった。"),
+    ("来るかもしれないと", "思う。"),
+    ("行くって", "言ってた。"),
+    ("行くか", "どうか。"),
+    ("日本という", "国。"),
+    ("日本っていう", "国に住む。"),
+    ("話すことが", "できる。"),
+    ("話すことが", "できません。"),
+    ("泳ぐことも", "出来た。"),
+])
+def test_attached_clause_ending_survives_in_both_boundary_stages(left, right):
+    from jp_learning_platform.domain import LearningWord
+    from jp_learning_platform.infrastructure.word_subtitle_builder import _safe_display_boundary_indexes
+
+    analyzer = SudachiMorphologicalAnalyzer()
+    resolver = JapaneseSentenceBoundaryResolver(morphological_analyzer=analyzer)
+    words = (_word(left, 0, 1), _word(right, 3, 4))
+    assert resolver._boundary_reason(words, 0, 0) is None
+    sentence = Sentence(
+        text=left + right,
+        time_range=TimeRange(0, 4),
+        words=words,
+        learning_words=(
+            LearningWord(left, 0, len(left), (), TimeRange(0, 1), True),
+            LearningWord(right, len(left), len(left + right), (), TimeRange(3, 4), True),
+        ),
+    )
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _sentence_dependencies
+
+    assert _safe_display_boundary_indexes(
+        sentence, ((0, 0), (len(left), 3), (len(left + right), 4)), analyzer,
+        syntax_tokens=_sentence_dependencies(sentence.text),
+    ) == (0, 2)
+
+
+def test_terminal_punctuation_after_kana_still_splits():
+    words = (_word("行こうかな。", 0, 1), _word("じゃあ私も行くよ。", 1, 2))
+    resolver = JapaneseSentenceBoundaryResolver(morphological_analyzer=SudachiMorphologicalAnalyzer())
+    result = resolver.resolve(_request(_segment(words)))
+    assert tuple(s.text for segment in result.segments for s in segment.sentences) == (
+        "行こうかな。", "じゃあ私も行くよ。",
+    )
+
+
+@pytest.mark.parametrize("ending", ["終わったかと思ったら", "簡単かというと", "好きかっていうと"])
+def test_attached_clause_guard_leaves_the_following_clause_available(ending):
+    from jp_learning_platform.infrastructure.japanese_clause_links import attached_clause_ending_offsets
+
+    assert len(ending) not in attached_clause_ending_offsets(ending + "、そうでもない。")
+    assert not attached_clause_ending_offsets("もう終わりましたか？ と言いました。")
+
+
+
+@pytest.mark.parametrize(("text", "edge", "expected"), [
+    ("行くかどうか。", 3, ("行くかどうか。",)),
+    ("話すことができる。", 5, ("話すことができる。",)),
+    ("日本という国。", 5, ("日本という国。",)),
+    ("日本という。国は広い。", 6, ("日本という。", "国は広い。")),
+    ("話すことですが、別の件もあります。", 8, ("話すことですが、", "別の件もあります。")),
+    ("食べている。", 3, ("食べている。",)),
+    ("食べて、駅に向かった。", 4, ("食べて、", "駅に向かった。")),
+    ("行きますか？どうか教えてください。", 6, ("行きますか?", "どうか教えてください。")),
+])
+def test_necessary_links_preserve_real_sentence_endings(text, edge, expected):
+    gap = 0 if text == "行くかどうか。" else 2
+    words = (_word(text[:edge], 0, 1), _word(text[edge:], 1 + gap, 2 + gap))
+    segment = _segment(words)
+    from dataclasses import replace
+    segment = replace(segment, sentences=(replace(segment.sentences[0], asr_boundary_word_indexes=(1,)),))
+    resolver = JapaneseSentenceBoundaryResolver(morphological_analyzer=SudachiMorphologicalAnalyzer())
+
+    result = resolver.resolve(_request(segment))
+
+    assert tuple(sentence.text for seg in result.segments for sentence in seg.sentences) == expected
+
+
+@pytest.mark.parametrize(("left", "right", "expect_split"), [
+    ("雨が降っているの", "で、中止します。", False),
+    ("時間がないの", "で急いでください。", False),
+    ("静かなの", "でよく眠れる。", False),
+    ("雨が降っているので、", "中止します。", True),
+    ("誰の？", "では確認します。", True),
+])
+@pytest.mark.parametrize("has_asr_boundary", [False, True])
+@pytest.mark.parametrize("gap", [0.0, 0.6, 1.6])
+def test_causal_node_preserves_its_internal_edge(left, right, expect_split, has_asr_boundary, gap):
+    from dataclasses import replace
+
+    segment = _segment((_word(left, 0, 0.4), _word(right, 0.4 + gap, 0.8 + gap)))
+    if has_asr_boundary:
+        segment = replace(segment, sentences=(
+            replace(segment.sentences[0], asr_boundary_word_indexes=(1,)),
+        ))
+    resolver = JapaneseSentenceBoundaryResolver(morphological_analyzer=SudachiMorphologicalAnalyzer())
+
+    result = resolver.resolve(_request(segment))
+
+    parts = tuple(s.text for seg in result.segments for s in seg.sentences)
+    if expect_split and (gap == 1.6 or left.endswith("？")):
+        assert parts == (left.replace("？", "?"), right)
+    else:
+        assert parts == (left + right,)
+
+
+
+def test_conditional_to_before_decision_predicate_is_not_a_protected_link():
+    from jp_learning_platform.infrastructure.japanese_clause_links import necessary_predicate_link_offsets
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _sentence_dependencies
+
+    analyzer = SudachiMorphologicalAnalyzer()
+    for left, right in (
+        ("春になると", "決まる。"),
+        ("春になると", "日程が決まる。"),
+        ("春になると", "、暖かくなる。"),
+    ):
+        text = left + right
+        assert len(left) not in necessary_predicate_link_offsets(
+            text, _sentence_dependencies(text), analyzer.analyze(text)
+        )
+
+
+
+@pytest.mark.parametrize(("left", "right", "protected"), [
+    ("大丈夫でしょ", "う、次に進みましょう。", True),
+    ("明日は雨だろ", "う、傘を持っていこう。", True),
+    ("大丈夫でしょう、", "次に進みましょう。", False),
+    ("明日は雨だろう、", "傘を持っていこう。", False),
+    ("大丈夫でしょ", "うまくいったね。", False),
+])
+@pytest.mark.parametrize("gap", [0.0, 1.6])
+def test_conjectural_copula_keeps_internal_word_edge(left, right, protected, gap):
+    from dataclasses import replace
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import _crosses_conjectural_copula
+
+    analyzer = SudachiMorphologicalAnalyzer()
+    assert _crosses_conjectural_copula(left, right, analyzer) is protected
+    text = left + right
+    words = tuple(
+        _word(char, i * 0.16 + (gap if i >= len(left) else 0),
+              (i + 1) * 0.16 + (gap if i >= len(left) else 0))
+        for i, char in enumerate(text)
+    )
+    segment = _segment(words)
+    segment = replace(segment, sentences=(
+        replace(segment.sentences[0], asr_boundary_word_indexes=(len(left),)),
+    ))
+    resolver = JapaneseSentenceBoundaryResolver(morphological_analyzer=analyzer)
+
+    result = resolver.resolve(_request(segment))
+    parts = tuple(sentence.text for seg in result.segments for sentence in seg.sentences)
+    if protected:
+        assert parts == (text,)
+    elif gap:
+        assert parts == (left, right)

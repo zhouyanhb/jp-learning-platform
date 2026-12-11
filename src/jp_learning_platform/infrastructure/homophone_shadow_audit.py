@@ -129,7 +129,12 @@ def expand_compound_noun_targets(segments, audits, analyzer):
 
 def _resolved_target_context(original, resolved, audit, decisions):
     """Map an input target into the verified formal output; never guess overlaps."""
-    changes = sorted((d for d in decisions if _value(d, 'accepted')
+    def was_applied(decision):
+        from jp_learning_platform.homophone_artifact_mode import decision_applied, LEGACY_UNRECORDED
+        from dataclasses import asdict, is_dataclass
+        payload = asdict(decision) if is_dataclass(decision) else decision
+        return decision_applied(payload, LEGACY_UNRECORDED)[0]
+    changes = sorted((d for d in decisions if was_applied(d)
                       and _value(d, 'segment_position') == audit.segment_position
                       and _value(d, 'sentence_index') == audit.sentence_index),
                      key=lambda d: _value(d, 'target_start'))

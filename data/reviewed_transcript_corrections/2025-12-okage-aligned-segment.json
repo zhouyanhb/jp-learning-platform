@@ -1,0 +1,370 @@
+{
+  "scope": "Recorded real forced alignment after user-confirmed correction; regression is downstream grouping/export, not acoustic correctness",
+  "provenance": {
+    "artifact": "output/reviewed-correction-2025-12-okage/corrected-aligned-input.json",
+    "sha256": "f910fb97bdb77feefb7582d28cc9e7f189d4c4966e52ea6bc8536f9dc2efe34b"
+  },
+  "segment": {
+    "position": 29,
+    "text": "店長ランチのお客様まだたくさんお並びですね 昨日ネットに店の紹介記事が出たおかげかもね",
+    "time_range": {
+      "start_seconds": 181.381,
+      "end_seconds": 189.08
+    },
+    "sentences": [
+      {
+        "text": "店長ランチのお客様まだたくさんお並びですね 昨日ネットに店の紹介記事が出たおかげかもね",
+        "time_range": {
+          "start_seconds": 181.381,
+          "end_seconds": 189.08
+        },
+        "words": [
+          {
+            "text": "店",
+            "time_range": {
+              "start_seconds": 181.381,
+              "end_seconds": 181.621
+            },
+            "confidence": 0.917
+          },
+          {
+            "text": "長",
+            "time_range": {
+              "start_seconds": 181.621,
+              "end_seconds": 182.403
+            },
+            "confidence": 0.974
+          },
+          {
+            "text": "ラ",
+            "time_range": {
+              "start_seconds": 182.403,
+              "end_seconds": 182.564
+            },
+            "confidence": 0.999
+          },
+          {
+            "text": "ン",
+            "time_range": {
+              "start_seconds": 182.564,
+              "end_seconds": 182.644
+            },
+            "confidence": 0.75
+          },
+          {
+            "text": "チ",
+            "time_range": {
+              "start_seconds": 182.644,
+              "end_seconds": 182.744
+            },
+            "confidence": 0.801
+          },
+          {
+            "text": "の",
+            "time_range": {
+              "start_seconds": 182.744,
+              "end_seconds": 182.844
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "お",
+            "time_range": {
+              "start_seconds": 182.844,
+              "end_seconds": 182.965
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "客",
+            "time_range": {
+              "start_seconds": 182.965,
+              "end_seconds": 183.185
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "様",
+            "time_range": {
+              "start_seconds": 183.185,
+              "end_seconds": 183.967
+            },
+            "confidence": 0.949
+          },
+          {
+            "text": "ま",
+            "time_range": {
+              "start_seconds": 183.967,
+              "end_seconds": 184.108
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "だ",
+            "time_range": {
+              "start_seconds": 184.108,
+              "end_seconds": 184.308
+            },
+            "confidence": 0.894
+          },
+          {
+            "text": "た",
+            "time_range": {
+              "start_seconds": 184.308,
+              "end_seconds": 184.468
+            },
+            "confidence": 0.875
+          },
+          {
+            "text": "く",
+            "time_range": {
+              "start_seconds": 184.468,
+              "end_seconds": 184.569
+            },
+            "confidence": 0.992
+          },
+          {
+            "text": "さ",
+            "time_range": {
+              "start_seconds": 184.569,
+              "end_seconds": 184.649
+            },
+            "confidence": 0.509
+          },
+          {
+            "text": "ん",
+            "time_range": {
+              "start_seconds": 184.649,
+              "end_seconds": 184.849
+            },
+            "confidence": 0.9
+          },
+          {
+            "text": "お",
+            "time_range": {
+              "start_seconds": 184.849,
+              "end_seconds": 184.95
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "並",
+            "time_range": {
+              "start_seconds": 184.95,
+              "end_seconds": 185.19
+            },
+            "confidence": 0.914
+          },
+          {
+            "text": "び",
+            "time_range": {
+              "start_seconds": 185.19,
+              "end_seconds": 185.27
+            },
+            "confidence": 0.999
+          },
+          {
+            "text": "で",
+            "time_range": {
+              "start_seconds": 185.27,
+              "end_seconds": 185.371
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "す",
+            "time_range": {
+              "start_seconds": 185.371,
+              "end_seconds": 185.451
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "ね",
+            "time_range": {
+              "start_seconds": 185.451,
+              "end_seconds": 185.892
+            },
+            "confidence": 0.999
+          },
+          {
+            "text": "昨",
+            "time_range": {
+              "start_seconds": 185.892,
+              "end_seconds": 186.032
+            },
+            "confidence": 0.97
+          },
+          {
+            "text": "日",
+            "time_range": {
+              "start_seconds": 186.032,
+              "end_seconds": 186.253
+            },
+            "confidence": 0.999
+          },
+          {
+            "text": "ネ",
+            "time_range": {
+              "start_seconds": 186.253,
+              "end_seconds": 186.433
+            },
+            "confidence": 0.908
+          },
+          {
+            "text": "ッ",
+            "time_range": {
+              "start_seconds": 186.433,
+              "end_seconds": 186.473
+            },
+            "confidence": 0.948
+          },
+          {
+            "text": "ト",
+            "time_range": {
+              "start_seconds": 186.473,
+              "end_seconds": 186.574
+            },
+            "confidence": 0.981
+          },
+          {
+            "text": "に",
+            "time_range": {
+              "start_seconds": 186.574,
+              "end_seconds": 186.714
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "店",
+            "time_range": {
+              "start_seconds": 186.714,
+              "end_seconds": 186.995
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "の",
+            "time_range": {
+              "start_seconds": 186.995,
+              "end_seconds": 187.115
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "紹",
+            "time_range": {
+              "start_seconds": 187.115,
+              "end_seconds": 187.376
+            },
+            "confidence": 0.923
+          },
+          {
+            "text": "介",
+            "time_range": {
+              "start_seconds": 187.376,
+              "end_seconds": 187.616
+            },
+            "confidence": 0.918
+          },
+          {
+            "text": "記",
+            "time_range": {
+              "start_seconds": 187.616,
+              "end_seconds": 187.757
+            },
+            "confidence": 0.858
+          },
+          {
+            "text": "事",
+            "time_range": {
+              "start_seconds": 187.757,
+              "end_seconds": 187.877
+            },
+            "confidence": 0.833
+          },
+          {
+            "text": "が",
+            "time_range": {
+              "start_seconds": 187.877,
+              "end_seconds": 188.077
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "出",
+            "time_range": {
+              "start_seconds": 188.077,
+              "end_seconds": 188.258
+            },
+            "confidence": 1.0
+          },
+          {
+            "text": "た",
+            "time_range": {
+              "start_seconds": 188.258,
+              "end_seconds": 188.398
+            },
+            "confidence": 0.983
+          },
+          {
+            "text": "お",
+            "time_range": {
+              "start_seconds": 188.398,
+              "end_seconds": 188.498
+            },
+            "confidence": 0.992
+          },
+          {
+            "text": "か",
+            "time_range": {
+              "start_seconds": 188.498,
+              "end_seconds": 188.639
+            },
+            "confidence": 0.952
+          },
+          {
+            "text": "げ",
+            "time_range": {
+              "start_seconds": 188.639,
+              "end_seconds": 188.779
+            },
+            "confidence": 0.908
+          },
+          {
+            "text": "か",
+            "time_range": {
+              "start_seconds": 188.779,
+              "end_seconds": 188.919
+            },
+            "confidence": 0.857
+          },
+          {
+            "text": "も",
+            "time_range": {
+              "start_seconds": 188.919,
+              "end_seconds": 189.06
+            },
+            "confidence": 0.872
+          },
+          {
+            "text": "ね",
+            "time_range": {
+              "start_seconds": 189.06,
+              "end_seconds": 189.08
+            },
+            "confidence": 0.978
+          }
+        ],
+        "learning_words": [],
+        "is_question": false,
+        "asr_boundary_word_indexes": [
+          21
+        ],
+        "anomaly_kinds": [],
+        "excluded_from_language_evaluation": false,
+        "learning_words_suppressed": false
+      }
+    ]
+  }
+}

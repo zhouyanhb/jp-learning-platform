@@ -1,0 +1,92 @@
+{
+  "status": "frozen",
+  "model_path": "models/Qwen2.5-14B-Instruct-Q4_K_M.gguf",
+  "model_sha256": "5ad529ff2b1b192f31c8a638fe8756a0c628904e2ded797c11f9194216976973",
+  "runtime_version": "0.3.34",
+  "prompt": "data/diagnostic_records/2026-11-11/cut-review-recheck/system-prompt-v2.txt",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "cut_id": {
+        "type": "string"
+      },
+      "offset": {
+        "type": "integer"
+      },
+      "label": {
+        "enum": [
+          "suspected_broken",
+          "no_issue_found",
+          "unknown"
+        ]
+      },
+      "connection_type": {
+        "type": "string"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "cut_id",
+      "offset",
+      "label",
+      "connection_type",
+      "reason"
+    ],
+    "additionalProperties": false
+  },
+  "load": {
+    "n_ctx": 4096,
+    "n_threads": 8,
+    "n_gpu_layers": 0,
+    "verbose": false
+  },
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "max_tokens": 256,
+    "seed": 20261110,
+    "stream": false
+  },
+  "stop": [
+    "<|im_end|>"
+  ],
+  "repeats": 3,
+  "request_count": 66,
+  "longest_prompt": {
+    "cut_id": "K018",
+    "tokens": 714
+  },
+  "formal_inference_calls": 0,
+  "thresholds": {
+    "M_allowed_misses": 0,
+    "C_allowed_suspected_broken": 0,
+    "raw_invalid_call_rate_stop_above": 0.1,
+    "aggregate_unknown_cut_rate_stop_above": 0.5,
+    "three_valid_identical_label_fraction_stop_below": 0.8
+  },
+  "files": {
+    "data/diagnostic_records/2026-11-10/cut-review-freeze-preparation/model-metadata.json": "5bce826c4000da68c8dbf9b18282b23901e947bd5ec30c09afc20584ac041438",
+    "data/diagnostic_records/2026-11-10/cut-review-freeze-preparation/chat-template.jinja": "44d5f08f3f72b837eaad09f13a54c1f9f4eb58d75240334548b7fd52a5437fa5",
+    "data/diagnostic_records/2026-11-10/cut-review-freeze-preparation/system-prompt.txt": "c7aba52e4152c0f893bc98337a231afdf5035973f9abaef23d862025cd5dd83a",
+    "data/diagnostic_records/2026-11-10/cut-review-freeze-preparation/request-data-draft.json": "a0cab9441e931403aeb002979b82fd1b7ab540b65e626a3a3efeaa21a6007a4c",
+    "data/diagnostic_records/2026-11-10/cut-review-freeze-preparation/request-id-map.json": "976e9aa25a4b81682081a6bf3ba501bb2fb5126ef4ca19c75833950ceb125456",
+    "data/diagnostic_records/2026-11-10/cut-review-freeze-preparation/proposed-settings.json": "1a69cb554961bdd029ceec57ec3f584a1096b9847728abb5327ba3d507e77250",
+    "data/diagnostic_records/2026-11-11/cut-review-recheck/README.md": "92a6b580d284fb271454de382e4a98d7ccbd77987e09fa0d74e203ea3149b18e",
+    "data/diagnostic_records/2026-11-11/cut-review-recheck/cases.json": "ad69554a8b1d769e0c3ed6c9f0b0096e7d44cf2e94549cc941de7e6e1784f85a",
+    "data/diagnostic_records/2026-11-11/cut-review-recheck/results.json": "29d0fa8d4995a319d21c7f068476d08435485b86261e68bf0fe92ce99b5044b1",
+    "data/diagnostic_records/2026-11-11/cut-review-recheck/run.py": "e83e1e8d6b3e708e343ac03ea782ff0afffe35b3c3186cd568076701dfaa6749",
+    "data/diagnostic_records/2026-11-11/cut-review-recheck/system-prompt-v2.txt": "59e42c34c7a71dd31db19ebaf86d7c242618de0be119f87ad110c7c2af983c51",
+    "data/diagnostic_records/2026-11-10/cut-review-stage-b/manifest.json": "8de73cf67b878e7799f7d7364f10009f0447aacc33a2884e801f064e204088bb",
+    "data/diagnostic_records/2026-11-10/cut-review-stage-b/fixed-case-checks.json": "4d5a2bea657b0521bbb815cffa30f0704085fe75d7908e2b760f8312ad984276",
+    "data/diagnostic_records/2026-11-10/cut-review-stage-b/random-pool.json": "5edc46dab6c5e4d757d366f769b5dda181465df8c4ed3c88c2a0064a890925f8",
+    "data/diagnostic_records/2026-11-10/cut-review-stage-b/builder-text-output.json": "1d12871bff9d39bf45cfb9c97f24dad4f2f5effdc5ce7b370db5241bb0a66dd8",
+    "data/diagnostic_records/2026-11-11/cut-review-freeze-package/run_formal.py": "f10ebe15346bdaf4de0011ad46b41ea896b3361aae87452a1e777426ec72caaa"
+  },
+  "output": "output/cut-review-formal-2026-11-11",
+  "attempt_policy": "One batch only. An interrupted, failed or early-stopped batch is retained and cannot be resumed, retried or supplemented."
+}

@@ -1,0 +1,207 @@
+{
+  "scope": "Existing regression reconciliation only; no new audio/listening, alignment/model rerun or weight/limit adjustment",
+  "sudachi": "sudachi:sudachidict-core=20260428;sudachipy=0.6.11",
+  "ginza": "ginza:spacy=3.8.18;ginza=5.3.0;ja-ginza=5.3.0",
+  "historical_failures": 7,
+  "reproduced_before_change": 5,
+  "unchanged_passing_historical_cases": [
+    "bad-boundary-195",
+    "bounded-question-small-config"
+  ],
+  "historical_two_failure_cause": "not_reestablished; not counted as repaired; original assertions unchanged",
+  "cases": [
+    {
+      "group": "cases",
+      "case": 121,
+      "before": [
+        {
+          "text": "まあそうだけど就職に向けて自分の得意なこととか自己分析してるけど自信が持てなくて だから",
+          "duration": 8.672
+        },
+        {
+          "text": "今回の実習を通して自分が仕事でどう力を発揮できるかそこを知りたいんだ",
+          "duration": 5.548
+        }
+      ],
+      "after": [
+        {
+          "text": "まあそうだけど就職に向けて自分の得意なこととか自己分析してるけど自信が持てなくて ",
+          "duration": 7.971
+        },
+        {
+          "text": "だから今回の実習を通して自分が仕事でどう力を発揮できるかそこを知りたいんだ",
+          "duration": 6.2490000000000006
+        }
+      ],
+      "original_expectation": null,
+      "accepted_alternatives": [],
+      "overflow_alternative": null,
+      "note": "Code fix: recognize copular connective after a marked predicate; no surface-word special case"
+    },
+    {
+      "group": "cases",
+      "case": 146,
+      "before": [
+        {
+          "text": "頭に浮かんだアイデアを自分の手で家具として完成させていくっていう過程が たまらないんです",
+          "duration": 5.979
+        }
+      ],
+      "after": [
+        {
+          "text": "頭に浮かんだアイデアを自分の手で家具として完成させていくっていう過程が たまらないんです",
+          "duration": 5.979
+        }
+      ],
+      "original_expectation": null,
+      "accepted_alternatives": [],
+      "overflow_alternative": [
+        "頭に浮かんだアイデアを自分の手で家具として完成させていくっていう過程が たまらないんです"
+      ],
+      "note": "Text-only exception: preserve the complete quoted/nominalized expression and following short predicate; 43 compact characters (44 with space) is not itself a failure. Retain original forbidden boundary and complete source/timing checks."
+    },
+    {
+      "group": "positive_cases",
+      "case": 53,
+      "before": [
+        {
+          "text": "市役所の国際課から日本に来たばかりの小学生に国の言葉で日本語を教えてくれる人はいないかって話が来たんです",
+          "duration": 8.299
+        }
+      ],
+      "after": [
+        {
+          "text": "市役所の国際課から日本に来たばかりの小学生に国の言葉で日本語を教えてくれる人はいないかって話が来たんです",
+          "duration": 8.299
+        }
+      ],
+      "original_expectation": [
+        "市役所の国際課から日本に来たばかりの小学生に国の言葉で日本語を教えてくれる人は",
+        "いないかって話が来たんです"
+      ],
+      "accepted_alternatives": [
+        [
+          "市役所の国際課から日本に来たばかりの小学生に国の言葉で日本語を教えてくれる人はいないかって話が来たんです"
+        ]
+      ],
+      "overflow_alternative": null,
+      "note": "Original recorded plan remains a permitted text grouping; keeping this complete bounded sentence is also acceptable under completeness-first policy. This is not an audio confirmation or permission to exceed arbitrary configurations."
+    },
+    {
+      "group": "positive_cases",
+      "case": 130,
+      "before": [
+        {
+          "text": "仕事があるので集中して一気に作ることは難しいし ",
+          "duration": 4.109
+        },
+        {
+          "text": "うまくできないとストレスになることもあるんですけど",
+          "duration": 3.3870000000000005
+        },
+        {
+          "text": "やっぱり楽しいですね",
+          "duration": 1.1229999999999993
+        }
+      ],
+      "after": [
+        {
+          "text": "仕事があるので集中して一気に作ることは難しいし ",
+          "duration": 4.109
+        },
+        {
+          "text": "うまくできないとストレスになることもあるんですけど",
+          "duration": 3.3870000000000005
+        },
+        {
+          "text": "やっぱり楽しいですね",
+          "duration": 1.1229999999999993
+        }
+      ],
+      "original_expectation": [
+        "仕事があるので集中して一気に作ることは難しいしうまくできないと",
+        "ストレスになることもあるんですけどやっぱり楽しいですね"
+      ],
+      "accepted_alternatives": [
+        [
+          "仕事があるので集中して一気に作ることは難しいし",
+          "うまくできないとストレスになることもあるんですけど",
+          "やっぱり楽しいですね"
+        ]
+      ],
+      "overflow_alternative": null,
+      "note": "Text-only alternative at complete subordinate-clause endings: し / けど. Keep the conditional and consequence together. Neither alternative is a playback-boundary truth label."
+    },
+    {
+      "group": "positive_cases",
+      "case": 193,
+      "before": [
+        {
+          "text": "温かなイラストや心にまっすぐ届く言葉で描かれた絵本は疲れた心をリラックスさせる効果があるという声が聞かれます",
+          "duration": 8.941
+        }
+      ],
+      "after": [
+        {
+          "text": "温かなイラストや心にまっすぐ届く言葉で描かれた絵本は疲れた心をリラックスさせる効果があるという声が聞かれます",
+          "duration": 8.941
+        }
+      ],
+      "original_expectation": [
+        "温かなイラストや心にまっすぐ届く言葉で描かれた絵本は",
+        "疲れた心をリラックスさせる効果があるという声が聞かれます"
+      ],
+      "accepted_alternatives": [
+        [
+          "温かなイラストや心にまっすぐ届く言葉で描かれた絵本は疲れた心をリラックスさせる効果があるという声が聞かれます"
+        ]
+      ],
+      "overflow_alternative": null,
+      "note": "Original recorded plan remains a permitted text grouping; keeping this complete bounded sentence is also acceptable under completeness-first policy. This is not an audio confirmation or permission to exceed arbitrary configurations."
+    }
+  ],
+  "tests": {
+    "passed": 152,
+    "groups": {
+      "structure_builder_cache_recorded_exports": 110,
+      "quality_runner_json_srt": 42
+    },
+    "scope": "Relevant tests only, not full suite"
+  },
+  "eight_development_inputs": {
+    "sentences": 2886,
+    "changed_plans": 0,
+    "scope": "current code before/after copular restart recognition, source_path=None; not general effectiveness"
+  },
+  "known_prefix_parse_limits": [
+    {
+      "text": "私はこれが好きだ から選びました",
+      "before_and_after_spans": [
+        [
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "text": "資料を確認して から連絡します",
+      "before_and_after_spans": [
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          10
+        ]
+      ]
+    }
+  ],
+  "known_prefix_parse_limits_note": "Already flagged by frozen pre-change lexical/prefix analysis. Regression checks assert no new spans, not successful normal-boundary classification; these limitations remain unresolved, not hidden or called repaired.",
+  "file_sha256": {
+    "src/jp_learning_platform/infrastructure/word_subtitle_builder.py": "05aff9b5bc2307e599066582481ae1956b4fccfa709abeafc4e8386861ab6d4c",
+    "tests/test_display_plan_regressions.py": "08bfbf884b1dafd5d2d1ce51fcef645212be4ec5e4c26b69ae47d37687760d1b",
+    "tests/test_conjunction_restart_display.py": "6271fd5e66689de522e6eb37ecdca5f8c418a53697e362fae3c777a23e4f82ab",
+    "data/display_subtitle_blocks/semantic_boundary_regressions.json": "414d401e47150534b6dc80dcb46fad17ef4f1c3a167e9aabfc0b418583659570"
+  }
+}

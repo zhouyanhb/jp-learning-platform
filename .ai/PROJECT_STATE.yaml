@@ -136,10 +136,10 @@ tests:
     failed: 15
     failure_context: "Reported as missing local dataset and fixture files; not reverified here."
   latest_focused_run:
-    date: "2026-11-03"
-    scope: "Conjunctive-turn, speaker-audit, drama-turn, raw-turn, and reference-diff tests only."
-    passed: 60
-    xfailed: 2
+    date: "2026-11-05"
+    scope: "Whole-turn replay comparison, reviewed timing, timing audit, runner/cache, ASR evidence and subtitle/cross-turn regressions."
+    passed: 150
+    xfailed: 0
     full_suite_run: false
 
 checks:
@@ -152,9 +152,64 @@ checks:
   repeated_predicate_boundary: "198 focused tests passed; replay of a drama and N2 alignment changed only the confirmed drama boundary; speaker identity remains unknown from text alone"
   reference_diff_review: "Historical snapshot on 2026-11-03: 978 tests collected directly and 40 focused tests passed; collection is not a test run and the current inventory may differ."
   inline_speaker_baseline: "Three schema 1.5 N2 outputs audited as historical baselines; turn and sentence-internal cut candidates need review and are not current-rule metrics"
-  conjunctive_turn_investigation: "Two reference-labelled turns remain incorrectly merged; 171 focused tests passed with 2 strict expected failures; pause and deictic onset are insufficient on recorded controls"
+  conjunctive_turn_investigation: "Historical pre-fix investigation: two reference-labelled turns were merged; pause and deictic onset alone were insufficient on recorded controls"
   conjunctive_inventory: "Saved three N2 and one drama alignment replay inventory and four-case word traces; 48 provisional boundary groups, reference labels partial, no audio confirmation"
-  conjunctive_cross_turn_review: "Three cross-speaker candidates and three same-speaker controls reviewed; two cross-speaker cases remain merged in local final-cue replay, 2024 case split later"
+  conjunctive_cross_turn_review: "Historical pre-fix review: three cross-speaker candidates and three same-speaker controls reviewed; two cases were merged in local final-cue replay, 2024 case split later"
+  conjunctive_turn_fix_2026_11_04: "The two previously reference-labelled merged cases now split through JSON and SRT, and the user confirmed both final subtitle cases passed review; same-speaker controls pass. Three whole-recording sentence replays show only the two target turn boundaries plus a separately preserved 2021 reported-statement boundary. The user verified the new 2021 following-cue onset is complete and the old onset included previous speech. This is grammatical evidence, not speaker identification; other acoustic timings remain unverified. 235 focused tests passed; full suite not run."
+  internal_question_turn_fix_2026_11_04: "Two reference-labelled question/reply boundaries already mixed inside original ASR segments now split through subtitle output; embedded-question controls pass. Three whole-recording boundary replays added only these two boundaries, preserving normalized text. These cases are reference-labelled, not newly confirmed by listening, and grammatical evidence is not speaker identification."
+  reviewed_subtitle_timing_2026_11_04: "Opt-in reviewed cue endings match source SHA-256 and exact cue text and original times, record applied/skipped decisions and run before final validation. Two listening-confirmed endings replayed through JSON and SRT; unmatched cues remain unchanged. Word alignment remains unchanged. 43 focused tests passed; full suite not run."
+  n2_2025_12_turn_fix_2026_11_05: "Five reference-labelled cross-speaker merges split in replayed JSON and SRT using grammatical restart evidence; no acoustic speaker identification. Four-recording boundary replay changed only these five cuts; some neighboring cues were reflowed. Timing and reference labels were not independently listened to in this session. 250 focused tests passed; full suite not run."
+  asr_boundary_cue_evidence_2026_11_05: "Recorded ASR word edges provide a small tie-break only at safe dependency-supported cuts; selected clause and whole-sentence protections remain intact. Saved replays for 2021-12, 2024-12 and 2025-12 showed no final cue text or timing changes. 74 focused tests passed; full suite not run."
+  speaker_overall_replay_2026_11_05: "Compared HEAD 59a5525 resolver/builder/merger against current implementations with other stages and saved inputs held constant, on four referenced N2 recordings and one drama. Recorded changed boundaries and reference-alignment candidates; 32 of 44 changed sentence/cue entries have unknown reference relationship. Counts are not accuracy or recall. See output/speaker-turn-overall-evaluation/README.md."
+  speaker_diagnostic_samples_2026_11_05: "18 existing diagnostic cases (12 different-speaker, 6 same-speaker); 3 relations user-audited, 15 reference-labelled. All are development examples, not a holdout; timing is model-estimated. One 2025-07 reference-labelled cross-speaker case remains merged."
+  speaker_acoustic_probe_2026_11_05: "Offline pyannote 3.1 processed all 18 selected cases with 8-second surrounding context and narrow comparison windows; 13 observations agree with recorded relations, 3 differ and 2 are uncertain. Windows may include other turns and model-aligned timestamps are unverified. These selected cases do not measure accuracy; keep production logic unchanged. See output/speaker-turn-evaluation-samples/acoustic-v1/README.md. macOS multiprocess resource_tracker emits an exit warning after output is saved."
+  speaker_ecapa_comparison_2026_11_05: "Offline ECAPA and pyannote compared on five exact window pairs; two different-speaker pairs were confirmed clean by user, one user same-speaker relation conflicts with reference, two reference-only same-speaker controls have unverified windows. No calibrated threshold or general accuracy conclusion; production logic unchanged. See output/speaker-turn-evaluation-samples/ecapa-comparison/README.md."
+  asr_crop_comparison_2026_11_05: "Compared offline turbo and large-v3 on 8 selected reference differences and 6 controls from 2025-12 N2: 1/8 versus 2/8 reference-form matches, 6/6 versus 5/6 controls. Cropped context and VAD differ from original pipeline; not representative accuracy. Found homophone stage changed 01 Whisper 前年 to 全年 while reference reads 昨年; audio not newly verified at the time of this entry; later user listening confirmed 前年, see accepted_homophone_review_2026_11_05. See output/jlpt-n2-2025-12/asr-comparison/README.md."
+  homophone_observability_2026_11_07: "Added strict per-decision applied evidence verified against returned text, stage-only pending sentence records, runtime mode notice, and legacy_unrecorded compatibility. Older unadapted tools reject review_only; internal shadow mapping uses applied. Real runner/cache mode-switch regression passed. 207 focused tests passed; two additional shadow-evaluation tests require a missing baseline dataset. No automatic-correction thresholds changed; correct-correction loss in review_only remains unresolved."
+  accepted_homophone_review_2026_11_05: "Read-only review of four saved N2 runs: 9 accepted replacements, 4 match available reference, 1 conflicts, 4 not covered by reference. User listening confirms 2025-12 audio says 前年: accepted 前年→全年 is a miscorrection and reference 昨年 conflicts with the audio. Runs use different configurations; these numbers are not an error rate. See output/homophone-accepted-review/README.md."
+  reviewed_timing_observability_2026_11_05: "Catalogs are validated and unmatched decisions logged on every run, including cache hits; timing audit can label verified stage-artifact/audio/cue matches without suppressing coverage issues. Video uses extracted audio identity, not original container identity; no video-level matching implemented. 150 focused tests passed; full suite not run."
+  paused_nominalizer_restart_2026_11_07: "Adopted explanatory nominalizer support in paused evaluative restart; recorded 2023-12 01/02 fixture and real downstream JSON/SRT regression. Helper source enters boundary cache identity. 215 focused tests passed; development case only, exact-pattern same-speaker audio control and playback times unverified. Remaining three confirmed boundaries unresolved."
+  subtitle_builder_cache_dependencies_2026_11_08: "Completed builder-only dependency declaration:18 active module helpers plus default analysis/scoring/audio-detector dependencies, excluding2 inactive helpers.246 related tests pass, real disk-cache mutation changes finalSRT while ASR/alignment/learning-word prefix reused and suffix reruns. Shared dependencies invalidate earlier true consumers too. Output logic AST and latest delivery hashes unchanged; no audio/model rerun. See docs/subtitle-builder-stage.md and output/subtitle-builder-cache-dependency-fix-2026-11-08/verification.json. Ordinary next cache run recomputes affected suffix once, no no-cache required. Not a universal project dependency audit."
+  cafe_tail_2025_12_trace_2026_11_08: "Historical cue37 cafe-introduction maps to current38; current37 number2 untouched.02す spans173.969–175.071 and next男 begins175.071; downstream inherits. RawASRいます ends174.060/男 begins174.820, both are model evidence only. Descriptive gap supports one B end174.300 vs current175.071, User confirms current A has next speech and B174.300 complete/no spill. Added exact SHA+cue end review and applied only current38 end175.071→174.300. Latest output/jlpt-n2-2025-12-reviewed/ preserves other416 cues, priorあの start/おかげ, all word/sentence times and nextcue start175.071. Both timing reviews auditable;114 tests pass. Evidence output/2025-12-cafe-tail-investigation/. No new automatic rule or next-onset investigation."
+  ano_start_2025_12_trace_2026_11_08: "Cue32 raw start135.740→aligned135.881(+141ms), initialあ20ms/score0; saved downstream stages preserve start. Source timing shift localized to alignment, actual phonetic onset unverified. User confirms A135.881 and B135.740 both clipped. Original-window replay reproduces02; left135.0/134.8 yields firstあ135.141/135.122, supporting window clipping without proving phonetic onset. User confirms C135.000 complete/no previous speech. Applied exact SHA+cue reviewed start135.881→135.000 only, end138.920 and sentence/word times unchanged. Optional reviewed-start support with overlap protection, legacy end-only compatibility and audit annotation added;113 tests pass. Delivery output/jlpt-n2-2025-12-okage-ano-reviewed/ preserves other416 cues andおかげ. Evidence output/2025-12-ano-start-investigation/; no general onset rule or cue37 work."
+  reviewed_okage_2025_12_2026_11_08: "User confirmed おかげ; added complete-context Dec-2025 reviewed catalog entry and provenance. Fixed reviewed-stage deletion of whitespace outside local patch (no new segmentation rule), actually realigned target raw segment. 48 tests pass. Target-only delivery preserves other416 cues/all other sentences/all cue times from latest saved final; cue41 and regenerated おかげ learning word corrected. Full-current replay showed unrelated existing か|どうか cut at161/162, excluded from delivery. Output/jlpt-n2-2025-12-okage-reviewed/; not a full fresh ASR run, no audio-boundary accuracy claim. Matcher filename+unique text, not runtime SHA."
+  char_limit_relaxation_preflight_2026_11_08: "Source-only v3 experiment preflight complete: limited span/index evidence exists, but current helpers cannot certify necessary-connection-preserving alternative paths or independent-expression boundaries. Stop at admission evidence insufficient under agreed no-new-rules scope. No batch ablation, parsing/audio, threshold, production/output change or listening tasks. 42-char/10-sec softness remains unimplemented; stop is candidate-specific. See docs/char-limit-relaxation-preflight-2026-11-08.md."
+  short_piece_evidence_reporter_usefulness_2026_11_08: "Document-only five-case E1/E2/E3 usefulness check completed from existing saved A/B and extra dependencies. No prior judgment changed; response function unevaluated. Stop: no separate reporter or new probe field now, no parsing/audio/planner run or production change. safe is not a universal necessary-connection judgment. See docs/short-piece-evidence-usefulness-review-2026-11-08.md."
+  display_short_piece_development_diagnosis_2026_11_08: "Completed preregistered current/default-code ablation on eight allowed exposed recordings only (July-2010 latest input is first15m). 2886 sentences: not_planned1589, harness_mismatch0, unchanged1292, changed5. Snapshot matches loaded package files, input hashes unchanged. Five randomized A/B text reviews saved before scheme key, ten cut events; known target recognition/uncertainty recorded. Responses can benefit from removing term, topic frame can worsen, determiner/compound case both bad; quote boundary remains contextual. No effect rates or independent-validation claim, no rule/weight change or audio tasks. See docs/display-short-piece-ablation-results-2026-11-08.md."
+  display_probe_ablation_tools_2026_11_08: "User authorized third-version tools; two experiment scripts and two tests adopted. Actual-call probe plus live-production-source single-term ablation, no copied cost feature. Production rules/weights unchanged. 22 tool tests and three real-dependency verification cases pass; broader batch not yet run. Independent single-thread diagnostics only; current defaults, no historical/downstream/audio correctness claim. See docs/subtitle-builder-stage.md."
+  reported_complement_display_2026_11_08: "July earthquake sentence now cuts after 思ってるんだけど, not quoted complement. Remove complete-clause reward for dependency-confirmed reported complement, no lexical exception. 98 tests pass; full replay only target two cues differ, 435 total, sentence payloads identical. Latest delivery output/jlpt-n2-2010-07-clause-fix-v3/. User says 10 seconds is soft too; general duration-planner adjustment remains pending."
+  user_confirmed_segmentation_principle_2026_11_08: "Independent sentences separate even when short; coherent sentences need not split at every pause or locally complete phrase. For necessary display splits, choose syntactically and semantically natural positions, then establish playback bounds from audio evidence. Length is a soft readability constraint. No fixed ranking of syntax/pause/semantics; current implementation is not claimed fully compliant. Recorded in docs/subtitle-quality-repair-scope-2026-11-08.md; no code change."
+  final_main_clause_display_2026_11_08: "User corrected July-2010 target: cut after 行ったんだけど, retain following 43-character main clause. Existing quarter-length allowance now applies after supported clause edges including punctuation; duration cap unchanged. 103 tests pass; whole replay changes only two target cues, 435 total, sentence payloads identical. Delivery output/jlpt-n2-2010-07-clause-fix-v2/. New playback cut not listened."
+  audio_boundary_bounded_decision_2026_11_08: "Completed one preregistered eight-development-case joint-next-text/audio experiment, no Dec-2010 data. All baselines exact. Without next-model-time margin, selects three listened normal controls; one clipped candidate jumps from reviewed60.224 to63.193. Stop condition triggered: reject this route, no threshold rescue or extra listening. Production deliverable hashes unchanged; no general timing fix available. Plan/results in docs/audio-boundary-bounded-scope-2026-11-08.md."
+  text_fix_delivery_2010_07_2026_11_08: "Generated full-recording 2010-07 JSON/SRT from saved pre-boundary input, no ASR rerun:417 sentences/435 cues, source ranges complete and times within audio. Controlled archived pre-fix replay436→435 cues, exactly two changed locations; all7051 word payloads identical. Both snapshot matches verified. First15m validation copies and zip delivered separately labelled. Acoustic precision, residual speaker/ASR issues remain; no Dec-2010 data use. See output/jlpt-n2-2010-07-text-fixes/verification.json."
+  temporal_display_frame_2026_11_08: "Implemented morphology/dependency-agreed adverbial nominal modifier spans in display safety filtering, including left arguments; no noun wordlist, recording exceptions or word-time edits. Real fixture fails before and passes downstream after; 335 related tests pass. July development replay remains151 sentences/158 cues with identical sentence payloads and outer times, only target cut moves between enumeration items. Helper/safety source participates in builder cache identity. No Dec-2010 use or new listening. Both bounded text fixes complete; acoustic precision remains unverified."
+  fixed_auxiliary_grammar_2026_11_08: "Implemented joint fixed particle/verb/auxiliary dependency guard at close か candidates; no recording/text/time exceptions or pause-threshold changes. July-2010 real fixture failed before and passes through JSON/SRT after; 287 related tests passed. Development replay 152→151 sentences,159→158 cues, only target grouping changed; all raw words/times/confidences unchanged. New final end167.920 loses old minimum-duration padding168.108, not listening-verified. No Dec-2010 tuning/replay. Guard source included in cache identity; display modifier fix remains pending."
+  quality_scope_reset_2026_11_08: "Stop further 2010-12 manual review: 75 labelled/88 unlabelled, descriptive evidence only, no tuning/regression use or full pass. Next bounded work is sentence-level grammatical continuation on 2010-07 development material; separate display modifier/head cuts afterward. Audio precision/new speaker rules remain unvalidated, no blanket timing or manual per-case workaround. Completion and stop criteria recorded in docs/subtitle-quality-repair-scope-2026-11-08.md; no new implementation yet."
+  holdout_2010_12_batch2_2026_11_08: "Second export identities verified; first 35 labels unchanged. Added cues 36–75: 21 complete_clean, 17 clipped, 1 mixed, 1 missing audio_window (cue52), all40 listened. Note confirms internal speaker change at cue73; cumulative4 note-confirmed locations. Cue54 missing heard onset recorded without causal claim. Cumulative75 labelled,88 unlabelled; structured turns remain empty. Descriptive-only, no rule/time changes. Next review defaults to batch3 without changing stored labels."
+  holdout_2010_12_batch1_2026_11_08: "Imported exact-identity 35-cue first-batch labels: 15 complete_clean, 14 clipped, 5 mixed, 1 uncertain; all 35 listened. User notes confirm three internal speaker-turn findings at cue 24, cues 28/29, cues 30/31; no exact cut times. Structured turn list empty, four inter-cue relations missing, completion flags partial; cannot count full turn coverage or pass whole scope. Remaining 128 cues unlabelled. Frozen descriptive-only policy retained: no fixes, tuning or old-output comparison. See output/holdout-2010-12-registration/listening/batch-1-assessment.md."
+  holdout_2010_12_execution_2026_11_08: "Executed frozen 0–900s descriptive run offline/no result cache: 288.52s, exit 0, 160 sentences/163 cues, JSON/SRT counts agree, validator passed. 61 loaded project modules match frozen snapshot; actual stage config/limits recorded. No homophone/reviewed catalogs; no old-output read/compare or rule changes. Five full-range review batches prepared with no initial labels; not listening-accepted. See output/holdout-2010-12-registration/execution-summary.md."
+  holdout_2010_12_registration_2026_11_08: "User confirmed five 10–15 minute review sessions for fixed 0–900 s. Source SHA verified, duration 2685.744 s; no homophone candidates, no reviewed catalogs, no result/stage cache. Descriptive acceptance only; historical exposure unverified; old batch output not read/compared. Freeze document and full source/config snapshot prepared; no transcription/replay/listening started. See docs/holdout-freeze-2010-12.md."
+  recording_history_selection_correction_2026_11_08: "Withdraw blanket exclusion based solely on old batch outputs. 2013-07 remains development-exposed by user confirmation. Verified 2010-12.png means 2010-07 cue 12, not Dec recording. Present visible history contains only Dec file/metadata inventory, no content/listening/rule diagnosis; unseen history cannot be certified. Restore 2010-12 as provisional next candidate pending preregistration; no run/listening started. See output/recording-history-audit-2026-11-08/selection-reassessment.md."
+  recording_history_audit_2026_11_08: "Completed repository trace scan including output/.work via equivalent optimized copy of supplied read-only script (original slow run stopped). 32 N2 inputs all have traces and matching old output source basenames. Eight explicitly development-exposed, including user-reported 2013-07 diagnosis; remaining 24 have prior outputs with exposure unknown. Under current conservative old-output exclusion policy no new candidate selected. Reports are audit-only traces for future scans. See output/recording-history-audit-2026-11-08/manifest.json and selection-table.md."
+  end_candidate_policy_2026_11_08: "Frozen exploratory shadow gate replayed on 38 existing cues plus two tight controls: selects 3/12/13/14/17; only 3/12/17 have listened candidate confirmation. No clean controls selected at main config. Short-final tight-normal 2025 also yields stable shift and is vetoed only by next-model-time margin; 9/27 sensitivity settings admit it. Not safe for automatic application. Production unchanged; no further development tuning/listening task. See output/holdout-2010-07-end-candidate-policy/assessment.md."
+  three_end_listened_2026_11_08: "Imported exact-identity three-end review: user confirms cues 3/12/17 B endings 19.459/60.224/89.717 s complete and no spillover. Endpoint-only developmental evidence; sentence onsets and general automatic application not validated. Production/catalog unchanged. See output/holdout-2010-07-three-end-review/listening-summary.json."
+  three_end_review_2026_11_08: "Prepared only cues 3/12/17 short A/B review: candidate ends 19.459/60.224/89.717 s, same start for each pair, optional full contexts. Separate completeness/spillover labels, no onset judgement; audio/sample lengths and page syntax checked. Not yet listened; production unchanged. See output/holdout-2010-07-three-end-review/index.html."
+  stable_end_audio_evidence_2026_11_08: "Small raw-audio envelope check: clipped cues 3/12/17 have activity between old and convergent new ends, but activity continues after new ends. Clean cue 4 also has post-end activity; clean cues 5/19 show window-following extension into mostly/entirely low-activity audio. Existing listened tight-next-speech control defeats waiting-for-quiet as general endpoint. No automatic correction or new listening task. See output/holdout-2010-07-stable-end-audio-evidence/assessment.md."
+  alignment_window_probe_2026_11_08: "Read-only 34-segment A/+0.5s/+1.0s tail-window comparison: baseline reproduced; all original chars and 38 labelled terminal chars mapped. Both extensions move 8 clipped and 3 clean-control lexical ends >50ms. Six clipped cases converge descriptively, one has near-zero score; clean controls and one clipped case follow window length. Internal first-two punctuation tails unchanged. Do not apply expanded alignment times automatically. See output/holdout-2010-07-alignment-window-ab/assessment.md."
+  ctc_path_attribution_2026_11_08: "Traced 34 A/B segments with exact unchanged outputs: 1154 character / 10291 path-frame records. First long punctuation spans contain 1 advance +79/+103 blank-stay frames; masked B assigns spans to prior い. Aggregate confidence includes blank scores, not phonetic end certainty. Low-probability near-window-end cases also include a clean control, so no timing rule follows. No production changes; see output/holdout-2010-07-ctc-path/assessment.md."
+  punctuation_alignment_ab_2026_11_07: "Isolated A/B alignment on 34 existing ASR segments: omitting punctuation from acoustic targets transfers long intervals to prior lexical characters; two known late ends remain 10.254/15.658 instead of listened 8.790/13.714. Original-character mapping exact; no production code/output changes. Reject this simple masking approach; no new listening task. See output/holdout-2010-07-alignment-ab/assessment.md."
+  punctuation_normal_control_search_2026_11_07: "Searched 29 existing normal-boundary records (28 explicit listened), 26 exact text/end matches, no comparable listened long-punctuation normal control. Found installed WhisperX retains unknown punctuation as wildcard targets while cached default Japanese vocabulary lacks 。/、; mechanistic clue, not causal realignment proof. Old output/jlpt-n2/2010年07月N2听力.json found; prior selection search was incomplete, prior tuning exposure unknown. No production changes. See output/punctuation-tail-control-search/assessment.md."
+  punctuation_tail_listened_2026_11_07: "User confirmed both B candidates complete_clean after source hash and candidate identity checks: cue 1 ends 8.790 s, cue 2 ends 13.714 s. This validates these two developmental candidates, not a general rule. Cues 96/124 unreviewed; comparable long-punctuation clean controls still missing. Production not modified. See output/holdout-2010-07-punctuation-shadow/listening-summary.json."
+  punctuation_tail_shadow_2026_11_07: "Read-only all-159-cue punctuation-tail experiment: 5 screen matches, 4 quiet-tail candidates (1,2,96,124); 14 complete_clean controls unchanged (13 explicit listened). Controls lack similarly long punctuation, so safety not established. Two-card A/B review prepared for already listened mixed cues 1/2 only; no B labels yet. No production changes. See output/holdout-2010-07-punctuation-shadow/assessment.md."
+  holdout_audio_evidence_2026_11_07: "Read-only 38-cue energy/quiet-tail comparison: extended windows propose later ends for 19/20 clipped and 8/14 complete_clean cues, so activity/quiet evidence alone is not a safe extension rule. First two mixed cues include long punctuation timestamps; cue 28 has a stretched lexical tail. Candidate ends not listened/accepted. No source or subtitle changes; see output/holdout-2010-07-registration/audio-evidence/assessment.md."
+  holdout_listening_2026_11_07: "User reviewed 2010-07 first 38 cues (4.570–177.750 s): 14 complete_clean, 20 clipped, 4 mixed; 37 explicit listened evidence entries, one unspecified. 13 approximate turn notes state cuts present, with no side text for exact matching. Remaining 121 cues unlabelled. First two late ends include long aligned punctuation; clipped final-word times already occur in 02 and are unchanged downstream. No production changes or accuracy claim; see output/holdout-2010-07-registration/listening-assessment.md."
+  holdout_execution_2026_11_07: "2010-07 fixed 0–900 s current-version descriptive run completed offline (346.63 s): 159 subtitles; diagnostic replay on identical pre-boundary input gives identical subtitles, 60 loaded modules match registered snapshot. 21 focused tests passed. Full-range listening page prepared; no listening labels yet, no baseline improvement claim. See output/holdout-2010-07-registration/assessment.md."
+  holdout_selection_2026_11_07: "Selection rule fixed before listening: earliest eligible unused N2 recording by year/month; candidate input/source/2010年07月N2听力.mp3, SHA-256 1c091d4fdcb55347e937a1c7fb1cf5cae951cb9e5df0646a02097ee97f04954b, duration 2643.048 s, fixed range 0–900 s. No exact filename reference in searched development records; unrecorded exposure remains unknown. No matching Markdown reference located; continuous listened turns required. Baseline, code snapshots and stage inputs not frozen; no transcription/replay/listening started. See docs/holdout-selection-2026-11-07.md."
+  n2_2023_12_unsplit_turns_2026_11_07: "Four initially unsplit reference-labelled cross-speaker cases (development samples, user-confirmed speaker change; mechanisms differ). 12:42 fixed by extending the evaluative-restart pattern to explanatory ん (real-dependency replay: one extra sentence, no re-merge; 215 related tests passed). 08:18 (suspended_topic_predicate, gap 0.9 s, no negative evidence recorded), 43:18 and 43:25 (turn inside one raw ASR segment, word gap 0) left unchanged; see docs/cross-speaker-merge-audit.md. Not verified: same-speaker listening counterexample, exact playback boundaries, independent material."
+  turn_rule_freeze_2026_11_05: "Decision: do not adjust speaker-turn, cross-turn, propagation or homophone rules and thresholds to fit individual cases until the remaining boundary review and a holdout run exist. A problem confirmed independently (for example by listening) may still be fixed, with the reason stated and the fix re-validated on fresh material. The 2026-11 replay changed three modules at once, so effects cannot be attributed to single rules without ablation or decision records. The seven listened groups are development samples, not a holdout."
+  boundary_group_listening_2026_11_05: "Seven groups of changed boundaries were listened to; results are in output/speaker-turn-overall-evaluation/group-listening-review/assessment.md. The new E018 split passed a complete-subtitle relisten; the isolated short reply in E021 was confirmed as a separate display. Groups with several cuts only have group-level judgements. This does not show the rules are better or worse overall."
+  boundary_event_consolidation_2026_11_05: "experiments/consolidate_boundary_changes.py merged 44 change rows into 30 events (key: recording, offset, change; layers merge only on matching contexts). Priorities reflect only the connected label files; cut position was not recorded in those inputs. Nearby opposite changes are clues, not proof of a moved cut."
+  homophone_propagation_audit_2026_11_05: "Read-only audit of document-consistency propagation on four saved artifacts: 3 propagated decisions (2021: 2, 2024: 1), each with one possible anchor and no counter-evidence candidate under this checkout's default thresholds. Run configuration, the triggering anchor and the pre-propagation rejection reason are not recoverable from artifacts. Propagation rule unchanged; no real case of a harmful propagation was found."
   xfail_quote_review: "Known-merge expected failures use a dedicated exception; missing Sudachi skips the module; ambiguous label reasons follow the specific enclosing quotation"
   subtitle_subject_boundary: "Recorded 2024 N2 reported question and complete sentence retained as individual cues; contact sentence split after its complete clause in saved-word-stage display replay; 128 focused tests passed; app rendering not checked"
   adjacent_question_boundary: "Recorded 2024 N2 question and following sentence separated in saved upstream-stage replay; 248 focused tests passed; final output not regenerated"
@@ -163,6 +218,10 @@ checks:
   clause_plan_scoring: "Recorded N2 presentation clause and enumeration controls passed; complete post-alignment replay changed one cue pair compared with prior replay; 265 focused tests passed"
   embedded_process_cue: "Recorded N2 embedded process sentence retained as one cue; post-alignment replay changed only that cue group; 266 focused tests passed"
   parallel_clause_cues: "Recorded N2 parallel clauses retained as three cues through merger and JSON/SRT writing; 278 focused tests passed; app rendering not checked"
+  short_semantic_cues: "Recorded N2 short sentence split at a strongly supported clause boundary; complete post-alignment replay changed only that cue versus the Nov 4 rerun; 280 focused tests passed"
+  picturebook_complete_cue: "Recorded N2 picture-book sentence retained as one cue; complete post-alignment replay changed only that cue group; 281 focused tests passed; app display not checked"
+  cue_sentence_time_audit: "Read-only timing audit validates cue/word source mapping and cross-cue endpoints; Nov 4 N2: 3964 checked, 5 estimated unchecked, no natural cross-cue words; 134 focused tests passed; audio not verified"
+  cue_duration_cap: "Hard cue-duration truncation removed; long unsplittable sentence and word spans are preserved through JSON/SRT; 150 focused tests passed; audio timing remains subject to alignment errors"
 
 domain:
   models:
@@ -397,3 +456,370 @@ rules:
   append_session_log: true
   create_commit: true
   push: false
+
+homophone_review_only_consumers_2026_11_09:
+  status: implemented_in_working_tree
+  scope: diagnostic_readers_only
+  mode_contract: accepted_is_policy_selection_applied_is_actual_edit
+  dependency_evaluation: passed_checks_application_policy_passed_checks_selection
+  legacy_mode: inferred_legacy_unrecorded_not_verified
+  tools:
+    - homophone_dependency_evaluation
+    - homophone_shadow_evaluation
+    - homophone_shadow_replay
+    - homophone_shadow_batch
+    - homophone_review_evaluation
+    - experiments/audit_accepted_homophones.py
+  internal_shadow_context: already_respects_applied_no_production_change
+  relevant_tests: 164_passed_2_preexisting_missing_dataset_failures
+  real_artifact_check: saved_2025_12_one_selected_zero_applied
+  evidence: output/homophone-review-only-compatibility-2026-11-09/verification.json
+  not_changed: production_rules_thresholds_auto_application_final_json_srt
+
+nominal_predicate_display_candidate_2026_11_09:
+  status: rejected_production_restored
+  user_requirement: category_level_not_recording_specific
+  scope: existing_eight_development_inputs_only
+  comparison: 2886_sentences_5_changed_plans
+  counterexample: 2024_12_isolated_mensetsu_dewa_due_to_dependency_overattachment
+  not_changed: production_builder_final_outputs_alignment_times_weights_thresholds
+  no_exception_tuning: true
+  evidence: data/diagnostic_records/2026-11-09/nominal-predicate-candidate-assessment/
+  documentation: docs/nominal-predicate-boundary-assessment-2026-11-09.md
+
+separate_subtitle_issues_2026_11_09:
+  documentation: docs/separate-subtitle-issues-status-2026-11-09.md
+  time_boundary:
+    status: current_time_axis_convention_checked_historical_identity_not_fully_proven
+    automatic_fix: not_implemented
+    evidence: data/diagnostic_records/2026-11-09/time-boundary-prerequisites/verification.json
+  nominal_predicate_display:
+    status: rejected_candidate_not_reenabled
+    automatic_fix: not_implemented
+  confirmation_layer:
+    status: implemented_diagnostic_only
+    entrypoint: homophone_reference_diff_--confirmations
+    catalog: data/homophone_confirmation_evidence/catalog.json
+    known_evidence: okage_wording_and_zennen_heard_word
+    annotated_inventory: data/diagnostic_records/2026-11-09/near-sound-confirmation-layer-v1/
+    production_text_application: false
+  relevant_tests: 184_passed_2_known_missing_dataset_tests_deselected
+
+display_regression_reconciliation_2026_11_09:
+  status: implemented_and_relevant_tests_pass
+  previous_failure_report: 7
+  reproduced_before_this_change: 5
+  other_two: unchanged_passed_trigger_not_reestablished_not_counted_as_repaired
+  reproduced_classification: one_copular_restart_code_defect_four_stale_fixture_expectations
+  preserved: original_plans_forbidden_cuts_source_text_times
+  test_changes: explicit_reasoned_text_alternatives_not_blanket_assertion_relaxation
+  relevant_tests: 152_passed_not_full_suite
+  eight_development_inputs: 2886_sentences_zero_changed_plans
+  full_recording_rerun: false
+  audio_listening_added: false
+  alignment_time_changes: false
+  documentation: docs/display-regression-reconciliation-2026-11-09.md
+  evidence: data/diagnostic_records/2026-11-09/display-regression-reconciliation/
+
+selected_homophone_reference_controls_2026_11_09:
+  status: completed_development_diagnostic_only
+  recordings: 6
+  policy_selected: 22
+  applied_in_saved_artifacts: 0
+  primary_reference_supports_source_candidates: 10
+  primary_reference_supports_selected_candidates: 3
+  primary_unresolved: 9
+  existing_2024_supplement: separately_supports_one_selected_not_merged_into_primary_table
+  human_source_control: zennen_heard_word_only
+  confirmation_candidate_role: policy_selected_explicit
+  reference_version_discrepancy: current_zennen_vs_old_saved_sakunen_not_independent_new_evidence
+  not_inferred: error_count_accuracy_harmless_variants_or_auto_apply_conditions
+  relevant_tests: 118_passed_not_full_suite
+  production_rule_change: false
+  final_subtitle_change: false
+  evidence: data/diagnostic_records/2026-11-09/selected-reference-controls-v1/
+  documentation: docs/selected-homophone-reference-controls-2026-11-09.md
+
+homophone_lexical_validity_precheck_2026_11_09:
+  status: stopped_no_new_filter
+  corrected_premise: current_dictionary_contains_houhou_and_kikaku_prior_diagnostic_already_non_oov
+  saved_selected_occurrences: 22
+  known_single_token_candidates_standalone_and_context: 22
+  dictionary_membership_gate: cannot_separate_motivating_cases
+  noun_subtype_identity: rejects_kikaku_but_also_reference_supported_choukai
+  inflection_class_identity: rejects_reference_supported_yon_yobu
+  controls: constructed_lexical_granularity_only_not_independent_verification
+  production_change: false
+  audio_or_model_inference: false
+  evidence: data/diagnostic_records/2026-11-09/lexical-validity-precheck/
+  documentation: docs/homophone-lexical-validity-precheck-2026-11-09.md
+
+necessary_connection_protection_2026_11_10:
+  status: withdrawn_from_runtime_archived
+  scope: attributive_nominal_particle_non_independent_continuative_predicate
+  guards: exact_morphology_direct_dependencies_no_disconnected_subject_clause_or_topic_absorption
+  preserves_completed_connection_end: true
+  tests_passed: 163
+  development_sentences: 2886
+  recognized_sentences: 58
+  changed_sentences: 1
+  previous_four_collateral_plans: unchanged
+  limits_weights_word_times_and_speaker_rules: unchanged
+  independent_effectiveness_or_audio_acceptance: not_established
+  final_delivery_regenerated: false
+  documentation: docs/necessary-connection-protection-2026-11-10.md
+  evidence: data/diagnostic_records/2026-11-10/necessary-connection-change/
+
+necessary_connection_span_audit_2026_11_10:
+  status: withdrawn_from_runtime_archived
+  recognized_sentences: 58
+  protected_spans: 62
+  forward_spans: 61
+  reverse_dep_spans: 1
+  reverse_dependency_is_motivating_changed_case: true
+  max_span_chars: 27
+  max_enclosing_planning_seconds: 5.714
+  span_over_42_or_10: 0
+  timing_mapping: 3_exact_59_enclosing_units_not_audio_truth
+  sentence_final_polite_stem: protected_when_core_is_continuative_not_whole_sentence_continuation
+  related_tests_passed: 165
+  production_builder_changed_this_audit: false
+  evidence: data/diagnostic_records/2026-11-10/necessary-connection-change/protected-span-audit.json
+
+necessary_connection_withdrawal_2026_11_10:
+  status: archived_inactive_in_normal_execution
+  builder_restored_to_saved_before_sha256: 05aff9b5bc2307e599066582481ae1956b4fccfa709abeafc4e8386861ab6d4c
+  restored_related_tests_passed: 136
+  full_suite: false
+  candidate_tests_and_controls: archived_not_active_or_skipped
+  prior_confirmed_fixes: preserved
+  final_outputs_regenerated: false
+  evidence: data/diagnostic_records/2026-11-10/necessary-connection-change/withdrawn-candidate/
+
+cross_speaker_evidence_inventory_2026_11_10:
+  status: readonly_inventory_complete_no_new_rule_or_probe
+  production_acoustic_speaker_identity: not_preserved
+  existing_evidence: reference_labels_human_relations_window_reviews_text_timing_rules_saved_pyannote_ecapa
+  validated_production_speaker_signal: none_established
+  confirmed_clean_different_pairs_with_same_pyannote_label: 2
+  ecapa_threshold: not_calibrated_five_selected_pairs
+  n2_2023_12_targets_in_existing_18_and_5_batches: false
+  cross_segment_case_needs: reliable_turn_veto_and_same_speaker_controls
+  within_segment_cases_need: candidate_localization_plus_turn_evidence
+  new_code_audio_model_listening_or_tests: false
+  documentation: docs/cross-speaker-evidence-inventory-2026-11-10.md
+  evidence: data/diagnostic_records/2026-11-10/cross-speaker-evidence-inventory/
+
+dictionary_jlpt_scope_2026_11_10:
+  status: scope_only_no_implementation
+  morphology_and_cue_mapping: existing_schema_1_8_33_related_tests_pass
+  morphology_candidates_dictionary_verified: false
+  dictionary_senses_and_jlpt_layer: not_implemented
+  proposed_sources: jmdict_english_and_yomitan_jlpt_vocab_cc_by_sa_4
+  jlpt_is: community_reference_not_official_rating
+  gloss_language: chinese_confirmed_source_under_review
+  proposed_output: deferred_versioned_dictionary_id_references_after_coverage_report
+  movlingo_consumer: not_verified_in_this_repository
+  documentation: docs/dictionary-jlpt-scope-2026-11-10.md
+
+chinese_dictionary_source_review_2026_11_10:
+  status: source_review_only_no_data_download_or_query_code
+  gloss_language: chinese_user_confirmed
+  first_coverage_candidate: zhwiktionary_raw_kaikki_extraction_not_yet_adopted
+  alternative: jitendex_yomitan_zh_machine_translated_community_data
+  source_provenance_and_licensing: primary_pages_read_actual_package_not_audited
+  jmdict_jlpt_id_mapping: not_assumed_available
+  existing_json_schema: unchanged_1_8
+  documentation: docs/chinese-dictionary-source-review-2026-11-10.md
+
+dictionary_coverage_scope_2026_11_10:
+  status: scope_confirmed_not_downloaded_not_implemented
+  language: chinese
+  packages: kaikki_zh_raw_and_jitendex_zh_v2026_08_11_zh_4
+  compressed_total_bytes: 276979484
+  ignored_storage: input/dictionaries/
+  report_input: output/jlpt-n2-2025-12-reviewed/2025年12月N2听力.json
+  input_or_output_schema_changed: false
+  unique_match_means: dictionary_entry_not_correct_sense
+  candidate_matching: union_all_lemma_candidates_before_ambiguity_count
+  jmdict_identity_layer_removed: false
+  documentation: docs/dictionary-coverage-report-scope-2026-11-10.md
+
+dictionary_package_structure_probe_2026_11_10:
+  status: downloaded_verified_and_probed_no_coverage_matching
+  data_storage: input/dictionaries_ignored
+  compressed_bytes: 276979484
+  kaikki_local_sha256: 600f8dd8050369d614cd39c17d12ab24b8ce8b8bf97c7275f424ace0417220ea
+  kaikki_publisher_authenticated: false
+  jitendex_published_sha_matched: true
+  kaikki_records: 2981622
+  kaikki_japanese_records: 137879
+  kaikki_distinct_japanese_headwords: 127929
+  kaikki_nonempty_gloss_field_records_not_quality: 120979
+  jitendex_rows: 435448
+  jitendex_positive_sequence_ids: 211107
+  jitendex_negative_redirect_rows: 138529
+  per_sense_translation_audit_provenance: not_established_example_sources_are_tatoeba
+  probe_fixture_tests_passed: 8
+  samples_exported: 0
+  learning_json_changed: false
+  evidence: data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/structure-probe.json
+
+known_necessary_connection_scores_2026_11_10:
+  status: readonly_two_development_cases_no_rule_change
+  existing_global_dp: confirmed
+  scores: nominal_modifier_minus7_nominal_predicate_minus6_demonstrative_minus4_compound_minus9
+  all_four_safe_and_plannable: true
+  selected_bad_cuts: nominal_predicate_and_compound
+  reversed_dep_no_penalty_hypothesis: contradicted_by_current_actual_calls
+  missing_semantics_and_admission_policy: not_resolved_by_negative_scores_alone
+  candidate_reenabled: false
+  documentation: docs/known-necessary-connection-score-audit-2026-11-10.md
+
+word_onset_gap_fix_2026_11_22:
+  status: playback_only_projection_implemented_regression_passed_limited_listening
+  rejected_candidate: normalizer_start_mapping_reverted_due_to_replanned_cut
+  scope: selected_internal_cue_start_projection_after_planning
+  tests: 214_passed
+  evidence: output/word-onset-gap-fix-2026-11-22/playback-only-report.json
+  formal_outputs: unchanged
+  remaining: other_projected_starts_listening_and_cue47_trailing_bleed
+
+closed_clause_restart_2026_11_25:
+  status: implemented_text_regressions_verified
+  revision: contextual-clause-reconstruction-v32
+  evidence: output/closed-clause-restart-fix-2026-11-22/framed-right-v2/verification.json
+  tests_passed: 692
+  known_conservative_misses: 3
+  unrelated_test_failure: missing_2021_12_boundary_dataset_fixture
+  formal_outputs: unchanged
+  remaining: listening_at_new_audio_boundaries
+
+dependent_prefix_lexical_guard_2026_11_25:
+  status: implemented_recognition_text_still_unresolved
+  revision: contextual-clause-reconstruction-v33
+  tests: 310_passed_3_existing_xfailed
+  evidence: output/furniture-transcription-audit-2026-11-25/guard-result.json
+  formal_outputs: unchanged
+
+number_ownership_2026_11_25:
+  status: implemented_text_replay_verified_audio_pending
+  revision: contextual-clause-reconstruction-v34
+  evidence: output/numbering-fix-2026-11-25/verification.json
+  broad_tests_passed: 699
+  existing_known_misses: 3
+  unrelated_failure: missing_2021_12_boundary_dataset_fixture
+  formal_outputs: unchanged
+  recognition_text: unchanged
+
+duplicate_question_label_tail_2026_11_26:
+  status: implemented_real_replay_verified_tail_complete
+  revision: contextual-clause-reconstruction-v35
+  evidence: output/duplicate-question-tail-fix-2026-11-26/verification.json
+  broad_tests_passed: 712
+  existing_known_misses: 3
+  unrelated_failure: missing_2021_12_boundary_dataset_fixture
+  july_text_delta: one_audited_duplicate_digit_removed
+  december_text_delta: none
+  formal_outputs: unchanged
+  tail_completeness: user_confirmed_complete
+  next_sentence_bleed: unreviewed
+
+playback_nine_boundary_audit_2026_11_26:
+  status: user_confirmed_output_timing_defects
+  following_speech_bleed: [A01, A02, A03, A05, A06, A07, A08, A09]
+  tail_truncation: [A04]
+  evidence: output/playback-nine-audit-2026-11-26/confirmed-findings.json
+  existing_auto_tail_gap_eligible: 0
+  production_changed: false
+
+playback_A04_model_tail_2026_11_26:
+  status: user_confirmed_tail_complete_no_following_speech_bleed
+  accepted_candidate_range_seconds: [1123.024, 1124.904]
+  original_range_seconds: [1123.024, 1124.320]
+  evidence: output/playback-nine-audit-2026-11-26/read-only-boundary-check/summary.json
+  general_rule_validated: false
+  formal_output_changed: false
+
+phonetic_tail_experiment_2026_11_26:
+  status: prepared_real_mfa_blocked_by_incomplete_environment
+  production_integrated: false
+  prepared_pairs: 11
+  prepared_windows: 22
+  synthetic_tests_passed: 20
+  evidence: output/playback-nine-audit-2026-11-26/two-window-phonetic-v1/dependency-status.json
+
+
+speaker_identity_evidence_trials_2026_12_01:
+  status: offline_methods_documented_new_contextual_gate_not_integrated
+  decision: do_not_use_new_contextual_voice_gate_to_change_generated_boundaries
+  role_purity_expansion: paused
+  contextual_ecapa_development: "18 correct, 1 stable conflict, 5 abstentions / 24"
+  contextual_ecapa_holdout: "4 correct, 1 conflict, 11 abstentions / 16; not used for tuning"
+  supplemental_gate: "7 correct accepted, 0 accepted errors, 17 abstentions / 24; 29.2% coverage < 50% gate; stop, no holdout run"
+  sortformer_short_response_holdout: "11/14 correct; 3 missed speaker changes; 0 false different on same-speaker cases in this selected sample"
+  production_changes_for_this_trial: false
+  existing_opt_in_acoustic_merge_veto: present_previously_default_off_not_changed_or_revalidated_here
+  documentation: docs/speaker-identity-evidence-trials-2026-12-01.md
+
+detached_question_label_before_scene_2026_12_01:
+  status: structural_recovery_extended_replay_verified_with_cached_upstream
+  motivating_output: output/jlpt-n2/2025年12月N2听力.json
+  cause: prior_restore_required_the_sentence_after_label_to_be_a_question
+  change: accept_existing_label_before_scene_structure_then_nearby_question
+  safeguards_preserved: weak_digit_asr_edge_isolated_label_audio_complete_prompt
+  production_code_changed: true
+  source_audio_replay_verified: true
+  replay_seconds: 354.85
+  whisper_and_alignment_reused_from_same_audio_content_cache: true
+  documentation: docs/japanese-sentence-boundary-resolution.md
+
+temporal_topic_action_question_cross_asr_2026_12_01:
+  status: structural_merge_verified_on_2025_12_full_pipeline_replay
+  example: "男の人はこの後｜まず何をしますか"
+  cross_segment_gap_seconds: 1.083
+  evidence: temporal_action_question_frame
+  configured_gap_limit_seconds: 1.25
+  final_subtitle: "男の人はこの後まず何をしますか？"
+  source_audio_sha_bound_pipeline_cache: true
+  validation_status: succeeded
+  cache_identity_includes_module_helpers: true
+  broader_independent_regression_set: pending
+  documentation: docs/japanese-sentence-boundary-resolution.md
+
+leading_complete_response_display_boundary_2026_12_01:
+  status: implemented_and_verified_on_motivating_full_pipeline_replay
+  example: "そうですねスムーズにご案内できるように空いた席のお皿はできるだけ早く下げるようにします"
+  previous_cues: ["そうですねスムーズに", "ご案内できるように空いた席のお皿はできるだけ早く下げるようにします"]
+  final_cues: ["そうですね。", "スムーズにご案内できるように空いた席のお皿はできるだけ早く下げるようにします"]
+  mechanism: safe_exact_leading_response_boundary_exempt_from_short_character_penalty_when_planning_required
+  global_weights_changed: false
+  split_forced_when_sentence_fits: false
+  source_text_changed: false
+  other_stage_07_cues_changed: 0
+  pipeline_validation: succeeded
+  unit_tests_added_or_run: false
+  unseen_response_family_validation: pending
+  documentation: docs/japanese-sentence-boundary-resolution.md
+
+leading_response_filler_acoustic_candidate_2026_12_08:
+  status: implemented_and_verified_on_2025_12_full_pipeline
+  shape: "complete leading response + discourse launcher"
+  launchers: [えっと, ええと, あの, それでは]
+  guards: [safe_boundary, sustained_quiet_at_existing_threshold, terminal_pitch_rise]
+  pause_evidence:
+    quiet_start_seconds: 196.901
+    next_onset_seconds: 197.364
+    quiet_duration_seconds: 0.463
+    terminal_rise: true
+  planner_behavior: high_priority_candidate_not_forced
+  final_cues:
+    - "そうだね。"
+    - "えっと今調理が追いついていないからキッチンの手伝いを優先してくれる"
+  final_ranges_seconds: [[196.340, 197.364], [197.364, 202.384]]
+  full_pipeline_validation: succeeded
+  changed_stage_07_sentences_vs_prior_run: [41]
+  thresholds_independently_calibrated_for_this_category: false
+  independent_response_filler_controls: pending
+  unit_tests_added_or_run: false
+  documentation: docs/japanese-sentence-boundary-resolution.md

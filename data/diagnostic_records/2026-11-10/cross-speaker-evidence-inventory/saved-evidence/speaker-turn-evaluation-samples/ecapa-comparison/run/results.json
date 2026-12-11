@@ -1,0 +1,140 @@
+{
+  "scope": "Offline ECAPA embedding comparison only; cosine similarity is not calibrated and is not a speaker identity decision.",
+  "manifest": "output/speaker-turn-evaluation-samples/ecapa-comparison/manifest.json",
+  "manifest_sha256": "c7555325bf67276cef4a2fb17c327e1ec39b5585d5b54b65dfbb292b1963ecf6",
+  "script_sha256": "b2905cd51c96f4f211d22858087d9a3aa701f6ab2b6887051e75ca54e7aca00c",
+  "model": "speechbrain/spkrec-ecapa-voxceleb",
+  "model_snapshot": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+  "model_file_sha256": {
+    "hyperparams.yaml": "6f78854fa04ba59e761437b76a2575d3aba5e5016de3e9b69f0c9a5077fb1a41",
+    "embedding_model.ckpt": "0575cb64845e6b9a10db9bcb74d5ac32b326b8dc90352671d345e2ee3d0126a2",
+    "mean_var_norm_emb.ckpt": "cd70225b05b37be64fc5a95e24395d804231d43f74b2e1e5a513db7b69b34c33",
+    "classifier.ckpt": "fd9e3634fe68bd0a427c95e354c0c677374f62b3f434e45b78599950d860d535",
+    "label_encoder.txt": "e13c3a167bb4112685670ee896d20e2b565af16b3a4ceeaa8689fa4d22adb8b9"
+  },
+  "versions": {
+    "torch": "2.8.0",
+    "speechbrain": "1.1.0"
+  },
+  "seed": 0,
+  "elapsed_seconds": 1.19,
+  "cases": [
+    {
+      "id": "reference-2025-12-04",
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "left_range": [
+        263.851,
+        264.713
+      ],
+      "right_range": [
+        264.713,
+        271.41
+      ],
+      "relation": "same",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": true,
+      "pyannote_observation": "uncertain",
+      "note": "same-person label conflicts with reference",
+      "status": "ok",
+      "cosine_similarity": 0.191774,
+      "decision": "not_calibrated"
+    },
+    {
+      "id": "reference-2025-12-05",
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "left_range": [
+        448.761,
+        449.523
+      ],
+      "right_range": [
+        449.523,
+        455.58
+      ],
+      "relation": "different",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": false,
+      "pyannote_observation": "same",
+      "note": "",
+      "status": "ok",
+      "cosine_similarity": 0.102126,
+      "decision": "not_calibrated"
+    },
+    {
+      "id": "holdout-episode2-85-86",
+      "audio": "input/source1/第2集 原来唱那首歌的是他！.mp4",
+      "audio_sha256": "03b21557ad805f08185c231f02d697458845aa971767eefb822a7214f7ed27a8",
+      "left_range": [
+        307.4,
+        309.84
+      ],
+      "right_range": [
+        309.84,
+        311.44
+      ],
+      "relation": "different",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": false,
+      "pyannote_observation": "same",
+      "note": "episode was not used in project rule design; model training data unknown",
+      "status": "ok",
+      "cosine_similarity": 0.371426,
+      "decision": "not_calibrated"
+    },
+    {
+      "id": "2021-same-phone",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        213.76,
+        215.26
+      ],
+      "right_range": [
+        215.901,
+        217.401
+      ],
+      "relation": "same",
+      "relation_evidence": "reference speaker label only; windows not independently listened",
+      "reference_relation": "same_speaker",
+      "reference_conflict": false,
+      "pyannote_observation": "same_speaker",
+      "note": "provisional reference-only control, not a confirmed clean window",
+      "status": "ok",
+      "cosine_similarity": 0.379814,
+      "decision": "not_calibrated"
+    },
+    {
+      "id": "2021-same-deictic",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        1433.24,
+        1434.74
+      ],
+      "right_range": [
+        1435.581,
+        1437.081
+      ],
+      "relation": "same",
+      "relation_evidence": "reference speaker label only; windows not independently listened",
+      "reference_relation": "same_speaker",
+      "reference_conflict": false,
+      "pyannote_observation": "same_speaker",
+      "note": "provisional reference-only control, not a confirmed clean window",
+      "status": "ok",
+      "cosine_similarity": 0.493677,
+      "decision": "not_calibrated"
+    }
+  ],
+  "limitations": [
+    "Short clips, non-speech, recording effects and music can change embeddings.",
+    "Reference-only clips are not verified by listening.",
+    "No threshold or model performance claim can be estimated from this selected set.",
+    "Previously seen examples are not a holdout; separate verified material is required.",
+    "No production audio, subtitle or rule is modified."
+  ]
+}

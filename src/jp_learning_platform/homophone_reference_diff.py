@@ -1,10 +1,15 @@
-"""List places where the transcript differs from a reference script but sounds the same.
+"""List places where the transcript differs from a reference script by reading.
 
 This proposes reference differences for review without language-model scoring.
 It cannot establish the total number of errors or formal recall. Every row
 is a *candidate* for human review: surface differences that share a reading also
 include harmless orthography (kana vs kanji, 蜂蜜/ハチミツ) and acceptable
 variants. Nothing here decides that a replacement is correct.
+
+Rows are same-reading (or dictionary-alternative-reading) differences. Differences
+whose readings are close under the resolver's own reading-unit distance are kept
+separately as ``near_reading``: a retrieval grouping, not evidence of acoustic
+similarity or that a correction is needed (see ``near_reading_evidence``).
 
 Run it on the stage that feeds the homophone stage and its saved result:
 
@@ -25,6 +30,7 @@ import sys
 import re
 import unicodedata
 
+from jp_learning_platform.homophone_artifact_mode import artifact_mode, decision_applied
 from jp_learning_platform.homophone_shadow_replay import _validate_input_matches_output
 
 # 男, 女, 男１, 女2, 男性, A, Ｂ followed by a colon at the start of a reference line.
@@ -34,6 +40,10 @@ _SPEAKER_LABEL = re.compile(SPEAKER_LABEL_PATTERN)
 SAME_READING = 'same_reading'
 DICTIONARY_ALTERNATIVE = 'dictionary_alternative_reading'
 DIFFERENT_READING = 'different_reading'
+NEAR_READING = 'near_reading'
+NEAR_READING_BASIS = ('resolver reading units: hiragana, NFD, voicing marks removed '
+                      '(_devoiced_reading_units); near = length differs by at most 1 and edit distance at most 1 '
+                      '(_plausible_asr_reading_variant)')
 
 _HIRAGANA = range(0x3041, 0x3097)
 _KATAKANA = range(0x30A1, 0x30FB)
@@ -57,6 +67,121 @@ def mask_speaker_labels(text):
         match = _SPEAKER_LABEL.match(line)
         return ' ' * match.end() + line[match.end():] if match else line
     return '\n'.join(blank(line) for line in text.split('\n'))
+
+
+def near_reading_evidence(left, right):
+    """Reading-unit evidence for two readings, using the resolver's own functions.
+
+    Returns None when either side has no reading units. ``near`` is the resolver's
+    ``_plausible_asr_reading_variant`` verdict; units and distance are recorded so a
+    reader can see what was compared. Removing voicing marks merges pairs such as
+    か/が, so this is a coarse grouping and not a claim about how the audio sounds.
+    """
+    from jp_learning_platform.infrastructure.homophone_resolver import (
+        _devoiced_reading_units, _edit_distance, _plausible_asr_reading_variant)
+    left_units, right_units = _devoiced_reading_units(left), _devoiced_reading_units(right)
+    if not left_units or not right_units:
+        return None
+    return {'near': _plausible_asr_reading_variant(left, right), 'distance': _edit_distance(left_units, right_units),
+            'transcript_units': ''.join(left_units), 'reference_units': ''.join(right_units),
+            'unit_basis': NEAR_READING_BASIS}
+
+
+LOOKUP_NOT_REQUESTED = 'not_requested'
+LOOKUP_NOT_UNIQUE = 'not_unique_mapping'
+LOOKUP_NOT_ELIGIBLE = 'not_eligible'
+LOOKUP_EMPTY = 'ok_empty'
+LOOKUP_OK = 'ok'
+LOOKUP_FAILED = 'failed'
+TRACE_PROVENANCE = ('recomputed with the current code and configuration on the saved input; '
+                    'not a restoration of the candidates or decisions of the historical run')
+
+
+class TargetTrace:
+    """Per-row trace of how the current homophone path treats the target morpheme.
+
+    The real predicates are called (``_should_consider``, ``_surface_confidence``,
+    ``_should_record_generation_audit``, ``_is_inflected_content_morpheme``, ``_is_proper_noun``);
+    nothing is re-implemented. ``lookup`` is an optional ``target -> candidates`` callable (the
+    generator's ``lexical_candidates_for``); without it the lookup state is ``not_requested``,
+    which is not the same as an empty result. That lookup is the same-reading lookup only: when
+    a syntax verifier is configured the production path may add inflected candidates, which this
+    trace does not reproduce.
+
+    The generation-audit gate has three separate conditions in production (confidence,
+    inflected content word, proper noun). Each is reported on its own by the real predicate and
+    they are deliberately not combined into one "would be recorded" value. The saved audits,
+    shadow candidates and decisions are excerpts of the artifact, each with its own target range
+    and whether it matches the span exactly or only overlaps it.
+    """
+
+    def __init__(self, analyzer, *, lookup=None, min_token_chars=None):
+        from jp_learning_platform.infrastructure.homophone_resolver import DEFAULT_HOMOPHONE_MIN_TOKEN_CHARS
+        self.analyzer = analyzer
+        self.lookup = lookup
+        self.min_token_chars = DEFAULT_HOMOPHONE_MIN_TOKEN_CHARS if min_token_chars is None else min_token_chars
+
+    def describe(self, sentence, position, sentence_index, start, end, decisions, audits, shadows):
+        from types import SimpleNamespace
+        from jp_learning_platform.infrastructure.homophone_resolver import (
+            BertHomophoneResolver, HomophoneTarget, _is_inflected_content_morpheme, _is_proper_noun,
+            _should_record_generation_audit, _surface_confidence)
+        text = sentence['text']
+        overlapping = [m for m in self.analyzer.analyze(text) if m.start < end and m.end > start]
+        trace = {'requested': True, 'provenance': TRACE_PROVENANCE, 'span': [start, end]}
+        def excerpt(items, fields):
+            """Records on this sentence whose range overlaps the span, with their own range and match kind."""
+            found = []
+            for item in items:
+                first, last = item.get('target_start'), item.get('target_end')
+                if ((item.get('segment_position'), item.get('sentence_index')) != (position, sentence_index)
+                        or first is None or last is None or not (first < end and last > start)):
+                    continue
+                entry = {name: item.get(name) for name in fields}
+                entry.update(target_start=first, target_end=last,
+                             range_match='exact' if (first, last) == (start, end) else 'overlap_only')
+                found.append(entry)
+            return found
+        trace['recorded_audits'] = excerpt(audits, ('reason', 'status', 'surface'))
+        trace['recorded_shadow_candidates'] = excerpt(
+            shadows, ('strategy', 'surface', 'generated_candidates', 'filtered_out_candidates'))
+        trace['recorded_decisions'] = excerpt(
+            decisions, ('original_text', 'selected_text', 'accepted', 'applied', 'reason'))
+        if len(overlapping) != 1 or (overlapping[0].start, overlapping[0].end) != (start, end):
+            trace.update(mapping='not_unique', eligible=None, asr_confidence=None,
+                         candidate_lookup={'state': LOOKUP_NOT_UNIQUE, 'candidates': None})
+            return trace
+        morpheme = overlapping[0]
+        words = [SimpleNamespace(text=w['text'], confidence=w.get('confidence')) for w in sentence.get('words', [])]
+        eligible = BertHomophoneResolver._should_consider(SimpleNamespace(min_token_chars=self.min_token_chars), morpheme)
+        confidence = _surface_confidence(tuple(words), morpheme.surface) if words else None
+        trace.update(mapping='unique_morpheme', surface=morpheme.surface, reading=morpheme.reading,
+                     part_of_speech=list(morpheme.part_of_speech), eligible=bool(eligible),
+                     eligible_basis=f'current _should_consider with min_token_chars={self.min_token_chars}',
+                     asr_confidence=confidence,
+                     asr_confidence_source='_surface_confidence over the words of the saved input sentence',
+                     audit_gate_confidence_condition_met=(
+                         bool(_should_record_generation_audit(tuple(words), morpheme.surface)) if words else None),
+                     audit_gate_inflected_content_word=bool(_is_inflected_content_morpheme(morpheme)),
+                     audit_gate_proper_noun=bool(_is_proper_noun(morpheme)),
+                     audit_gate_note='production records a no-candidate audit when ANY of the three conditions holds; '
+                                     'they are reported separately and not combined')
+        if not eligible:
+            lookup = {'state': LOOKUP_NOT_ELIGIBLE, 'candidates': None}
+        elif self.lookup is None:
+            lookup = {'state': LOOKUP_NOT_REQUESTED, 'candidates': None}
+        else:
+            target = HomophoneTarget(text=morpheme.surface, reading=morpheme.reading,
+                                     part_of_speech=tuple(morpheme.part_of_speech), start=morpheme.start, end=morpheme.end)
+            try:
+                found = tuple(self.lookup(target))
+            except Exception as error:  # a failed lookup is reported, never read as an empty result
+                lookup = {'state': LOOKUP_FAILED, 'candidates': None, 'error_type': type(error).__name__,
+                          'error': str(error)[:200]}
+            else:
+                lookup = {'state': LOOKUP_OK if found else LOOKUP_EMPTY, 'candidates': list(found)}
+        trace['candidate_lookup'] = lookup
+        return trace
 
 
 def _kana_only(text):
@@ -204,7 +329,14 @@ def diff_spans(sentence, reference_text, skipped=None, original_reference=None):
 
 
 def formal_outcome(decisions, audits, position, sentence_index, start, end, reference_surface, source_surface=None):
-    """How the formal homophone stage treated the input span."""
+    """How the formal homophone stage treated the input span.
+
+    ``reference_diff`` passes decisions whose ``applied`` has been resolved from the
+    artifact's application mode. A decision without that key keeps the historical
+    meaning for direct callers (accepted means applied). A selected-but-not-applied
+    decision is reported as such; it says what the acceptance policy selected, not
+    that the selection is correct.
+    """
     reference_fold = fold(reference_surface)[0]
     matching = []
     for item in decisions:
@@ -223,6 +355,10 @@ def formal_outcome(decisions, audits, position, sentence_index, start, end, refe
         accepted = [item for item in matching if item['accepted']]
         if not accepted:
             return ('formal_kept', str(matching[0].get('reason'))) if len(matching) == 1 else ('formal_ambiguous', 'multiple_overlapping_decisions')
+        states = {bool(item.get('applied', True)) for item in accepted}
+        if len(states) > 1:
+            return 'formal_ambiguous', 'mixed_application_state'
+        applied = states.pop()
         rebuilt = source_surface
         last = end
         for item in sorted(accepted, key=lambda x: x['target_start'], reverse=True):
@@ -231,8 +367,12 @@ def formal_outcome(decisions, audits, position, sentence_index, start, end, refe
                 return 'formal_ambiguous', 'overlapping_or_invalid_decisions'
             rebuilt = rebuilt[:a-start] + item['selected_text'] + rebuilt[b-start:]
             last = a
-        fixed = fold(rebuilt)[0] == reference_fold
-        return ('formal_fixed' if fixed else 'formal_changed_other', f'{source_surface}->{rebuilt}')
+        matches = fold(rebuilt)[0] == reference_fold
+        if not applied:
+            outcome = ('formal_selected_not_applied_matches_reference' if matches
+                       else 'formal_selected_not_applied_other')
+            return outcome, f'{source_surface}->{rebuilt}'
+        return ('formal_fixed' if matches else 'formal_changed_other', f'{source_surface}->{rebuilt}')
     for audit in audits:
         if ((audit['segment_position'], audit['sentence_index']) == (position, sentence_index)
                 and audit['target_start'] < end and audit['target_end'] > start):
@@ -240,13 +380,34 @@ def formal_outcome(decisions, audits, position, sentence_index, start, end, refe
     return 'no_formal_record', ''
 
 
+def _formal_application(outcome):
+    if outcome.startswith('formal_selected_not_applied'):
+        return 'not_applied'
+    return 'applied' if outcome in ('formal_fixed', 'formal_changed_other') else ''
+
+
 def reference_diff(source, stage, reference_text, analyzer, dictionary_readings, *, reference_name='reference',
-                   threshold=0.6):
-    """Rows and a summary; ``analyzer`` and ``dictionary_readings`` are injectable for tests."""
+                   threshold=0.6, include_near_rows=False, trace=None):
+    """Rows and a summary; ``analyzer`` and ``dictionary_readings`` are injectable for tests.
+
+    ``trace`` (a ``TargetTrace``) adds a ``target_trace`` to every listed row.
+    ``near_reading`` differences are always listed in ``summary['near_reading_rows']``;
+    they are added to ``rows`` (and so to the CSV) only with ``include_near_rows``,
+    because other tools read the CSV rows as same-reading candidates. The
+    ``different_reading`` count keeps its meaning and still includes them.
+    """
+    mode, mode_basis = artifact_mode(stage)
+    decisions, application_basis = [], Counter()
+    for decision in stage['data']['decisions']:
+        # Unknown or inconsistent application state raises; it is never assumed applied.
+        applied, basis = decision_applied(decision, mode)
+        application_basis[basis] += 1
+        decisions.append({**decision, 'applied': applied})
     reference_lines = [fold(mask_speaker_labels(line)) + (line,) for line in reference_text.splitlines()]
-    decisions = stage['data']['decisions']
     audits = stage['data'].get('candidate_generation_audits', [])
+    shadows = stage['data'].get('shadow_candidates', [])
     rows, counts = [], Counter()
+    near_rows = []
     unaligned = []
     skipped_differences = []
     reference_readings = None
@@ -329,9 +490,13 @@ def reference_diff(source, stage, reference_text, analyzer, dictionary_readings,
                     category = DICTIONARY_ALTERNATIVE
                 else:
                     category = DIFFERENT_READING
+                near = None
                 if category == DIFFERENT_READING:
                     counts[category] += 1
-                    continue
+                    near = near_reading_evidence(left, right)
+                    if near is None or not near['near']:
+                        continue
+                    category = NEAR_READING
                 outcome, detail = formal_outcome(decisions, audits, segment['position'], sentence_index,
                                                  source_side['start'], source_side['end'], reference_side['surface'], source_side['surface'])
                 line_index = max(i for i, offset in enumerate(line_starts) if offset <= reference_side['start'])
@@ -348,7 +513,7 @@ def reference_diff(source, stage, reference_text, analyzer, dictionary_readings,
                 counts[category] += 1
                 counts[f'{category}:{kind}'] += 1
                 counts[f'{category}:{outcome}'] += 1
-                rows.append({
+                row = {
                     'id': f"ref-{segment['position']}-{sentence_index}-{source_side['start']}-{source_side['end']}",
                     'segment': segment['position'], 'sentence_index': sentence_index,
                     'start_char': source_side['start'], 'source_sentence': text,
@@ -357,20 +522,40 @@ def reference_diff(source, stage, reference_text, analyzer, dictionary_readings,
                     'candidate': reference_side['surface'], 'category': category, 'orthography': kind,
                     'transcript_reading': left, 'reference_reading': right,
                     'formal_outcome': outcome, 'formal_detail': detail,
+                    'formal_application': _formal_application(outcome),
                     'alignment_coverage': round(coverage, 3), 'alignment_lines': count, 'alignment_method': method,
-                    'human_label': '', 'review_note': ''})
-    summary = {'counts': dict(counts), 'rows': len(rows), 'threshold': threshold, 'unaligned_sentences': unaligned,
+                    'human_label': '', 'review_note': ''}
+                if trace is not None:
+                    row['target_trace'] = trace.describe(sentence, segment['position'], sentence_index, source_side['start'],
+                                                         source_side['end'], decisions, audits, shadows)
+                if near is not None:
+                    row.update(near_reading_distance=near['distance'], near_reading_units_transcript=near['transcript_units'],
+                               near_reading_units_reference=near['reference_units'], near_reading_basis=near['unit_basis'])
+                    near_rows.append(row)
+                    if not include_near_rows:
+                        continue
+                rows.append(row)
+    summary = {'application_mode': mode, 'application_mode_basis': mode_basis,
+               'decision_application_basis': dict(application_basis),
+               'counts': dict(counts), 'rows': len(rows), 'threshold': threshold, 'unaligned_sentences': unaligned,
+               'near_reading_rows': near_rows, 'near_reading_rows_in_csv': include_near_rows,
                'skipped_differences': skipped_differences,
                'note': 'Rows are review candidates only. Same-reading differences include harmless orthography and '
                        'acceptable variants; alignment can also mismatch, so check alignment_coverage and reference_text '
                        'before labelling. Unaligned and unlisted differences mean these counts do not measure recall; skipped_differences lists insertions, deletions and long replacements that were not paired. '
-                       'Nothing here decides a replacement.'}
+                       'Nothing here decides a replacement. formal_selected_not_applied_* means the acceptance policy selected '
+                       'a replacement that this run did not apply (review-only, or recorded as unapplied); it is not evidence '
+                       'that the selection is correct, and matching the reference does not make the reference correct. '
+                       'near_reading rows are a retrieval grouping by reading-unit edit distance after voicing marks are removed '
+                       '(see near_reading_basis); they are not evidence of acoustic similarity, of an ASR error, or that a correction '
+                       'is needed, and they are a subset of the different_reading count.'}
     return rows, summary
 
 
 FIELDS = ['id', 'segment', 'sentence_index', 'start_char', 'source_sentence', 'reference_source', 'reference_line',
           'reference_text', 'target_surface', 'candidate', 'category', 'orthography', 'transcript_reading',
-          'reference_reading', 'formal_outcome', 'formal_detail', 'alignment_coverage', 'alignment_lines', 'alignment_method',
+          'reference_reading', 'formal_outcome', 'formal_detail', 'formal_application', 'alignment_coverage', 'alignment_lines', 'alignment_method',
+          'target_trace', 'confirmation', 'near_reading_distance', 'near_reading_units_transcript', 'near_reading_units_reference', 'near_reading_basis',
           'human_label', 'review_note']
 
 
@@ -391,6 +576,19 @@ def main(argv=None):
     parser.add_argument('--output-csv', type=Path, required=True)
     parser.add_argument('--output-summary', type=Path, required=True)
     parser.add_argument('--threshold', type=float, default=0.6, help='Minimum alignment ratio for a sentence')
+    parser.add_argument('--confirmations', type=Path,
+                        help='Optional explicit human-evidence catalog; exact input hash/source coordinates only, never edits text')
+    parser.add_argument('--trace-targets', action='store_true',
+                        help='Add a target_trace to each row: mapping to one morpheme, current eligibility, the ASR confidence '
+                             'used by the generation-audit gate, and the recorded audits, shadow candidates and decisions. '
+                             'No candidate lookup unless --lookup-candidates')
+    parser.add_argument('--lookup-candidates', action='store_true',
+                        help='Also call the current lexical candidate lookup for uniquely mapped, eligible targets (loads '
+                             'the language-model dependencies). A recomputation with the current code and default '
+                             'configuration, not the historical candidates')
+    parser.add_argument('--include-near-reading-rows', action='store_true',
+                        help='Also write near_reading rows to the CSV. They are always listed in the summary; other tools '
+                             'read CSV rows as same-reading candidates, so this is off by default')
     args = parser.parse_args(argv)
     if not 0 < args.threshold <= 1:
         parser.error('Threshold must be in (0, 1]')
@@ -406,13 +604,32 @@ def main(argv=None):
     if source.get('stage') not in {'whisper', 'reviewed-transcript-corrections', 'whisperx-alignment', 'qwen-repair'}:
         parser.error('Input must be the stage immediately before homophone resolution')
     try:
-        _validate_input_matches_output(source, stage)
+        _validate_input_matches_output(source, stage, allow_review_only=True)
     except ValueError as error:
         parser.error(str(error))
-    from jp_learning_platform.infrastructure.homophone_resolver import SudachiReadingAnalyzer
+    from jp_learning_platform.infrastructure.homophone_resolver import (
+        BertMaskedLanguageHomophoneCandidateGenerator, SudachiReadingAnalyzer)
+    analyzer = SudachiReadingAnalyzer()
+    trace = None
+    if args.trace_targets or args.lookup_candidates:
+        lookup = None
+        if args.lookup_candidates:
+            lookup = BertMaskedLanguageHomophoneCandidateGenerator(analyzer=analyzer).lexical_candidates_for
+        trace = TargetTrace(analyzer, lookup=lookup)
     rows, summary = reference_diff(source, stage, args.reference.read_text(encoding='utf-8-sig'),
-                                   SudachiReadingAnalyzer(), _sudachi_dictionary_readings(),
-                                   reference_name=str(args.reference), threshold=args.threshold)
+                                   analyzer, _sudachi_dictionary_readings(), trace=trace,
+                                   reference_name=str(args.reference), threshold=args.threshold,
+                                   include_near_rows=args.include_near_reading_rows)
+    if args.confirmations is not None:
+        from jp_learning_platform.homophone_confirmation_layer import attach_confirmations
+        try:
+            rows, summary = attach_confirmations(
+                rows, summary, source, sha256(args.input_artifact.read_bytes()).hexdigest(),
+                json.loads(args.confirmations.read_text(encoding='utf-8')))
+        except (ValueError, TypeError) as error:
+            parser.error(str(error))
+        summary['confirmation_layer']['catalog_path'] = str(args.confirmations)
+        summary['confirmation_layer']['catalog_sha256'] = sha256(args.confirmations.read_bytes()).hexdigest()
     summary['provenance'] = {'input_artifact': str(args.input_artifact), 'input_sha256': sha256(args.input_artifact.read_bytes()).hexdigest(),
                              'homophone_artifact': str(args.homophone_artifact), 'homophone_sha256': sha256(args.homophone_artifact.read_bytes()).hexdigest(),
                              'reference': str(args.reference), 'reference_sha256': sha256(args.reference.read_bytes()).hexdigest(),
@@ -422,7 +639,9 @@ def main(argv=None):
     with args.output_csv.open('x', encoding='utf-8-sig', newline='') as file:
         writer = csv.DictWriter(file, fieldnames=FIELDS)
         writer.writeheader()
-        writer.writerows(rows)
+        writer.writerows({**row, **{key: json.dumps(row[key], ensure_ascii=False, sort_keys=True)
+                                   if key in row else '' for key in ('target_trace', 'confirmation')}}
+                         for row in rows)
     with args.output_summary.open('x', encoding='utf-8') as file:
         json.dump(summary, file, ensure_ascii=False, indent=2, sort_keys=True)
         file.write('\n')

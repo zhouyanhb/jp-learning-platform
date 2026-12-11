@@ -1,0 +1,27 @@
+{
+  "scope": "Development structural regression and current-code impact check; not independent effectiveness or audio acceptance.",
+  "tests": {
+    "passed": 163,
+    "failed": 0,
+    "full_suite": false
+  },
+  "development_sentences": 2886,
+  "recognized": 58,
+  "changed_plans": 1,
+  "git_commit": "59a5525916dde5e26dec679e156c2176d88b88e1",
+  "dirty_worktree": true,
+  "files_sha256": {
+    "src/jp_learning_platform/infrastructure/word_subtitle_builder.py": "42b5a4e315760a4f99212f11b3f8e97d73bc16c59d2960aece98b852270da8e4",
+    "tests/test_necessary_nominal_connections.py": "246ae0a7c988f6f38ec4b96d08f53265e39c8b49ab367f4ebfa9967d6b259623",
+    "data/subtitle_display_regressions/necessary_connection_controls.json": "14dab9752b316eb3ec4fd55d3aa684c1a08ce35f544e4277f3454d67dd544fb6"
+  },
+  "unchanged": [
+    "character and duration limits",
+    "planning weights",
+    "sentence text and model word times",
+    "speaker rules",
+    "homophone application policy"
+  ],
+  "new_listening": 0,
+  "final_delivery_regenerated": false
+}

@@ -1,0 +1,42 @@
+{
+  "status": "proposed_not_frozen_not_run",
+  "model_path": "models/Qwen2.5-14B-Instruct-Q4_K_M.gguf",
+  "model_sha256": "5ad529ff2b1b192f31c8a638fe8756a0c628904e2ded797c11f9194216976973",
+  "model_identity_caveat": "Filename and internal metadata do not establish upstream release. Metadata license URL mentions Instruct-1M; identity fixed by local bytes only.",
+  "runtime": "llama-cpp-python 0.3.34; direct local file, no Ollama/API/from_pretrained/remote fallback",
+  "load": {
+    "n_ctx": 4096,
+    "n_threads": 8,
+    "n_gpu_layers": 0,
+    "verbose": false
+  },
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "max_tokens": 256,
+    "seed": 20261110,
+    "stream": false
+  },
+  "repeats": 3,
+  "repetition_policy": "same inputs and settings; reset KV between each request; no generated history/cache carried across calls; deterministic repetition checks repeatability only, not robustness",
+  "template": "explicit Jinja chat template extracted from selected GGUF, no implicit llama-2 fallback",
+  "context": "full current sentence with all current cue ranges; previous sentence last256 Unicode codepoints and next first256 in same recording; empty at recording ends; no audio/time/M-C roles",
+  "context_limit": "tokenize fully rendered prompt including BOS/EOS template. If prompt plus256 generation tokens exceeds4096, stop before any model calls; no truncation of current sentence or hidden context shrink.",
+  "M_allowed_misses": 0,
+  "C_allowed_suspected_broken": 0,
+  "raw_invalid_call_rate_stop_above": 0.1,
+  "aggregate_unknown_cut_rate_stop_above": 0.5,
+  "three_valid_identical_label_fraction_stop_below": 0.8,
+  "threshold_basis": "Pre-run feasibility and review burden proposals, not empirically calibrated quality thresholds; no post-result adjustment.",
+  "network": "Proposed sandbox-exec deny network* plus offline env flags; not runtime proven. No model call until isolation capability verified without trial texts.",
+  "files": {
+    "model-metadata.json": "5bce826c4000da68c8dbf9b18282b23901e947bd5ec30c09afc20584ac041438",
+    "chat-template.jinja": "44d5f08f3f72b837eaad09f13a54c1f9f4eb58d75240334548b7fd52a5437fa5",
+    "system-prompt.txt": "c7aba52e4152c0f893bc98337a231afdf5035973f9abaef23d862025cd5dd83a",
+    "request-data-draft.json": "a0cab9441e931403aeb002979b82fd1b7ab540b65e626a3a3efeaa21a6007a4c",
+    "request-id-map.json": "976e9aa25a4b81682081a6bf3ba501bb2fb5126ef4ca19c75833950ceb125456"
+  }
+}

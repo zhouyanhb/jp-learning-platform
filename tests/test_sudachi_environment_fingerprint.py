@@ -162,7 +162,7 @@ def test_ginza_identity_tracks_parser_and_model_package_versions(monkeypatch) ->
 
 def test_boundary_resolver_fingerprint_tracks_ginza_even_without_sudachi(monkeypatch) -> None:
     """Dependency parsing happens in module helpers, invisible to class source."""
-    versions = {"spacy": "3", "ginza": "5", "ja-ginza": "1"}
+    versions = {"spacy": "3", "ginza": "5", "ja-ginza": "1", "librosa": "0.11"}
     monkeypatch.setattr(analysis_environment.metadata, "version", versions.__getitem__)
 
     def fingerprint() -> str:
@@ -174,6 +174,20 @@ def test_boundary_resolver_fingerprint_tracks_ginza_even_without_sudachi(monkeyp
         before = fingerprint()
         assert before == fingerprint()
         versions["ja-ginza"] = "2"
-        assert before != fingerprint()
+        after_ginza_update = fingerprint()
+        assert before != after_ginza_update
+        versions["librosa"] = "0.12"
+        assert after_ginza_update != fingerprint()
     finally:
         analysis_environment.ginza_environment_identity.cache_clear()
+
+
+def test_reference_content_invalidates_boundary_stage_cache() -> None:
+    def fingerprint(reference):
+        stage = SentenceBoundaryResolutionStage(JapaneseSentenceBoundaryResolver(speaker_reference_text=reference))
+        return _cumulative_stage_fingerprints("ns", (stage,), audio_normalizer=None)[0]
+
+    reference = "女：はい。\n男：じゃあ、確認してください。"
+    assert fingerprint(reference) == fingerprint(reference)
+    assert fingerprint(reference) != fingerprint(reference.replace("男：", "女："))
+    assert fingerprint(reference) != fingerprint(None)

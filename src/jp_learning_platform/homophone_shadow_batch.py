@@ -209,7 +209,9 @@ def main(argv=None):
     if source.get('stage') not in {'whisper', 'reviewed-transcript-corrections', 'whisperx-alignment', 'qwen-repair'}:
         parser.error('Input must be the stage immediately before homophone resolution')
     try:
-        _validate_input_matches_output(source, stage)
+        _validate_input_matches_output(source, stage, allow_review_only=True)
+        from jp_learning_platform.homophone_artifact_mode import artifact_application_view
+        resolved_decisions, application = artifact_application_view(stage)
         rows = []
         if table_path:
             with table_path.open(encoding='utf-8-sig', newline='') as file:
@@ -234,7 +236,9 @@ def main(argv=None):
                               model_call_limit=args.model_calls, target_model_call_limit=args.target_model_calls,
                               score_unconfirmed_readings=args.score_unconfirmed_readings,
                               all_targets=args.all_targets, resolved_segments=resolved_segments,
-                              decisions=stage['data']['decisions'])
+                              decisions=resolved_decisions)
+        report.update(application)
+        report['evaluation_basis'] = 'shadow candidate evidence; not actual text application'
         report['target_selection'] = {'include_rejected_decisions': args.include_rejected_decisions,
                                       'rejected_decision_diagnostics': selection_diagnostics,
                                       'include_compound_nouns': args.include_compound_nouns,

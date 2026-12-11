@@ -1,0 +1,2890 @@
+{
+  "1": {
+    "recording": "2018-07",
+    "hit": {
+      "category": "重复编号",
+      "index": 209,
+      "seconds": 1331.63,
+      "text": "1",
+      "next": "1 運転最終日の様子"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 175,
+          "text": "レポーターは山川鉄道の何について話していますか 1",
+          "time": [
+            1324.98,
+            1331.79
+          ],
+          "markers": []
+        },
+        {
+          "segment": 176,
+          "text": "1 運転最終日の様子",
+          "time": [
+            1331.79,
+            1334.76
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 175,
+          "text": "レポーターは山川鉄道の何について話していますか 1",
+          "time": [
+            1325.3,
+            1331.65
+          ],
+          "markers": [
+            {
+              "text": "レ",
+              "start": 1325.3,
+              "end": 1325.481,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "1",
+              "start": 1331.63,
+              "end": 1331.65,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 176,
+          "text": "1 運転最終日の様子",
+          "time": [
+            1331.81,
+            1334.579
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 1331.81,
+              "end": 1332.974,
+              "confidence": 0.983,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 175,
+          "text": "レポーターは山川鉄道の何について話していますか 1",
+          "time": [
+            1325.3,
+            1331.65
+          ],
+          "markers": [
+            {
+              "text": "レ",
+              "start": 1325.3,
+              "end": 1325.481,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "1",
+              "start": 1331.63,
+              "end": 1331.65,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 176,
+          "text": "1 運転最終日の様子",
+          "time": [
+            1331.81,
+            1334.579
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 1331.81,
+              "end": 1332.974,
+              "confidence": 0.983,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 157,
+          "text": "レポーターは山川鉄道の何について話していますか",
+          "time": [
+            1325.3,
+            1331.63
+          ],
+          "markers": [
+            {
+              "text": "レ",
+              "start": 1325.3,
+              "end": 1325.481,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 157,
+          "text": "1",
+          "time": [
+            1331.63,
+            1331.65
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 1331.63,
+              "end": 1331.65,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 158,
+          "text": "1 運転最終日の様子",
+          "time": [
+            1331.81,
+            1334.579
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 1331.81,
+              "end": 1332.974,
+              "confidence": 0.983,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 208,
+          "text": "レポーターは山川鉄道の何について話していますか",
+          "time": [
+            1325.3,
+            1331.63
+          ],
+          "source_sentence": 195
+        },
+        {
+          "index": 209,
+          "text": "1",
+          "time": [
+            1331.63,
+            1331.77
+          ],
+          "source_sentence": 196
+        },
+        {
+          "index": 210,
+          "text": "1 運転最終日の様子",
+          "time": [
+            1331.81,
+            1334.579
+          ],
+          "source_sentence": 197
+        }
+      ],
+      "final": [
+        {
+          "index": 209,
+          "text": "1",
+          "start_seconds": 1331.63,
+          "end_seconds": 1331.77,
+          "duration_seconds": 0.13999999999987267,
+          "source_sentence_index": 196,
+          "start_char": 0,
+          "end_char": 1,
+          "learning_word_indexes": [
+            0
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0
+          ]
+        },
+        {
+          "index": 210,
+          "text": "1 運転最終日の様子",
+          "start_seconds": 1331.81,
+          "end_seconds": 1334.939,
+          "duration_seconds": 3.129000000000133,
+          "source_sentence_index": 197,
+          "start_char": 0,
+          "end_char": 10,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "01",
+    "origin": "重复的 1 在问题句末与选项正文开头均已存在。05 把题尾弱对齐数字单独切出，07 照抄。",
+    "remaining_reason": "旧重复选项号去除要求前面已有从 1 开始的足够编号锚点，首选项天然无前置锚点；两段间隔 0.160 秒也超过该分支 0.1 秒条件。新区块解析看到两个 1，不能形成连续 1–4。"
+  },
+  "2": {
+    "recording": "2018-07",
+    "hit": {
+      "category": "选项数字独立",
+      "index": 299,
+      "seconds": 1902.807,
+      "text": "2",
+      "next": "すみませんダメなんですね"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 247,
+          "text": "2",
+          "time": [
+            1902.39,
+            1902.89
+          ],
+          "markers": []
+        },
+        {
+          "segment": 248,
+          "text": "すみませんダメなんですね",
+          "time": [
+            1902.89,
+            1905.78
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 247,
+          "text": "2",
+          "time": [
+            1902.807,
+            1902.828
+          ],
+          "markers": [
+            {
+              "text": "2",
+              "start": 1902.807,
+              "end": 1902.828,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 248,
+          "text": "すみませんダメなんですね",
+          "time": [
+            1904.134,
+            1905.72
+          ],
+          "markers": [
+            {
+              "text": "す",
+              "start": 1904.134,
+              "end": 1904.255,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 247,
+          "text": "2",
+          "time": [
+            1902.807,
+            1902.828
+          ],
+          "markers": [
+            {
+              "text": "2",
+              "start": 1902.807,
+              "end": 1902.828,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 248,
+          "text": "すみませんダメなんですね",
+          "time": [
+            1904.134,
+            1905.72
+          ],
+          "markers": [
+            {
+              "text": "す",
+              "start": 1904.134,
+              "end": 1904.255,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 215,
+          "text": "2",
+          "time": [
+            1902.807,
+            1902.828
+          ],
+          "markers": [
+            {
+              "text": "2",
+              "start": 1902.807,
+              "end": 1902.828,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 216,
+          "text": "すみませんダメなんですね",
+          "time": [
+            1904.134,
+            1905.72
+          ],
+          "markers": [
+            {
+              "text": "す",
+              "start": 1904.134,
+              "end": 1904.255,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 299,
+          "text": "2",
+          "time": [
+            1902.807,
+            1903.457
+          ],
+          "source_sentence": 278
+        },
+        {
+          "index": 300,
+          "text": "すみませんダメなんですね",
+          "time": [
+            1904.134,
+            1905.72
+          ],
+          "source_sentence": 279
+        }
+      ],
+      "final": [
+        {
+          "index": 299,
+          "text": "2",
+          "start_seconds": 1902.807,
+          "end_seconds": 1903.457,
+          "duration_seconds": 0.650000000000091,
+          "source_sentence_index": 278,
+          "start_char": 0,
+          "end_char": 1,
+          "learning_word_indexes": [
+            0
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0
+          ]
+        },
+        {
+          "index": 300,
+          "text": "すみませんダメなんですね",
+          "start_seconds": 1904.134,
+          "end_seconds": 1906.08,
+          "duration_seconds": 1.9459999999999127,
+          "source_sentence_index": 279,
+          "start_char": 0,
+          "end_char": 12,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "01",
+    "origin": "独立 2 从 Whisper 已存在，02 只给它零置信度的约 0.021 秒对齐；05、07 保持分离。",
+    "remaining_reason": "同题的选项 1 标号在 05 输入附近缺失，且它前有参考文未出现的「ご視聴ありがとうございました」。完整选项块无法从选项 1 开始解析。"
+  },
+  "3": {
+    "recording": "2018-07",
+    "hit": {
+      "category": "选项数字独立",
+      "index": 301,
+      "seconds": 1908.183,
+      "text": "3",
+      "next": "じゃあ遠慮なく"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 249,
+          "text": "3",
+          "time": [
+            1907.85,
+            1908.35
+          ],
+          "markers": []
+        },
+        {
+          "segment": 250,
+          "text": "じゃあ遠慮なく",
+          "time": [
+            1909.14,
+            1910.38
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 249,
+          "text": "3",
+          "time": [
+            1908.183,
+            1908.204
+          ],
+          "markers": [
+            {
+              "text": "3",
+              "start": 1908.183,
+              "end": 1908.204,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 250,
+          "text": "じゃあ遠慮なく",
+          "time": [
+            1909.526,
+            1910.36
+          ],
+          "markers": [
+            {
+              "text": "じ",
+              "start": 1909.526,
+              "end": 1909.587,
+              "confidence": 0.627,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 249,
+          "text": "3",
+          "time": [
+            1908.183,
+            1908.204
+          ],
+          "markers": [
+            {
+              "text": "3",
+              "start": 1908.183,
+              "end": 1908.204,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 250,
+          "text": "じゃあ遠慮なく",
+          "time": [
+            1909.526,
+            1910.36
+          ],
+          "markers": [
+            {
+              "text": "じ",
+              "start": 1909.526,
+              "end": 1909.587,
+              "confidence": 0.627,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 217,
+          "text": "3",
+          "time": [
+            1908.183,
+            1908.204
+          ],
+          "markers": [
+            {
+              "text": "3",
+              "start": 1908.183,
+              "end": 1908.204,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 218,
+          "text": "じゃあ遠慮なく",
+          "time": [
+            1909.526,
+            1910.36
+          ],
+          "markers": [
+            {
+              "text": "じ",
+              "start": 1909.526,
+              "end": 1909.587,
+              "confidence": 0.627,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 301,
+          "text": "3",
+          "time": [
+            1908.183,
+            1908.833
+          ],
+          "source_sentence": 280
+        },
+        {
+          "index": 302,
+          "text": "じゃあ遠慮なく",
+          "time": [
+            1909.526,
+            1910.36
+          ],
+          "source_sentence": 281
+        }
+      ],
+      "final": [
+        {
+          "index": 301,
+          "text": "3",
+          "start_seconds": 1908.183,
+          "end_seconds": 1908.833,
+          "duration_seconds": 0.650000000000091,
+          "source_sentence_index": 280,
+          "start_char": 0,
+          "end_char": 1,
+          "learning_word_indexes": [
+            0
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0
+          ]
+        },
+        {
+          "index": 302,
+          "text": "じゃあ遠慮なく",
+          "start_seconds": 1909.526,
+          "end_seconds": 1910.6,
+          "duration_seconds": 1.0739999999998417,
+          "source_sentence_index": 281,
+          "start_char": 0,
+          "end_char": 7,
+          "learning_word_indexes": [
+            0,
+            1,
+            2
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "01",
+    "origin": "独立 3 从 Whisper 已存在，02 是弱对齐；05、07 仍分离。",
+    "remaining_reason": "与上一处同一题，首选项无法建立，完整块失败后没有局部恢复 2／3。"
+  },
+  "4": {
+    "recording": "2021-12",
+    "hit": {
+      "category": "题号数字粘到上一条",
+      "index": 323,
+      "seconds": 1847.5,
+      "text": "4映画が良くも悪くもなかったので楽しくない 3",
+      "next": "番テレビ番組でスポーツジムの指導員が話しています"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 237,
+          "text": "映画が良くなかったので暗い気持ちになった 4",
+          "time": [
+            1841.08,
+            1847.58
+          ],
+          "markers": []
+        },
+        {
+          "segment": 238,
+          "text": "映画が良くも悪くもなかったので楽しくない 3",
+          "time": [
+            1848.56,
+            1860.86
+          ],
+          "markers": []
+        },
+        {
+          "segment": 239,
+          "text": "番 テレビ番組でスポーツジムの指導員が話しています",
+          "time": [
+            1860.86,
+            1866.19
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 237,
+          "text": "映画が良くなかったので暗い気持ちになった 4",
+          "time": [
+            1841.321,
+            1847.52
+          ],
+          "markers": [
+            {
+              "text": "映",
+              "start": 1841.321,
+              "end": 1841.561,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1847.5,
+              "end": 1847.52,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 238,
+          "text": "映画が良くも悪くもなかったので楽しくない 3",
+          "time": [
+            1848.8,
+            1860.8
+          ],
+          "markers": [
+            {
+              "text": "映",
+              "start": 1848.8,
+              "end": 1849.041,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "3",
+              "start": 1860.78,
+              "end": 1860.8,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 239,
+          "text": "番 テレビ番組でスポーツジムの指導員が話しています",
+          "time": [
+            1861.02,
+            1866.17
+          ],
+          "markers": [
+            {
+              "text": "番",
+              "start": 1861.02,
+              "end": 1862.303,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "番",
+              "start": 1862.744,
+              "end": 1862.984,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 237,
+          "text": "映画が良くなかったので暗い気持ちになった 4",
+          "time": [
+            1841.321,
+            1847.52
+          ],
+          "markers": [
+            {
+              "text": "映",
+              "start": 1841.321,
+              "end": 1841.561,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1847.5,
+              "end": 1847.52,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 238,
+          "text": "映画が良くも悪くもなかったので楽しくない 3",
+          "time": [
+            1848.8,
+            1860.8
+          ],
+          "markers": [
+            {
+              "text": "映",
+              "start": 1848.8,
+              "end": 1849.041,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "3",
+              "start": 1860.78,
+              "end": 1860.8,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 239,
+          "text": "番 テレビ番組でスポーツジムの指導員が話しています",
+          "time": [
+            1861.02,
+            1866.17
+          ],
+          "markers": [
+            {
+              "text": "番",
+              "start": 1861.02,
+              "end": 1862.303,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "番",
+              "start": 1862.744,
+              "end": 1862.984,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 218,
+          "text": "3映画が良くなかったので暗い気持ちになった",
+          "time": [
+            1836.835,
+            1847.5
+          ],
+          "markers": [
+            {
+              "text": "3",
+              "start": 1836.835,
+              "end": 1836.855,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 219,
+          "text": "4映画が良くも悪くもなかったので楽しくない 3",
+          "time": [
+            1847.5,
+            1860.8
+          ],
+          "markers": [
+            {
+              "text": "4",
+              "start": 1847.5,
+              "end": 1847.52,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "3",
+              "start": 1860.78,
+              "end": 1860.8,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 220,
+          "text": "番 テレビ番組でスポーツジムの指導員が話しています",
+          "time": [
+            1861.02,
+            1866.17
+          ],
+          "markers": [
+            {
+              "text": "番",
+              "start": 1861.02,
+              "end": 1862.303,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "番",
+              "start": 1862.744,
+              "end": 1862.984,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 323,
+          "text": "4映画が良くも悪くもなかったので楽しくない 3",
+          "time": [
+            1847.5,
+            1860.8
+          ],
+          "source_sentence": 303
+        },
+        {
+          "index": 324,
+          "text": "番 テレビ番組でスポーツジムの指導員が話しています",
+          "time": [
+            1861.02,
+            1866.17
+          ],
+          "source_sentence": 304
+        }
+      ],
+      "final": [
+        {
+          "index": 323,
+          "text": "4映画が良くも悪くもなかったので楽しくない 3",
+          "start_seconds": 1847.5,
+          "end_seconds": 1860.8,
+          "duration_seconds": 13.299999999999955,
+          "source_sentence_index": 303,
+          "start_char": 0,
+          "end_char": 23,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "index": 324,
+          "text": "番テレビ番組でスポーツジムの指導員が話しています",
+          "start_seconds": 1861.02,
+          "end_seconds": 1866.42,
+          "duration_seconds": 5.400000000000091,
+          "source_sentence_index": 304,
+          "start_char": 0,
+          "end_char": 25,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "01",
+    "origin": "上一选项末尾为 3，下一段以「番 テレビ番組で…」开头，在 Whisper 中已如此。",
+    "remaining_reason": "通用题号拼接只接收独立「番」，此处番与场景说明同句，而且 02 的数字与番间隔仅 0.220 秒，低于该拼接分支的 2 秒。"
+  },
+  "5": {
+    "recording": "2021-12",
+    "hit": {
+      "category": "选项数字独立",
+      "index": 334,
+      "seconds": 1917.55,
+      "text": "1",
+      "next": "トレーニングを続けることのメリット"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 244,
+          "text": "スポーツジムの指導員は何について話していますか 1",
+          "time": [
+            1911.19,
+            1917.71
+          ],
+          "markers": []
+        },
+        {
+          "segment": 245,
+          "text": "トレーニングを続けることのメリット",
+          "time": [
+            1918.54,
+            1924.46
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 244,
+          "text": "スポーツジムの指導員は何について話していますか 1",
+          "time": [
+            1911.491,
+            1917.57
+          ],
+          "markers": [
+            {
+              "text": "ス",
+              "start": 1911.491,
+              "end": 1911.611,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "1",
+              "start": 1917.55,
+              "end": 1917.57,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 245,
+          "text": "トレーニングを続けることのメリット",
+          "time": [
+            1918.861,
+            1921.169
+          ],
+          "markers": [
+            {
+              "text": "ト",
+              "start": 1918.861,
+              "end": 1918.981,
+              "confidence": 0.962,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 244,
+          "text": "スポーツジムの指導員は何について話していますか 1",
+          "time": [
+            1911.491,
+            1917.57
+          ],
+          "markers": [
+            {
+              "text": "ス",
+              "start": 1911.491,
+              "end": 1911.611,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "1",
+              "start": 1917.55,
+              "end": 1917.57,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 245,
+          "text": "トレーニングを続けることのメリット",
+          "time": [
+            1918.861,
+            1921.169
+          ],
+          "markers": [
+            {
+              "text": "ト",
+              "start": 1918.861,
+              "end": 1918.981,
+              "confidence": 0.962,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 225,
+          "text": "スポーツジムの指導員は何について話していますか",
+          "time": [
+            1911.491,
+            1917.55
+          ],
+          "markers": [
+            {
+              "text": "ス",
+              "start": 1911.491,
+              "end": 1911.611,
+              "confidence": 1.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 225,
+          "text": "1",
+          "time": [
+            1917.55,
+            1917.57
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 1917.55,
+              "end": 1917.57,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 226,
+          "text": "トレーニングを続けることのメリット",
+          "time": [
+            1918.861,
+            1921.169
+          ],
+          "markers": [
+            {
+              "text": "ト",
+              "start": 1918.861,
+              "end": 1918.981,
+              "confidence": 0.962,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 334,
+          "text": "1",
+          "time": [
+            1917.55,
+            1918.2
+          ],
+          "source_sentence": 311
+        },
+        {
+          "index": 335,
+          "text": "トレーニングを続けることのメリット",
+          "time": [
+            1918.861,
+            1921.169
+          ],
+          "source_sentence": 312
+        }
+      ],
+      "final": [
+        {
+          "index": 334,
+          "text": "1",
+          "start_seconds": 1917.55,
+          "end_seconds": 1918.2,
+          "duration_seconds": 0.650000000000091,
+          "source_sentence_index": 311,
+          "start_char": 0,
+          "end_char": 1,
+          "learning_word_indexes": [
+            0
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0
+          ]
+        },
+        {
+          "index": 335,
+          "text": "トレーニングを続けることのメリット",
+          "start_seconds": 1918.861,
+          "end_seconds": 1921.399,
+          "duration_seconds": 2.5379999999997835,
+          "source_sentence_index": 312,
+          "start_char": 0,
+          "end_char": 17,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "01",
+    "origin": "选项 1 在 Whisper 中粘到问句末尾，02 弱对齐，05 已把它切出但没有和正文配对。",
+    "remaining_reason": "这一组缺选项 2 的显式标号；区块内还出现尾随 3、以「1日」开头的正文及句中 4。区块无法按 1–4 完整解析，已独立的选项 1 也被原样保留。"
+  },
+  "6": {
+    "recording": "2021-12",
+    "hit": {
+      "category": "选项数字粘到上一条",
+      "index": 336,
+      "seconds": 1925.581,
+      "text": "トレーニングの効果的な方法 3",
+      "next": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 246,
+          "text": "トレーニングの効果的な方法 3",
+          "time": [
+            1925.28,
+            1931.19
+          ],
+          "markers": []
+        },
+        {
+          "segment": 247,
+          "text": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性",
+          "time": [
+            1932.15,
+            1942.22
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 246,
+          "text": "トレーニングの効果的な方法 3",
+          "time": [
+            1925.581,
+            1931.09
+          ],
+          "markers": [
+            {
+              "text": "ト",
+              "start": 1925.581,
+              "end": 1925.701,
+              "confidence": 0.997,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "3",
+              "start": 1931.07,
+              "end": 1931.09,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 247,
+          "text": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性",
+          "time": [
+            1932.41,
+            1941.88
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 1932.41,
+              "end": 1932.691,
+              "confidence": 0.929,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1938.536,
+              "end": 1939.878,
+              "confidence": 0.985,
+              "after_asr_boundary": true
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 246,
+          "text": "トレーニングの効果的な方法 3",
+          "time": [
+            1925.581,
+            1931.09
+          ],
+          "markers": [
+            {
+              "text": "ト",
+              "start": 1925.581,
+              "end": 1925.701,
+              "confidence": 0.997,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "3",
+              "start": 1931.07,
+              "end": 1931.09,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 247,
+          "text": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性",
+          "time": [
+            1932.41,
+            1941.88
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 1932.41,
+              "end": 1932.691,
+              "confidence": 0.929,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1938.536,
+              "end": 1939.878,
+              "confidence": 0.985,
+              "after_asr_boundary": true
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 227,
+          "text": "トレーニングの効果的な方法 3",
+          "time": [
+            1925.581,
+            1931.09
+          ],
+          "markers": [
+            {
+              "text": "ト",
+              "start": 1925.581,
+              "end": 1925.701,
+              "confidence": 0.997,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "3",
+              "start": 1931.07,
+              "end": 1931.09,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 228,
+          "text": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性",
+          "time": [
+            1932.41,
+            1941.88
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 1932.41,
+              "end": 1932.691,
+              "confidence": 0.929,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1938.536,
+              "end": 1939.878,
+              "confidence": 0.985,
+              "after_asr_boundary": true
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 336,
+          "text": "トレーニングの効果的な方法 3",
+          "time": [
+            1925.581,
+            1931.09
+          ],
+          "source_sentence": 313
+        },
+        {
+          "index": 337,
+          "text": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性",
+          "time": [
+            1932.41,
+            1941.88
+          ],
+          "source_sentence": 314
+        }
+      ],
+      "final": [
+        {
+          "index": 336,
+          "text": "トレーニングの効果的な方法 3",
+          "start_seconds": 1925.581,
+          "end_seconds": 1931.09,
+          "duration_seconds": 5.5090000000000146,
+          "source_sentence_index": 313,
+          "start_char": 0,
+          "end_char": 15,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "index": 337,
+          "text": "1日のうちでトレーニングに適した時間 4トレーニングを行う重要性",
+          "start_seconds": 1932.41,
+          "end_seconds": 1941.88,
+          "duration_seconds": 9.470000000000027,
+          "source_sentence_index": 314,
+          "start_char": 0,
+          "end_char": 32,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "01",
+    "origin": "Whisper 把选项 3 粘到选项 2 正文后，下一段把选项 3 正文与选项 4 合在一起。",
+    "remaining_reason": "解析选项 3 时遇到正文量词「1日」，通用前导数字读取器会读出值 1；题目结构尚未分离选项数字与正文数字。"
+  },
+  "7": {
+    "recording": "2023-12",
+    "hit": {
+      "category": "重复编号",
+      "index": 243,
+      "seconds": 1676.05,
+      "text": "4ネズミの被害を減らすための工夫 4",
+      "next": "4番"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 173,
+          "text": "リンゴを鳥から守る方法 4",
+          "time": [
+            1670.54,
+            1676.23
+          ],
+          "markers": []
+        },
+        {
+          "segment": 174,
+          "text": "ネズミの被害を減らすための工夫 4",
+          "time": [
+            1677.16,
+            1680.84
+          ],
+          "markers": []
+        },
+        {
+          "segment": 175,
+          "text": "4番 医療器具の説明会で医療器具メーカーの人が話しています",
+          "time": [
+            1691.78,
+            1698.16
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 173,
+          "text": "リンゴを鳥から守る方法 4",
+          "time": [
+            1670.841,
+            1676.07
+          ],
+          "markers": [
+            {
+              "text": "リ",
+              "start": 1670.841,
+              "end": 1671.001,
+              "confidence": 0.875,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1676.05,
+              "end": 1676.07,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 174,
+          "text": "ネズミの被害を減らすための工夫 4",
+          "time": [
+            1677.401,
+            1680.016
+          ],
+          "markers": [
+            {
+              "text": "ネ",
+              "start": 1677.401,
+              "end": 1677.602,
+              "confidence": 0.941,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1679.995,
+              "end": 1680.016,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 175,
+          "text": "4番 医療器具の説明会で医療器具メーカーの人が話しています",
+          "time": [
+            1691.78,
+            1698.14
+          ],
+          "markers": [
+            {
+              "text": "4",
+              "start": 1691.78,
+              "end": 1692.001,
+              "confidence": 0.909,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "番",
+              "start": 1692.001,
+              "end": 1693.265,
+              "confidence": 0.986,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 173,
+          "text": "リンゴを鳥から守る方法 4",
+          "time": [
+            1670.841,
+            1676.07
+          ],
+          "markers": [
+            {
+              "text": "リ",
+              "start": 1670.841,
+              "end": 1671.001,
+              "confidence": 0.875,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1676.05,
+              "end": 1676.07,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 174,
+          "text": "ネズミの被害を減らすための工夫 4",
+          "time": [
+            1677.401,
+            1680.016
+          ],
+          "markers": [
+            {
+              "text": "ネ",
+              "start": 1677.401,
+              "end": 1677.602,
+              "confidence": 0.941,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1679.995,
+              "end": 1680.016,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 175,
+          "text": "4番 医療器具の説明会で医療器具メーカーの人が話しています",
+          "time": [
+            1691.78,
+            1698.14
+          ],
+          "markers": [
+            {
+              "text": "4",
+              "start": 1691.78,
+              "end": 1692.001,
+              "confidence": 0.909,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "番",
+              "start": 1692.001,
+              "end": 1693.265,
+              "confidence": 0.986,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 155,
+          "text": "3リンゴを鳥から守る方法",
+          "time": [
+            1666.184,
+            1676.05
+          ],
+          "markers": [
+            {
+              "text": "3",
+              "start": 1666.184,
+              "end": 1666.205,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 156,
+          "text": "4ネズミの被害を減らすための工夫 4",
+          "time": [
+            1676.05,
+            1680.016
+          ],
+          "markers": [
+            {
+              "text": "4",
+              "start": 1676.05,
+              "end": 1676.07,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "4",
+              "start": 1679.995,
+              "end": 1680.016,
+              "confidence": 0.0,
+              "after_asr_boundary": true
+            }
+          ]
+        },
+        {
+          "segment": 157,
+          "text": "4番",
+          "time": [
+            1691.78,
+            1693.265
+          ],
+          "markers": [
+            {
+              "text": "4",
+              "start": 1691.78,
+              "end": 1692.001,
+              "confidence": 0.909,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "番",
+              "start": 1692.001,
+              "end": 1693.265,
+              "confidence": 0.986,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 243,
+          "text": "4ネズミの被害を減らすための工夫 4",
+          "time": [
+            1676.05,
+            1680.016
+          ],
+          "source_sentence": 223
+        },
+        {
+          "index": 244,
+          "text": "4番",
+          "time": [
+            1691.78,
+            1692.32
+          ],
+          "source_sentence": 224
+        }
+      ],
+      "final": [
+        {
+          "index": 243,
+          "text": "4ネズミの被害を減らすための工夫 4",
+          "start_seconds": 1676.05,
+          "end_seconds": 1680.016,
+          "duration_seconds": 3.966000000000122,
+          "source_sentence_index": 223,
+          "start_char": 0,
+          "end_char": 18,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "index": 244,
+          "text": "4番",
+          "start_seconds": 1691.78,
+          "end_seconds": 1692.32,
+          "duration_seconds": 0.5399999999999636,
+          "source_sentence_index": 224,
+          "start_char": 0,
+          "end_char": 2,
+          "learning_word_indexes": [
+            0
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "01",
+    "origin": "Whisper 既有上一选项末尾多出的 4，又有下一题完整 4番。02 把尾随 4 对齐成弱数字，05 仍保留。",
+    "remaining_reason": "尾随重复题号去除要求它紧挨下一题号（不超过 0.1 秒），此处字级间隔 11.764 秒。选项开头的 4 和下一题 4番 都需要保留。"
+  },
+  "8": {
+    "recording": "2023-12",
+    "hit": {
+      "category": "选项数字独立",
+      "index": 282,
+      "seconds": 1940.013,
+      "text": "3",
+      "next": "いえ気にしないでください"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 207,
+          "text": "3",
+          "time": [
+            1939.76,
+            1940.16
+          ],
+          "markers": []
+        },
+        {
+          "segment": 208,
+          "text": "いえ気にしないでください",
+          "time": [
+            1940.97,
+            1942.61
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 207,
+          "text": "3",
+          "time": [
+            1940.013,
+            1940.034
+          ],
+          "markers": [
+            {
+              "text": "3",
+              "start": 1940.013,
+              "end": 1940.034,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 208,
+          "text": "いえ気にしないでください",
+          "time": [
+            1941.253,
+            1942.61
+          ],
+          "markers": [
+            {
+              "text": "い",
+              "start": 1941.253,
+              "end": 1941.375,
+              "confidence": 0.835,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 207,
+          "text": "3",
+          "time": [
+            1940.013,
+            1940.034
+          ],
+          "markers": [
+            {
+              "text": "3",
+              "start": 1940.013,
+              "end": 1940.034,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 208,
+          "text": "いえ気にしないでください",
+          "time": [
+            1941.253,
+            1942.61
+          ],
+          "markers": [
+            {
+              "text": "い",
+              "start": 1941.253,
+              "end": 1941.375,
+              "confidence": 0.835,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 185,
+          "text": "3",
+          "time": [
+            1940.013,
+            1940.034
+          ],
+          "markers": [
+            {
+              "text": "3",
+              "start": 1940.013,
+              "end": 1940.034,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 186,
+          "text": "いえ気にしないでください",
+          "time": [
+            1941.253,
+            1942.61
+          ],
+          "markers": [
+            {
+              "text": "い",
+              "start": 1941.253,
+              "end": 1941.375,
+              "confidence": 0.835,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 282,
+          "text": "3",
+          "time": [
+            1940.013,
+            1940.663
+          ],
+          "source_sentence": 260
+        },
+        {
+          "index": 283,
+          "text": "いえ気にしないでください",
+          "time": [
+            1941.253,
+            1942.61
+          ],
+          "source_sentence": 261
+        }
+      ],
+      "final": [
+        {
+          "index": 282,
+          "text": "3",
+          "start_seconds": 1940.013,
+          "end_seconds": 1940.663,
+          "duration_seconds": 0.650000000000091,
+          "source_sentence_index": 260,
+          "start_char": 0,
+          "end_char": 1,
+          "learning_word_indexes": [
+            0
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0
+          ]
+        },
+        {
+          "index": 283,
+          "text": "いえ気にしないでください",
+          "start_seconds": 1941.253,
+          "end_seconds": 1942.88,
+          "duration_seconds": 1.62700000000018,
+          "source_sentence_index": 261,
+          "start_char": 0,
+          "end_char": 12,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "01",
+    "origin": "Whisper 已把选项 3 与正文分段，05、07 仍分离。",
+    "remaining_reason": "上一个选项是「2 6時以降…」。去空白后前导数字被读为 26，完整区块无法验证选项 2。"
+  },
+  "9": {
+    "recording": "2023-12",
+    "hit": {
+      "category": "选项数字独立",
+      "index": 317,
+      "seconds": 2169.052,
+      "text": "1",
+      "next": "1日あれば十分だよ"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 260,
+          "text": "1",
+          "time": [
+            2168.78,
+            2169.22
+          ],
+          "markers": []
+        },
+        {
+          "segment": 261,
+          "text": "1日あれば十分だよ",
+          "time": [
+            2170.12,
+            2172.18
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 260,
+          "text": "1",
+          "time": [
+            2169.052,
+            2169.073
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 2169.052,
+              "end": 2169.073,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 261,
+          "text": "1日あれば十分だよ",
+          "time": [
+            2170.383,
+            2171.958
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 2170.383,
+              "end": 2170.645,
+              "confidence": 0.923,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 260,
+          "text": "1",
+          "time": [
+            2169.052,
+            2169.073
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 2169.052,
+              "end": 2169.073,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 261,
+          "text": "1日あれば十分だよ",
+          "time": [
+            2170.383,
+            2171.958
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 2170.383,
+              "end": 2170.645,
+              "confidence": 0.923,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 220,
+          "text": "1",
+          "time": [
+            2169.052,
+            2169.073
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 2169.052,
+              "end": 2169.073,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 221,
+          "text": "1日あれば十分だよ",
+          "time": [
+            2170.383,
+            2171.958
+          ],
+          "markers": [
+            {
+              "text": "1",
+              "start": 2170.383,
+              "end": 2170.645,
+              "confidence": 0.923,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 317,
+          "text": "1",
+          "time": [
+            2169.052,
+            2169.702
+          ],
+          "source_sentence": 295
+        },
+        {
+          "index": 318,
+          "text": "1日あれば十分だよ",
+          "time": [
+            2170.383,
+            2171.958
+          ],
+          "source_sentence": 296
+        }
+      ],
+      "final": [
+        {
+          "index": 317,
+          "text": "1",
+          "start_seconds": 2169.052,
+          "end_seconds": 2169.702,
+          "duration_seconds": 0.650000000000091,
+          "source_sentence_index": 295,
+          "start_char": 0,
+          "end_char": 1,
+          "learning_word_indexes": [
+            0
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0
+          ]
+        },
+        {
+          "index": 318,
+          "text": "1日あれば十分だよ",
+          "start_seconds": 2170.383,
+          "end_seconds": 2172.258,
+          "duration_seconds": 1.875,
+          "source_sentence_index": 296,
+          "start_char": 0,
+          "end_char": 9,
+          "learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "01",
+    "origin": "Whisper 已把选项号 1 与正文开头的「1日」分段。",
+    "remaining_reason": "已有通用拼接规则会拒绝以数字开头的选项正文；题干还跨两句，完整区块的单句题干假设在这里不成立。"
+  },
+  "10": {
+    "recording": "2025-12",
+    "hit": {
+      "category": "監督／質問跨静音拆字",
+      "index": 420,
+      "seconds": 2351.89,
+      "text": "質",
+      "next": "問1"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261201_103246_135563/2025年12月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261201_103246_135563/2025年12月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261201_103246_135563/2025年12月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 355,
+          "text": "じゃあ決まりだね",
+          "time": [
+            2350.51,
+            2351.89
+          ],
+          "markers": []
+        },
+        {
+          "segment": 356,
+          "text": "質問1",
+          "time": [
+            2351.89,
+            2359.17
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 377,
+          "text": "じゃあ決まりだね",
+          "time": [
+            2350.794,
+            2351.768
+          ],
+          "markers": [
+            {
+              "text": "じ",
+              "start": 2350.794,
+              "end": 2350.855,
+              "confidence": 0.666,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 378,
+          "text": "質",
+          "time": [
+            2351.89,
+            2351.91
+          ],
+          "markers": [
+            {
+              "text": "質",
+              "start": 2351.89,
+              "end": 2351.91,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 379,
+          "text": "問1",
+          "time": [
+            2358.438,
+            2359.004
+          ],
+          "markers": [
+            {
+              "text": "問",
+              "start": 2358.438,
+              "end": 2358.984,
+              "confidence": 0.987,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "1",
+              "start": 2358.984,
+              "end": 2359.004,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 377,
+          "text": "じゃあ決まりだね",
+          "time": [
+            2350.794,
+            2351.768
+          ],
+          "markers": [
+            {
+              "text": "じ",
+              "start": 2350.794,
+              "end": 2350.855,
+              "confidence": 0.666,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 378,
+          "text": "質",
+          "time": [
+            2351.89,
+            2351.91
+          ],
+          "markers": [
+            {
+              "text": "質",
+              "start": 2351.89,
+              "end": 2351.91,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 379,
+          "text": "問1",
+          "time": [
+            2358.438,
+            2359.004
+          ],
+          "markers": [
+            {
+              "text": "問",
+              "start": 2358.438,
+              "end": 2358.984,
+              "confidence": 0.987,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "1",
+              "start": 2358.984,
+              "end": 2359.004,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 305,
+          "text": "じゃあ決まりだね",
+          "time": [
+            2350.794,
+            2351.768
+          ],
+          "markers": [
+            {
+              "text": "じ",
+              "start": 2350.794,
+              "end": 2350.855,
+              "confidence": 0.666,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 306,
+          "text": "質",
+          "time": [
+            2351.89,
+            2351.91
+          ],
+          "markers": [
+            {
+              "text": "質",
+              "start": 2351.89,
+              "end": 2351.91,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 307,
+          "text": "問1",
+          "time": [
+            2358.438,
+            2359.004
+          ],
+          "markers": [
+            {
+              "text": "問",
+              "start": 2358.438,
+              "end": 2358.984,
+              "confidence": 0.987,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "1",
+              "start": 2358.984,
+              "end": 2359.004,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 420,
+          "text": "じゃあ決まりだね",
+          "time": [
+            2350.794,
+            2351.768
+          ],
+          "source_sentence": 387
+        },
+        {
+          "index": 421,
+          "text": "質",
+          "time": [
+            2351.89,
+            2352.54
+          ],
+          "source_sentence": 388
+        },
+        {
+          "index": 422,
+          "text": "問1",
+          "time": [
+            2358.438,
+            2359.088
+          ],
+          "source_sentence": 389
+        }
+      ],
+      "final": [
+        {
+          "index": 420,
+          "text": "質",
+          "start_seconds": 2351.89,
+          "end_seconds": 2352.54,
+          "duration_seconds": 0.650000000000091,
+          "source_sentence_index": 388,
+          "start_char": 0,
+          "end_char": 1,
+          "learning_word_indexes": [
+            0
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0
+          ]
+        },
+        {
+          "index": 421,
+          "text": "問1",
+          "start_seconds": 2358.438,
+          "end_seconds": 2359.088,
+          "duration_seconds": 0.650000000000091,
+          "source_sentence_index": 389,
+          "start_char": 0,
+          "end_char": 2,
+          "learning_word_indexes": [
+            0,
+            1
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "02",
+    "origin": "Whisper 已是完整「質問1」，字级对齐才拆成「質」与「問1」。两段字级间隔 6.528 秒，05、07 沿用。",
+    "remaining_reason": "精确后缀「問1」后同一句没有正文，未匹配当前要求编号后再有非数字正文的恢复条件。下一句正常存在。"
+  },
+  "11": {
+    "recording": "2025-12",
+    "hit": {
+      "category": "監督／質問跨静音拆字",
+      "index": 423,
+      "seconds": 2363.92,
+      "text": "質",
+      "next": "問2"
+    },
+    "stage_paths": {
+      "01": "output/jlpt-n2/.work/20261201_103246_135563/2025年12月N2听力/01_whisper.json",
+      "02": "output/jlpt-n2/.work/20261201_103246_135563/2025年12月N2听力/02_align.json",
+      "04d": "output/jlpt-n2/.work/20261201_103246_135563/2025年12月N2听力/04d_transcript_omission_shadow.json"
+    },
+    "stages": {
+      "01": [
+        {
+          "segment": 357,
+          "text": "女の人はどの自転車を買いますか",
+          "time": [
+            2360.48,
+            2363.92
+          ],
+          "markers": []
+        },
+        {
+          "segment": 358,
+          "text": "質問2",
+          "time": [
+            2363.92,
+            2378.85
+          ],
+          "markers": []
+        }
+      ],
+      "02": [
+        {
+          "segment": 380,
+          "text": "女の人はどの自転車を買いますか",
+          "time": [
+            2360.661,
+            2363.819
+          ],
+          "markers": [
+            {
+              "text": "女",
+              "start": 2360.661,
+              "end": 2361.084,
+              "confidence": 0.998,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 381,
+          "text": "質",
+          "time": [
+            2363.92,
+            2363.94
+          ],
+          "markers": [
+            {
+              "text": "質",
+              "start": 2363.92,
+              "end": 2363.94,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 382,
+          "text": "問2",
+          "time": [
+            2378.238,
+            2378.724
+          ],
+          "markers": [
+            {
+              "text": "問",
+              "start": 2378.238,
+              "end": 2378.704,
+              "confidence": 0.99,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "2",
+              "start": 2378.704,
+              "end": 2378.724,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "04d": [
+        {
+          "segment": 380,
+          "text": "女の人はどの自転車を買いますか",
+          "time": [
+            2360.661,
+            2363.819
+          ],
+          "markers": [
+            {
+              "text": "女",
+              "start": 2360.661,
+              "end": 2361.084,
+              "confidence": 0.998,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 381,
+          "text": "質",
+          "time": [
+            2363.92,
+            2363.94
+          ],
+          "markers": [
+            {
+              "text": "質",
+              "start": 2363.92,
+              "end": 2363.94,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 382,
+          "text": "問2",
+          "time": [
+            2378.238,
+            2378.724
+          ],
+          "markers": [
+            {
+              "text": "問",
+              "start": 2378.238,
+              "end": 2378.704,
+              "confidence": 0.99,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "2",
+              "start": 2378.704,
+              "end": 2378.724,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "05": [
+        {
+          "segment": 308,
+          "text": "女の人はどの自転車を買いますか",
+          "time": [
+            2360.661,
+            2363.819
+          ],
+          "markers": [
+            {
+              "text": "女",
+              "start": 2360.661,
+              "end": 2361.084,
+              "confidence": 0.998,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 309,
+          "text": "質",
+          "time": [
+            2363.92,
+            2363.94
+          ],
+          "markers": [
+            {
+              "text": "質",
+              "start": 2363.92,
+              "end": 2363.94,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        },
+        {
+          "segment": 310,
+          "text": "問2",
+          "time": [
+            2378.238,
+            2378.724
+          ],
+          "markers": [
+            {
+              "text": "問",
+              "start": 2378.238,
+              "end": 2378.704,
+              "confidence": 0.99,
+              "after_asr_boundary": false
+            },
+            {
+              "text": "2",
+              "start": 2378.704,
+              "end": 2378.724,
+              "confidence": 0.0,
+              "after_asr_boundary": false
+            }
+          ]
+        }
+      ],
+      "07": [
+        {
+          "index": 423,
+          "text": "女の人はどの自転車を買いますか",
+          "time": [
+            2360.661,
+            2363.819
+          ],
+          "source_sentence": 390
+        },
+        {
+          "index": 424,
+          "text": "質",
+          "time": [
+            2363.92,
+            2364.57
+          ],
+          "source_sentence": 391
+        },
+        {
+          "index": 425,
+          "text": "問2",
+          "time": [
+            2378.238,
+            2378.888
+          ],
+          "source_sentence": 392
+        }
+      ],
+      "final": [
+        {
+          "index": 423,
+          "text": "質",
+          "start_seconds": 2363.92,
+          "end_seconds": 2364.57,
+          "duration_seconds": 0.650000000000091,
+          "source_sentence_index": 391,
+          "start_char": 0,
+          "end_char": 1,
+          "learning_word_indexes": [
+            0
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0
+          ]
+        },
+        {
+          "index": 424,
+          "text": "問2",
+          "start_seconds": 2378.238,
+          "end_seconds": 2378.888,
+          "duration_seconds": 0.650000000000091,
+          "source_sentence_index": 392,
+          "start_char": 0,
+          "end_char": 2,
+          "learning_word_indexes": [
+            0,
+            1
+          ],
+          "partial_learning_word_indexes": [],
+          "clickable_learning_word_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "first_problem_stage": "02",
+    "origin": "Whisper 已是完整「質問2」，字级对齐才拆成「質」与「問2」。两段字级间隔 14.298 秒，05、07 沿用。",
+    "remaining_reason": "和上一处一样，恢复条件要求「問2」与问句正文在同一句。此处正文有独立时间和句界。"
+  }
+}

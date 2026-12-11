@@ -1,0 +1,127 @@
+{
+  "source": "User conversation 2026-11-27; response to T01–T06 recuts",
+  "cases": [
+    {
+      "review_id": "T01",
+      "case_id": "art-male-same",
+      "status": "user_confirmed_complete_clean",
+      "user_note": "两段完整",
+      "user_relation": "same",
+      "relation_basis": "Previously provided listening label retained; current feedback confirms these recut windows complete.",
+      "windows": {
+        "left": {
+          "start_seconds": 526.533,
+          "end_seconds": 533.113,
+          "clip_sha256": "de4b3b53d06be80d8b217282c89805874af6b785425ddb65954d80ded41bbbc8"
+        },
+        "right": {
+          "start_seconds": 534.254,
+          "end_seconds": 536.94,
+          "clip_sha256": "647e580155f0936ca03326d82f277c5b6f87ac4aaad3de9877d4e68008079691"
+        }
+      },
+      "eligible_clean_pair": true
+    },
+    {
+      "review_id": "T02",
+      "case_id": "art-female-same-short",
+      "status": "user_confirmed_complete_clean",
+      "user_note": "两段完整",
+      "user_relation": "same",
+      "relation_basis": "Previously provided listening label retained; current feedback confirms these recut windows complete.",
+      "windows": {
+        "left": {
+          "start_seconds": 510.935,
+          "end_seconds": 512.587,
+          "clip_sha256": "148fb5cf487b860f43d7800f5d1907a1f22ac21475f886c2d1f34791af82e35d"
+        },
+        "right": {
+          "start_seconds": 533.63,
+          "end_seconds": 533.906,
+          "clip_sha256": "78c6d884a8bef6dc36e7051b37afdb5b1ede40d55803cb6eedae0dd23e782cb2"
+        }
+      },
+      "eligible_clean_pair": true
+    },
+    {
+      "review_id": "T03",
+      "case_id": "food-male-same",
+      "status": "user_confirmed_complete_clean",
+      "user_note": "两段完整",
+      "user_relation": "same",
+      "relation_basis": "Previously provided listening label retained; current feedback confirms these recut windows complete.",
+      "windows": {
+        "left": {
+          "start_seconds": 1125.244,
+          "end_seconds": 1126.992,
+          "clip_sha256": "eb3314e75cb690eeeb7d0d83851ad19d265bdcbc8cbb2e88b829e0004dda49cf"
+        },
+        "right": {
+          "start_seconds": 1127.263,
+          "end_seconds": 1129.981,
+          "clip_sha256": "14ac6e46bce71302c57b4ecfa7904befeb94c6433c4c06cfba0f982970c56d63"
+        }
+      },
+      "eligible_clean_pair": true
+    },
+    {
+      "review_id": "T04",
+      "case_id": "food-female-same",
+      "status": "user_confirmed_complete_clean",
+      "user_note": "两段完整",
+      "user_relation": "same",
+      "relation_basis": "Previously provided listening label retained; current feedback confirms these recut windows complete.",
+      "windows": {
+        "left": {
+          "start_seconds": 1130.282,
+          "end_seconds": 1133.63,
+          "clip_sha256": "c79bf6bf0bb8595912045b12c2e179cbf23c701f406c441ef3b4b9d2dd95c3a3"
+        },
+        "right": {
+          "start_seconds": 1141.641,
+          "end_seconds": 1143.613,
+          "clip_sha256": "9aa23a8182cdf7ba8f792cce8c508af62498d63ef58c7f895f52039bdb651fb4"
+        }
+      },
+      "eligible_clean_pair": true
+    },
+    {
+      "review_id": "T05",
+      "case_id": "2021-same-phone",
+      "status": "needs_context_review",
+      "user_note": "两段是不是都没有说完一句话？给我需要听的文案，再来核实",
+      "user_relation_previous": "different",
+      "relation_current_status": "user_confirmed_same_from_full_context",
+      "eligible_clean_pair": false,
+      "diagnostic_selection_flaw": "Original fixed 1.5-second windows were internal fragments. VAD recuts do not establish sentence completeness.",
+      "user_relation": "same",
+      "relation_confirmation_text": "「山田さんから電話があって｜次のレッスンから」之间没有换人",
+      "previous_relation_superseded": true,
+      "window_status": "Internal partial excerpts; not approved as complete-utterance controls."
+    },
+    {
+      "review_id": "T06",
+      "case_id": "2021-same-deictic",
+      "status": "user_confirmed_complete_clean",
+      "user_note": "两段完整",
+      "user_relation": "same",
+      "relation_basis": "Previously provided listening label retained; current feedback confirms these recut windows complete.",
+      "windows": {
+        "left": {
+          "start_seconds": 1433.24,
+          "end_seconds": 1434.988,
+          "clip_sha256": "bdaa70d1aaaea0bb35b030bdaf4d3d43ca75424b70fc1e599a3a194d620a65cb"
+        },
+        "right": {
+          "start_seconds": 1435.581,
+          "end_seconds": 1437.081,
+          "clip_sha256": "f255006bd4835678f2dcec86cfb4ad5dd5b9cd53dff69bd9f7f86263957fc079"
+        }
+      },
+      "eligible_clean_pair": true
+    }
+  ],
+  "clean_pairs": 5,
+  "pending_context_pairs": 1,
+  "production_modified": false
+}

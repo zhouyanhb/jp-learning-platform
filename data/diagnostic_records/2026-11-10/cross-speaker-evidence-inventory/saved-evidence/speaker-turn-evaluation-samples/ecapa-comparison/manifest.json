@@ -1,0 +1,104 @@
+{
+  "scope": "Diagnostic selection; no threshold, user-verified and provisional controls separately marked.",
+  "verified_review_files": [
+    "output/speaker-turn-evaluation-samples/utterance-window-review/assessed/verified-window-recalculation.json",
+    "output/speaker-turn-evaluation-samples/holdout-episode2/verified-window-recalculation.json"
+  ],
+  "cases": [
+    {
+      "id": "reference-2025-12-04",
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "left_range": [
+        263.851,
+        264.713
+      ],
+      "right_range": [
+        264.713,
+        271.41
+      ],
+      "relation": "same",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": true,
+      "pyannote_observation": "uncertain",
+      "note": "same-person label conflicts with reference"
+    },
+    {
+      "id": "reference-2025-12-05",
+      "audio": "input/source/2025年12月N2听力.mp3",
+      "audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+      "left_range": [
+        448.761,
+        449.523
+      ],
+      "right_range": [
+        449.523,
+        455.58
+      ],
+      "relation": "different",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": false,
+      "pyannote_observation": "same",
+      "note": ""
+    },
+    {
+      "id": "holdout-episode2-85-86",
+      "audio": "input/source1/第2集 原来唱那首歌的是他！.mp4",
+      "audio_sha256": "03b21557ad805f08185c231f02d697458845aa971767eefb822a7214f7ed27a8",
+      "left_range": [
+        307.4,
+        309.84
+      ],
+      "right_range": [
+        309.84,
+        311.44
+      ],
+      "relation": "different",
+      "relation_evidence": "user listening; both windows confirmed complete and clean",
+      "reference_relation": "different_speakers",
+      "reference_conflict": false,
+      "pyannote_observation": "same",
+      "note": "episode was not used in project rule design; model training data unknown"
+    },
+    {
+      "id": "2021-same-phone",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        213.76,
+        215.26
+      ],
+      "right_range": [
+        215.901,
+        217.401
+      ],
+      "relation": "same",
+      "relation_evidence": "reference speaker label only; windows not independently listened",
+      "reference_relation": "same_speaker",
+      "reference_conflict": false,
+      "pyannote_observation": "same_speaker",
+      "note": "provisional reference-only control, not a confirmed clean window"
+    },
+    {
+      "id": "2021-same-deictic",
+      "audio": "input/source/2021年12月N2听力.mp3",
+      "audio_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "left_range": [
+        1433.24,
+        1434.74
+      ],
+      "right_range": [
+        1435.581,
+        1437.081
+      ],
+      "relation": "same",
+      "relation_evidence": "reference speaker label only; windows not independently listened",
+      "reference_relation": "same_speaker",
+      "reference_conflict": false,
+      "pyannote_observation": "same_speaker",
+      "note": "provisional reference-only control, not a confirmed clean window"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "production_builder_sha256": "42b5a4e315760a4f99212f11b3f8e97d73bc16c59d2960aece98b852270da8e4",
+  "production_unchanged": true,
+  "tests": {
+    "passed": 165,
+    "failed": 0,
+    "full_suite": false
+  },
+  "added_tests": 2,
+  "summary": {
+    "scope": "Actual protected character spans; planning time is not audio truth. No model transcription/alignment or listening.",
+    "builder_sha256": "42b5a4e315760a4f99212f11b3f8e97d73bc16c59d2960aece98b852270da8e4",
+    "recognized_sentences": 58,
+    "protected_spans": 62,
+    "span_routes": {
+      "forward": 61,
+      "reverse_dep": 1
+    },
+    "sentence_route_sets": {
+      "forward": 57,
+      "forward+reverse_dep": 1
+    },
+    "over_42_chars": 0,
+    "over_10_seconds_on_saved_planning_time": 0,
+    "time_mapping": {
+      "enclosing_planning_units": 59,
+      "exact_planning_boundaries": 3
+    },
+    "max_chars": 27,
+    "max_planning_duration": 5.7140000000000555,
+    "overlapping_union_over_42": 0,
+    "overlapping_union_over_10_seconds": 0
+  },
+  "new_audio_or_listening": false,
+  "test_file_sha256": "3ec2157cb30e989508c5d79dab878dc527c062a6acafe6de6e07c7e6ef48609b"
+}

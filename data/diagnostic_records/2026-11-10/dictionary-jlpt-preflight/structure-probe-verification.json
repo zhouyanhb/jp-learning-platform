@@ -1,0 +1,35 @@
+{
+  "scope": "Real package structure only, no query/coverage/semantic evaluation or production changes",
+  "date": "2026-11-10",
+  "python": "3.12.0 (main, May 14 2026, 08:19:07) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "executable": "/Users/vicky/code/language/jp-learning-platform/.venv/bin/python",
+  "command": [
+    ".venv/bin/python",
+    "-I",
+    "experiments/probe_dictionary_packages.py",
+    "--kaikki",
+    "input/dictionaries/kaikki-zh/2026-11-01-extracted-2026-11-02/raw-wiktextract-data.jsonl.gz",
+    "--jitendex",
+    "input/dictionaries/jitendex-zh/v2026.08.11-zh.4/jitendex-yomitan-zh-full-review-dedup-20260927.zip",
+    "--samples",
+    "0",
+    "--output",
+    "data/diagnostic_records/2026-11-10/dictionary-jlpt-preflight/structure-probe.json"
+  ],
+  "script_sha256": "6fd7ec90ef187d1ca029d321b80d9cf2ab31b80da9256b3d6a4b5b6361ce901a",
+  "submitted_script_sha256": "7096925685c43eb808de519493d519056d763564bc036b1fec931035856b87d8",
+  "tests_file_sha256": "7c7891c40b900f5f908fdf8648e8baf7a40e6b6899f7c8230402664e789cf9c6",
+  "focused_tests_passed": 8,
+  "full_suite": false,
+  "dictionary_packages_written_only_under_ignored_input": true,
+  "compressed_bytes": 276979484,
+  "kaikki_full_uncompressed_file_written": false,
+  "jitendex_full_uncompressed_members_written": false,
+  "samples_exported": 0,
+  "existing_listening_json_sha256_unchanged": "926fdfe823cfbcd81853fc217a303a65e3d1e310c86aaeb01ed56a9459e11b03",
+  "results_sha256": {
+    "structure-probe.json": "021ec80070123d723633459736ecbb32c8efb9818af2cf3d2e3f489b8768f614",
+    "jitendex-attribute-context.json": "36753a11055a409e2044dc3e3bae7a333611b09d04a79c78951f90050e992aa2",
+    "download-run.json": "1a63657d1fb78890bfec5636aaa072a6aa9e41b1aee608b20277beeaded9f2a7"
+  }
+}

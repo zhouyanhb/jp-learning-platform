@@ -1,0 +1,60 @@
+{
+  "scope": "Only 49 low-confidence first-unit candidates of saved Dec-2025 run. Saved validated/written 417-cue baseline, NOT latest manually repaired delivery. No audio, model, new listening, suggested starts or timing changes.",
+  "registration": "Existing first-unit duration/confidence inventory; count reproduction is not onset truth",
+  "inputs": {
+    "01_whisper.json": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/01_whisper.json",
+      "sha256": "de68644fbcd38fb2122ae05d75b3094e31a5c674c5b208455ce50ea7f5a3b028",
+      "stage": "whisper"
+    },
+    "02_align.json": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/02_align.json",
+      "sha256": "d6524c74b701243e2e7ef6553412ca9d64596e4633047b77e95e8ea128cd4bfa",
+      "stage": "whisperx-alignment"
+    },
+    "09a_reviewed_subtitle_timing.json": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/09a_reviewed_subtitle_timing.json",
+      "sha256": "12ce4dfcfcf48ef1fcb5997d4ffc352d834b8a36411b4a197abb2843a45f3adf",
+      "stage": "reviewed-subtitle-timing"
+    },
+    "10_validate.json": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/10_validate.json",
+      "sha256": "f17c5de91dd942d7f79ec0316408892d4ec4d40014e070117ec63fe9ec56d40b",
+      "stage": "subtitle-validator"
+    },
+    "11_write.json": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2-202512/.work/20261108_110125_019792/2025年12月N2听力/11_write.json",
+      "sha256": "fe8b5152ba038dfdd678334d7a80349b56e24172e9fee83785d134ba2661f8e5",
+      "stage": "subtitle-writer"
+    }
+  },
+  "candidate_rows_sha256": "4ce67f4b674c8779c4ac564b67aa600bd3b0a041ff9ed793739a64ce3d17d809",
+  "driver_sha256": "855f4b16748f3d66712ebb2f707e494c5712ee0603997a092d556c9c24e1b9f5",
+  "mapping": "Exact raw word text/start/end/confidence unique across final sentence words; sequential source-word mapping allows intervening whitespace/punctuation only; candidate must be first lexical character of exactly one cue. Other cases excluded explicitly.",
+  "status_counts": {
+    "playback_onset_gap_measured": 48,
+    "candidate_inside_cue_not_playback_onset": 1
+  },
+  "gap_counts": {
+    "positive": 48
+  },
+  "gap_ms_quantiles_all_measured": {
+    "0": 20,
+    "0.25": 1815.75,
+    "0.5": 2129.5,
+    "0.75": 2337.25,
+    "0.95": 3127.15,
+    "1": 29571
+  },
+  "positive_gap_ms_quantiles": {
+    "0": 20,
+    "0.25": 1815.75,
+    "0.5": 2129.5,
+    "0.75": 2337.25,
+    "0.95": 3127.15,
+    "1": 29571
+  },
+  "manual_timing_applied_in_saved_run": 0,
+  "saved_reviewed_stage_audio_sha256": "7723c610461b38434e87fecba7c923cffb5a4367b896c029958bf29b419597cc",
+  "limitations": "Gap is between recorded subtitle times, not verified silence or safe advance. Previous cue end may itself be early/late. JSON raw gaps and SRT-rounded gaps may differ. This cannot prove non-intrusion, H1/H2, missing phonemes or repair effectiveness."
+}

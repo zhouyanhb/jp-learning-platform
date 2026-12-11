@@ -1,0 +1,446 @@
+{
+  "alignment_replay": "Saved 02 baseline and real local WhisperX for retry only",
+  "subtitle_replay": "Paired downstream replay from 02; omission shadow skipped in both",
+  "samples": {
+    "2010-07": {
+      "source_stage": "output/jlpt-n2/.work/20261113_105032_585579/2010年07月N2听力/01a_reviewed_transcript_corrections.json",
+      "aligned_stage": "output/jlpt-n2/.work/20261113_105032_585579/2010年07月N2听力/02_align.json",
+      "source_matches_alignment_text": true,
+      "original_segments": 425,
+      "after_segments": 425,
+      "trials": [],
+      "changes": []
+    },
+    "2013-07": {
+      "source_stage": "output/jlpt-n2/.work/20261113_105032_585579/2013年07月N2听力/01a_reviewed_transcript_corrections.json",
+      "aligned_stage": "output/jlpt-n2/.work/20261113_105032_585579/2013年07月N2听力/02_align.json",
+      "source_matches_alignment_text": true,
+      "original_segments": 397,
+      "after_segments": 397,
+      "trials": [],
+      "changes": []
+    },
+    "2018-07": {
+      "source_stage": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/01a_reviewed_transcript_corrections.json",
+      "aligned_stage": "output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/02_align.json",
+      "source_matches_alignment_text": true,
+      "original_segments": 376,
+      "after_segments": 376,
+      "trials": [],
+      "changes": []
+    },
+    "2021-12": {
+      "source_stage": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/01a_reviewed_transcript_corrections.json",
+      "aligned_stage": "output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/02_align.json",
+      "source_matches_alignment_text": true,
+      "original_segments": 392,
+      "after_segments": 392,
+      "trials": [],
+      "changes": []
+    },
+    "2023-12": {
+      "source_stage": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/01a_reviewed_transcript_corrections.json",
+      "aligned_stage": "output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/02_align.json",
+      "source_matches_alignment_text": true,
+      "original_segments": 330,
+      "after_segments": 330,
+      "trials": [],
+      "changes": []
+    },
+    "2024-12": {
+      "source_stage": "output/jlpt-n2/.work/20261113_105032_585579/2024年12月N2听力/01a_reviewed_transcript_corrections.json",
+      "aligned_stage": "output/jlpt-n2/.work/20261113_105032_585579/2024年12月N2听力/02_align.json",
+      "source_matches_alignment_text": true,
+      "original_segments": 257,
+      "after_segments": 257,
+      "trials": [],
+      "changes": []
+    },
+    "2025-07": {
+      "source_stage": "output/jlpt-n2/.work/20261201_095412_231355/2025年07月N2听力/01_whisper.json",
+      "aligned_stage": "output/jlpt-n2/.work/20261201_095412_231355/2025年07月N2听力/02_align.json",
+      "source_matches_alignment_text": true,
+      "original_segments": 433,
+      "after_segments": 433,
+      "trials": [],
+      "changes": []
+    },
+    "2025-12": {
+      "source_stage": "output/jlpt-n2/.work/20261201_103246_135563/2025年12月N2听力/01_whisper.json",
+      "aligned_stage": "output/jlpt-n2/.work/20261201_103246_135563/2025年12月N2听力/02_align.json",
+      "source_matches_alignment_text": true,
+      "original_segments": 385,
+      "after_segments": 382,
+      "trials": [
+        {
+          "input": [
+            {
+              "start": 365.94,
+              "end": 374.58,
+              "text": "スタッフはまず何をしますか "
+            }
+          ],
+          "result": [
+            [
+              "スタッフはまず何をしますか",
+              372.014,
+              374.179
+            ]
+          ]
+        },
+        {
+          "input": [
+            {
+              "start": 2351.89,
+              "end": 2359.17,
+              "text": "質問1"
+            }
+          ],
+          "result": [
+            [
+              "質問1",
+              2358.127,
+              2359.01
+            ]
+          ]
+        },
+        {
+          "input": [
+            {
+              "start": 2363.92,
+              "end": 2378.85,
+              "text": "質問2"
+            }
+          ],
+          "result": [
+            [
+              "質問2",
+              2377.949,
+              2378.75
+            ]
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "before": [
+            [
+              "ス",
+              365.981,
+              366.001
+            ],
+            [
+              "タッフはまず何をしますか",
+              372.103,
+              374.177
+            ]
+          ],
+          "after": [
+            [
+              "スタッフはまず何をしますか",
+              372.014,
+              374.179
+            ]
+          ]
+        },
+        {
+          "before": [
+            [
+              "質",
+              2351.89,
+              2351.91
+            ],
+            [
+              "問1",
+              2358.438,
+              2359.004
+            ]
+          ],
+          "after": [
+            [
+              "質問1",
+              2358.127,
+              2359.01
+            ]
+          ]
+        },
+        {
+          "before": [
+            [
+              "質",
+              2363.92,
+              2363.94
+            ],
+            [
+              "問2",
+              2378.238,
+              2378.724
+            ]
+          ],
+          "after": [
+            [
+              "質問2",
+              2377.949,
+              2378.75
+            ]
+          ]
+        }
+      ]
+    },
+    "2026-07": {
+      "source_stage": "output/jlpt-n2/.work/20261201_111231_525238/2026年07月N2听力/01_whisper.json",
+      "aligned_stage": "output/jlpt-n2/.work/20261201_111231_525238/2026年07月N2听力/02_align.json",
+      "source_matches_alignment_text": true,
+      "original_segments": 394,
+      "after_segments": 391,
+      "trials": [
+        {
+          "input": [
+            {
+              "start": 763.48,
+              "end": 788.99,
+              "text": "監督お疲れ様でした"
+            }
+          ],
+          "result": [
+            [
+              "監督お疲れ様でした",
+              787.529,
+              788.95
+            ]
+          ]
+        },
+        {
+          "input": [
+            {
+              "start": 2348.93,
+              "end": 2360.85,
+              "text": "質問1 女の人はどこのお雑煮が食べたいですか"
+            }
+          ],
+          "result": [
+            [
+              "質問1 女の人はどこのお雑煮が食べたいですか",
+              2355.341,
+              2360.83
+            ]
+          ]
+        },
+        {
+          "input": [
+            {
+              "start": 2360.85,
+              "end": 2380.45,
+              "text": "質問2 男の人はどこのお雑煮が食べたいですか"
+            }
+          ],
+          "result": [
+            [
+              "質問2 男の人はどこのお雑煮が食べたいですか",
+              2375.165,
+              2380.45
+            ]
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "before": [
+            [
+              "監",
+              763.48,
+              763.5
+            ],
+            [
+              "督お疲れ様でした",
+              787.513,
+              789.007
+            ]
+          ],
+          "after": [
+            [
+              "監督お疲れ様でした",
+              787.529,
+              788.95
+            ]
+          ]
+        },
+        {
+          "before": [
+            [
+              "質",
+              2348.93,
+              2348.95
+            ],
+            [
+              "問1 女の人はどこのお雑煮が食べたいですか",
+              2355.612,
+              2360.83
+            ],
+            [
+              "質",
+              2360.85,
+              2360.87
+            ],
+            [
+              "問2 男の人はどこのお雑煮が食べたいですか",
+              2375.432,
+              2380.449
+            ]
+          ],
+          "after": [
+            [
+              "質問1 女の人はどこのお雑煮が食べたいですか",
+              2355.341,
+              2360.83
+            ],
+            [
+              "質問2 男の人はどこのお雑煮が食べたいですか",
+              2375.165,
+              2380.45
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "subtitle_differences": {
+    "2025-12": {
+      "baseline_cues": 426,
+      "restored_cues": 424,
+      "changes": [
+        {
+          "before": [
+            [
+              "ゴミ箱を指定の場所に設置してくださいス",
+              363.594,
+              366.221
+            ],
+            [
+              "タッフはまず何をしますか？",
+              372.103,
+              374.447
+            ]
+          ],
+          "after": [
+            [
+              "ゴミ箱を指定の場所に設置してください",
+              363.594,
+              366.22
+            ],
+            [
+              "スタッフはまず何をしますか？",
+              372.014,
+              374.449
+            ]
+          ]
+        },
+        {
+          "before": [
+            [
+              "じゃあ決まりだね",
+              2350.794,
+              2351.768
+            ],
+            [
+              "質",
+              2351.89,
+              2352.54
+            ],
+            [
+              "問1",
+              2358.438,
+              2359.088
+            ],
+            [
+              "女の人はどの自転車を買いますか？",
+              2360.661,
+              2363.819
+            ],
+            [
+              "質",
+              2363.92,
+              2364.57
+            ],
+            [
+              "問2",
+              2378.238,
+              2378.888
+            ]
+          ],
+          "after": [
+            [
+              "じゃあ決まりだね",
+              2350.794,
+              2352.048
+            ],
+            [
+              "質問1",
+              2358.127,
+              2359.01
+            ],
+            [
+              "女の人はどの自転車を買いますか？",
+              2360.661,
+              2364.109
+            ],
+            [
+              "質問2",
+              2377.949,
+              2378.75
+            ]
+          ]
+        }
+      ]
+    },
+    "2026-07": {
+      "baseline_cues": 411,
+      "restored_cues": 411,
+      "changes": [
+        {
+          "before": [
+            [
+              "監督お疲れ様でした",
+              787.513,
+              789.007
+            ]
+          ],
+          "after": [
+            [
+              "監督お疲れ様でした",
+              787.529,
+              788.95
+            ]
+          ]
+        },
+        {
+          "before": [
+            [
+              "質問1 女の人はどこのお雑煮が食べたいですか？",
+              2355.612,
+              2361.09
+            ],
+            [
+              "質問2 男の人はどこのお雑煮が食べたいですか？",
+              2375.432,
+              2380.449
+            ]
+          ],
+          "after": [
+            [
+              "質問1 女の人はどこのお雑煮が食べたいですか？",
+              2355.341,
+              2361.09
+            ],
+            [
+              "質問2 男の人はどこのお雑煮が食べたいですか？",
+              2375.165,
+              2380.45
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "manual_listening": false
+}

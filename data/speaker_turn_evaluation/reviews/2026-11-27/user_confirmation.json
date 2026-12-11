@@ -1,0 +1,33 @@
+{
+  "source": "user conversation 2026-11-27",
+  "statement": "没有截掉发音或串入邻句",
+  "scope": "03_hai_only.wav, 04_jaa_only.wav, 05_food_left.wav, 06_food_right.wav; plus the two supplied context clips. Does not certify unprovided control clips or inward-trimmed variants.",
+  "targets": [
+    {
+      "id": "short-reply-different",
+      "left_range": [
+        533.63,
+        534.254
+      ],
+      "right_range": [
+        534.254,
+        536.75
+      ],
+      "relation": "different",
+      "clean_complete": true
+    },
+    {
+      "id": "food-different",
+      "left_range": [
+        1127.263,
+        1129.759
+      ],
+      "right_range": [
+        1130.282,
+        1133.38
+      ],
+      "relation": "different",
+      "clean_complete": true
+    }
+  ]
+}

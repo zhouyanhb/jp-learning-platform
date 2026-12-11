@@ -1,0 +1,109 @@
+{
+  "review": "/Users/vicky/Downloads/utterance-window-review-results (1).json",
+  "review_sha256": "2719ed91a8aeb63f4871887508475aa419cf111c0bd295661c11b051326394a0",
+  "model": "output/speaker-turn-evaluation-samples/acoustic-v1/results.json",
+  "model_sha256": "5b52a4596838a3cf37c6b766ff373a0e61941f9ab592b373c2570f0fabc33da3",
+  "holdout": "output/speaker-turn-evaluation-samples/holdout-episode2/probe.json",
+  "holdout_sha256": "ac8e254737cd998378e34ba6858b70b6608c231ffff9363f706fdb8b7d3d43d2",
+  "note": "Only user-confirmed clean complete audio windows can be compared. Local model labels are not person identities; no new model inference or production change.",
+  "cases": [
+    {
+      "id": "reference-2025-12-04",
+      "left_status": "complete_clean",
+      "right_status": "complete_clean",
+      "user_relation": "same",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "reference_speaker_labels",
+      "user_note": "右侧较完整候选内容比まずはパンフレット 要多",
+      "comparison_status": "model_insufficient_speech",
+      "left_range": [
+        263.851,
+        264.713
+      ],
+      "right_range": [
+        264.713,
+        271.41
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 0.288
+      },
+      "right_overlap": {
+        "SPEAKER_00": 5.954
+      },
+      "model_observation": "uncertain",
+      "agrees_with_user": null,
+      "reference_conflict": true
+    },
+    {
+      "id": "reference-2025-12-05",
+      "left_status": "complete_clean",
+      "right_status": "complete_clean",
+      "user_relation": "different",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "reference_speaker_labels",
+      "user_note": "左侧和右侧不是同一个人",
+      "comparison_status": "compared",
+      "left_range": [
+        448.761,
+        449.523
+      ],
+      "right_range": [
+        449.523,
+        455.58
+      ],
+      "left_overlap": {
+        "SPEAKER_00": 0.475
+      },
+      "right_overlap": {
+        "SPEAKER_00": 6.057
+      },
+      "model_observation": "same",
+      "agrees_with_user": false,
+      "reference_conflict": false
+    },
+    {
+      "id": "2024-reference-different-adjacent",
+      "left_status": "mixed",
+      "right_status": "clipped",
+      "user_relation": "different",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "reference_speaker_labels",
+      "user_note": "",
+      "comparison_status": "not_comparable",
+      "reason": "one_or_both_windows_not_confirmed_complete_and_clean"
+    },
+    {
+      "id": "drama1-confirmed-different",
+      "left_status": "clipped",
+      "right_status": "wrong",
+      "user_relation": "different",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "user_listening",
+      "user_note": "",
+      "comparison_status": "not_comparable",
+      "reason": "one_or_both_windows_not_confirmed_complete_and_clean"
+    },
+    {
+      "id": "drama1-confirmed-same",
+      "left_status": "wrong",
+      "right_status": "wrong",
+      "user_relation": "different",
+      "reference_relation": "same_speaker",
+      "reference_evidence": "user_listening",
+      "user_note": "",
+      "comparison_status": "not_comparable",
+      "reason": "one_or_both_windows_not_confirmed_complete_and_clean"
+    },
+    {
+      "id": "holdout-episode2-85-86",
+      "left_status": "wrong",
+      "right_status": "wrong",
+      "user_relation": "not_provided",
+      "reference_relation": "different_speakers",
+      "reference_evidence": "SRT character labels; alignment unverified",
+      "user_note": "左侧音频是右侧原话",
+      "comparison_status": "not_comparable",
+      "reason": "one_or_both_windows_not_confirmed_complete_and_clean"
+    }
+  ]
+}

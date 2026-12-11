@@ -1,0 +1,6 @@
+[
+  {"cut_id":"SYN101","left":"駅で古い","right":"切符を拾った。","expected":"suspected_broken"},
+  {"cut_id":"SYN102","left":"机の上に","right":"置いておいた。","expected":"suspected_broken"},
+  {"cut_id":"SYN103","left":"雨がやんだ。","right":"散歩に出よう。","expected":"no_issue_found"},
+  {"cut_id":"SYN104","left":"準備はできました。","right":"では、始めましょう。","expected":"no_issue_found"}
+]

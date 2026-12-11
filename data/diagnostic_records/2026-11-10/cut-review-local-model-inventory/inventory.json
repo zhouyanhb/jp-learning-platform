@@ -1,0 +1,125 @@
+{
+  "status": "static_resource_inventory_only_not_inference_verified",
+  "date": "2026-11-10",
+  "machine": "arm64",
+  "memory_status": "sysctl access denied; not established, no escalation",
+  "models": [
+    {
+      "path": "/Users/vicky/code/language/jp-learning-platform/models/Qwen2.5-14B-Instruct-Q4_K_M.gguf",
+      "bytes": 8988110624,
+      "sha256": "5ad529ff2b1b192f31c8a638fe8756a0c628904e2ded797c11f9194216976973",
+      "gguf_version": 3,
+      "identity_basis": "Local filename, GGUF header and local SHA-256; upstream model/revision and metadata not independently verified; no load test"
+    },
+    {
+      "path": "/Users/vicky/code/language/jp-learning-platform/models/Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+      "bytes": 4683073536,
+      "sha256": "1875fb29e8c91c86615c00e92d8b4114e56bc24359adb5a8db8b36452fae4a49",
+      "gguf_version": 3,
+      "identity_basis": "Local filename, GGUF header and local SHA-256; upstream model/revision and metadata not independently verified; no load test"
+    }
+  ],
+  "tools": {
+    "ollama": "/opt/homebrew/bin/ollama",
+    "llama-cli": null,
+    "llama-server": null,
+    "mlx_lm.generate": null,
+    "lms": null
+  },
+  "packages": {
+    "mlx": null,
+    "mlx-lm": null,
+    "transformers": "4.57.6",
+    "torch": "2.8.0",
+    "llama-cpp-python": "0.3.34",
+    "ollama": null,
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0"
+  },
+  "ollama_manifests": [
+    {
+      "path": "/Users/vicky/.ollama/models/manifests/registry.ollama.ai/library/qwen2.5/14b",
+      "sha256": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+      "layers": [
+        {
+          "media_type": "application/vnd.ollama.image.model",
+          "declared_sha256": "sha256:2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54",
+          "declared_size": 8988110688,
+          "blob_exists": true,
+          "actual_size": 8988110688,
+          "content_hash_checked": false
+        },
+        {
+          "media_type": "application/vnd.ollama.image.system",
+          "declared_sha256": "sha256:66b9ea09bd5b7099cbb4fc820f31b575c0366fa439b08245566692c6784e281e",
+          "declared_size": 68,
+          "blob_exists": true,
+          "actual_size": 68,
+          "content_hash_checked": false
+        },
+        {
+          "media_type": "application/vnd.ollama.image.template",
+          "declared_sha256": "sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+          "declared_size": 1482,
+          "blob_exists": true,
+          "actual_size": 1482,
+          "content_hash_checked": false
+        },
+        {
+          "media_type": "application/vnd.ollama.image.license",
+          "declared_sha256": "sha256:832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+          "declared_size": 11343,
+          "blob_exists": true,
+          "actual_size": 11343,
+          "content_hash_checked": false
+        }
+      ]
+    },
+    {
+      "path": "/Users/vicky/.ollama/models/manifests/registry.ollama.ai/library/qwen2.5/32b",
+      "sha256": "9f13ba1299afea09d9a956fc6a85becc99115a6d596fae201a5487a03bdc4368",
+      "layers": [
+        {
+          "media_type": "application/vnd.ollama.image.model",
+          "declared_sha256": "sha256:eabc98a9bcbfce7fd70f3e07de599f8fda98120fefed5881934161ede8bd1a41",
+          "declared_size": 19851336288,
+          "blob_exists": true,
+          "actual_size": 19851336288,
+          "content_hash_checked": false
+        },
+        {
+          "media_type": "application/vnd.ollama.image.system",
+          "declared_sha256": "sha256:66b9ea09bd5b7099cbb4fc820f31b575c0366fa439b08245566692c6784e281e",
+          "declared_size": 68,
+          "blob_exists": true,
+          "actual_size": 68,
+          "content_hash_checked": false
+        },
+        {
+          "media_type": "application/vnd.ollama.image.template",
+          "declared_sha256": "sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+          "declared_size": 1482,
+          "blob_exists": true,
+          "actual_size": 1482,
+          "content_hash_checked": false
+        },
+        {
+          "media_type": "application/vnd.ollama.image.license",
+          "declared_sha256": "sha256:832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+          "declared_size": 11343,
+          "blob_exists": true,
+          "actual_size": 11343,
+          "content_hash_checked": false
+        }
+      ]
+    }
+  ],
+  "operations": "Filesystem metadata, model-file hashing, GGUF header reading, package metadata and source inspection only; no inference imports, network, audio or text submission.",
+  "limitations": [
+    "No model was loaded; performance, memory fit, Japanese-review quality and output format not tested.",
+    "No Ollama service contacted or started; remote fallback and network isolation not runtime verified.",
+    "llama_cpp local model_path constructor in existing qwen_repairer has no explicit remote fallback; source-path inspection is not proof of offline runtime.",
+    "Existing transcript repair prompt changes words; must not be reused as cut-review runner.",
+    "Future run requires pinned model metadata/chat template/settings, network containment, prompt/context and thresholds; no model trial authorization inferred."
+  ]
+}

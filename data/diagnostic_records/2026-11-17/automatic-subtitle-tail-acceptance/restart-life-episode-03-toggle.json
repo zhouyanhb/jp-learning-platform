@@ -1,0 +1,110 @@
+{
+  "runs": {
+    "default": {
+      "command_as_reported": [
+        "python3",
+        "-m",
+        "jp_learning_platform",
+        "transcribe",
+        "input/source1/第3集 啊！真就是道路安全宣传片.mp4",
+        "--export-srt",
+        "--no-cache",
+        "--output-dir",
+        "output/restart-life3"
+      ],
+      "run_id": "transcribe-第3集 啊！真就是道路安全宣传片",
+      "stages": {
+        "09_readability": {
+          "path": "output/restart-life3/.work/20261117_221002_685763/第3集_啊_真就是道路安全宣传片/09_readability.json",
+          "sha256": "cbbe65a522e6ae8af8346907176759139d77d4dd9ba163a988aeddbd25d0934f",
+          "status": "succeeded"
+        },
+        "09_auto_subtitle_tail": {
+          "path": "output/restart-life3/.work/20261117_221002_685763/第3集_啊_真就是道路安全宣传片/09_auto_subtitle_tail.json",
+          "sha256": "f224ca1e490ee3e28814db5f4a1292c65f5096b4b3f32460df2618dde0b1a0ac",
+          "status": "succeeded"
+        },
+        "10_validate": {
+          "path": "output/restart-life3/.work/20261117_221002_685763/第3集_啊_真就是道路安全宣传片/10_validate.json",
+          "sha256": "f4bebf85ee99ab6bfd8a8b9d14b337661fcb0f40c331d2977734528446490088",
+          "status": "succeeded"
+        },
+        "11_write": {
+          "path": "output/restart-life3/.work/20261117_221002_685763/第3集_啊_真就是道路安全宣传片/11_write.json",
+          "sha256": "f3daedd1c503dc8d2cdf4c35899c4ad2d19dc773d3dee8dbf9fc271f5fb20ea3",
+          "status": "succeeded"
+        }
+      },
+      "outputs": [
+        {
+          "path": "output/restart-life3/第3集 啊！真就是道路安全宣传片.json",
+          "sha256": "5e27608e2d36eea335fc5269d06068045c190a3018473b24620970420dc0f6f9"
+        },
+        {
+          "path": "output/restart-life3/第3集 啊！真就是道路安全宣传片.srt",
+          "sha256": "f0b1fa8364c93fdfe7054b121f8148232d8fb874640fc38541f6c27f45787113"
+        }
+      ],
+      "subtitle_count": 789
+    },
+    "disabled": {
+      "command_as_reported": [
+        "python3",
+        "-m",
+        "jp_learning_platform",
+        "transcribe",
+        "input/source1/第3集 啊！真就是道路安全宣传片.mp4",
+        "--export-srt",
+        "--no-cache",
+        "--disable-automatic-subtitle-tail",
+        "--output-dir",
+        "output/restart-life3-disable"
+      ],
+      "run_id": "transcribe-第3集 啊！真就是道路安全宣传片",
+      "stages": {
+        "09_readability": {
+          "path": "output/restart-life3-disable/.work/20261117_222844_758823/第3集_啊_真就是道路安全宣传片/09_readability.json",
+          "sha256": "94bf595e98c97a23d047404d2db5f720182a59842267c31e2de76f1741d35a78",
+          "status": "succeeded"
+        },
+        "10_validate": {
+          "path": "output/restart-life3-disable/.work/20261117_222844_758823/第3集_啊_真就是道路安全宣传片/10_validate.json",
+          "sha256": "0c38fafe3facb7d7136bfba1f773610541b2599f7d4de434bc36eabb2c84b205",
+          "status": "succeeded"
+        },
+        "11_write": {
+          "path": "output/restart-life3-disable/.work/20261117_222844_758823/第3集_啊_真就是道路安全宣传片/11_write.json",
+          "sha256": "9c922bfeb1a9aad4c9b4ee3a81205879595249d06369944ec38990f472f2f0f5",
+          "status": "succeeded"
+        }
+      },
+      "outputs": [
+        {
+          "path": "output/restart-life3-disable/第3集 啊！真就是道路安全宣传片.json",
+          "sha256": "4dcd7e364b84e029c11f055238da6f2385aef47da3b371141d3d578d352afc8c"
+        },
+        {
+          "path": "output/restart-life3-disable/第3集 啊！真就是道路安全宣传片.srt",
+          "sha256": "bac967f55369c39dc3ea2970a11df665e34881355974ed832fd1a8790212984a"
+        }
+      ],
+      "subtitle_count": 789
+    }
+  },
+  "comparison": {
+    "subtitle_count": 789,
+    "changes": [
+      {
+        "index": 664,
+        "text": "ああすごい",
+        "default_end_seconds": 2139.023,
+        "disabled_end_seconds": 2138.683,
+        "changed_fields": [
+          "duration_seconds",
+          "end_seconds"
+        ]
+      }
+    ],
+    "next_start_seconds": 2150.51
+  }
+}

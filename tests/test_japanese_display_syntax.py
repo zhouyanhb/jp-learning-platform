@@ -54,3 +54,53 @@ def test_audio_pause_can_change_preference_without_changing_dependency_parse():
     sentence = Sentence('甲乙丙', TimeRange(0, 4), learning_words=units)
     scores = _display_boundary_priorities(sentence, ((0,0), (1,1.5), (2,3), (3,4)), Syntax())
     assert scores[1] == dependency_boundary_score(Syntax().analyze_dependencies('甲乙丙'), 1) + 1
+
+
+def test_quoted_complement_does_not_receive_complete_clause_reward():
+    from dataclasses import replace
+    quoted = (
+        DependencyToken(0, 2, 4, 6, 'advcl', 'VERB'),
+        DependencyToken(2, 4, 0, 2, 'mark', 'PART'),
+        DependencyToken(4, 6, 4, 6, 'ROOT', 'VERB'),
+    )
+    subordinate = (quoted[0], replace(quoted[1], part_of_speech='SCONJ'), quoted[2])
+    assert dependency_boundary_score(subordinate, 4) - dependency_boundary_score(quoted, 4) == 6.
+
+
+def test_enumerated_case_marked_phrase_retains_its_reward():
+    tokens = (
+        DependencyToken(0, 2, 5, 7, 'advcl', 'NOUN'),
+        DependencyToken(2, 3, 0, 2, 'case', 'ADP'),
+        DependencyToken(3, 5, 0, 2, 'mark', 'PART'),
+        DependencyToken(5, 7, 5, 7, 'ROOT', 'VERB'),
+    )
+    assert dependency_boundary_score(tokens, 5) > 0
+
+
+@pytest.mark.parametrize('text,first,internal,second', [
+    ('彼は説明が上手だとか、普段は静かだけど、発表は得意だとか、友達の長所に気づいた。',
+     '彼は説明が上手だとか、', '普段は静かだけど、', '発表は得意だとか、'),
+    ('彼は料理ができるとか、普段は忙しいけど、掃除は丁寧だとか、家族の一面を知った。',
+     '彼は料理ができるとか、', '普段は忙しいけど、', '掃除は丁寧だとか、'),
+])
+def test_example_boundaries_keep_internal_contrast_in_its_own_example(text, first, internal, second):
+    from jp_learning_platform.infrastructure.japanese_display_syntax import (
+        GinzaDisplaySyntaxAnalyzer, enumeration_boundaries,
+    )
+    clauses, nominals, protected = enumeration_boundaries(
+        text, GinzaDisplaySyntaxAnalyzer().analyze_dependencies(text))
+    assert len(first) in clauses
+    assert text.index(second) + len(second) in clauses
+    assert text.index(internal) + len(internal) in protected
+    assert not nominals
+
+
+def test_nominal_enumeration_and_standalone_contrast_are_not_example_clauses():
+    from jp_learning_platform.infrastructure.japanese_display_syntax import (
+        GinzaDisplaySyntaxAnalyzer, enumeration_boundaries,
+    )
+    text = '資料を読む作業とか、問題を解く練習があったけど、楽しかった。'
+    clauses, nominals, protected = enumeration_boundaries(
+        text, GinzaDisplaySyntaxAnalyzer().analyze_dependencies(text))
+    assert len('資料を読む作業とか、') in nominals
+    assert not clauses and not protected
