@@ -5934,7 +5934,7 @@ def _contextual_discourse_restart(left_text, right_text, left, right):
     deictic_onset = first == "代名詞" and right[1].part_of_speech[:2] == ("助詞", "格助詞")
     if not (conjunction or copular_onset or deictic_onset):
         return False
-    if conjunction or deictic_onset:
+    if conjunction or copular_onset or deictic_onset:
         full = _sentence_dependencies(left_text + right_text)
         onset = next((t for t in full if t.start == len(left_text)), None)
         if deictic_onset and onset is not None and onset.relation in {"obl", "obj", "nsubj"}:

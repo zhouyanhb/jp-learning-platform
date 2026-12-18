@@ -2924,3 +2924,112 @@ def test_conjectural_copula_keeps_internal_word_edge(left, right, protected, gap
         assert parts == (text,)
     elif gap:
         assert parts == (left, right)
+
+
+@pytest.mark.parametrize(("left", "right", "should_block"), [
+    # Positive controls: copular_onset with joint dependency pointing back to left
+    ("時間の中でやりたい仕事を全部はできないの", "だから何をするかの優先順位をつけてできる", True),
+    ("7番今日の午後商品発表会で話すん", "だけど緊張のあまり食欲もないよ", True),
+    # Negative control: copular_onset but truly independent continuation (cop rel, not blocked)
+    ("これは問題です", "だから、皆さんが理解できるように説明します", False),
+    # Control: no onset pattern matches (exits gate before joint dep check)
+    ("田中さんは学生です", "だいたい、金欠で困っています", False),
+])
+def test_copular_onset_dependency_protection(left, right, should_block):
+    """copular_onset (助動詞-ダ + 接続助詞) must participate in joint dependency protection.
+    
+    Before the fix, copular_onset was identified but skipped from the joint parse check
+    that conjunction and deictic_onset receive. This allowed erroneous splits at positions
+    where the copula is syntactically dependent on the left clause.
+    """
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
+        _contextual_discourse_restart,
+        _is_complete_clause,
+        _sentence_dependencies,
+    )
+    
+    analyzer = SudachiMorphologicalAnalyzer()
+    left_m = analyzer.analyze(left)
+    right_m = analyzer.analyze(right)
+    
+    # Verify copular_onset pattern matches and confirm the branch was actually triggered
+    first = right_m[0].part_of_speech[0]
+    conjunction = first == "接続詞"
+    copular_onset = (first == "助動詞" and right_m[0].conjugation_type == "助動詞-ダ"
+                     and len(right_m) >= 2 and right_m[1].part_of_speech[:2] == ("助詞", "接続助詞"))
+    deictic_onset = first == "代名詞" and len(right_m) >= 2 and right_m[1].part_of_speech[:2] == ("助詞", "格助詞")
+    gate_entered = conjunction or copular_onset or deictic_onset
+    
+    result = _contextual_discourse_restart(left, right, left_m, right_m)
+    
+    if should_block:
+        # Must be copular_onset (not conjunction/deictic_onset) for this test to be meaningful
+        assert gate_entered, (
+            f"Gate not entered for '{left}' | '{right}': "
+            f"conjunction={conjunction}, copular_onset={copular_onset}, deictic_onset={deictic_onset}"
+        )
+        assert copular_onset, (
+            f"Test case is not actually exercising the copular_onset path: "
+            f"conjunction={conjunction}, copular_onset={copular_onset}, deictic_onset={deictic_onset}"
+        )
+        # Verify the joint dependency check was reached and blocked
+        offset = len(left)
+        full = _sentence_dependencies(left + right)
+        onset = next((t for t in full if t.start == offset), None)
+        assert onset is not None, f"No onset token found at offset {offset}"
+        assert onset.relation in {"mark", "aux", "case", "fixed"}, (
+            f"Onset relation '{onset.relation}' not in block set for '{left}' | '{right}'"
+        )
+        assert onset.head_start < offset, (
+            f"Onset head_start {onset.head_start} not < offset {offset} for '{left}' | '{right}'"
+        )
+        assert result is False, f"Expected block for '{left}' | '{right}' but got split"
+    else:
+        if not gate_entered:
+            # Control case: no onset pattern matches, function returns False at the gate
+            # This verifies the gate correctly rejects non-matching patterns
+            assert result is False, (
+                f"Control case should return False at gate for '{left}' | '{right}', "
+                f"conjunction={conjunction}, copular_onset={copular_onset}, deictic_onset={deictic_onset}"
+            )
+        elif copular_onset and not conjunction and not deictic_onset:
+            # copular_onset but dependency is NOT blocking (e.g. cop rel, head doesn't depend on left)
+            # The function should return True (allow split) or False for other reasons
+            # We verify it's not a blanket block
+            offset = len(left)
+            full = _sentence_dependencies(left + right)
+            onset = next((t for t in full if t.start == offset), None)
+            if onset is not None and onset.relation in {"mark", "aux", "case", "fixed"} and onset.head_start < offset:
+                # If the onset IS in block set, result must be False (blocked)
+                assert result is False, f"Unexpected split for blocked case '{left}' | '{right}'"
+            else:
+                # Onset not in block set — should allow split (result True)
+                assert result is True, (
+                    f"Expected split allowed for non-blocked copular_onset '{left}' | '{right}', "
+                    f"onset_rel={onset.relation if onset else None}, result={result}"
+                )
+        elif conjunction:
+            # Conjunction path — negative control for not blanket-blocking all onsets
+            assert result is True, f"Expected split allowed for conjunction '{left}' | '{right}'"
+        else:
+            # deictic_onset path — not the branch under test, just verify it returns bool
+            assert isinstance(result, bool), f"Expected bool result, got {type(result)}"
+
+
+@pytest.mark.parametrize(("left", "right"), [
+    ("7番今日の午後商品発表会で話すん", "だけど緊張のあまり食欲もないよ"),
+    ("時間の中でやりたい仕事を全部はできないの", "だから何をするかの優先順位をつけてできる"),
+])
+def test_copular_onset_real_04d_regressions_blocked(left, right):
+    """Real 2024-07 N2 04d regressions where copular_onset was incorrectly split."""
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
+        _contextual_discourse_restart,
+    )
+    
+    analyzer = SudachiMorphologicalAnalyzer()
+    left_m = analyzer.analyze(left)
+    right_m = analyzer.analyze(right)
+    
+    # These should all be blocked by joint dependency protection
+    result = _contextual_discourse_restart(left, right, left_m, right_m)
+    assert result is False, f"Real 04d regression not blocked: '{left}' | '{right}'"
