@@ -1,0 +1,35 @@
+{
+  "task": "Sample 031 and 038 Stage 05 decisions",
+  "sample_031": {
+    "expected_text": "今休むのは難しいよね",
+    "expected_time": "2217.849~2217.871",
+    "decisions_found": [
+      {
+        "gap_seconds": 1.4529999999999745,
+        "left_text": "1",
+        "reason": "cross_asr_numbering_body",
+        "right_text": "今休むのは難しいよね",
+        "segment_position": 312,
+        "sentence_index": 0,
+        "word_index": 0
+      }
+    ],
+    "merges_found": []
+  },
+  "sample_038": {
+    "expected_text": "ようやく雨、弱まってきたんですね。",
+    "expected_time": "2330.993~2331.015",
+    "decisions_found": [
+      {
+        "gap_seconds": 1.3170000000000073,
+        "left_text": "3",
+        "reason": "cross_asr_numbering_body",
+        "right_text": "ようやく雨、弱まってきたんですね。",
+        "segment_position": 340,
+        "sentence_index": 0,
+        "word_index": 0
+      }
+    ],
+    "merges_found": []
+  }
+}

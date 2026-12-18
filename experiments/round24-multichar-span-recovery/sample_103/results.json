@@ -1,0 +1,301 @@
+{
+  "experiment": "Round 24: Multi-Character Pronunciation Span Recovery",
+  "sample": "103",
+  "source": "2016年07月N2听力.mp3",
+  "target_text": "ありがとうございます",
+  "target_chars": [
+    "あ",
+    "り",
+    "が",
+    "と",
+    "う",
+    "ご",
+    "ざ",
+    "い",
+    "ま",
+    "す"
+  ],
+  "original_01_range": [
+    247.47,
+    247.83
+  ],
+  "original_02_range": [
+    247.83,
+    248.31
+  ],
+  "union_range": [
+    247.47,
+    248.31
+  ],
+  "diagnostic_window": {
+    "start": 246.97,
+    "end": 248.81,
+    "expansion_ms": 500
+  },
+  "alignment_success": true,
+  "char_alignments": [
+    {
+      "char": "あ",
+      "frame": 19,
+      "time": 247.35417582417583,
+      "probability": 0.9983373880386353,
+      "token_id": 22
+    },
+    {
+      "char": "り",
+      "frame": 26,
+      "time": 247.49571428571429,
+      "probability": 0.9972321391105652,
+      "token_id": 88
+    },
+    {
+      "char": "が",
+      "frame": 31,
+      "time": 247.5968131868132,
+      "probability": 0.9547556042671204,
+      "token_id": 28
+    },
+    {
+      "char": "と",
+      "frame": 38,
+      "time": 247.73835164835165,
+      "probability": 0.9998242259025574,
+      "token_id": 55
+    },
+    {
+      "char": "う",
+      "frame": 42,
+      "time": 247.81923076923076,
+      "probability": 0.9999755620956421,
+      "token_id": 24
+    },
+    {
+      "char": "ご",
+      "frame": 45,
+      "time": 247.8798901098901,
+      "probability": 0.999990701675415,
+      "token_id": 36
+    },
+    {
+      "char": "ざ",
+      "frame": 52,
+      "time": 248.02142857142857,
+      "probability": 0.9999048709869385,
+      "token_id": 38
+    },
+    {
+      "char": "い",
+      "frame": 56,
+      "time": 248.1023076923077,
+      "probability": 0.7466166615486145,
+      "token_id": 23
+    },
+    {
+      "char": "ま",
+      "frame": 61,
+      "time": 248.20340659340658,
+      "probability": 1.0,
+      "token_id": 76
+    },
+    {
+      "char": "す",
+      "frame": 66,
+      "time": 248.3045054945055,
+      "probability": 0.9999991655349731,
+      "token_id": 41
+    }
+  ],
+  "thresholds_pct": [
+    0.01,
+    0.03,
+    0.05
+  ],
+  "regions_by_threshold": {
+    "0.01": [
+      {
+        "start_idx": 37,
+        "end_idx": 141,
+        "start_time": 247.34,
+        "end_time": 248.39999999999998,
+        "duration": 1.0599999999999739,
+        "max_rms": 0.4262174069881439,
+        "mean_rms": 0.2449069321155548,
+        "region_id": 0,
+        "contains_any_anchor": true,
+        "anchor_count": 10
+      },
+      {
+        "start_idx": 150,
+        "end_idx": 176,
+        "start_time": 248.47,
+        "end_time": 248.75,
+        "duration": 0.28000000000000114,
+        "max_rms": 0.010376235470175743,
+        "mean_rms": 0.007818796671926975,
+        "region_id": 1,
+        "contains_any_anchor": false,
+        "anchor_count": 0
+      }
+    ],
+    "0.03": [
+      {
+        "start_idx": 37,
+        "end_idx": 74,
+        "start_time": 247.34,
+        "end_time": 247.73,
+        "duration": 0.38999999999998636,
+        "max_rms": 0.4152325987815857,
+        "mean_rms": 0.2791624665260315,
+        "region_id": 0,
+        "contains_any_anchor": true,
+        "anchor_count": 3
+      },
+      {
+        "start_idx": 76,
+        "end_idx": 138,
+        "start_time": 247.73000000000002,
+        "end_time": 248.36999999999998,
+        "duration": 0.6399999999999579,
+        "max_rms": 0.4262174069881439,
+        "mean_rms": 0.2392503321170807,
+        "region_id": 1,
+        "contains_any_anchor": true,
+        "anchor_count": 7
+      }
+    ],
+    "0.05": [
+      {
+        "start_idx": 37,
+        "end_idx": 72,
+        "start_time": 247.34,
+        "end_time": 247.70999999999998,
+        "duration": 0.3699999999999761,
+        "max_rms": 0.4152325987815857,
+        "mean_rms": 0.29382070899009705,
+        "region_id": 0,
+        "contains_any_anchor": true,
+        "anchor_count": 3
+      },
+      {
+        "start_idx": 77,
+        "end_idx": 135,
+        "start_time": 247.74,
+        "end_time": 248.34,
+        "duration": 0.5999999999999943,
+        "max_rms": 0.4262174069881439,
+        "mean_rms": 0.2543262541294098,
+        "region_id": 1,
+        "contains_any_anchor": true,
+        "anchor_count": 6
+      }
+    ]
+  },
+  "wav_outputs": {
+    "baseline_01_left": {
+      "output_file": "baseline_01_left.wav",
+      "start_time": 247.47,
+      "end_time": 247.83,
+      "start_sample": 3959520,
+      "end_sample": 3965280,
+      "num_frames": 5760,
+      "actual_frames": 5760,
+      "expected_frames": 5760,
+      "frames_match": true,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_match": true,
+      "sha256": "0578b12aac32ffcb61971dc6fad1e9aff95797d4d6c58700332c7f76ebb9672c"
+    },
+    "baseline_01_union": {
+      "output_file": "baseline_01_union.wav",
+      "start_time": 247.47,
+      "end_time": 248.31,
+      "start_sample": 3959520,
+      "end_sample": 3972960,
+      "num_frames": 13440,
+      "actual_frames": 13440,
+      "expected_frames": 13440,
+      "frames_match": true,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_match": true,
+      "sha256": "3eab51449a29177e2d960ebde5e5696c3aff3cb772b6d74741791902803f5bc4"
+    },
+    "context": {
+      "output_file": "context.wav",
+      "start_time": 245.47,
+      "end_time": 250.31,
+      "start_sample": 3927520,
+      "end_sample": 4004960,
+      "num_frames": 77440,
+      "actual_frames": 77440,
+      "expected_frames": 77440,
+      "frames_match": true,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_match": true,
+      "sha256": "b879a1133b5e334856fd11e6ed5c2daff92dcf4a5f3cd906035bc4bcf9873246"
+    },
+    "candidate_1pct": {
+      "output_file": "candidate_1pct.wav",
+      "start_time": 247.34,
+      "end_time": 248.39999999999998,
+      "start_sample": 3957440,
+      "end_sample": 3974400,
+      "num_frames": 16960,
+      "actual_frames": 16960,
+      "expected_frames": 16960,
+      "frames_match": true,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_match": true,
+      "sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+      "threshold_pct": 0.01,
+      "region_count": 1,
+      "touches_start_edge": false,
+      "touches_end_edge": false,
+      "internal_gaps": []
+    },
+    "candidate_3pct": {
+      "output_file": "candidate_3pct.wav",
+      "start_time": 247.34,
+      "end_time": 248.36999999999998,
+      "start_sample": 3957440,
+      "end_sample": 3973920,
+      "num_frames": 16480,
+      "actual_frames": 16480,
+      "expected_frames": 16480,
+      "frames_match": true,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_match": true,
+      "sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+      "threshold_pct": 0.03,
+      "region_count": 2,
+      "touches_start_edge": false,
+      "touches_end_edge": false,
+      "internal_gaps": []
+    },
+    "candidate_5pct": {
+      "output_file": "candidate_5pct.wav",
+      "start_time": 247.34,
+      "end_time": 248.34,
+      "start_sample": 3957440,
+      "end_sample": 3973440,
+      "num_frames": 16000,
+      "actual_frames": 16000,
+      "expected_frames": 16000,
+      "frames_match": true,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_match": true,
+      "sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+      "threshold_pct": 0.05,
+      "region_count": 2,
+      "touches_start_edge": false,
+      "touches_end_edge": false,
+      "internal_gaps": []
+    }
+  },
+  "duplicate_tracking": {}
+}

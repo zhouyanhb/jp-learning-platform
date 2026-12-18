@@ -1,0 +1,858 @@
+{
+  "validation_name": "Round 29D Fix-2 Sample 103 Replay Validation",
+  "purpose": "Replay frozen sample_103 evidence with current AcousticShadowObserver interfaces",
+  "constraints": {
+    "no_production_changes": true,
+    "no_new_thresholds": true,
+    "no_whisper_transcription": true,
+    "no_ranker_changes": true,
+    "no_v2b_development": true,
+    "no_auto_fix": true
+  },
+  "interpretation_rules": [
+    "Forced-alignment success is NOT full-pronunciation completeness",
+    "Candidate generation success is NOT fix success",
+    "Historical anchors are NOT new model output",
+    "Rank 1 is NOT complete"
+  ],
+  "provenance": {
+    "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+    "source_audio_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+    "sample_rate": 16000,
+    "full_pcm_samples": 40672536,
+    "full_pcm_duration_s": 2542.0335,
+    "full_pcm_sha256": "df6a276df4b863b61b56bdc3c6c518e4b14e7b6a2ffa99e01c84eb42f82ff130",
+    "diagnostic_window": {
+      "start_time": 246.97,
+      "end_time": 248.81,
+      "start_sample_global": 3951520,
+      "end_sample_global": 3980960,
+      "duration_ms": 1840.0,
+      "pcm_samples": 29440,
+      "pcm_sha256": "76dcfe6ca902a9f20016387b437e72440137661b385bdc345c0f8c7f5baa4267"
+    }
+  },
+  "frozen_evidence": {
+    "round27_results": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/benchmark_results.json",
+    "round24_results": "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+    "round27_candidate_runs": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/103",
+    "round27_candidate_details": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/candidate_details.json",
+    "target_text": "ありがとうございます"
+  },
+  "anchors": {
+    "historical": [
+      {
+        "token": "あ",
+        "frame": 19,
+        "probability": 0.9983373880386353,
+        "time": 247.35417582417583,
+        "global_sample": 3957667
+      },
+      {
+        "token": "り",
+        "frame": 26,
+        "probability": 0.9972321391105652,
+        "time": 247.49571428571429,
+        "global_sample": 3959931
+      },
+      {
+        "token": "が",
+        "frame": 31,
+        "probability": 0.9547556042671204,
+        "time": 247.5968131868132,
+        "global_sample": 3961549
+      },
+      {
+        "token": "と",
+        "frame": 38,
+        "probability": 0.9998242259025574,
+        "time": 247.73835164835165,
+        "global_sample": 3963814
+      },
+      {
+        "token": "う",
+        "frame": 42,
+        "probability": 0.9999755620956421,
+        "time": 247.81923076923076,
+        "global_sample": 3965108
+      },
+      {
+        "token": "ご",
+        "frame": 45,
+        "probability": 0.999990701675415,
+        "time": 247.8798901098901,
+        "global_sample": 3966078
+      },
+      {
+        "token": "ざ",
+        "frame": 52,
+        "probability": 0.9999048709869385,
+        "time": 248.02142857142857,
+        "global_sample": 3968343
+      },
+      {
+        "token": "い",
+        "frame": 56,
+        "probability": 0.7466166615486145,
+        "time": 248.1023076923077,
+        "global_sample": 3969637
+      },
+      {
+        "token": "ま",
+        "frame": 61,
+        "probability": 1.0,
+        "time": 248.20340659340658,
+        "global_sample": 3971255
+      },
+      {
+        "token": "す",
+        "frame": 66,
+        "probability": 0.9999991655349731,
+        "time": 248.3045054945055,
+        "global_sample": 3972872
+      }
+    ],
+    "current_reextracted": [
+      {
+        "token": "あ",
+        "frame": 19,
+        "probability": 0.9983373880386353,
+        "time": 247.35417582417583,
+        "global_sample": 3957667
+      },
+      {
+        "token": "り",
+        "frame": 26,
+        "probability": 0.9972321391105652,
+        "time": 247.49571428571429,
+        "global_sample": 3959931
+      },
+      {
+        "token": "が",
+        "frame": 31,
+        "probability": 0.9547556042671204,
+        "time": 247.5968131868132,
+        "global_sample": 3961549
+      },
+      {
+        "token": "と",
+        "frame": 38,
+        "probability": 0.9998242259025574,
+        "time": 247.73835164835165,
+        "global_sample": 3963814
+      },
+      {
+        "token": "う",
+        "frame": 42,
+        "probability": 0.9999755620956421,
+        "time": 247.81923076923076,
+        "global_sample": 3965108
+      },
+      {
+        "token": "ご",
+        "frame": 45,
+        "probability": 0.999990701675415,
+        "time": 247.8798901098901,
+        "global_sample": 3966078
+      },
+      {
+        "token": "ざ",
+        "frame": 52,
+        "probability": 0.9999048709869385,
+        "time": 248.02142857142857,
+        "global_sample": 3968343
+      },
+      {
+        "token": "い",
+        "frame": 56,
+        "probability": 0.7466166615486145,
+        "time": 248.1023076923077,
+        "global_sample": 3969637
+      },
+      {
+        "token": "ま",
+        "frame": 61,
+        "probability": 1.0,
+        "time": 248.20340659340658,
+        "global_sample": 3971255
+      },
+      {
+        "token": "す",
+        "frame": 66,
+        "probability": 0.9999991655349731,
+        "time": 248.3045054945055,
+        "global_sample": 3972872
+      }
+    ],
+    "coordinate_diffs": [
+      {
+        "token": "あ",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      },
+      {
+        "token": "り",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      },
+      {
+        "token": "が",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      },
+      {
+        "token": "と",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      },
+      {
+        "token": "う",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      },
+      {
+        "token": "ご",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      },
+      {
+        "token": "ざ",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      },
+      {
+        "token": "い",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      },
+      {
+        "token": "ま",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      },
+      {
+        "token": "す",
+        "frame_diff": 0,
+        "probability_diff": 0.0,
+        "time_diff": 0.0,
+        "global_sample_diff": 0
+      }
+    ]
+  },
+  "candidates": {
+    "total_count": 4,
+    "frozen_count": 4,
+    "all": [
+      {
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3973440,
+        "generation_method": "base",
+        "source_threshold": 0.05,
+        "included_regions": [
+          0,
+          1
+        ],
+        "base_region_indices": [
+          0,
+          1
+        ],
+        "extends_before": 0,
+        "extends_after": 0,
+        "touches_window_edge": false,
+        "anchor_coverage_risk": true,
+        "adjacent_region_risk": false,
+        "source_mapping": {
+          "base_regions": [
+            0,
+            1
+          ],
+          "source_thresholds": [
+            0.05
+          ],
+          "sources": [
+            {
+              "threshold": 0.05,
+              "generation_method": "base",
+              "base_regions": [
+                0,
+                1
+              ],
+              "included_regions": [
+                0,
+                1
+              ],
+              "region_ranges_local": [
+                [
+                  5920,
+                  11840
+                ],
+                [
+                  12320,
+                  21920
+                ]
+              ],
+              "extends_before": 0,
+              "extends_after": 0,
+              "anchor_coverage_risk": true
+            }
+          ]
+        },
+        "candidate_id": "candidate_000",
+        "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_000.wav",
+        "local_start_sample": 5920,
+        "local_end_sample_exclusive": 21920,
+        "start_time": 247.34,
+        "end_time": 248.34,
+        "duration_samples": 16000,
+        "duration_ms": 1000.0,
+        "anchor_count": 10,
+        "covers_all_anchors": true,
+        "pronunciation_completeness": "UNASSESSED",
+        "pcm_sha256": "42d7bb06e5c162eba67c39cc5a9b33a12136254e79fcd1496d514dd59396658c",
+        "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_000.wav",
+        "frames": 16000,
+        "sample_rate": 16000,
+        "sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28"
+      },
+      {
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3973920,
+        "generation_method": "base",
+        "source_threshold": 0.03,
+        "included_regions": [
+          0
+        ],
+        "base_region_indices": [
+          0
+        ],
+        "extends_before": 0,
+        "extends_after": 0,
+        "touches_window_edge": false,
+        "anchor_coverage_risk": false,
+        "adjacent_region_risk": false,
+        "source_mapping": {
+          "base_regions": [
+            0
+          ],
+          "source_thresholds": [
+            0.03
+          ],
+          "sources": [
+            {
+              "threshold": 0.03,
+              "generation_method": "base",
+              "base_regions": [
+                0
+              ],
+              "included_regions": [
+                0
+              ],
+              "region_ranges_local": [
+                [
+                  5920,
+                  22400
+                ]
+              ],
+              "extends_before": 0,
+              "extends_after": 0,
+              "anchor_coverage_risk": false
+            }
+          ]
+        },
+        "candidate_id": "candidate_001",
+        "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_001.wav",
+        "local_start_sample": 5920,
+        "local_end_sample_exclusive": 22400,
+        "start_time": 247.34,
+        "end_time": 248.37,
+        "duration_samples": 16480,
+        "duration_ms": 1030.0,
+        "anchor_count": 10,
+        "covers_all_anchors": true,
+        "pronunciation_completeness": "UNASSESSED",
+        "pcm_sha256": "3ef9430d68f309c464286738a08aa3ea25e56ba4488ed0c7d93db70c4257e88c",
+        "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_001.wav",
+        "frames": 16480,
+        "sample_rate": 16000,
+        "sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503"
+      },
+      {
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3974400,
+        "generation_method": "base",
+        "source_threshold": 0.01,
+        "included_regions": [
+          0
+        ],
+        "base_region_indices": [
+          0
+        ],
+        "extends_before": 0,
+        "extends_after": 0,
+        "touches_window_edge": false,
+        "anchor_coverage_risk": false,
+        "adjacent_region_risk": false,
+        "source_mapping": {
+          "base_regions": [
+            0
+          ],
+          "source_thresholds": [
+            0.01
+          ],
+          "sources": [
+            {
+              "threshold": 0.01,
+              "generation_method": "base",
+              "base_regions": [
+                0
+              ],
+              "included_regions": [
+                0
+              ],
+              "region_ranges_local": [
+                [
+                  5920,
+                  22880
+                ]
+              ],
+              "extends_before": 0,
+              "extends_after": 0,
+              "anchor_coverage_risk": false
+            }
+          ]
+        },
+        "candidate_id": "candidate_002",
+        "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_002.wav",
+        "local_start_sample": 5920,
+        "local_end_sample_exclusive": 22880,
+        "start_time": 247.34,
+        "end_time": 248.4,
+        "duration_samples": 16960,
+        "duration_ms": 1060.0,
+        "anchor_count": 10,
+        "covers_all_anchors": true,
+        "pronunciation_completeness": "UNASSESSED",
+        "pcm_sha256": "eda23a4911e38ed2e4140e59514f9ee5806058ecadea5078da862e7059c4ec52",
+        "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_002.wav",
+        "frames": 16960,
+        "sample_rate": 16000,
+        "sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0"
+      },
+      {
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3980000,
+        "generation_method": "extend_after_1",
+        "source_threshold": 0.01,
+        "included_regions": [
+          0,
+          1
+        ],
+        "base_region_indices": [
+          0
+        ],
+        "extends_before": 0,
+        "extends_after": 1,
+        "touches_window_edge": false,
+        "anchor_coverage_risk": false,
+        "adjacent_region_risk": true,
+        "source_mapping": {
+          "base_regions": [
+            0
+          ],
+          "source_thresholds": [
+            0.01
+          ],
+          "sources": [
+            {
+              "threshold": 0.01,
+              "generation_method": "extend_after_1",
+              "base_regions": [
+                0
+              ],
+              "included_regions": [
+                0,
+                1
+              ],
+              "region_ranges_local": [
+                [
+                  5920,
+                  22880
+                ],
+                [
+                  24000,
+                  28480
+                ]
+              ],
+              "extends_before": 0,
+              "extends_after": 1,
+              "anchor_coverage_risk": false
+            }
+          ]
+        },
+        "candidate_id": "candidate_003",
+        "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_003.wav",
+        "local_start_sample": 5920,
+        "local_end_sample_exclusive": 28480,
+        "start_time": 247.34,
+        "end_time": 248.75,
+        "duration_samples": 22560,
+        "duration_ms": 1410.0,
+        "anchor_count": 10,
+        "covers_all_anchors": true,
+        "pronunciation_completeness": "UNASSESSED",
+        "pcm_sha256": "49bb9a8353c97b81048bf8617986063f4cf0a8f25aa072772c7465f6ee05bf1c",
+        "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_003.wav",
+        "frames": 22560,
+        "sample_rate": 16000,
+        "sha256": "4f5af34f00d760136ec9df5f794442045c0ba28c838afc1f41b1ab0e74f253d5"
+      }
+    ]
+  },
+  "comparison_with_frozen": {
+    "sample_ranges": [
+      {
+        "index": 0,
+        "current": {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973440,
+          "duration_ms": 1000.0,
+          "method": "base"
+        },
+        "frozen": {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973440,
+          "duration_ms": 1000.0,
+          "method": "base"
+        },
+        "exact_match": true
+      },
+      {
+        "index": 1,
+        "current": {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973920,
+          "duration_ms": 1030.0,
+          "method": "base"
+        },
+        "frozen": {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973920,
+          "duration_ms": 1030.0,
+          "method": "base"
+        },
+        "exact_match": true
+      },
+      {
+        "index": 2,
+        "current": {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3974400,
+          "duration_ms": 1060.0,
+          "method": "base"
+        },
+        "frozen": {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3974400,
+          "duration_ms": 1060.0,
+          "method": "base"
+        },
+        "exact_match": true
+      },
+      {
+        "index": 3,
+        "current": {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3980000,
+          "duration_ms": 1410.0,
+          "method": "extend_after_1"
+        },
+        "frozen": {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3980000,
+          "duration_ms": 1410.0,
+          "method": "extend_after_1"
+        },
+        "exact_match": true
+      }
+    ],
+    "wav_sha256": [
+      {
+        "index": 0,
+        "current_wav": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_000.wav",
+        "frozen_wav": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/103/candidate_000.wav",
+        "current_sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+        "frozen_sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+        "sha256_match": true
+      },
+      {
+        "index": 1,
+        "current_wav": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_001.wav",
+        "frozen_wav": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/103/candidate_001.wav",
+        "current_sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+        "frozen_sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+        "sha256_match": true
+      },
+      {
+        "index": 2,
+        "current_wav": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_002.wav",
+        "frozen_wav": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/103/candidate_002.wav",
+        "current_sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+        "frozen_sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+        "sha256_match": true
+      },
+      {
+        "index": 3,
+        "current_wav": "/Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/candidate_003.wav",
+        "frozen_wav": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/103/candidate_003.wav",
+        "current_sha256": "4f5af34f00d760136ec9df5f794442045c0ba28c838afc1f41b1ab0e74f253d5",
+        "frozen_sha256": "4f5af34f00d760136ec9df5f794442045c0ba28c838afc1f41b1ab0e74f253d5",
+        "sha256_match": true
+      }
+    ],
+    "anchor_comparison": [
+      {
+        "index": 0,
+        "char": "あ",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "あ",
+          "frame": 19,
+          "time": 247.35417582417583,
+          "probability": 0.9983373880386353
+        },
+        "frozen": {
+          "char": "あ",
+          "frame": 19,
+          "time": 247.35417582417583,
+          "probability": 0.9983373880386353
+        }
+      },
+      {
+        "index": 1,
+        "char": "り",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "り",
+          "frame": 26,
+          "time": 247.49571428571429,
+          "probability": 0.9972321391105652
+        },
+        "frozen": {
+          "char": "り",
+          "frame": 26,
+          "time": 247.49571428571429,
+          "probability": 0.9972321391105652
+        }
+      },
+      {
+        "index": 2,
+        "char": "が",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "が",
+          "frame": 31,
+          "time": 247.5968131868132,
+          "probability": 0.9547556042671204
+        },
+        "frozen": {
+          "char": "が",
+          "frame": 31,
+          "time": 247.5968131868132,
+          "probability": 0.9547556042671204
+        }
+      },
+      {
+        "index": 3,
+        "char": "と",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "と",
+          "frame": 38,
+          "time": 247.73835164835165,
+          "probability": 0.9998242259025574
+        },
+        "frozen": {
+          "char": "と",
+          "frame": 38,
+          "time": 247.73835164835165,
+          "probability": 0.9998242259025574
+        }
+      },
+      {
+        "index": 4,
+        "char": "う",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "う",
+          "frame": 42,
+          "time": 247.81923076923076,
+          "probability": 0.9999755620956421
+        },
+        "frozen": {
+          "char": "う",
+          "frame": 42,
+          "time": 247.81923076923076,
+          "probability": 0.9999755620956421
+        }
+      },
+      {
+        "index": 5,
+        "char": "ご",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "ご",
+          "frame": 45,
+          "time": 247.8798901098901,
+          "probability": 0.999990701675415
+        },
+        "frozen": {
+          "char": "ご",
+          "frame": 45,
+          "time": 247.8798901098901,
+          "probability": 0.999990701675415
+        }
+      },
+      {
+        "index": 6,
+        "char": "ざ",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "ざ",
+          "frame": 52,
+          "time": 248.02142857142857,
+          "probability": 0.9999048709869385
+        },
+        "frozen": {
+          "char": "ざ",
+          "frame": 52,
+          "time": 248.02142857142857,
+          "probability": 0.9999048709869385
+        }
+      },
+      {
+        "index": 7,
+        "char": "い",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "い",
+          "frame": 56,
+          "time": 248.1023076923077,
+          "probability": 0.7466166615486145
+        },
+        "frozen": {
+          "char": "い",
+          "frame": 56,
+          "time": 248.1023076923077,
+          "probability": 0.7466166615486145
+        }
+      },
+      {
+        "index": 8,
+        "char": "ま",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "ま",
+          "frame": 61,
+          "time": 248.20340659340658,
+          "probability": 1.0
+        },
+        "frozen": {
+          "char": "ま",
+          "frame": 61,
+          "time": 248.20340659340658,
+          "probability": 1.0
+        }
+      },
+      {
+        "index": 9,
+        "char": "す",
+        "frame_match": true,
+        "probability_match": true,
+        "time_match": true,
+        "current": {
+          "char": "す",
+          "frame": 66,
+          "time": 248.3045054945055,
+          "probability": 0.9999991655349731
+        },
+        "frozen": {
+          "char": "す",
+          "frame": 66,
+          "time": 248.3045054945055,
+          "probability": 0.9999991655349731
+        }
+      }
+    ],
+    "candidate_count_match": true,
+    "all_sample_ranges_match": true,
+    "all_wav_sha256_match": true
+  },
+  "human_acceptance": {
+    "verdict": "PENDING_HUMAN_REVIEW",
+    "details": [
+      {
+        "reference_id": "baseline_01_left",
+        "reference_type": "negative",
+        "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+      },
+      {
+        "reference_id": "baseline_01_union",
+        "reference_type": "negative",
+        "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+      },
+      {
+        "reference_id": "candidate_1pct",
+        "reference_type": "positive",
+        "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+      },
+      {
+        "reference_id": "candidate_3pct",
+        "reference_type": "positive",
+        "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+      },
+      {
+        "reference_id": "candidate_5pct",
+        "reference_type": "positive",
+        "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+      }
+    ]
+  },
+  "failure_reasons": [],
+  "missing_evidence": []
+}

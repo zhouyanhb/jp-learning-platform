@@ -1,0 +1,2544 @@
+{
+  "scope": "round28a_exploratory_feature_diagnostics_no_scoring",
+  "status": "OK",
+  "candidate_report_sha256": "a13083bb8cc99b72064d81a5b8c70fef5b814e2ba273f58f23c2cfdc472f7c9c",
+  "manual_review_sha256": "5ac3d513a5956a698d3c85652a2b47239d16282efa7dd2078431ab8a0c8a17bc",
+  "manifest_sha256": "e03d3d15662fa70a24f7fe51df2465796375543cd435896324e8274e0187f04b",
+  "preflight_sha256": "30cb0d5c9024d874019ee7102b10eb8de34558319eef4c2da80903b711682c82",
+  "probe_ms": [
+    10,
+    20,
+    40,
+    80
+  ],
+  "unique_full_decodes": 3,
+  "samples": [
+    {
+      "sample_id": "028",
+      "features": [
+        {
+          "candidate_id": "candidate_000",
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27853760,
+          "duration_ms": 260.0,
+          "leading_anchor_margin_ms": 63.5,
+          "trailing_anchor_margin_ms": 196.5,
+          "window_peak_rms": 0.4542951454674178,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 0.003995223152416147,
+                "rms_over_window_peak_rms": 0.008794333798802801,
+                "peak": 0.015120170079171658,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.0013225286397908836
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 0.0001056015168210493,
+                "rms_over_window_peak_rms": 0.0002324513433054571,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.09433962264150944,
+                "high_band_energy_fraction": 0.06396427267786436
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.018436278043101408,
+                "rms_over_window_peak_rms": 0.040582159477254784,
+                "peak": 0.03808584436774254,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.0022140750627070035
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.006397558611583577,
+                "rms_over_window_peak_rms": 0.014082383832213793,
+                "peak": 0.010386493988335133,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.008836200912793316
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.02479674064563203,
+                "rms_over_window_peak_rms": 0.054582887123125694,
+                "peak": 0.09653793275356293,
+                "zero_crossing_rate": 0.02821316614420063,
+                "high_band_energy_fraction": 0.0003826562882345279
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 7.689925208373931e-05,
+                "rms_over_window_peak_rms": 0.0001692715690470757,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.21003134796238246,
+                "high_band_energy_fraction": 0.1296385467381381
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.0314941684756262,
+                "rms_over_window_peak_rms": 0.06932534672634967,
+                "peak": 0.08358953148126602,
+                "zero_crossing_rate": 0.03134796238244514,
+                "high_band_energy_fraction": 0.0011992832762168224
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.006011129682440231,
+                "rms_over_window_peak_rms": 0.013231771773073792,
+                "peak": 0.010855725035071373,
+                "zero_crossing_rate": 0.03134796238244514,
+                "high_band_energy_fraction": 0.004520331895180314
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.24715859254596903,
+                "rms_over_window_peak_rms": 0.5440485002138227,
+                "peak": 0.6349274516105652,
+                "zero_crossing_rate": 0.028169014084507043,
+                "high_band_energy_fraction": 2.8990374091382957e-06
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 5.4548485187823824e-05,
+                "rms_over_window_peak_rms": 0.00012007278909330997,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.38967136150234744,
+                "high_band_energy_fraction": 0.24821890272725666
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.0561186170928812,
+                "rms_over_window_peak_rms": 0.12352898254094605,
+                "peak": 0.244928777217865,
+                "zero_crossing_rate": 0.03442879499217527,
+                "high_band_energy_fraction": 0.014213727630664181
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.0044382379299819025,
+                "rms_over_window_peak_rms": 0.00976950331576945,
+                "peak": 0.010855725035071373,
+                "zero_crossing_rate": 0.03129890453834116,
+                "high_band_energy_fraction": 0.004298129667286991
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.3373587143257585,
+                "rms_over_window_peak_rms": 0.7425981054203318,
+                "peak": 0.671869158744812,
+                "zero_crossing_rate": 0.028146989835809225,
+                "high_band_energy_fraction": 2.5392676329156946e-06
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 3.857418665374925e-05,
+                "rms_over_window_peak_rms": 8.490996885749422e-05,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.38702111024237684,
+                "high_band_energy_fraction": 0.3010955202127157
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.2058873001661817,
+                "rms_over_window_peak_rms": 0.4532016294260578,
+                "peak": 0.6731740236282349,
+                "zero_crossing_rate": 0.0688037529319781,
+                "high_band_energy_fraction": 0.058221023566438594
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.0031384550908359274,
+                "rms_over_window_peak_rms": 0.006908405520395371,
+                "peak": 0.010855725035071373,
+                "zero_crossing_rate": 0.19155590304925724,
+                "high_band_energy_fraction": 0.004416129724911358
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.05
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "candidate_id": "candidate_001",
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27853920,
+          "duration_ms": 270.0,
+          "leading_anchor_margin_ms": 63.5,
+          "trailing_anchor_margin_ms": 206.5,
+          "window_peak_rms": 0.4542951454674178,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 0.003995223152416147,
+                "rms_over_window_peak_rms": 0.008794333798802801,
+                "peak": 0.015120170079171658,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.0013225286397908836
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 0.0001056015168210493,
+                "rms_over_window_peak_rms": 0.0002324513433054571,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.09433962264150944,
+                "high_band_energy_fraction": 0.06396427267786436
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.006397558611583577,
+                "rms_over_window_peak_rms": 0.014082383832213793,
+                "peak": 0.010386493988335133,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.008836200912793316
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.005598089310611326,
+                "rms_over_window_peak_rms": 0.012322582282607339,
+                "peak": 0.010855725035071373,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.003798750354775923
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.02479674064563203,
+                "rms_over_window_peak_rms": 0.054582887123125694,
+                "peak": 0.09653793275356293,
+                "zero_crossing_rate": 0.02821316614420063,
+                "high_band_energy_fraction": 0.0003826562882345279
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 7.689925208373931e-05,
+                "rms_over_window_peak_rms": 0.0001692715690470757,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.21003134796238246,
+                "high_band_energy_fraction": 0.1296385467381381
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.013799005476323109,
+                "rms_over_window_peak_rms": 0.030374538698020887,
+                "peak": 0.03808584436774254,
+                "zero_crossing_rate": 0.03134796238244514,
+                "high_band_energy_fraction": 0.004176672866632991
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.0043184754917697295,
+                "rms_over_window_peak_rms": 0.009505880780052166,
+                "peak": 0.010855725035071373,
+                "zero_crossing_rate": 0.03134796238244514,
+                "high_band_energy_fraction": 0.004482936865596519
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.24715859254596903,
+                "rms_over_window_peak_rms": 0.5440485002138227,
+                "peak": 0.6349274516105652,
+                "zero_crossing_rate": 0.028169014084507043,
+                "high_band_energy_fraction": 2.8990374091382957e-06
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 5.4548485187823824e-05,
+                "rms_over_window_peak_rms": 0.00012007278909330997,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.38967136150234744,
+                "high_band_energy_fraction": 0.24821890272725666
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.03079985928956569,
+                "rms_over_window_peak_rms": 0.06779702490079693,
+                "peak": 0.10196243971586227,
+                "zero_crossing_rate": 0.03129890453834116,
+                "high_band_energy_fraction": 0.005251480283774893
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.003076889873904625,
+                "rms_over_window_peak_rms": 0.006772887416040639,
+                "peak": 0.010855725035071373,
+                "zero_crossing_rate": 0.057902973395931145,
+                "high_band_energy_fraction": 0.004145096086349702
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.3373587143257585,
+                "rms_over_window_peak_rms": 0.7425981054203318,
+                "peak": 0.671869158744812,
+                "zero_crossing_rate": 0.028146989835809225,
+                "high_band_energy_fraction": 2.5392676329156946e-06
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 3.857418665374925e-05,
+                "rms_over_window_peak_rms": 8.490996885749422e-05,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.38702111024237684,
+                "high_band_energy_fraction": 0.3010955202127157
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.16148355982936713,
+                "rms_over_window_peak_rms": 0.35545957609390477,
+                "peak": 0.6551730632781982,
+                "zero_crossing_rate": 0.06411258795934324,
+                "high_band_energy_fraction": 0.053721450914142016
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.002175732677904151,
+                "rms_over_window_peak_rms": 0.004789249235022247,
+                "peak": 0.010855725035071373,
+                "zero_crossing_rate": 0.24863174354964818,
+                "high_band_energy_fraction": 0.005585672022750845
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.03
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "candidate_id": "candidate_002",
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27854080,
+          "duration_ms": 280.0,
+          "leading_anchor_margin_ms": 63.5,
+          "trailing_anchor_margin_ms": 216.5,
+          "window_peak_rms": 0.4542951454674178,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 0.003995223152416147,
+                "rms_over_window_peak_rms": 0.008794333798802801,
+                "peak": 0.015120170079171658,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.0013225286397908836
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 0.0001056015168210493,
+                "rms_over_window_peak_rms": 0.0002324513433054571,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.09433962264150944,
+                "high_band_energy_fraction": 0.06396427267786436
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.005598089310611326,
+                "rms_over_window_peak_rms": 0.012322582282607339,
+                "peak": 0.010855725035071373,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.003798750354775923
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.0024412818797612916,
+                "rms_over_window_peak_rms": 0.005373779368145111,
+                "peak": 0.005441876593977213,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.004271903379221525
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.02479674064563203,
+                "rms_over_window_peak_rms": 0.054582887123125694,
+                "peak": 0.09653793275356293,
+                "zero_crossing_rate": 0.02821316614420063,
+                "high_band_energy_fraction": 0.0003826562882345279
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 7.689925208373931e-05,
+                "rms_over_window_peak_rms": 0.0001692715690470757,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.21003134796238246,
+                "high_band_energy_fraction": 0.1296385467381381
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.006011129682440231,
+                "rms_over_window_peak_rms": 0.013231771773073792,
+                "peak": 0.010855725035071373,
+                "zero_crossing_rate": 0.03134796238244514,
+                "high_band_energy_fraction": 0.004520331895180314
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.001806164939075635,
+                "rms_over_window_peak_rms": 0.003975752233093527,
+                "peak": 0.005441876593977213,
+                "zero_crossing_rate": 0.03134796238244514,
+                "high_band_energy_fraction": 0.0041412955741870735
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.24715859254596903,
+                "rms_over_window_peak_rms": 0.5440485002138227,
+                "peak": 0.6349274516105652,
+                "zero_crossing_rate": 0.028169014084507043,
+                "high_band_energy_fraction": 2.8990374091382957e-06
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 5.4548485187823824e-05,
+                "rms_over_window_peak_rms": 0.00012007278909330997,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.38967136150234744,
+                "high_band_energy_fraction": 0.24821890272725666
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.022671748146429305,
+                "rms_over_window_peak_rms": 0.04990532778663674,
+                "peak": 0.08358953148126602,
+                "zero_crossing_rate": 0.03129890453834116,
+                "high_band_energy_fraction": 0.0023898664178606194
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.001277844354855068,
+                "rms_over_window_peak_rms": 0.0028128065369052366,
+                "peak": 0.005441876593977213,
+                "zero_crossing_rate": 0.11424100156494522,
+                "high_band_energy_fraction": 0.006406157661512387
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.3373587143257585,
+                "rms_over_window_peak_rms": 0.7425981054203318,
+                "peak": 0.671869158744812,
+                "zero_crossing_rate": 0.028146989835809225,
+                "high_band_energy_fraction": 2.5392676329156946e-06
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 3.857418665374925e-05,
+                "rms_over_window_peak_rms": 8.490996885749422e-05,
+                "peak": 0.00030117883579805493,
+                "zero_crossing_rate": 0.38702111024237684,
+                "high_band_energy_fraction": 0.3010955202127157
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.11090044715722408,
+                "rms_over_window_peak_rms": 0.24411541321472893,
+                "peak": 0.5512933135032654,
+                "zero_crossing_rate": 0.05629397967161845,
+                "high_band_energy_fraction": 0.030002279177173737
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.0009035998276501709,
+                "rms_over_window_peak_rms": 0.001989014931516536,
+                "peak": 0.005441876593977213,
+                "zero_crossing_rate": 0.2955433932759969,
+                "high_band_energy_fraction": 0.018097459536754408
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.01
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        }
+      ],
+      "nested_pairs": [
+        {
+          "inner": "candidate_000",
+          "outer": "candidate_001",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 10.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 160,
+            "rms": 0.006397558611583577,
+            "rms_over_window_peak_rms": 0.014082383832213793,
+            "peak": 0.010386493988335133,
+            "zero_crossing_rate": 0.031446540880503145,
+            "high_band_energy_fraction": 0.008836200912793316
+          }
+        },
+        {
+          "inner": "candidate_000",
+          "outer": "candidate_002",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 20.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 320,
+            "rms": 0.006011129682440231,
+            "rms_over_window_peak_rms": 0.013231771773073792,
+            "peak": 0.010855725035071373,
+            "zero_crossing_rate": 0.03134796238244514,
+            "high_band_energy_fraction": 0.004520331895180314
+          }
+        },
+        {
+          "inner": "candidate_001",
+          "outer": "candidate_002",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 10.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 160,
+            "rms": 0.005598089310611326,
+            "rms_over_window_peak_rms": 0.012322582282607339,
+            "peak": 0.010855725035071373,
+            "zero_crossing_rate": 0.031446540880503145,
+            "high_band_energy_fraction": 0.003798750354775923
+          }
+        }
+      ],
+      "labels": {
+        "candidate_000": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_001": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_002": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": "026",
+      "features": [
+        {
+          "candidate_id": "candidate_000",
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28301280,
+          "duration_ms": 280.0,
+          "leading_anchor_margin_ms": 71.125,
+          "trailing_anchor_margin_ms": 208.875,
+          "window_peak_rms": 0.4590124794625945,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 8.421127046388981e-05,
+                "rms_over_window_peak_rms": 0.0001834618321542874,
+                "peak": 0.0002942733990494162,
+                "zero_crossing_rate": 0.37735849056603776,
+                "high_band_energy_fraction": 0.2682806024146917
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 2.326058944456217e-05,
+                "rms_over_window_peak_rms": 5.0675287678006815e-05,
+                "peak": 6.443164602387697e-05,
+                "zero_crossing_rate": 0.2830188679245283,
+                "high_band_energy_fraction": 0.22694409451115136
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.01486718143293777,
+                "rms_over_window_peak_rms": 0.032389492874668815,
+                "peak": 0.039163410663604736,
+                "zero_crossing_rate": 0.03773584905660377,
+                "high_band_energy_fraction": 0.00012390284053334966
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.0040365232522407805,
+                "rms_over_window_peak_rms": 0.008793929212919629,
+                "peak": 0.007836631499230862,
+                "zero_crossing_rate": 0.018867924528301886,
+                "high_band_energy_fraction": 0.000514538742992991
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.01616521245988527,
+                "rms_over_window_peak_rms": 0.035217370296361614,
+                "peak": 0.05620069429278374,
+                "zero_crossing_rate": 0.2413793103448276,
+                "high_band_energy_fraction": 0.005530781136394484
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 1.6643376209397046e-05,
+                "rms_over_window_peak_rms": 3.625909306187684e-05,
+                "peak": 6.443164602387697e-05,
+                "zero_crossing_rate": 0.3448275862068966,
+                "high_band_energy_fraction": 0.22109970739083268
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.018913034512606675,
+                "rms_over_window_peak_rms": 0.0412037479563732,
+                "peak": 0.041283018887043,
+                "zero_crossing_rate": 0.034482758620689655,
+                "high_band_energy_fraction": 0.0001244944779388732
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.0029696451872277757,
+                "rms_over_window_peak_rms": 0.006469639323759989,
+                "peak": 0.007836631499230862,
+                "zero_crossing_rate": 0.06269592476489028,
+                "high_band_energy_fraction": 0.0017507589098756612
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.08999173689835362,
+                "rms_over_window_peak_rms": 0.19605509855356157,
+                "peak": 0.4069444239139557,
+                "zero_crossing_rate": 0.14710485133020346,
+                "high_band_energy_fraction": 0.0030779107274496956
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 1.1771724200020327e-05,
+                "rms_over_window_peak_rms": 2.5645760685640836e-05,
+                "peak": 6.443164602387697e-05,
+                "zero_crossing_rate": 0.3974960876369327,
+                "high_band_energy_fraction": 0.2472981406834961
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.04453408752713126,
+                "rms_over_window_peak_rms": 0.09702151797543972,
+                "peak": 0.17495210468769073,
+                "zero_crossing_rate": 0.0297339593114241,
+                "high_band_energy_fraction": 0.00030538948494906136
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.00210488343279844,
+                "rms_over_window_peak_rms": 0.004585678008717341,
+                "peak": 0.007836631499230862,
+                "zero_crossing_rate": 0.10172143974960876,
+                "high_band_energy_fraction": 0.005326907138984416
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.2722244410109107,
+                "rms_over_window_peak_rms": 0.5930654463460936,
+                "peak": 0.7660178542137146,
+                "zero_crossing_rate": 0.08913213448006255,
+                "high_band_energy_fraction": 0.0001298494054217796
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 8.32419793365668e-06,
+                "rms_over_window_peak_rms": 1.813501441922132e-05,
+                "peak": 6.443164602387697e-05,
+                "zero_crossing_rate": 0.43393275996872555,
+                "high_band_energy_fraction": 0.2653448876678837
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.17116574319791714,
+                "rms_over_window_peak_rms": 0.37289997735642316,
+                "peak": 0.6273619532585144,
+                "zero_crossing_rate": 0.03596559812353401,
+                "high_band_energy_fraction": 0.000368772037999713
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.0014892856956838683,
+                "rms_over_window_peak_rms": 0.003244542931441654,
+                "peak": 0.007836631499230862,
+                "zero_crossing_rate": 0.14073494917904614,
+                "high_band_energy_fraction": 0.021908267890687675
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.03
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "candidate_id": "candidate_001",
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28301440,
+          "duration_ms": 290.0,
+          "leading_anchor_margin_ms": 71.125,
+          "trailing_anchor_margin_ms": 218.875,
+          "window_peak_rms": 0.4590124794625945,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 8.421127046388981e-05,
+                "rms_over_window_peak_rms": 0.0001834618321542874,
+                "peak": 0.0002942733990494162,
+                "zero_crossing_rate": 0.37735849056603776,
+                "high_band_energy_fraction": 0.2682806024146917
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 2.326058944456217e-05,
+                "rms_over_window_peak_rms": 5.0675287678006815e-05,
+                "peak": 6.443164602387697e-05,
+                "zero_crossing_rate": 0.2830188679245283,
+                "high_band_energy_fraction": 0.22694409451115136
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.0040365232522407805,
+                "rms_over_window_peak_rms": 0.008793929212919629,
+                "peak": 0.007836631499230862,
+                "zero_crossing_rate": 0.018867924528301886,
+                "high_band_energy_fraction": 0.000514538742992991
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.0011593382207836032,
+                "rms_over_window_peak_rms": 0.0025257226603968164,
+                "peak": 0.002698876429349184,
+                "zero_crossing_rate": 0.1069182389937107,
+                "high_band_energy_fraction": 0.0031908294339788442
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.01616521245988527,
+                "rms_over_window_peak_rms": 0.035217370296361614,
+                "peak": 0.05620069429278374,
+                "zero_crossing_rate": 0.2413793103448276,
+                "high_band_energy_fraction": 0.005530781136394484
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 1.6643376209397046e-05,
+                "rms_over_window_peak_rms": 3.625909306187684e-05,
+                "peak": 6.443164602387697e-05,
+                "zero_crossing_rate": 0.3448275862068966,
+                "high_band_energy_fraction": 0.22109970739083268
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.010893268649165183,
+                "rms_over_window_peak_rms": 0.023731966202572254,
+                "peak": 0.039163410663604736,
+                "zero_crossing_rate": 0.02821316614420063,
+                "high_band_energy_fraction": 0.0005915855374190986
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.000833845045264169,
+                "rms_over_window_peak_rms": 0.0018166064814630384,
+                "peak": 0.002698876429349184,
+                "zero_crossing_rate": 0.10658307210031348,
+                "high_band_energy_fraction": 0.027803802250912335
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.08999173689835362,
+                "rms_over_window_peak_rms": 0.19605509855356157,
+                "peak": 0.4069444239139557,
+                "zero_crossing_rate": 0.14710485133020346,
+                "high_band_energy_fraction": 0.0030779107274496956
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 1.1771724200020327e-05,
+                "rms_over_window_peak_rms": 2.5645760685640836e-05,
+                "peak": 6.443164602387697e-05,
+                "zero_crossing_rate": 0.3974960876369327,
+                "high_band_energy_fraction": 0.2472981406834961
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.02418868351960777,
+                "rms_over_window_peak_rms": 0.052697224153747516,
+                "peak": 0.06354790925979614,
+                "zero_crossing_rate": 0.026604068857589983,
+                "high_band_energy_fraction": 0.00019423015893350187
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.000600221434793089,
+                "rms_over_window_peak_rms": 0.0013076364187218177,
+                "peak": 0.002698876429349184,
+                "zero_crossing_rate": 0.13771517996870108,
+                "high_band_energy_fraction": 0.05246200147039335
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.2722244410109107,
+                "rms_over_window_peak_rms": 0.5930654463460936,
+                "peak": 0.7660178542137146,
+                "zero_crossing_rate": 0.08913213448006255,
+                "high_band_energy_fraction": 0.0001298494054217796
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 8.32419793365668e-06,
+                "rms_over_window_peak_rms": 1.813501441922132e-05,
+                "peak": 6.443164602387697e-05,
+                "zero_crossing_rate": 0.43393275996872555,
+                "high_band_energy_fraction": 0.2653448876678837
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.12429022845434182,
+                "rms_over_window_peak_rms": 0.2707774494494335,
+                "peak": 0.5106732845306396,
+                "zero_crossing_rate": 0.033620015637216574,
+                "high_band_energy_fraction": 0.00033712675325249633
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.00042577905137575987,
+                "rms_over_window_peak_rms": 0.0009275979857328849,
+                "peak": 0.002698876429349184,
+                "zero_crossing_rate": 0.1673182173573104,
+                "high_band_energy_fraction": 0.06033439469369449
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.01
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "candidate_id": "candidate_002",
+          "start_sample": 28296960,
+          "end_sample_exclusive": 28301120,
+          "duration_ms": 260.0,
+          "leading_anchor_margin_ms": 61.125,
+          "trailing_anchor_margin_ms": 198.875,
+          "window_peak_rms": 0.4590124794625945,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 0.022860907598089508,
+                "rms_over_window_peak_rms": 0.04980454480203838,
+                "peak": 0.05620069429278374,
+                "zero_crossing_rate": 0.1069182389937107,
+                "high_band_energy_fraction": 0.002860281960440469
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 8.421127046388981e-05,
+                "rms_over_window_peak_rms": 0.0001834618321542874,
+                "peak": 0.0002942733990494162,
+                "zero_crossing_rate": 0.37735849056603776,
+                "high_band_energy_fraction": 0.2682806024146917
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.022234492690192256,
+                "rms_over_window_peak_rms": 0.048439843544611456,
+                "peak": 0.041283018887043,
+                "zero_crossing_rate": 0.031446540880503145,
+                "high_band_energy_fraction": 0.0003154034746501471
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.01486718143293777,
+                "rms_over_window_peak_rms": 0.032389492874668815,
+                "peak": 0.039163410663604736,
+                "zero_crossing_rate": 0.03773584905660377,
+                "high_band_energy_fraction": 0.00012390284053334966
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.02751441389958748,
+                "rms_over_window_peak_rms": 0.059942627119421624,
+                "peak": 0.06411077827215195,
+                "zero_crossing_rate": 0.09717868338557993,
+                "high_band_energy_fraction": 0.004681848780649115
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 6.17761810670216e-05,
+                "rms_over_window_peak_rms": 0.00013458497062944413,
+                "peak": 0.0002942733990494162,
+                "zero_crossing_rate": 0.329153605015674,
+                "high_band_energy_fraction": 0.3362605264925943
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.03242717254033419,
+                "rms_over_window_peak_rms": 0.07064551399190601,
+                "peak": 0.06354790925979614,
+                "zero_crossing_rate": 0.025078369905956112,
+                "high_band_energy_fraction": 0.00032025067465808396
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.010893268649165183,
+                "rms_over_window_peak_rms": 0.023731966202572254,
+                "peak": 0.039163410663604736,
+                "zero_crossing_rate": 0.02821316614420063,
+                "high_band_energy_fraction": 0.0005915855374190986
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.16959050098314077,
+                "rms_over_window_peak_rms": 0.3694681704116084,
+                "peak": 0.5623345971107483,
+                "zero_crossing_rate": 0.06103286384976526,
+                "high_band_energy_fraction": 0.00022681770793776294
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 4.3720032798024735e-05,
+                "rms_over_window_peak_rms": 9.524802647895662e-05,
+                "peak": 0.0002942733990494162,
+                "zero_crossing_rate": 0.38341158059467917,
+                "high_band_energy_fraction": 0.25474307873945184
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.06713670822078076,
+                "rms_over_window_peak_rms": 0.14626336150900188,
+                "peak": 0.22205060720443726,
+                "zero_crossing_rate": 0.03129890453834116,
+                "high_band_energy_fraction": 0.0003200947713510679
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.007725237841723601,
+                "rms_over_window_peak_rms": 0.016830125949447394,
+                "peak": 0.039163410663604736,
+                "zero_crossing_rate": 0.06729264475743349,
+                "high_band_energy_fraction": 0.0010305597789588962
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.30882337426813317,
+                "rms_over_window_peak_rms": 0.6727995165397231,
+                "peak": 0.796254575252533,
+                "zero_crossing_rate": 0.04691164972634871,
+                "high_band_energy_fraction": 0.00012611510647538354
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 3.091494513192351e-05,
+                "rms_over_window_peak_rms": 6.735099047441653e-05,
+                "peak": 0.0002942733990494162,
+                "zero_crossing_rate": 0.4143862392494136,
+                "high_band_energy_fraction": 0.21120476815709693
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.207555700344999,
+                "rms_over_window_peak_rms": 0.45217877428518366,
+                "peak": 0.6717780232429504,
+                "zero_crossing_rate": 0.03596559812353401,
+                "high_band_energy_fraction": 0.00040999605302068017
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.005463249671906501,
+                "rms_over_window_peak_rms": 0.011902181130898224,
+                "peak": 0.039163410663604736,
+                "zero_crossing_rate": 0.11962470680218922,
+                "high_band_energy_fraction": 0.003614670337257181
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.05
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        }
+      ],
+      "nested_pairs": [
+        {
+          "inner": "candidate_000",
+          "outer": "candidate_001",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 10.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 160,
+            "rms": 0.0040365232522407805,
+            "rms_over_window_peak_rms": 0.008793929212919629,
+            "peak": 0.007836631499230862,
+            "zero_crossing_rate": 0.018867924528301886,
+            "high_band_energy_fraction": 0.000514538742992991
+          }
+        },
+        {
+          "inner": "candidate_002",
+          "outer": "candidate_000",
+          "added_head_ms": 10.0,
+          "added_tail_ms": 10.0,
+          "added_head": {
+            "samples": 160,
+            "rms": 8.421127046388981e-05,
+            "rms_over_window_peak_rms": 0.0001834618321542874,
+            "peak": 0.0002942733990494162,
+            "zero_crossing_rate": 0.37735849056603776,
+            "high_band_energy_fraction": 0.2682806024146917
+          },
+          "added_tail": {
+            "samples": 160,
+            "rms": 0.01486718143293777,
+            "rms_over_window_peak_rms": 0.032389492874668815,
+            "peak": 0.039163410663604736,
+            "zero_crossing_rate": 0.03773584905660377,
+            "high_band_energy_fraction": 0.00012390284053334966
+          }
+        },
+        {
+          "inner": "candidate_002",
+          "outer": "candidate_001",
+          "added_head_ms": 10.0,
+          "added_tail_ms": 20.0,
+          "added_head": {
+            "samples": 160,
+            "rms": 8.421127046388981e-05,
+            "rms_over_window_peak_rms": 0.0001834618321542874,
+            "peak": 0.0002942733990494162,
+            "zero_crossing_rate": 0.37735849056603776,
+            "high_band_energy_fraction": 0.2682806024146917
+          },
+          "added_tail": {
+            "samples": 320,
+            "rms": 0.010893268649165183,
+            "rms_over_window_peak_rms": 0.023731966202572254,
+            "peak": 0.039163410663604736,
+            "zero_crossing_rate": 0.02821316614420063,
+            "high_band_energy_fraction": 0.0005915855374190986
+          }
+        }
+      ],
+      "labels": {
+        "candidate_000": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_001": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_002": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": "030",
+      "features": [
+        {
+          "candidate_id": "candidate_000",
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30549280,
+          "duration_ms": 120.0,
+          "leading_anchor_margin_ms": 19.3125,
+          "trailing_anchor_margin_ms": 100.6875,
+          "window_peak_rms": 0.3827139725286523,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 1.7721315150938798e-05,
+                "rms_over_window_peak_rms": 4.6304332799378187e-05,
+                "peak": 9.117528679780662e-05,
+                "zero_crossing_rate": 0.41509433962264153,
+                "high_band_energy_fraction": 0.1813422860344669
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 7.174502880930214e-08,
+                "rms_over_window_peak_rms": 1.87463834506149e-07,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.4339622641509434,
+                "high_band_energy_fraction": 0.20233508631011993
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.008400959113763267,
+                "rms_over_window_peak_rms": 0.021951012287993538,
+                "peak": 0.030213098973035812,
+                "zero_crossing_rate": 0.06289308176100629,
+                "high_band_energy_fraction": 0.002710876172400469
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.0009770656372826362,
+                "rms_over_window_peak_rms": 0.0025529918095934874,
+                "peak": 0.0027123247273266315,
+                "zero_crossing_rate": 0.012578616352201259,
+                "high_band_energy_fraction": 0.00041261898052139564
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.0376078319599411,
+                "rms_over_window_peak_rms": 0.09826615869668973,
+                "peak": 0.12843391299247742,
+                "zero_crossing_rate": 0.2852664576802508,
+                "high_band_energy_fraction": 0.026791378697661062
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 5.101404575720892e-08,
+                "rms_over_window_peak_rms": 1.3329548806423496e-07,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.4702194357366771,
+                "high_band_energy_fraction": 0.32705725643544004
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.025568280936735854,
+                "rms_over_window_peak_rms": 0.06680780627841242,
+                "peak": 0.0682155191898346,
+                "zero_crossing_rate": 0.03761755485893417,
+                "high_band_energy_fraction": 0.0012781368077999095
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.0006909061997279402,
+                "rms_over_window_peak_rms": 0.0018052808345695157,
+                "peak": 0.0027123247273266315,
+                "zero_crossing_rate": 0.21316614420062696,
+                "high_band_energy_fraction": 0.0006975941034250538
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.13352458099057204,
+                "rms_over_window_peak_rms": 0.3488887016806672,
+                "peak": 0.4264886677265167,
+                "zero_crossing_rate": 0.15805946791862285,
+                "high_band_energy_fraction": 0.01024848988804652
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 3.607237769306807e-08,
+                "rms_over_window_peak_rms": 9.425414351802238e-08,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.27386541471048514,
+                "high_band_energy_fraction": 0.25720773655585166
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.08778800673639878,
+                "rms_over_window_peak_rms": 0.22938281076170125,
+                "peak": 0.3488815128803253,
+                "zero_crossing_rate": 0.06259780907668232,
+                "high_band_energy_fraction": 0.01026768973602402
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.0004885602459516708,
+                "rms_over_window_peak_rms": 0.0012765675700933397,
+                "peak": 0.0027123247273266315,
+                "zero_crossing_rate": 0.3270735524256651,
+                "high_band_energy_fraction": 0.001133878814122753
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.23168600040693682,
+                "rms_over_window_peak_rms": 0.60537638298427,
+                "peak": 0.6533414125442505,
+                "zero_crossing_rate": 0.09695074276778734,
+                "high_band_energy_fraction": 0.005071624045847099
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 2.5507022880290784e-08,
+                "rms_over_window_peak_rms": 6.66477440365237e-08,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.13682564503518374,
+                "high_band_energy_fraction": 0.07189960212082293
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.22049345338033102,
+                "rms_over_window_peak_rms": 0.5761311820509076,
+                "peak": 0.6533414125442505,
+                "zero_crossing_rate": 0.04925723221266615,
+                "high_band_energy_fraction": 0.009459671655805127
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.04667667633457517,
+                "rms_over_window_peak_rms": 0.12196230000743094,
+                "peak": 0.34680622816085815,
+                "zero_crossing_rate": 0.37685691946833466,
+                "high_band_energy_fraction": 0.5611691080749811
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.03,
+            0.05
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "candidate_id": "candidate_001",
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30549440,
+          "duration_ms": 130.0,
+          "leading_anchor_margin_ms": 19.3125,
+          "trailing_anchor_margin_ms": 110.6875,
+          "window_peak_rms": 0.3827139725286523,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 1.7721315150938798e-05,
+                "rms_over_window_peak_rms": 4.6304332799378187e-05,
+                "peak": 9.117528679780662e-05,
+                "zero_crossing_rate": 0.41509433962264153,
+                "high_band_energy_fraction": 0.1813422860344669
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 7.174502880930214e-08,
+                "rms_over_window_peak_rms": 1.87463834506149e-07,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.4339622641509434,
+                "high_band_energy_fraction": 0.20233508631011993
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.0009770656372826362,
+                "rms_over_window_peak_rms": 0.0025529918095934874,
+                "peak": 0.0027123247273266315,
+                "zero_crossing_rate": 0.012578616352201259,
+                "high_band_energy_fraction": 0.00041261898052139564
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 6.744930428455786e-06,
+                "rms_over_window_peak_rms": 1.7623946112787453e-05,
+                "peak": 2.0983012291253544e-05,
+                "zero_crossing_rate": 0.41509433962264153,
+                "high_band_energy_fraction": 0.5539017071289684
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.0376078319599411,
+                "rms_over_window_peak_rms": 0.09826615869668973,
+                "peak": 0.12843391299247742,
+                "zero_crossing_rate": 0.2852664576802508,
+                "high_band_energy_fraction": 0.026791378697661062
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 5.101404575720892e-08,
+                "rms_over_window_peak_rms": 1.3329548806423496e-07,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.4702194357366771,
+                "high_band_energy_fraction": 0.32705725643544004
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.005980416845449848,
+                "rms_over_window_peak_rms": 0.015626335265306043,
+                "peak": 0.030213098973035812,
+                "zero_crossing_rate": 0.03761755485893417,
+                "high_band_energy_fraction": 0.0018316180308011742
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 5.305916262473558e-06,
+                "rms_over_window_peak_rms": 1.3863920952288525e-05,
+                "peak": 2.0983012291253544e-05,
+                "zero_crossing_rate": 0.47962382445141066,
+                "high_band_energy_fraction": 0.5544020512533387
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.13352458099057204,
+                "rms_over_window_peak_rms": 0.3488887016806672,
+                "peak": 0.4264886677265167,
+                "zero_crossing_rate": 0.15805946791862285,
+                "high_band_energy_fraction": 0.01024848988804652
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 3.607237769306807e-08,
+                "rms_over_window_peak_rms": 9.425414351802238e-08,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.27386541471048514,
+                "high_band_energy_fraction": 0.25720773655585166
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.033194269804574135,
+                "rms_over_window_peak_rms": 0.08673388532238396,
+                "peak": 0.1314128339290619,
+                "zero_crossing_rate": 0.03912363067292645,
+                "high_band_energy_fraction": 0.0009030091119271916
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.0023365007023512917,
+                "rms_over_window_peak_rms": 0.006105083352232109,
+                "peak": 0.02526896819472313,
+                "zero_crossing_rate": 0.37245696400625977,
+                "high_band_energy_fraction": 0.0020051768953923735
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.23168600040693682,
+                "rms_over_window_peak_rms": 0.60537638298427,
+                "peak": 0.6533414125442505,
+                "zero_crossing_rate": 0.09695074276778734,
+                "high_band_energy_fraction": 0.005071624045847099
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 2.5507022880290784e-08,
+                "rms_over_window_peak_rms": 6.66477440365237e-08,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.13682564503518374,
+                "high_band_energy_fraction": 0.07189960212082293
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.1993607665269034,
+                "rms_over_window_peak_rms": 0.5209132167547869,
+                "peak": 0.6533414125442505,
+                "zero_crossing_rate": 0.04691164972634871,
+                "high_band_energy_fraction": 0.01214146330370713
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.07442340455249888,
+                "rms_over_window_peak_rms": 0.19446220910297987,
+                "peak": 0.44926610589027405,
+                "zero_crossing_rate": 0.4519155590304926,
+                "high_band_energy_fraction": 0.6725476562190429
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.01
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "candidate_id": "candidate_002",
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30553280,
+          "duration_ms": 370.0,
+          "leading_anchor_margin_ms": 19.3125,
+          "trailing_anchor_margin_ms": 350.6875,
+          "window_peak_rms": 0.3827139725286523,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 1.7721315150938798e-05,
+                "rms_over_window_peak_rms": 4.6304332799378187e-05,
+                "peak": 9.117528679780662e-05,
+                "zero_crossing_rate": 0.41509433962264153,
+                "high_band_energy_fraction": 0.1813422860344669
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 7.174502880930214e-08,
+                "rms_over_window_peak_rms": 1.87463834506149e-07,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.4339622641509434,
+                "high_band_energy_fraction": 0.20233508631011993
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.014982651971127348,
+                "rms_over_window_peak_rms": 0.03914843211010713,
+                "peak": 0.041500937193632126,
+                "zero_crossing_rate": 0.018867924528301886,
+                "high_band_energy_fraction": 0.0003899774919485796
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.0018764492287574276,
+                "rms_over_window_peak_rms": 0.004903006849630883,
+                "peak": 0.008430813439190388,
+                "zero_crossing_rate": 0.0440251572327044,
+                "high_band_energy_fraction": 0.004266091313680409
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.0376078319599411,
+                "rms_over_window_peak_rms": 0.09826615869668973,
+                "peak": 0.12843391299247742,
+                "zero_crossing_rate": 0.2852664576802508,
+                "high_band_energy_fraction": 0.026791378697661062
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 5.101404575720892e-08,
+                "rms_over_window_peak_rms": 1.3329548806423496e-07,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.4702194357366771,
+                "high_band_energy_fraction": 0.32705725643544004
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.025804942196392188,
+                "rms_over_window_peak_rms": 0.06742618260288438,
+                "peak": 0.07522554695606232,
+                "zero_crossing_rate": 0.03134796238244514,
+                "high_band_energy_fraction": 0.00044461894653862984
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.0013269939067994654,
+                "rms_over_window_peak_rms": 0.0034673254755550336,
+                "peak": 0.008430813439190388,
+                "zero_crossing_rate": 0.1724137931034483,
+                "high_band_energy_fraction": 0.00339429061266566
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.13352458099057204,
+                "rms_over_window_peak_rms": 0.3488887016806672,
+                "peak": 0.4264886677265167,
+                "zero_crossing_rate": 0.15805946791862285,
+                "high_band_energy_fraction": 0.01024848988804652
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 3.607237769306807e-08,
+                "rms_over_window_peak_rms": 9.425414351802238e-08,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.27386541471048514,
+                "high_band_energy_fraction": 0.25720773655585166
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.07726451909312389,
+                "rms_over_window_peak_rms": 0.20188580673609818,
+                "peak": 0.29595720767974854,
+                "zero_crossing_rate": 0.03755868544600939,
+                "high_band_energy_fraction": 0.00025029206791854454
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.000938329441265209,
+                "rms_over_window_peak_rms": 0.002451777328811688,
+                "peak": 0.008430813439190388,
+                "zero_crossing_rate": 0.38341158059467917,
+                "high_band_energy_fraction": 0.003184318895448423
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.23168600040693682,
+                "rms_over_window_peak_rms": 0.60537638298427,
+                "peak": 0.6533414125442505,
+                "zero_crossing_rate": 0.09695074276778734,
+                "high_band_energy_fraction": 0.005071624045847099
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 2.5507022880290784e-08,
+                "rms_over_window_peak_rms": 6.66477440365237e-08,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.13682564503518374,
+                "high_band_energy_fraction": 0.07189960212082293
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.22917009569540747,
+                "rms_over_window_peak_rms": 0.5988025317739095,
+                "peak": 0.7193880677223206,
+                "zero_crossing_rate": 0.0437842064112588,
+                "high_band_energy_fraction": 0.002639900737996655
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.0006634991467222751,
+                "rms_over_window_peak_rms": 0.0017336684687481627,
+                "peak": 0.008430813439190388,
+                "zero_crossing_rate": 0.4104769351055512,
+                "high_band_energy_fraction": 0.0026392651988820398
+              }
+            }
+          },
+          "generation_method": "extend_after_1",
+          "source_thresholds": [
+            0.03,
+            0.05
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "candidate_id": "candidate_003",
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30553440,
+          "duration_ms": 380.0,
+          "leading_anchor_margin_ms": 19.3125,
+          "trailing_anchor_margin_ms": 360.6875,
+          "window_peak_rms": 0.3827139725286523,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 1.7721315150938798e-05,
+                "rms_over_window_peak_rms": 4.6304332799378187e-05,
+                "peak": 9.117528679780662e-05,
+                "zero_crossing_rate": 0.41509433962264153,
+                "high_band_energy_fraction": 0.1813422860344669
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 7.174502880930214e-08,
+                "rms_over_window_peak_rms": 1.87463834506149e-07,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.4339622641509434,
+                "high_band_energy_fraction": 0.20233508631011993
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.0018764492287574276,
+                "rms_over_window_peak_rms": 0.004903006849630883,
+                "peak": 0.008430813439190388,
+                "zero_crossing_rate": 0.0440251572327044,
+                "high_band_energy_fraction": 0.004266091313680409
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 2.7639632079171227e-05,
+                "rms_over_window_peak_rms": 7.22200757305822e-05,
+                "peak": 6.464045873144642e-05,
+                "zero_crossing_rate": 0.3018867924528302,
+                "high_band_energy_fraction": 0.07922187229222338
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.0376078319599411,
+                "rms_over_window_peak_rms": 0.09826615869668973,
+                "peak": 0.12843391299247742,
+                "zero_crossing_rate": 0.2852664576802508,
+                "high_band_energy_fraction": 0.026791378697661062
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 5.101404575720892e-08,
+                "rms_over_window_peak_rms": 1.3329548806423496e-07,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.4702194357366771,
+                "high_band_energy_fraction": 0.32705725643544004
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.01067709983553658,
+                "rms_over_window_peak_rms": 0.027898379996401167,
+                "peak": 0.041500937193632126,
+                "zero_crossing_rate": 0.03134796238244514,
+                "high_band_energy_fraction": 0.0004795239117188399
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 1.9713805557910686e-05,
+                "rms_over_window_peak_rms": 5.151054566327544e-05,
+                "peak": 6.464045873144642e-05,
+                "zero_crossing_rate": 0.4482758620689655,
+                "high_band_energy_fraction": 0.1265007227223051
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.13352458099057204,
+                "rms_over_window_peak_rms": 0.3488887016806672,
+                "peak": 0.4264886677265167,
+                "zero_crossing_rate": 0.15805946791862285,
+                "high_band_energy_fraction": 0.01024848988804652
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 3.607237769306807e-08,
+                "rms_over_window_peak_rms": 9.425414351802238e-08,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.27386541471048514,
+                "high_band_energy_fraction": 0.25720773655585166
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.04319190248323598,
+                "rms_over_window_peak_rms": 0.1128568737583846,
+                "peak": 0.18028903007507324,
+                "zero_crossing_rate": 0.03912363067292645,
+                "high_band_energy_fraction": 0.00032003242167714485
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 1.4028765046235035e-05,
+                "rms_over_window_peak_rms": 3.665600436154642e-05,
+                "peak": 6.464045873144642e-05,
+                "zero_crossing_rate": 0.48826291079812206,
+                "high_band_energy_fraction": 0.1558640111739996
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.23168600040693682,
+                "rms_over_window_peak_rms": 0.60537638298427,
+                "peak": 0.6533414125442505,
+                "zero_crossing_rate": 0.09695074276778734,
+                "high_band_energy_fraction": 0.005071624045847099
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 2.5507022880290784e-08,
+                "rms_over_window_peak_rms": 6.66477440365237e-08,
+                "peak": 4.4717418745676696e-07,
+                "zero_crossing_rate": 0.13682564503518374,
+                "high_band_energy_fraction": 0.07189960212082293
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.19228734572896683,
+                "rms_over_window_peak_rms": 0.5024309524381712,
+                "peak": 0.6720340251922607,
+                "zero_crossing_rate": 0.040656763096168884,
+                "high_band_energy_fraction": 0.0017915712231837363
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 9.919888514699782e-06,
+                "rms_over_window_peak_rms": 2.5919849356838202e-05,
+                "peak": 6.464045873144642e-05,
+                "zero_crossing_rate": 0.40500390930414387,
+                "high_band_energy_fraction": 0.14185620288709763
+              }
+            }
+          },
+          "generation_method": "extend_after_1",
+          "source_thresholds": [
+            0.01
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        }
+      ],
+      "nested_pairs": [
+        {
+          "inner": "candidate_000",
+          "outer": "candidate_001",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 10.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 160,
+            "rms": 0.0009770656372826362,
+            "rms_over_window_peak_rms": 0.0025529918095934874,
+            "peak": 0.0027123247273266315,
+            "zero_crossing_rate": 0.012578616352201259,
+            "high_band_energy_fraction": 0.00041261898052139564
+          }
+        },
+        {
+          "inner": "candidate_000",
+          "outer": "candidate_002",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 250.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 4000,
+            "rms": 0.19808657861784076,
+            "rms_over_window_peak_rms": 0.5175838689898128,
+            "peak": 0.7677887678146362,
+            "zero_crossing_rate": 0.24806201550387597,
+            "high_band_energy_fraction": 0.13250929378160148
+          }
+        },
+        {
+          "inner": "candidate_000",
+          "outer": "candidate_003",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 260.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 4160,
+            "rms": 0.19424021970970715,
+            "rms_over_window_peak_rms": 0.5075336508524395,
+            "peak": 0.7677887678146362,
+            "zero_crossing_rate": 0.24020197162779514,
+            "high_band_energy_fraction": 0.109840917158978
+          }
+        },
+        {
+          "inner": "candidate_001",
+          "outer": "candidate_002",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 240.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 3840,
+            "rms": 0.20217116933593157,
+            "rms_over_window_peak_rms": 0.5282565671698747,
+            "peak": 0.7677887678146362,
+            "zero_crossing_rate": 0.25787965616045844,
+            "high_band_energy_fraction": 0.11181531393286623
+          }
+        },
+        {
+          "inner": "candidate_001",
+          "outer": "candidate_003",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 250.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 4000,
+            "rms": 0.19808683773713975,
+            "rms_over_window_peak_rms": 0.5175845460471391,
+            "peak": 0.7677887678146362,
+            "zero_crossing_rate": 0.2493123280820205,
+            "high_band_energy_fraction": 0.09305650031946737
+          }
+        },
+        {
+          "inner": "candidate_002",
+          "outer": "candidate_003",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 10.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 160,
+            "rms": 0.0018764492287574276,
+            "rms_over_window_peak_rms": 0.004903006849630883,
+            "peak": 0.008430813439190388,
+            "zero_crossing_rate": 0.0440251572327044,
+            "high_band_energy_fraction": 0.004266091313680409
+          }
+        }
+      ],
+      "labels": {
+        "candidate_000": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_001": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_002": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_003": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": "103",
+      "features": [
+        {
+          "candidate_id": "candidate_000",
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973440,
+          "duration_ms": 1000.0,
+          "leading_anchor_margin_ms": 14.1875,
+          "trailing_anchor_margin_ms": 35.5,
+          "window_peak_rms": 0.42621740203172553,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 0.0004664923443229216,
+                "rms_over_window_peak_rms": 0.0010944938946631706,
+                "peak": 0.00255313771776855,
+                "zero_crossing_rate": 0.389937106918239,
+                "high_band_energy_fraction": 0.3527256294698174
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 1.0261886157306615e-06,
+                "rms_over_window_peak_rms": 2.4076647523985357e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.36477987421383645,
+                "high_band_energy_fraction": 0.4356521097890594
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.022418280976152356,
+                "rms_over_window_peak_rms": 0.052598230079971366,
+                "peak": 0.06777297705411911,
+                "zero_crossing_rate": 0.6037735849056604,
+                "high_band_energy_fraction": 0.7981295995389773
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.016960862619750425,
+                "rms_over_window_peak_rms": 0.03979392333325691,
+                "peak": 0.049598220735788345,
+                "zero_crossing_rate": 0.5660377358490566,
+                "high_band_energy_fraction": 0.754627408923153
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.033333202249507955,
+                "rms_over_window_peak_rms": 0.07820704197109905,
+                "peak": 0.28591805696487427,
+                "zero_crossing_rate": 0.3761755485893417,
+                "high_band_energy_fraction": 0.12764761244371675
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 7.256326152763798e-07,
+                "rms_over_window_peak_rms": 1.7024941070387531e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.3887147335423197,
+                "high_band_energy_fraction": 0.36619984500156055
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.024927797454041993,
+                "rms_over_window_peak_rms": 0.058486109049546715,
+                "peak": 0.08743158727884293,
+                "zero_crossing_rate": 0.6614420062695925,
+                "high_band_energy_fraction": 0.8683124015205015
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.01600521896559545,
+                "rms_over_window_peak_rms": 0.037551772614868736,
+                "peak": 0.049598220735788345,
+                "zero_crossing_rate": 0.5924764890282131,
+                "high_band_energy_fraction": 0.6974755599928729
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.1823533473689495,
+                "rms_over_window_peak_rms": 0.42784115922928934,
+                "peak": 0.63990718126297,
+                "zero_crossing_rate": 0.21752738654147105,
+                "high_band_energy_fraction": 0.012709861782590847
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 5.131010435264555e-07,
+                "rms_over_window_peak_rms": 1.2038481795453833e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.3615023474178404,
+                "high_band_energy_fraction": 0.18770667464144572
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.028884094441635793,
+                "rms_over_window_peak_rms": 0.06776845408927204,
+                "peak": 0.09257244318723679,
+                "zero_crossing_rate": 0.596244131455399,
+                "high_band_energy_fraction": 0.7150786413321465
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.013856814770871572,
+                "rms_over_window_peak_rms": 0.03251114268168745,
+                "peak": 0.049598220735788345,
+                "zero_crossing_rate": 0.5978090766823161,
+                "high_band_energy_fraction": 0.7113302343151781
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.24471614950997136,
+                "rms_over_window_peak_rms": 0.5741580431569424,
+                "peak": 0.63990718126297,
+                "zero_crossing_rate": 0.1485535574667709,
+                "high_band_energy_fraction": 0.01400970867090411
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 3.6281722731145064e-07,
+                "rms_over_window_peak_rms": 8.51249211275621e-07,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.18060985144644254,
+                "high_band_energy_fraction": 0.043711112883031006
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.10584411913943968,
+                "rms_over_window_peak_rms": 0.24833364061367247,
+                "peak": 0.41170862317085266,
+                "zero_crossing_rate": 0.3752931978107897,
+                "high_band_energy_fraction": 0.17955254048042515
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.010457293992527554,
+                "rms_over_window_peak_rms": 0.024535117390043038,
+                "peak": 0.049598220735788345,
+                "zero_crossing_rate": 0.5910867865519938,
+                "high_band_energy_fraction": 0.6999918474640836
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.05
+          ],
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": false
+        },
+        {
+          "candidate_id": "candidate_001",
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973920,
+          "duration_ms": 1030.0,
+          "leading_anchor_margin_ms": 14.1875,
+          "trailing_anchor_margin_ms": 65.5,
+          "window_peak_rms": 0.42621740203172553,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 0.0004664923443229216,
+                "rms_over_window_peak_rms": 0.0010944938946631706,
+                "peak": 0.00255313771776855,
+                "zero_crossing_rate": 0.389937106918239,
+                "high_band_energy_fraction": 0.3527256294698174
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 1.0261886157306615e-06,
+                "rms_over_window_peak_rms": 2.4076647523985357e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.36477987421383645,
+                "high_band_energy_fraction": 0.4356521097890594
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.013399376720507696,
+                "rms_over_window_peak_rms": 0.03143789215699436,
+                "peak": 0.04144049063324928,
+                "zero_crossing_rate": 0.6477987421383647,
+                "high_band_energy_fraction": 0.7318960289988247
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.0087274221626768,
+                "rms_over_window_peak_rms": 0.02047645666524703,
+                "peak": 0.02857181616127491,
+                "zero_crossing_rate": 0.559748427672956,
+                "high_band_energy_fraction": 0.5361145198396446
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.033333202249507955,
+                "rms_over_window_peak_rms": 0.07820704197109905,
+                "peak": 0.28591805696487427,
+                "zero_crossing_rate": 0.3761755485893417,
+                "high_band_energy_fraction": 0.12764761244371675
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 7.256326152763798e-07,
+                "rms_over_window_peak_rms": 1.7024941070387531e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.3887147335423197,
+                "high_band_energy_fraction": 0.36619984500156055
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.014216302331572526,
+                "rms_over_window_peak_rms": 0.03335457976095104,
+                "peak": 0.04514097422361374,
+                "zero_crossing_rate": 0.6300940438871473,
+                "high_band_energy_fraction": 0.7012273385737161
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.008384687862238548,
+                "rms_over_window_peak_rms": 0.019672326428413715,
+                "peak": 0.02857181616127491,
+                "zero_crossing_rate": 0.5987460815047022,
+                "high_band_energy_fraction": 0.7256201836374219
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.1823533473689495,
+                "rms_over_window_peak_rms": 0.42784115922928934,
+                "peak": 0.63990718126297,
+                "zero_crossing_rate": 0.21752738654147105,
+                "high_band_energy_fraction": 0.012709861782590847
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 5.131010435264555e-07,
+                "rms_over_window_peak_rms": 1.2038481795453833e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.3615023474178404,
+                "high_band_energy_fraction": 0.18770667464144572
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.01728045635028999,
+                "rms_over_window_peak_rms": 0.04054376069094363,
+                "peak": 0.06777297705411911,
+                "zero_crossing_rate": 0.6071987480438185,
+                "high_band_energy_fraction": 0.6976238214512983
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.006632664390957917,
+                "rms_over_window_peak_rms": 0.015561693068703501,
+                "peak": 0.02857181616127491,
+                "zero_crossing_rate": 0.594679186228482,
+                "high_band_energy_fraction": 0.762983863195956
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.24471614950997136,
+                "rms_over_window_peak_rms": 0.5741580431569424,
+                "peak": 0.63990718126297,
+                "zero_crossing_rate": 0.1485535574667709,
+                "high_band_energy_fraction": 0.01400970867090411
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 3.6281722731145064e-07,
+                "rms_over_window_peak_rms": 8.51249211275621e-07,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.18060985144644254,
+                "high_band_energy_fraction": 0.043711112883031006
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.026972818926708497,
+                "rms_over_window_peak_rms": 0.06328418032237167,
+                "peak": 0.1315019577741623,
+                "zero_crossing_rate": 0.5777951524628616,
+                "high_band_energy_fraction": 0.754672382009714
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.004918064016829693,
+                "rms_over_window_peak_rms": 0.011538862546169844,
+                "peak": 0.02857181616127491,
+                "zero_crossing_rate": 0.5152462861610634,
+                "high_band_energy_fraction": 0.6767852487429363
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.03
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "candidate_id": "candidate_002",
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3974400,
+          "duration_ms": 1060.0,
+          "leading_anchor_margin_ms": 14.1875,
+          "trailing_anchor_margin_ms": 95.5,
+          "window_peak_rms": 0.42621740203172553,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 0.0004664923443229216,
+                "rms_over_window_peak_rms": 0.0010944938946631706,
+                "peak": 0.00255313771776855,
+                "zero_crossing_rate": 0.389937106918239,
+                "high_band_energy_fraction": 0.3527256294698174
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 1.0261886157306615e-06,
+                "rms_over_window_peak_rms": 2.4076647523985357e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.36477987421383645,
+                "high_band_energy_fraction": 0.4356521097890594
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.005016502342763558,
+                "rms_over_window_peak_rms": 0.01176982056305189,
+                "peak": 0.013362444937229156,
+                "zero_crossing_rate": 0.6792452830188679,
+                "high_band_energy_fraction": 0.8273869437874267
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.003193379220047552,
+                "rms_over_window_peak_rms": 0.007492371744619316,
+                "peak": 0.008655897341668606,
+                "zero_crossing_rate": 0.5031446540880503,
+                "high_band_energy_fraction": 0.6721127602365037
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.033333202249507955,
+                "rms_over_window_peak_rms": 0.07820704197109905,
+                "peak": 0.28591805696487427,
+                "zero_crossing_rate": 0.3761755485893417,
+                "high_band_energy_fraction": 0.12764761244371675
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 7.256326152763798e-07,
+                "rms_over_window_peak_rms": 1.7024941070387531e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.3887147335423197,
+                "high_band_energy_fraction": 0.36619984500156055
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.006693406428856347,
+                "rms_over_window_peak_rms": 0.015704207282362728,
+                "peak": 0.022001013159751892,
+                "zero_crossing_rate": 0.6614420062695925,
+                "high_band_energy_fraction": 0.7303116603572988
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.0029318372694040872,
+                "rms_over_window_peak_rms": 0.006878736662154999,
+                "peak": 0.008656791411340237,
+                "zero_crossing_rate": 0.5109717868338558,
+                "high_band_energy_fraction": 0.5550882713660924
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.1823533473689495,
+                "rms_over_window_peak_rms": 0.42784115922928934,
+                "peak": 0.63990718126297,
+                "zero_crossing_rate": 0.21752738654147105,
+                "high_band_energy_fraction": 0.012709861782590847
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 5.131010435264555e-07,
+                "rms_over_window_peak_rms": 1.2038481795453833e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.3615023474178404,
+                "high_band_energy_fraction": 0.18770667464144572
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.009291320860719652,
+                "rms_over_window_peak_rms": 0.021799487342443264,
+                "peak": 0.04144049063324928,
+                "zero_crossing_rate": 0.6322378716744914,
+                "high_band_energy_fraction": 0.6953056079769618
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.002494812572625531,
+                "rms_over_window_peak_rms": 0.005853380365825207,
+                "peak": 0.008656791411340237,
+                "zero_crossing_rate": 0.48513302034428796,
+                "high_band_energy_fraction": 0.5277999479866481
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.24471614950997136,
+                "rms_over_window_peak_rms": 0.5741580431569424,
+                "peak": 0.63990718126297,
+                "zero_crossing_rate": 0.1485535574667709,
+                "high_band_energy_fraction": 0.01400970867090411
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 3.6281722731145064e-07,
+                "rms_over_window_peak_rms": 8.51249211275621e-07,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.18060985144644254,
+                "high_band_energy_fraction": 0.043711112883031006
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.016203544417195324,
+                "rms_over_window_peak_rms": 0.03801708785224403,
+                "peak": 0.08743158727884293,
+                "zero_crossing_rate": 0.6286161063330727,
+                "high_band_energy_fraction": 0.7008289264111788
+              },
+              "tail_outside": {
+                "samples": 1280,
+                "rms": 0.0029364726743013833,
+                "rms_over_window_peak_rms": 0.006889612344084455,
+                "peak": 0.013519170694053173,
+                "zero_crossing_rate": 0.3713838936669273,
+                "high_band_energy_fraction": 0.24600621426354458
+              }
+            }
+          },
+          "generation_method": "base",
+          "source_thresholds": [
+            0.01
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "candidate_id": "candidate_003",
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3980000,
+          "duration_ms": 1410.0,
+          "leading_anchor_margin_ms": 14.1875,
+          "trailing_anchor_margin_ms": 445.5,
+          "window_peak_rms": 0.42621740203172553,
+          "boundary_probes": {
+            "10": {
+              "head_inside": {
+                "samples": 160,
+                "rms": 0.0004664923443229216,
+                "rms_over_window_peak_rms": 0.0010944938946631706,
+                "peak": 0.00255313771776855,
+                "zero_crossing_rate": 0.389937106918239,
+                "high_band_energy_fraction": 0.3527256294698174
+              },
+              "head_outside": {
+                "samples": 160,
+                "rms": 1.0261886157306615e-06,
+                "rms_over_window_peak_rms": 2.4076647523985357e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.36477987421383645,
+                "high_band_energy_fraction": 0.4356521097890594
+              },
+              "tail_inside": {
+                "samples": 160,
+                "rms": 0.0041476342597553065,
+                "rms_over_window_peak_rms": 0.009731264467344711,
+                "peak": 0.009810221381485462,
+                "zero_crossing_rate": 0.31446540880503143,
+                "high_band_energy_fraction": 0.1461575623327842
+              },
+              "tail_outside": {
+                "samples": 160,
+                "rms": 0.0037628459100964846,
+                "rms_over_window_peak_rms": 0.008828466158724315,
+                "peak": 0.014194298535585403,
+                "zero_crossing_rate": 0.37735849056603776,
+                "high_band_energy_fraction": 0.2327383301707252
+              }
+            },
+            "20": {
+              "head_inside": {
+                "samples": 320,
+                "rms": 0.033333202249507955,
+                "rms_over_window_peak_rms": 0.07820704197109905,
+                "peak": 0.28591805696487427,
+                "zero_crossing_rate": 0.3761755485893417,
+                "high_band_energy_fraction": 0.12764761244371675
+              },
+              "head_outside": {
+                "samples": 320,
+                "rms": 7.256326152763798e-07,
+                "rms_over_window_peak_rms": 1.7024941070387531e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.3887147335423197,
+                "high_band_energy_fraction": 0.36619984500156055
+              },
+              "tail_inside": {
+                "samples": 320,
+                "rms": 0.00505860011183017,
+                "rms_over_window_peak_rms": 0.011868591211237388,
+                "peak": 0.014198600314557552,
+                "zero_crossing_rate": 0.31347962382445144,
+                "high_band_energy_fraction": 0.18030851060559758
+              },
+              "tail_outside": {
+                "samples": 320,
+                "rms": 0.0037126267819326004,
+                "rms_over_window_peak_rms": 0.008710641011453236,
+                "peak": 0.014194298535585403,
+                "zero_crossing_rate": 0.3573667711598746,
+                "high_band_energy_fraction": 0.12979159159432996
+              }
+            },
+            "40": {
+              "head_inside": {
+                "samples": 640,
+                "rms": 0.1823533473689495,
+                "rms_over_window_peak_rms": 0.42784115922928934,
+                "peak": 0.63990718126297,
+                "zero_crossing_rate": 0.21752738654147105,
+                "high_band_energy_fraction": 0.012709861782590847
+              },
+              "head_outside": {
+                "samples": 640,
+                "rms": 5.131010435264555e-07,
+                "rms_over_window_peak_rms": 1.2038481795453833e-06,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.3615023474178404,
+                "high_band_energy_fraction": 0.18770667464144572
+              },
+              "tail_inside": {
+                "samples": 640,
+                "rms": 0.005667347672121299,
+                "rms_over_window_peak_rms": 0.013296847207799951,
+                "peak": 0.022047853097319603,
+                "zero_crossing_rate": 0.3395931142410016,
+                "high_band_energy_fraction": 0.19865545688956798
+              },
+              "tail_outside": {
+                "samples": 640,
+                "rms": 0.003325196035131558,
+                "rms_over_window_peak_rms": 0.00780164305652646,
+                "peak": 0.014194298535585403,
+                "zero_crossing_rate": 0.325508607198748,
+                "high_band_energy_fraction": 0.12489671931840451
+              }
+            },
+            "80": {
+              "head_inside": {
+                "samples": 1280,
+                "rms": 0.24471614950997136,
+                "rms_over_window_peak_rms": 0.5741580431569424,
+                "peak": 0.63990718126297,
+                "zero_crossing_rate": 0.1485535574667709,
+                "high_band_energy_fraction": 0.01400970867090411
+              },
+              "head_outside": {
+                "samples": 1280,
+                "rms": 3.6281722731145064e-07,
+                "rms_over_window_peak_rms": 8.51249211275621e-07,
+                "peak": 4.925814209855162e-06,
+                "zero_crossing_rate": 0.18060985144644254,
+                "high_band_energy_fraction": 0.043711112883031006
+              },
+              "tail_inside": {
+                "samples": 1280,
+                "rms": 0.006808338929059345,
+                "rms_over_window_peak_rms": 0.015973864268809385,
+                "peak": 0.026848211884498596,
+                "zero_crossing_rate": 0.3338545738858483,
+                "high_band_energy_fraction": 0.2176229848565435
+              },
+              "tail_outside": null
+            }
+          },
+          "generation_method": "extend_after_1",
+          "source_thresholds": [
+            0.01
+          ],
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        }
+      ],
+      "nested_pairs": [
+        {
+          "inner": "candidate_000",
+          "outer": "candidate_001",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 30.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 480,
+            "rms": 0.015186368501295235,
+            "rms_over_window_peak_rms": 0.035630568880819266,
+            "peak": 0.049598220735788345,
+            "zero_crossing_rate": 0.6096033402922756,
+            "high_band_energy_fraction": 0.7177191490654612
+          }
+        },
+        {
+          "inner": "candidate_000",
+          "outer": "candidate_002",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 60.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 960,
+            "rms": 0.011955811987067832,
+            "rms_over_window_peak_rms": 0.028050971006993046,
+            "peak": 0.049598220735788345,
+            "zero_crossing_rate": 0.6183524504692388,
+            "high_band_energy_fraction": 0.6902318359849785
+          }
+        },
+        {
+          "inner": "candidate_000",
+          "outer": "candidate_003",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 410.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 6560,
+            "rms": 0.008044154293179083,
+            "rms_over_window_peak_rms": 0.01887335959262479,
+            "peak": 0.049598220735788345,
+            "zero_crossing_rate": 0.3781064186613813,
+            "high_band_energy_fraction": 0.1333986887913316
+          }
+        },
+        {
+          "inner": "candidate_001",
+          "outer": "candidate_002",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 30.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 480,
+            "rms": 0.00743351143693865,
+            "rms_over_window_peak_rms": 0.017440656813879542,
+            "peak": 0.02857181616127491,
+            "zero_crossing_rate": 0.6263048016701461,
+            "high_band_energy_fraction": 0.7669038661931582
+          }
+        },
+        {
+          "inner": "candidate_001",
+          "outer": "candidate_003",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 380.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 6080,
+            "rms": 0.007183987650213445,
+            "rms_over_window_peak_rms": 0.016855218993800502,
+            "peak": 0.02870800904929638,
+            "zero_crossing_rate": 0.35976311893403523,
+            "high_band_energy_fraction": 0.13670759932034077
+          }
+        },
+        {
+          "inner": "candidate_002",
+          "outer": "candidate_003",
+          "added_head_ms": 0.0,
+          "added_tail_ms": 350.0,
+          "added_head": null,
+          "added_tail": {
+            "samples": 5600,
+            "rms": 0.007162195410368529,
+            "rms_over_window_peak_rms": 0.016804089594247514,
+            "peak": 0.02870800904929638,
+            "zero_crossing_rate": 0.337024468655117,
+            "high_band_energy_fraction": 0.1433704251746717
+          }
+        }
+      ],
+      "labels": {
+        "candidate_000": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "notes": "す发音差一点点"
+        },
+        "candidate_001": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_002": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_003": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        }
+      }
+    }
+  ]
+}

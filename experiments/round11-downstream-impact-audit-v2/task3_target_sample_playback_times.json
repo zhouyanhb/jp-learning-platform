@@ -1,0 +1,51 @@
+{
+  "task": "Extract specific playback times for 5 target samples",
+  "samples": {
+    "sample_026": {
+      "folder": "2012年07月N2听力",
+      "description": "Two numbers merged into 22",
+      "output_file_exists": true,
+      "playback_times": []
+    },
+    "sample_030": {
+      "folder": "2015年12月N2听力",
+      "description": "Two standalone \"1\" numbers",
+      "output_file_exists": true,
+      "playback_times": []
+    },
+    "sample_031": {
+      "folder": "2012年12月N2听力",
+      "description": "Text after number decision",
+      "output_file_exists": true,
+      "playback_times": [
+        {
+          "type": "subtitle",
+          "index": 379,
+          "start_seconds": 2217.849,
+          "end_seconds": 2221.229,
+          "text": "1今休むのは難しいよね？"
+        }
+      ]
+    },
+    "sample_032": {
+      "folder": "2013年07月N2听力",
+      "description": "Sample 032 (need to find specific details)",
+      "output_file_exists": true,
+      "playback_times": []
+    },
+    "sample_038": {
+      "folder": "2012年12月N2听力",
+      "description": "Text after number decision",
+      "output_file_exists": true,
+      "playback_times": [
+        {
+          "type": "subtitle",
+          "index": 396,
+          "start_seconds": 2330.993,
+          "end_seconds": 2334.75,
+          "text": "3ようやく雨、弱まってきたんですね。"
+        }
+      ]
+    }
+  }
+}

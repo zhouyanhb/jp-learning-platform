@@ -1,0 +1,317 @@
+{
+  "sample_030_stages_06_to_11": {},
+  "target_time_ranges": [
+    [
+      1909.229,
+      1909.251
+    ],
+    [
+      1909.44,
+      1918.19
+    ]
+  ],
+  "stage_data": {
+    "06_word_normalization": {
+      "status": "found",
+      "segments_count": 460,
+      "found_words": [
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 272,
+          "sentence_index": null,
+          "word_index": 0,
+          "text": "1",
+          "start_seconds": 1909.229,
+          "end_seconds": 1909.251,
+          "matches_target": "1909.229-1909.251",
+          "confidence": 0.0
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 0,
+          "text": "1",
+          "start_seconds": 1909.44,
+          "end_seconds": 1910.621,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.983
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 1,
+          "text": "ヨ",
+          "start_seconds": 1910.621,
+          "end_seconds": 1910.761,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.86
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 2,
+          "text": "ー",
+          "start_seconds": 1910.761,
+          "end_seconds": 1910.882,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.833
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 3,
+          "text": "グ",
+          "start_seconds": 1910.882,
+          "end_seconds": 1910.982,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.802
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 4,
+          "text": "ル",
+          "start_seconds": 1910.982,
+          "end_seconds": 1911.122,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.882
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 5,
+          "text": "ト",
+          "start_seconds": 1911.122,
+          "end_seconds": 1911.262,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.857
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 6,
+          "text": "の",
+          "start_seconds": 1911.262,
+          "end_seconds": 1911.562,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.938
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 7,
+          "text": "味",
+          "start_seconds": 1911.562,
+          "end_seconds": 1911.683,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.947
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 8,
+          "text": "の",
+          "start_seconds": 1911.683,
+          "end_seconds": 1911.843,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 1.0
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 9,
+          "text": "評",
+          "start_seconds": 1911.843,
+          "end_seconds": 1912.103,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.926
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 10,
+          "text": "判",
+          "start_seconds": 1912.103,
+          "end_seconds": 1912.443,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.994
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 0,
+          "text": "2",
+          "start_seconds": 1915.447,
+          "end_seconds": 1916.648,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.983
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 1,
+          "text": "ヨ",
+          "start_seconds": 1916.648,
+          "end_seconds": 1916.788,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.866
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 2,
+          "text": "ー",
+          "start_seconds": 1916.788,
+          "end_seconds": 1916.928,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.857
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 3,
+          "text": "グ",
+          "start_seconds": 1916.928,
+          "end_seconds": 1917.009,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.752
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 4,
+          "text": "ル",
+          "start_seconds": 1917.009,
+          "end_seconds": 1917.169,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.875
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 5,
+          "text": "ト",
+          "start_seconds": 1917.169,
+          "end_seconds": 1917.289,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.834
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 6,
+          "text": "の",
+          "start_seconds": 1917.289,
+          "end_seconds": 1917.449,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 1.0
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 7,
+          "text": "蓋",
+          "start_seconds": 1917.449,
+          "end_seconds": 1917.729,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.995
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 8,
+          "text": "の",
+          "start_seconds": 1917.729,
+          "end_seconds": 1917.91,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 1.0
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 9,
+          "text": "改",
+          "start_seconds": 1917.91,
+          "end_seconds": 1918.17,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.923
+        },
+        {
+          "stage": "06_word_normalization",
+          "segment_position": 273,
+          "sentence_index": null,
+          "word_index": 10,
+          "text": "良",
+          "start_seconds": 1918.17,
+          "end_seconds": 1918.19,
+          "matches_target": "1909.44-1918.19",
+          "confidence": 0.0
+        }
+      ],
+      "found_count": 23
+    },
+    "07_build": {
+      "status": "found",
+      "segments_count": 0,
+      "found_words": [],
+      "found_count": 0
+    },
+    "07a_subtitle_display_normalization": {
+      "status": "found",
+      "segments_count": 0,
+      "found_words": [],
+      "found_count": 0
+    },
+    "08_merge": {
+      "status": "found",
+      "segments_count": 0,
+      "found_words": [],
+      "found_count": 0
+    },
+    "09_readability": {
+      "status": "found",
+      "segments_count": 0,
+      "found_words": [],
+      "found_count": 0
+    },
+    "09a_reviewed_subtitle_timing": {
+      "status": "found",
+      "segments_count": 0,
+      "found_words": [],
+      "found_count": 0
+    },
+    "10_validate": {
+      "status": "found",
+      "segments_count": 0,
+      "found_words": [],
+      "found_count": 0
+    },
+    "11_write": {
+      "status": "found",
+      "segments_count": 0,
+      "found_words": [],
+      "found_count": 0
+    }
+  }
+}

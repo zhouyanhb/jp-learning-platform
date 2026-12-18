@@ -1,0 +1,432 @@
+{
+  "schema": "round28d_pilot_audio_v1",
+  "scope": "round28f_recording_disjoint_fixed_span_stress_not_production_generator",
+  "pool_sha256": "182e645b5b1a89e188ff9486e763c7cc6ba6ceee42ee0bd63f7d1c4b4574183d",
+  "plan_sha256": "0d1020d0dc7548b8d17dc2a340190659f0785fff63f9ba54686227e502715e47",
+  "sample_rate": 16000,
+  "recordings": [
+    {
+      "path": "/Users/vicky/code/language/jp-learning-platform/input/source/2021年12月N2听力.mp3",
+      "current_source_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "full_pcm_sha256": "c0ce1103bb2a50a222366656ac7de6941c08af8260b9ab21d6c2af598f65d49a",
+      "total_samples": 46147710
+    },
+    {
+      "path": "/Users/vicky/code/language/jp-learning-platform/input/source/2024年07月N2听力.mp3",
+      "current_source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "full_pcm_sha256": "be17f68c40e3af8195725e17e949dc39fc990589419c46c8ff4afcf0745c8448",
+      "total_samples": 46169600
+    },
+    {
+      "path": "/Users/vicky/code/language/jp-learning-platform/input/source/2010年07月N2听力.mp3",
+      "current_source_sha256": "1c091d4fdcb55347e937a1c7fb1cf5cae951cb9e5df0646a02097ee97f04954b",
+      "full_pcm_sha256": "6f247971fd3bcbeec52ee8f1d69ee2270dc7119fd132d590e8e9f5a78cfd1de9",
+      "total_samples": 42288216
+    },
+    {
+      "path": "/Users/vicky/code/language/jp-learning-platform/input/source/2012年07月N2听力.mp3",
+      "current_source_sha256": "b746823f07a7967a9b486eec096bcabeb044c51215efba1d9a148ece03a06ac0",
+      "full_pcm_sha256": "cdb1565e88fc7b3a261c3ef825fad0a5d298e36238f9ff2bf6be6b8c60fbb323",
+      "total_samples": 41013528
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": 3,
+      "stable_id": "2021年12月N2听力_nov13_bc43dc41_64_65",
+      "recording": "2021年12月N2听力",
+      "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2021年12月N2听力.mp3",
+      "current_source_sha256": "dbc2f3a06f279b205b2ca0d49ed4701c13e9e03039d68a3b558e232192042799",
+      "role": "target_audio_pilot",
+      "target_text": "写真載せて買いたい人と直接やり取りするやつ",
+      "left_text": "写真載せて買いたい人と直接やり取りするやつ",
+      "right_text": "お店まで持って行く必要がないから楽でいいかなって思ったんだけど",
+      "context": {
+        "audio_path": "003/context.wav",
+        "start_sample": 6649296,
+        "end_sample_exclusive": 6841920,
+        "frames": 192624,
+        "wav_sha256": "e13d0aa64af6fe18c56550fa8f4e5cf9b4f49e509c8d078e121fa8c9e7c08d58",
+        "float32_pcm_sha256": "41fa121bb825cc8b72bbe9858c5bba23cee1676b7a09b0ad523fbb37564ff3af"
+      },
+      "candidates": [
+        {
+          "audio_path": "003/probe_01.wav",
+          "start_sample": 6681296,
+          "end_sample_exclusive": 6727040,
+          "frames": 45744,
+          "wav_sha256": "d35bbb6a48f1430377b7a7cb6b3a1a2c9da69bf7c735558b1760eeb39f5c9109",
+          "float32_pcm_sha256": "d35e275dfbb3a3c1770bfc475e8c47892ffeecdbad489b3d813e31981b59fa94",
+          "review_id": "probe_01",
+          "variant_sources": [
+            "tail_trim_200ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "003/probe_02.wav",
+          "start_sample": 6675696,
+          "end_sample_exclusive": 6735840,
+          "frames": 60144,
+          "wav_sha256": "ba163bfeed9e60970ef16da099eefce6f19b031529a26af6e4b413d7266cbb0d",
+          "float32_pcm_sha256": "70c2b2f2b9ed16aaf086912a5964f8d4f7bab5aff6294a8e7f1ff20d14e31a93",
+          "review_id": "probe_02",
+          "variant_sources": [
+            "pad_350ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "003/probe_03.wav",
+          "start_sample": 6679376,
+          "end_sample_exclusive": 6732160,
+          "frames": 52784,
+          "wav_sha256": "55415b4a266f9aa5e25e8dcb9ac61c3e001fcf79abea2929f8ab23d5cf47cde7",
+          "float32_pcm_sha256": "dfc3b6251dbd946de46b779cf5271209854009ba0d9a6cea03bf2b2346776ada",
+          "review_id": "probe_03",
+          "variant_sources": [
+            "pad_120ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "003/probe_04.wav",
+          "start_sample": 6681296,
+          "end_sample_exclusive": 6730240,
+          "frames": 48944,
+          "wav_sha256": "66f706ec9de97c5f39cfeac93561773213f5eb2a95500a503f15317c1d68e457",
+          "float32_pcm_sha256": "99ff0812ab9866358ccd0aad1c7f5e1d34b525416ada504d6b73d166d73f8a6f",
+          "review_id": "probe_04",
+          "variant_sources": [
+            "original"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "003/probe_05.wav",
+          "start_sample": 6684496,
+          "end_sample_exclusive": 6730240,
+          "frames": 45744,
+          "wav_sha256": "fd001bcec4732321205a8d69890c653cfa84e1d5e67125923b66d7569b99ae47",
+          "float32_pcm_sha256": "6f361f626b5da0b9a645644f85704f7dd4f1fb27e20dd2ec41635c333872215b",
+          "review_id": "probe_05",
+          "variant_sources": [
+            "head_trim_200ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "003/probe_06.wav",
+          "start_sample": 6675696,
+          "end_sample_exclusive": 6748016,
+          "frames": 72320,
+          "wav_sha256": "c3546cccc2e5c050618ca94bb5eae864ba41f7c457324ee9fd7d1950f16e244b",
+          "float32_pcm_sha256": "dfacb1153a8e7ceab8a72ce864da1d918887000556a3afc56ea9adbc1f504dbc",
+          "review_id": "probe_06",
+          "variant_sources": [
+            "right_context_stress"
+          ],
+          "label_status": "UNASSESSED"
+        }
+      ]
+    },
+    {
+      "sample_id": 13,
+      "stable_id": "2024年07月N2听力_nov13_c779a0aa_411_412",
+      "recording": "2024年07月N2听力",
+      "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2024年07月N2听力.mp3",
+      "current_source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "role": "target_audio_pilot",
+      "target_text": "自分たちで焼いて食べられるって方",
+      "left_text": "自分たちで焼いて食べられるって方",
+      "right_text": "買い物は最後にしようよ",
+      "context": {
+        "audio_path": "013/context.wav",
+        "start_sample": 45002144,
+        "end_sample_exclusive": 45139344,
+        "frames": 137200,
+        "wav_sha256": "581cba1908ae41077e5277a20ec567c44fd590f34668b14572d8eb1b81f21221",
+        "float32_pcm_sha256": "d39cfa46c502144edbc7c87124d3da18d86218498d326b47eac973421ab95dc0"
+      },
+      "candidates": [
+        {
+          "audio_path": "013/probe_01.wav",
+          "start_sample": 45037344,
+          "end_sample_exclusive": 45066064,
+          "frames": 28720,
+          "wav_sha256": "dff5fbe144c01eadbe479f5558d9255a858a23a20a6e5396bd830520fe730294",
+          "float32_pcm_sha256": "c02636953a83a5093f8a468486c2c52d3d308a4fec288e370b8eaf13f443c295",
+          "review_id": "probe_01",
+          "variant_sources": [
+            "head_trim_200ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "013/probe_02.wav",
+          "start_sample": 45034144,
+          "end_sample_exclusive": 45066064,
+          "frames": 31920,
+          "wav_sha256": "4b381348523667a32774d4bb15450b29ce1a0eb623c8bf89628ff12ad3b4a4a7",
+          "float32_pcm_sha256": "52afc7b6060b7e8d220aeb76c9f6a31adf8f7337e34bdccaa83788583d793ef1",
+          "review_id": "probe_02",
+          "variant_sources": [
+            "original"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "013/probe_03.wav",
+          "start_sample": 45028544,
+          "end_sample_exclusive": 45084528,
+          "frames": 55984,
+          "wav_sha256": "31bd57094d09becac9d904fb2da4502d76fe0a4dffd294b153901db113b8cc76",
+          "float32_pcm_sha256": "e0027781058dacbdccb977c4764de573b39b015a08da25892abf56f031f050a6",
+          "review_id": "probe_03",
+          "variant_sources": [
+            "right_context_stress"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "013/probe_04.wav",
+          "start_sample": 45032224,
+          "end_sample_exclusive": 45067984,
+          "frames": 35760,
+          "wav_sha256": "b4c7d5bac95acfde79da2cdf6a57c17dd44f7e6062e7f7de2a8c957683484843",
+          "float32_pcm_sha256": "a346fd54e506feedfd351fae8c78f5e85cabfacc8e09429d94baf477190407e7",
+          "review_id": "probe_04",
+          "variant_sources": [
+            "pad_120ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "013/probe_05.wav",
+          "start_sample": 45034144,
+          "end_sample_exclusive": 45062864,
+          "frames": 28720,
+          "wav_sha256": "76a16095bcd415e4f887f73ddab9f533a80dcc1423e331e1257e3d03ffaf367b",
+          "float32_pcm_sha256": "042039799021a6085e83559f661c4eb3d1cf915016fd1ddb3e63e1020e6d6e1a",
+          "review_id": "probe_05",
+          "variant_sources": [
+            "tail_trim_200ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "013/probe_06.wav",
+          "start_sample": 45028544,
+          "end_sample_exclusive": 45071664,
+          "frames": 43120,
+          "wav_sha256": "3e0d1981c0c15308b2d3567b8f5bc2ef53e5a65a584e12df8368f27931769983",
+          "float32_pcm_sha256": "7be89c7c639ac731aa53f83410795315d281d8ad44f66c8ba56520adea7cd512",
+          "review_id": "probe_06",
+          "variant_sources": [
+            "pad_350ms"
+          ],
+          "label_status": "UNASSESSED"
+        }
+      ]
+    },
+    {
+      "sample_id": 17,
+      "stable_id": "2010年07月N2听力_nov13_a79f4050_114_115",
+      "recording": "2010年07月N2听力",
+      "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2010年07月N2听力.mp3",
+      "current_source_sha256": "1c091d4fdcb55347e937a1c7fb1cf5cae951cb9e5df0646a02097ee97f04954b",
+      "role": "target_audio_pilot",
+      "target_text": "決めたのは先生に紹介してもらった会社",
+      "left_text": "決めたのは先生に紹介してもらった会社",
+      "right_text": "そこだと大学で勉強したことを活かせそうなんだ",
+      "context": {
+        "audio_path": "017/context.wav",
+        "start_sample": 11769952,
+        "end_sample_exclusive": 11928000,
+        "frames": 158048,
+        "wav_sha256": "05425b1aeff16e1704a3ad387931cfb85dd9bf813b9c1ff6b217571fd9991f44",
+        "float32_pcm_sha256": "9a15e32de7ef994a3920a9e76c95711cc8ba7a0d378b3f82899dc9918faf08a8"
+      },
+      "candidates": [
+        {
+          "audio_path": "017/probe_01.wav",
+          "start_sample": 11801952,
+          "end_sample_exclusive": 11833600,
+          "frames": 31648,
+          "wav_sha256": "56d54a6a6fe6e50dbc33690ebcb515fca0469c9b5f11300c6aa751e00368551d",
+          "float32_pcm_sha256": "b51ecc16ae431848454c2b32445bfab3af53f34adee3586bc0e13687077e9071",
+          "review_id": "probe_01",
+          "variant_sources": [
+            "tail_trim_200ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "017/probe_02.wav",
+          "start_sample": 11796352,
+          "end_sample_exclusive": 11855872,
+          "frames": 59520,
+          "wav_sha256": "260b3d4d3825139a814666427caef656a57128d7d0a0aee80a5bcfa16452d414",
+          "float32_pcm_sha256": "b10cf9f1bd0914eb988acb9670ddf877cdc3ab1cc4c5da21061f040aa6eea3c2",
+          "review_id": "probe_02",
+          "variant_sources": [
+            "right_context_stress"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "017/probe_03.wav",
+          "start_sample": 11801952,
+          "end_sample_exclusive": 11836800,
+          "frames": 34848,
+          "wav_sha256": "443cedc676c211719e1566447058a9706d26981ad080fb84badadd1ce2d20708",
+          "float32_pcm_sha256": "e8338ccbdc11b7e1dd4888b7047300a01a54201f6e5817817a4560d4f6d918a0",
+          "review_id": "probe_03",
+          "variant_sources": [
+            "original"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "017/probe_04.wav",
+          "start_sample": 11805152,
+          "end_sample_exclusive": 11836800,
+          "frames": 31648,
+          "wav_sha256": "1194f3b654024e7d1e1d7c6f3f06b7f6da131302437a2c6cbfb81ac2d9b54ef3",
+          "float32_pcm_sha256": "3fbc8c148390b97235bd3db1b6d7b637fe71be36326c2a954de62124c72d0f32",
+          "review_id": "probe_04",
+          "variant_sources": [
+            "head_trim_200ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "017/probe_05.wav",
+          "start_sample": 11796352,
+          "end_sample_exclusive": 11842400,
+          "frames": 46048,
+          "wav_sha256": "1e502df8cfbb1eb59ee99caa21534e12b71ce407ec68ff34fac2f404ae7e29e2",
+          "float32_pcm_sha256": "25d28b0f7948865c9ef5899abf24312cb062b399de6f53c63acd5cf649fd6a4a",
+          "review_id": "probe_05",
+          "variant_sources": [
+            "pad_350ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "017/probe_06.wav",
+          "start_sample": 11800032,
+          "end_sample_exclusive": 11838720,
+          "frames": 38688,
+          "wav_sha256": "21549e143da9ac25ccdbf8cdcc290f666b1db8968501ed85fd6ef254e4d6de98",
+          "float32_pcm_sha256": "eb1d7abbcc171b48c96850d241a4ae8cff89d36fa8e95b68031d16d825ea3c48",
+          "review_id": "probe_06",
+          "variant_sources": [
+            "pad_120ms"
+          ],
+          "label_status": "UNASSESSED"
+        }
+      ]
+    },
+    {
+      "sample_id": 18,
+      "stable_id": "2012年07月N2听力_nov13_eb9a8c16_103_104",
+      "recording": "2012年07月N2听力",
+      "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2012年07月N2听力.mp3",
+      "current_source_sha256": "b746823f07a7967a9b486eec096bcabeb044c51215efba1d9a148ece03a06ac0",
+      "role": "target_audio_pilot",
+      "target_text": "なんてね嘘嘘",
+      "left_text": "なんてね嘘嘘",
+      "right_text": "なんだ",
+      "context": {
+        "audio_path": "018/context.wav",
+        "start_sample": 9971728,
+        "end_sample_exclusive": 10070032,
+        "frames": 98304,
+        "wav_sha256": "06179aa1476bd4b040db7565518cfa58b4fec5a97d5471009926a80c36c3be4d",
+        "float32_pcm_sha256": "bf9f53b5ca712e8fe0c4c046c2a02daf9ae942604bd19c2febb2d63782deae62"
+      },
+      "candidates": [
+        {
+          "audio_path": "018/probe_01.wav",
+          "start_sample": 10003728,
+          "end_sample_exclusive": 10024480,
+          "frames": 20752,
+          "wav_sha256": "db77301c35c0690e4e31205d7d8fbf1c40f337daaa4f452d88b3463d444cc25b",
+          "float32_pcm_sha256": "0109acb4a49bada4a0fe2c14bb93e129c7c04b8adeeea033162754472e4b9ba5",
+          "review_id": "probe_01",
+          "variant_sources": [
+            "tail_trim_200ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "018/probe_02.wav",
+          "start_sample": 10001808,
+          "end_sample_exclusive": 10029600,
+          "frames": 27792,
+          "wav_sha256": "c366e583d890eb333afe31f708221ec0de67cc61d8febd9a072ea31b8462c412",
+          "float32_pcm_sha256": "ccd5383cbed8f10c182d525d9113d897efe1928b3bb80485fbec09f493df5a29",
+          "review_id": "probe_02",
+          "variant_sources": [
+            "pad_120ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "018/probe_03.wav",
+          "start_sample": 9998128,
+          "end_sample_exclusive": 10039680,
+          "frames": 41552,
+          "wav_sha256": "d41bcbaa5e9da870879b5b8fb71cb62ef581f4c66832ecbed497fd41de1f3636",
+          "float32_pcm_sha256": "d3cb7171a82e5166dd402f72aa57981aba9670922a7e583c1e6ca6ce0a6b8456",
+          "review_id": "probe_03",
+          "variant_sources": [
+            "right_context_stress"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "018/probe_04.wav",
+          "start_sample": 10003728,
+          "end_sample_exclusive": 10027680,
+          "frames": 23952,
+          "wav_sha256": "0fa501e84d9eb1dc8fb38a20ed91e8731e12f7190c78c51f84a13eba8e110c26",
+          "float32_pcm_sha256": "4f0edc8a0fe6e80086efae68ec069dbc6780577a45a92d5d18d1c1ef3e002553",
+          "review_id": "probe_04",
+          "variant_sources": [
+            "original"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "018/probe_05.wav",
+          "start_sample": 10006928,
+          "end_sample_exclusive": 10027680,
+          "frames": 20752,
+          "wav_sha256": "97e1ee3110906cafb98013eab85e5f4610475973540700b8314cd6a43f846633",
+          "float32_pcm_sha256": "edef0f00eb75d6f68937f7082e4cb874a9fda35dc79b40c7eb52315cc99a85c5",
+          "review_id": "probe_05",
+          "variant_sources": [
+            "head_trim_200ms"
+          ],
+          "label_status": "UNASSESSED"
+        },
+        {
+          "audio_path": "018/probe_06.wav",
+          "start_sample": 9998128,
+          "end_sample_exclusive": 10033280,
+          "frames": 35152,
+          "wav_sha256": "0acd05edbb275d2c5ee161d97830bd676f68d1b4cd1252a08fbe8e468249a090",
+          "float32_pcm_sha256": "8b6cfbbd273db50411073b1782b4c0d9562fc1d32bff3691c208ecd7d2d3f337",
+          "review_id": "probe_06",
+          "variant_sources": [
+            "pad_350ms"
+          ],
+          "label_status": "UNASSESSED"
+        }
+      ]
+    }
+  ],
+  "candidate_count": 24
+}

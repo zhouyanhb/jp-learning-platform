@@ -1,0 +1,603 @@
+{
+  "scope": "round28e_selector_v1_development_replay_only",
+  "status": "OK",
+  "inputs": {
+    "joint_sha256": "c1aaa376f151db033a2f0b8b85cea0f136d624ca98ca67f3a60ba745535ec0da",
+    "alias_parent_sha256": "c1aaa376f151db033a2f0b8b85cea0f136d624ca98ca67f3a60ba745535ec0da",
+    "pilot_sha256": "2bd7768a7b8691b68a131441bd72b324eba4a47cff32f87c7ab2b5c32dfcd46c",
+    "review_sha256": "c09a31503306e348192e4ffa9927578ab6eeb27616e0332b07466641c12781d2",
+    "pool_sha256": "182e645b5b1a89e188ff9486e763c7cc6ba6ceee42ee0bd63f7d1c4b4574183d",
+    "alias_sha256": "c8dbaf618de32d9a384f7c775d5e9bfe5f4af94a5f19b515d0e6e4c2d250479b"
+  },
+  "model": {
+    "model_name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+    "model_type": "wav2vec2",
+    "model_state_sha256": "af70337d6f0110b9089249e6b81add437d7eee8ed239ef37337683dc179201b4",
+    "config_sha256": "a9baa4bfc88e6b3b570b824098402ffec8f80f883cfb90e4defd079edd31fbff",
+    "dictionary_sha256": "0350bd644be059159e5df4c3f13f15a2c1e877e6ceb189f883a3513c0d8d41b3",
+    "torch_version": "2.8.0",
+    "whisperx_version": "3.7.9",
+    "transformers_version": "4.57.6",
+    "device": "cpu",
+    "blank_id": 0,
+    "vocab_size": 2341,
+    "conv_width": 400,
+    "conv_hop": 320,
+    "input": "raw mono float32 16kHz; no external normalization or padding"
+  },
+  "samples": [
+    {
+      "sample_id": 3,
+      "stable_id": "2021年12月N2听力_nov13_bc43dc41_64_65",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 6681296,
+          "end_sample_exclusive": 6727040,
+          "wav_sha256": "d35bbb6a48f1430377b7a7cb6b3a1a2c9da69bf7c735558b1760eeb39f5c9109",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.49331598531459353,
+          "alias_minus_blank": 134.11209134186856,
+          "alias_logp_per_frame": -0.6102157358324616
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 6675696,
+          "end_sample_exclusive": 6735840,
+          "wav_sha256": "ba163bfeed9e60970ef16da099eefce6f19b031529a26af6e4b413d7266cbb0d",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.0,
+          "alias_minus_blank": 204.70571970701707,
+          "alias_logp_per_frame": -0.2141165465721848
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 6679376,
+          "end_sample_exclusive": 6732160,
+          "wav_sha256": "55415b4a266f9aa5e25e8dcb9ac61c3e001fcf79abea2929f8ab23d5cf47cde7",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.00012664834899902498,
+          "alias_minus_blank": 196.51832462229987,
+          "alias_logp_per_frame": -0.2593797895434268
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 6681296,
+          "end_sample_exclusive": 6730240,
+          "wav_sha256": "66f706ec9de97c5f39cfeac93561773213f5eb2a95500a503f15317c1d68e457",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.18547729455024575,
+          "alias_minus_blank": 180.46749822435189,
+          "alias_logp_per_frame": -0.3063005182736924
+        },
+        {
+          "review_id": "probe_05",
+          "start_sample": 6684496,
+          "end_sample_exclusive": 6730240,
+          "wav_sha256": "fd001bcec4732321205a8d69890c653cfa84e1d5e67125923b66d7569b99ae47",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.18547729455024575,
+          "alias_minus_blank": 117.05379981123062,
+          "alias_logp_per_frame": -0.5695939588488931
+        },
+        {
+          "review_id": "probe_06",
+          "start_sample": 6675696,
+          "end_sample_exclusive": 6748016,
+          "wav_sha256": "c3546cccc2e5c050618ca94bb5eae864ba41f7c457324ee9fd7d1950f16e244b",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.5407858050758368,
+          "alias_minus_blank": 209.1780050608539,
+          "alias_logp_per_frame": -0.1907087036357882
+        }
+      ],
+      "decision": "ABSTAIN",
+      "selected": null,
+      "reason": "NO_UNIQUE_CONSENSUS",
+      "criterion_winners": {
+        "tail_rms_80": [
+          "probe_02"
+        ],
+        "alias_minus_blank": [
+          "probe_06"
+        ],
+        "alias_logp_per_frame": [
+          "probe_06"
+        ]
+      },
+      "offline_outcome": "ABSTAIN",
+      "baselines": {
+        "tail_rms_80": {
+          "selected": "probe_02",
+          "outcome": "ACCEPTABLE"
+        },
+        "alias_minus_blank": {
+          "selected": "probe_06",
+          "outcome": "UNSAFE"
+        },
+        "alias_logp_per_frame": {
+          "selected": "probe_06",
+          "outcome": "UNSAFE"
+        }
+      },
+      "labels_for_evaluation": {
+        "probe_01": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_05": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_06": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 13,
+      "stable_id": "2024年07月N2听力_nov13_c779a0aa_411_412",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 45037344,
+          "end_sample_exclusive": 45066064,
+          "wav_sha256": "dff5fbe144c01eadbe479f5558d9255a858a23a20a6e5396bd830520fe730294",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.8588802618054681,
+          "alias_minus_blank": 73.69840196200826,
+          "alias_logp_per_frame": -0.503565675374205
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 45034144,
+          "end_sample_exclusive": 45066064,
+          "wav_sha256": "4b381348523667a32774d4bb15450b29ce1a0eb623c8bf89628ff12ad3b4a4a7",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.8588802618054681,
+          "alias_minus_blank": 144.00946020313745,
+          "alias_logp_per_frame": -0.14007938517979834
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 45028544,
+          "end_sample_exclusive": 45084528,
+          "wav_sha256": "31bd57094d09becac9d904fb2da4502d76fe0a4dffd294b153901db113b8cc76",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.530921300978976,
+          "alias_minus_blank": 185.31884358791768,
+          "alias_logp_per_frame": -0.17496466508380648
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 45032224,
+          "end_sample_exclusive": 45067984,
+          "wav_sha256": "b4c7d5bac95acfde79da2cdf6a57c17dd44f7e6062e7f7de2a8c957683484843",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.22290165564091788,
+          "alias_minus_blank": 159.28754304121435,
+          "alias_logp_per_frame": -0.057241845930078965
+        },
+        {
+          "review_id": "probe_05",
+          "start_sample": 45034144,
+          "end_sample_exclusive": 45062864,
+          "wav_sha256": "76a16095bcd415e4f887f73ddab9f533a80dcc1423e331e1257e3d03ffaf367b",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.31777783593055664,
+          "alias_minus_blank": 84.85013196562176,
+          "alias_logp_per_frame": -0.6679191591928911
+        },
+        {
+          "review_id": "probe_06",
+          "start_sample": 45028544,
+          "end_sample_exclusive": 45071664,
+          "wav_sha256": "3e0d1981c0c15308b2d3567b8f5bc2ef53e5a65a584e12df8368f27931769983",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.0,
+          "alias_minus_blank": 196.79632493078853,
+          "alias_logp_per_frame": -0.08908218262354634
+        }
+      ],
+      "decision": "ABSTAIN",
+      "selected": null,
+      "reason": "NO_UNIQUE_CONSENSUS",
+      "criterion_winners": {
+        "tail_rms_80": [
+          "probe_06"
+        ],
+        "alias_minus_blank": [
+          "probe_06"
+        ],
+        "alias_logp_per_frame": [
+          "probe_04"
+        ]
+      },
+      "offline_outcome": "ABSTAIN",
+      "baselines": {
+        "tail_rms_80": {
+          "selected": "probe_06",
+          "outcome": "ACCEPTABLE"
+        },
+        "alias_minus_blank": {
+          "selected": "probe_06",
+          "outcome": "ACCEPTABLE"
+        },
+        "alias_logp_per_frame": {
+          "selected": "probe_04",
+          "outcome": "ACCEPTABLE"
+        }
+      },
+      "labels_for_evaluation": {
+        "probe_01": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_05": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_06": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 17,
+      "stable_id": "2010年07月N2听力_nov13_a79f4050_114_115",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 11801952,
+          "end_sample_exclusive": 11833600,
+          "wav_sha256": "56d54a6a6fe6e50dbc33690ebcb515fca0469c9b5f11300c6aa751e00368551d",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.39216019559762966,
+          "alias_minus_blank": 113.22669623006895,
+          "alias_logp_per_frame": -0.7077028291455018
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 11796352,
+          "end_sample_exclusive": 11855872,
+          "wav_sha256": "260b3d4d3825139a814666427caef656a57128d7d0a0aee80a5bcfa16452d414",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.7120327196464181,
+          "alias_minus_blank": 237.0003798761765,
+          "alias_logp_per_frame": -0.1655556429835053
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 11801952,
+          "end_sample_exclusive": 11836800,
+          "wav_sha256": "443cedc676c211719e1566447058a9706d26981ad080fb84badadd1ce2d20708",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.5367060756932341,
+          "alias_minus_blank": 150.5569581326364,
+          "alias_logp_per_frame": -0.4001667152432394
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 11805152,
+          "end_sample_exclusive": 11836800,
+          "wav_sha256": "1194f3b654024e7d1e1d7c6f3f06b7f6da131302437a2c6cbfb81ac2d9b54ef3",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.5367060756932341,
+          "alias_minus_blank": 117.63062186303368,
+          "alias_logp_per_frame": -0.7991674875663017
+        },
+        {
+          "review_id": "probe_05",
+          "start_sample": 11796352,
+          "end_sample_exclusive": 11842400,
+          "wav_sha256": "1e502df8cfbb1eb59ee99caa21534e12b71ce407ec68ff34fac2f404ae7e29e2",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 5.0256739628262676e-05,
+          "alias_minus_blank": 239.41516625548263,
+          "alias_logp_per_frame": -0.05792723588003848
+        },
+        {
+          "review_id": "probe_06",
+          "start_sample": 11800032,
+          "end_sample_exclusive": 11838720,
+          "wav_sha256": "21549e143da9ac25ccdbf8cdcc290f666b1db8968501ed85fd6ef254e4d6de98",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.24531685243519116,
+          "alias_minus_blank": 231.72517389726102,
+          "alias_logp_per_frame": -0.08135770206058536
+        }
+      ],
+      "decision": "ABSTAIN",
+      "selected": null,
+      "reason": "TARGET_UNCONFIRMED",
+      "criterion_winners": {
+        "tail_rms_80": [
+          "probe_05"
+        ],
+        "alias_minus_blank": [
+          "probe_05"
+        ],
+        "alias_logp_per_frame": [
+          "probe_05"
+        ]
+      },
+      "offline_outcome": "ABSTAIN",
+      "baselines": {
+        "tail_rms_80": {
+          "selected": "probe_05",
+          "outcome": "ACCEPTABLE"
+        },
+        "alias_minus_blank": {
+          "selected": "probe_05",
+          "outcome": "ACCEPTABLE"
+        },
+        "alias_logp_per_frame": {
+          "selected": "probe_05",
+          "outcome": "ACCEPTABLE"
+        }
+      },
+      "labels_for_evaluation": {
+        "probe_01": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "truncated_both",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_05": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_06": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 18,
+      "stable_id": "2012年07月N2听力_nov13_eb9a8c16_103_104",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 10003728,
+          "end_sample_exclusive": 10024480,
+          "wav_sha256": "db77301c35c0690e4e31205d7d8fbf1c40f337daaa4f452d88b3463d444cc25b",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.7214388543247914,
+          "alias_minus_blank": -18.31510972721538,
+          "alias_logp_per_frame": -0.6264315321642845
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 10001808,
+          "end_sample_exclusive": 10029600,
+          "wav_sha256": "c366e583d890eb333afe31f708221ec0de67cc61d8febd9a072ea31b8462c412",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.025237042970222587,
+          "alias_minus_blank": 40.8242978921718,
+          "alias_logp_per_frame": -0.29367780700304413
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 9998128,
+          "end_sample_exclusive": 10039680,
+          "wav_sha256": "d41bcbaa5e9da870879b5b8fb71cb62ef581f4c66832ecbed497fd41de1f3636",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.28943073644936224,
+          "alias_minus_blank": 45.40579291110856,
+          "alias_logp_per_frame": -0.3084480174193377
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 10003728,
+          "end_sample_exclusive": 10027680,
+          "wav_sha256": "0fa501e84d9eb1dc8fb38a20ed91e8731e12f7190c78c51f84a13eba8e110c26",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.44095081303808614,
+          "alias_minus_blank": 2.363624795891777,
+          "alias_logp_per_frame": -0.39661381394183937
+        },
+        {
+          "review_id": "probe_05",
+          "start_sample": 10006928,
+          "end_sample_exclusive": 10027680,
+          "wav_sha256": "97e1ee3110906cafb98013eab85e5f4610475973540700b8314cd6a43f846633",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 0.44095081303808614,
+          "alias_minus_blank": -3.4196610272317187,
+          "alias_logp_per_frame": -0.5267281007959027
+        },
+        {
+          "review_id": "probe_06",
+          "start_sample": 9998128,
+          "end_sample_exclusive": 10033280,
+          "wav_sha256": "0acd05edbb275d2c5ee161d97830bd676f68d1b4cd1252a08fbe8e468249a090",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "tail_rms_80": 1.1655551303958407e-06,
+          "alias_minus_blank": 44.7595943916447,
+          "alias_logp_per_frame": -0.2766422267457697
+        }
+      ],
+      "decision": "ABSTAIN",
+      "selected": null,
+      "reason": "NO_UNIQUE_CONSENSUS",
+      "criterion_winners": {
+        "tail_rms_80": [
+          "probe_06"
+        ],
+        "alias_minus_blank": [
+          "probe_03"
+        ],
+        "alias_logp_per_frame": [
+          "probe_06"
+        ]
+      },
+      "offline_outcome": "ABSTAIN",
+      "baselines": {
+        "tail_rms_80": {
+          "selected": "probe_06",
+          "outcome": "ACCEPTABLE"
+        },
+        "alias_minus_blank": {
+          "selected": "probe_03",
+          "outcome": "UNSAFE"
+        },
+        "alias_logp_per_frame": {
+          "selected": "probe_06",
+          "outcome": "ACCEPTABLE"
+        }
+      },
+      "labels_for_evaluation": {
+        "probe_01": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_05": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_06": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    }
+  ],
+  "context_controls": [],
+  "summary": {
+    "ABSTAIN": 4
+  },
+  "baseline_summary": {
+    "tail_rms_80": {
+      "ACCEPTABLE": 4
+    },
+    "alias_minus_blank": {
+      "UNSAFE": 2,
+      "ACCEPTABLE": 2
+    },
+    "alias_logp_per_frame": {
+      "UNSAFE": 1,
+      "ACCEPTABLE": 3
+    }
+  }
+}

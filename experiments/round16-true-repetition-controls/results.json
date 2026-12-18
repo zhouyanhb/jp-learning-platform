@@ -1,0 +1,60 @@
+{
+  "round": 16,
+  "created_at": "2026-12-13T22:50:33.740591",
+  "description": "True repetition negative controls for CTC competitive deduplication method validation",
+  "status": "pending_human_confirmation",
+  "candidates": [
+    {
+      "candidate_id": 1,
+      "stable_id": "2022年12月N2听力_nov13_6b38f0bf_237_238",
+      "recording": "2022年12月N2听力",
+      "left_text": "あれアンさん",
+      "right_text": "アンさんに会うの大学を卒業して以来だよね",
+      "repeat_target": "アンさん",
+      "stage_01_times": {
+        "left_segment_position": 221,
+        "right_segment_position": 222,
+        "left_start_seconds": 1966.073,
+        "left_end_seconds": 1967.049,
+        "right_start_seconds": 1967.992,
+        "right_end_seconds": 1970.81
+      },
+      "stage_04_times": {
+        "left_start_seconds": 1966.073,
+        "left_end_seconds": 1967.049,
+        "right_start_seconds": 1967.992,
+        "right_end_seconds": 1970.81
+      },
+      "audio_file": "experiments/round16-true-repetition-controls/candidate_1/context.mp3",
+      "audio_source": "experiments/boundary-candidate-extraction-20251211-v2/annotation_output_v3/audio/sample_007.mp3",
+      "human_confirmation_status": "pending",
+      "notes": "Priority candidate from samples_manifest.json. Natural address term repetition (calling someone's name twice)."
+    },
+    {
+      "candidate_id": 2,
+      "stable_id": "2015年07月N2听力_nov13_6b38f0bf_104_105",
+      "recording": "2015年07月N2听力",
+      "left_text": "吉田さん",
+      "right_text": "吉田さんって前はIT企業に勤めてたんでしょ",
+      "repeat_target": "吉田さん",
+      "stage_01_times": {
+        "left_segment_position": 104,
+        "right_segment_position": 105,
+        "left_start_seconds": 803.186,
+        "left_end_seconds": 803.617,
+        "right_start_seconds": 804.542,
+        "right_end_seconds": 807.88
+      },
+      "stage_04_times": {
+        "left_start_seconds": 803.186,
+        "left_end_seconds": 803.617,
+        "right_start_seconds": 804.542,
+        "right_end_seconds": 807.88
+      },
+      "audio_file": "experiments/round16-true-repetition-controls/candidate_2/context.wav",
+      "audio_source": "input/source/2015年07月N2听力.mp3 (extracted 801.186s-809.88s)",
+      "human_confirmation_status": "pending",
+      "notes": "Selected from text_repeat_candidates.json. Natural address term repetition (name mentioned twice in conversation)."
+    }
+  ]
+}

@@ -1,0 +1,7339 @@
+{
+  "schema": "round30h-phone-ownership-evidence-v1",
+  "protocol": {
+    "version": "round30h-local-phone-ownership-v1",
+    "population": "All PAIR_PREPARED Round30F/G pairs, no human-label selection.",
+    "window": "Exact whole-pair original PCM, no padding, same samples for CTC and MFA; preserve original PCM16 bytes.",
+    "ctc": "Frozen character CTC Viterbi and independent greedy collapse on one joint context. Peak-frame convolution support is not a phone interval. Without exact joint greedy association, forced anchors remain diagnostic.",
+    "mfa": "Local pretrained Japanese MFA acoustic/dictionary/G2P; Sudachi split A on each true source-cue text separately; no pretrained retokenization; map only exact returned word sequence; unknown/nonlexical or cross-word phones remain unassigned. No speech probability inferred.",
+    "scope": "All measurements descriptive; no thresholds or selection changes. Both alignments condition on transcript, not independent proof of ownership.",
+    "automatic_action": "ABSTAIN"
+  },
+  "protocol_sha256": "a9e84804c1d03ba75fc5c2bfc9562ed93b9ee93c26252f738a8c68859281d22d",
+  "script_sha256": "ac126eabd9a0ba99249d9138736d5591d076dae7d5c71dade6c3d7857cd9045d",
+  "inputs": {
+    "E": {
+      "path": "reports/round30e_relative_energy/run-85cn5ead/round30e_energy_evidence.json",
+      "sha256": "4f7b2a5f63a41b0207dff42de1b4f74d2d370a4c2678ec2caf301627c61eef65"
+    },
+    "F": {
+      "path": "reports/round30f_shared_boundary/run-_okdzb_1/round30f_joint_boundary_evidence.json",
+      "sha256": "7cd4585fa9565d2df25a14aa3b6d7bdb679fcbdf81802795ce2df5d5960fdc6d"
+    },
+    "G": {
+      "path": "reports/round30g_joint_holdout/run-ridtkr3l/round30g_joint_boundary_evidence.json",
+      "sha256": "4dd43a71f3b0516bd1bac9fcea972b3c2f2c3bc8d4cac2709bac4609f883ac62"
+    }
+  },
+  "code_sha256": {
+    "observer": "c13b08231a9d3307b4a6bdf2c5397bbaa155be6e903144d55e2417e6e83bf05f",
+    "pcm_reader": "6207df7b72dc648a85acd2a2d84d41bd4ce88e2ffce6b9e0025b7a8f2378bc1a",
+    "aligner": "b26d33bcd12c1eeccd1738eb87526656d8e2a4fc462cdc8bf489989257a7bba8",
+    "feature_module": "52fb8ecd21f7be11dd252c61ee7722249177818460c7c30616ecf05949063792"
+  },
+  "frozen_provenance": {
+    "acoustic_core": {
+      "path": "round26-local-acoustic-realigner/acoustic_core.py",
+      "sha256": "f230bd89e1ac3611f2059547482e2a7a4d2663a1863cfc0ba84103883c3624d5"
+    },
+    "ctc_core": {
+      "path": "round26-local-acoustic-realigner/ctc_core.py",
+      "sha256": "3c07d279f31c085bef78a14956facd9d5007bf8dc508700dd73a227a4d9805bf"
+    },
+    "shadow_ranker": {
+      "path": "round28-candidate-competition/round28g_shadow_ranker.py",
+      "sha256": "4b83491bacbcec695ea5acaef1e787f9003005bdfa8d615cf436152de9ba4e03"
+    },
+    "ctc_candidate_competition": {
+      "path": "round27a-fix-acoustic-candidate-benchmark/ctc_candidate_competition.py",
+      "sha256": "8cec359e4c195c3cf2d056b48c87351ad603a494fe40f73ad16a009aade8dc83"
+    }
+  },
+  "sudachipy_version": "0.6.11",
+  "mfa": {
+    "status": "COMPLETED",
+    "version": "3.3.10",
+    "models": {
+      "dictionary": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/.tools/mfa/models/pretrained_models/dictionary/japanese_mfa.dict",
+        "sha256": "4a0c66760576e4b7f3748f3169e7d5217c0135f857f0b5d34637c93a85fd1c91"
+      },
+      "acoustic": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/.tools/mfa/models/pretrained_models/acoustic/japanese_mfa.zip",
+        "sha256": "85928ffb1024486872a677a92e1fa94d2f997462d0b84c73a58aa9bb0e35179a"
+      },
+      "g2p": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/.tools/mfa/models/pretrained_models/g2p/japanese_mfa.zip",
+        "sha256": "02b575810ab60bf4597273478c5cfd3342cfb0302ae50bbbbf3bfa51d6d39197"
+      }
+    },
+    "exit_code": 0,
+    "command": [
+      "/Users/vicky/code/language/jp-learning-platform/.tools/mfa/aligner/bin/mfa",
+      "align",
+      "/Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-corpus",
+      "/Users/vicky/code/language/jp-learning-platform/.tools/mfa/models/pretrained_models/dictionary/japanese_mfa.dict",
+      "/Users/vicky/code/language/jp-learning-platform/.tools/mfa/models/pretrained_models/acoustic/japanese_mfa.zip",
+      "/Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-aligned",
+      "--g2p_model_path",
+      "/Users/vicky/code/language/jp-learning-platform/.tools/mfa/models/pretrained_models/g2p/japanese_mfa.zip",
+      "--output_format",
+      "json",
+      "--no_tokenization",
+      "--num_jobs",
+      "1",
+      "--temporary_directory",
+      "/Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-temp",
+      "--single_speaker"
+    ],
+    "log": "/Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa.log"
+  },
+  "automatic_action": "ABSTAIN",
+  "official_unchanged": true,
+  "ctc_model_load_count": 1,
+  "observer_whole_pcm_decode_count": 0,
+  "case_count": 4,
+  "ctc_status_counts": {
+    "MEASURED": 4
+  },
+  "mfa_status_counts": {
+    "MAPPED": 4
+  },
+  "records": [
+    {
+      "case_id": "F-item-002",
+      "source_sha256": "04bfde8b8635b2e19a4af3f090f286fe4ae045981c70c1b5632f84141ff63458",
+      "identity": {
+        "index": 19,
+        "text": "メールでもいいですか？",
+        "source_sentence_index": 18,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "following_identity": {
+        "index": 20,
+        "text": "はいいいですよ",
+        "source_sentence_index": 19,
+        "start_char": 0,
+        "end_char": 7
+      },
+      "target_texts": [
+        "メールでもいいですか",
+        "はいいいですよ"
+      ],
+      "whole_pair_range": [
+        1846896,
+        1898192
+      ],
+      "transferred_range": [
+        1866096,
+        1871904
+      ],
+      "transferred_ms": 363.0,
+      "automatic_action": "ABSTAIN",
+      "pcm_sha256": "09a63096187565ddafa6cda49b7419b72b005b5f499e425ea7ba450fa99a0133",
+      "ctc": {
+        "status": "MEASURED",
+        "geometry": {
+          "width": 400,
+          "hop": 320
+        },
+        "emission_shape": [
+          160,
+          2341
+        ],
+        "target_tokens": {
+          "current": [
+            "メ",
+            "ー",
+            "ル",
+            "で",
+            "も",
+            "い",
+            "い",
+            "で",
+            "す",
+            "か"
+          ],
+          "following": [
+            "は",
+            "い",
+            "い",
+            "い",
+            "で",
+            "す",
+            "よ"
+          ]
+        },
+        "greedy_clean": "メールでもいいですかはいビいですよ",
+        "greedy_exact_joint_target": false,
+        "greedy_runs": [
+          {
+            "token_id": 156,
+            "token": "メ",
+            "first_frame": 1,
+            "last_frame": 1,
+            "support_samples": [
+              1847216,
+              1847616
+            ]
+          },
+          {
+            "token_id": 174,
+            "token": "ー",
+            "first_frame": 6,
+            "last_frame": 8,
+            "support_samples": [
+              1848816,
+              1849856
+            ]
+          },
+          {
+            "token_id": 166,
+            "token": "ル",
+            "first_frame": 11,
+            "last_frame": 11,
+            "support_samples": [
+              1850416,
+              1850816
+            ]
+          },
+          {
+            "token_id": 54,
+            "token": "で",
+            "first_frame": 16,
+            "last_frame": 16,
+            "support_samples": [
+              1852016,
+              1852416
+            ]
+          },
+          {
+            "token_id": 80,
+            "token": "も",
+            "first_frame": 24,
+            "last_frame": 24,
+            "support_samples": [
+              1854576,
+              1854976
+            ]
+          },
+          {
+            "token_id": 23,
+            "token": "い",
+            "first_frame": 30,
+            "last_frame": 30,
+            "support_samples": [
+              1856496,
+              1856896
+            ]
+          },
+          {
+            "token_id": 23,
+            "token": "い",
+            "first_frame": 34,
+            "last_frame": 34,
+            "support_samples": [
+              1857776,
+              1858176
+            ]
+          },
+          {
+            "token_id": 54,
+            "token": "で",
+            "first_frame": 37,
+            "last_frame": 37,
+            "support_samples": [
+              1858736,
+              1859136
+            ]
+          },
+          {
+            "token_id": 41,
+            "token": "す",
+            "first_frame": 43,
+            "last_frame": 43,
+            "support_samples": [
+              1860656,
+              1861056
+            ]
+          },
+          {
+            "token_id": 27,
+            "token": "か",
+            "first_frame": 48,
+            "last_frame": 49,
+            "support_samples": [
+              1862256,
+              1862976
+            ]
+          },
+          {
+            "token_id": 62,
+            "token": "は",
+            "first_frame": 77,
+            "last_frame": 77,
+            "support_samples": [
+              1871536,
+              1871936
+            ]
+          },
+          {
+            "token_id": 23,
+            "token": "い",
+            "first_frame": 85,
+            "last_frame": 86,
+            "support_samples": [
+              1874096,
+              1874816
+            ]
+          },
+          {
+            "token_id": 142,
+            "token": "ビ",
+            "first_frame": 102,
+            "last_frame": 102,
+            "support_samples": [
+              1879536,
+              1879936
+            ]
+          },
+          {
+            "token_id": 23,
+            "token": "い",
+            "first_frame": 107,
+            "last_frame": 107,
+            "support_samples": [
+              1881136,
+              1881536
+            ]
+          },
+          {
+            "token_id": 54,
+            "token": "で",
+            "first_frame": 109,
+            "last_frame": 109,
+            "support_samples": [
+              1881776,
+              1882176
+            ]
+          },
+          {
+            "token_id": 41,
+            "token": "す",
+            "first_frame": 115,
+            "last_frame": 115,
+            "support_samples": [
+              1883696,
+              1884096
+            ]
+          },
+          {
+            "token_id": 86,
+            "token": "よ",
+            "first_frame": 118,
+            "last_frame": 118,
+            "support_samples": [
+              1884656,
+              1885056
+            ]
+          },
+          {
+            "token_id": 4,
+            "token": "|",
+            "first_frame": 159,
+            "last_frame": 159,
+            "support_samples": [
+              1897776,
+              1898176
+            ]
+          }
+        ],
+        "greedy_owned_support": null,
+        "greedy_unassigned_runs_in_transfer": [
+          {
+            "token_id": 62,
+            "token": "は",
+            "first_frame": 77,
+            "last_frame": 77,
+            "support_samples": [
+              1871536,
+              1871936
+            ]
+          }
+        ],
+        "forced_anchors": [
+          {
+            "token": "メ",
+            "token_id": 156,
+            "target_index": 0,
+            "frame": 1,
+            "probability": 0.9992601389183436,
+            "side": "current",
+            "support_samples": [
+              1847216,
+              1847616
+            ]
+          },
+          {
+            "token": "ー",
+            "token_id": 174,
+            "target_index": 1,
+            "frame": 7,
+            "probability": 0.999991297797926,
+            "side": "current",
+            "support_samples": [
+              1849136,
+              1849536
+            ]
+          },
+          {
+            "token": "ル",
+            "token_id": 166,
+            "target_index": 2,
+            "frame": 11,
+            "probability": 0.9999301482335173,
+            "side": "current",
+            "support_samples": [
+              1850416,
+              1850816
+            ]
+          },
+          {
+            "token": "で",
+            "token_id": 54,
+            "target_index": 3,
+            "frame": 16,
+            "probability": 0.9985956629170788,
+            "side": "current",
+            "support_samples": [
+              1852016,
+              1852416
+            ]
+          },
+          {
+            "token": "も",
+            "token_id": 80,
+            "target_index": 4,
+            "frame": 24,
+            "probability": 0.9999990463265931,
+            "side": "current",
+            "support_samples": [
+              1854576,
+              1854976
+            ]
+          },
+          {
+            "token": "い",
+            "token_id": 23,
+            "target_index": 5,
+            "frame": 30,
+            "probability": 0.9999709137801864,
+            "side": "current",
+            "support_samples": [
+              1856496,
+              1856896
+            ]
+          },
+          {
+            "token": "い",
+            "token_id": 23,
+            "target_index": 6,
+            "frame": 34,
+            "probability": 0.9999977350285647,
+            "side": "current",
+            "support_samples": [
+              1857776,
+              1858176
+            ]
+          },
+          {
+            "token": "で",
+            "token_id": 54,
+            "target_index": 7,
+            "frame": 37,
+            "probability": 0.9999997615814777,
+            "side": "current",
+            "support_samples": [
+              1858736,
+              1859136
+            ]
+          },
+          {
+            "token": "す",
+            "token_id": 41,
+            "target_index": 8,
+            "frame": 43,
+            "probability": 0.9999992847447459,
+            "side": "current",
+            "support_samples": [
+              1860656,
+              1861056
+            ]
+          },
+          {
+            "token": "か",
+            "token_id": 27,
+            "target_index": 9,
+            "frame": 48,
+            "probability": 0.9999983310727032,
+            "side": "current",
+            "support_samples": [
+              1862256,
+              1862656
+            ]
+          },
+          {
+            "token": "は",
+            "token_id": 62,
+            "target_index": 10,
+            "frame": 77,
+            "probability": 0.9999712713868034,
+            "side": "following",
+            "support_samples": [
+              1871536,
+              1871936
+            ]
+          },
+          {
+            "token": "い",
+            "token_id": 23,
+            "target_index": 11,
+            "frame": 85,
+            "probability": 0.998362722922964,
+            "side": "following",
+            "support_samples": [
+              1874096,
+              1874496
+            ]
+          },
+          {
+            "token": "い",
+            "token_id": 23,
+            "target_index": 12,
+            "frame": 102,
+            "probability": 0.003445861473882826,
+            "side": "following",
+            "support_samples": [
+              1879536,
+              1879936
+            ]
+          },
+          {
+            "token": "い",
+            "token_id": 23,
+            "target_index": 13,
+            "frame": 107,
+            "probability": 0.8410932267618013,
+            "side": "following",
+            "support_samples": [
+              1881136,
+              1881536
+            ]
+          },
+          {
+            "token": "で",
+            "token_id": 54,
+            "target_index": 14,
+            "frame": 109,
+            "probability": 0.9999985694905718,
+            "side": "following",
+            "support_samples": [
+              1881776,
+              1882176
+            ]
+          },
+          {
+            "token": "す",
+            "token_id": 41,
+            "target_index": 15,
+            "frame": 115,
+            "probability": 0.9942716184457827,
+            "side": "following",
+            "support_samples": [
+              1883696,
+              1884096
+            ]
+          },
+          {
+            "token": "よ",
+            "token_id": 86,
+            "target_index": 16,
+            "frame": 118,
+            "probability": 0.9992952548393363,
+            "side": "following",
+            "support_samples": [
+              1884656,
+              1885056
+            ]
+          }
+        ],
+        "forced_owned_support": {
+          "current": {
+            "total": 10,
+            "intersecting": [],
+            "wholly_inside_count": 0
+          },
+          "following": {
+            "total": 7,
+            "intersecting": [
+              {
+                "token": "は",
+                "token_id": 62,
+                "target_index": 10,
+                "frame": 77,
+                "probability": 0.9999712713868034,
+                "side": "following",
+                "support_samples": [
+                  1871536,
+                  1871936
+                ],
+                "overlap_samples": 368
+              }
+            ],
+            "wholly_inside_count": 0
+          }
+        }
+      },
+      "mfa_input_words": {
+        "current": [
+          "メール",
+          "で",
+          "も",
+          "いい",
+          "です",
+          "か"
+        ],
+        "following": [
+          "はい",
+          "いい",
+          "です",
+          "よ"
+        ]
+      },
+      "mfa_wav_sha256": "632de96c1a1bcdc20e76549db92582d3dac3c11ee5a8fac73b5bd169e7ec2608",
+      "mfa_lab_sha256": "9210bf57f6b6be85b4a2b46ca927060a5a9c3a710be1c0a47c5b918ca238a51a",
+      "mfa": {
+        "status": "MAPPED",
+        "word_tier": "words",
+        "phone_tier": "phones",
+        "expected_words": [
+          "メール",
+          "で",
+          "も",
+          "いい",
+          "です",
+          "か",
+          "はい",
+          "いい",
+          "です",
+          "よ"
+        ],
+        "observed_words": [
+          "メール",
+          "で",
+          "も",
+          "いい",
+          "です",
+          "か",
+          "はい",
+          "いい",
+          "です",
+          "よ"
+        ],
+        "word_sequence_exact": true,
+        "word_intervals": [
+          {
+            "label": "メール",
+            "support_samples": [
+              1846896,
+              1851856
+            ],
+            "local_seconds": [
+              0.0,
+              0.3100000023841858
+            ],
+            "side": "current"
+          },
+          {
+            "label": "で",
+            "support_samples": [
+              1851856,
+              1853776
+            ],
+            "local_seconds": [
+              0.3100000023841858,
+              0.4300000071525574
+            ],
+            "side": "current"
+          },
+          {
+            "label": "も",
+            "support_samples": [
+              1853776,
+              1856496
+            ],
+            "local_seconds": [
+              0.4300000071525574,
+              0.6000000238418579
+            ],
+            "side": "current"
+          },
+          {
+            "label": "いい",
+            "support_samples": [
+              1856496,
+              1858576
+            ],
+            "local_seconds": [
+              0.6000000238418579,
+              0.7300000190734863
+            ],
+            "side": "current"
+          },
+          {
+            "label": "です",
+            "support_samples": [
+              1858576,
+              1861616
+            ],
+            "local_seconds": [
+              0.7300000190734863,
+              0.9200000166893005
+            ],
+            "side": "current"
+          },
+          {
+            "label": "か",
+            "support_samples": [
+              1861616,
+              1866416
+            ],
+            "local_seconds": [
+              0.9200000166893005,
+              1.2200000286102295
+            ],
+            "side": "current"
+          },
+          {
+            "label": "はい",
+            "support_samples": [
+              1871216,
+              1876976
+            ],
+            "local_seconds": [
+              1.5199999809265137,
+              1.8799999952316284
+            ],
+            "side": "following"
+          },
+          {
+            "label": "いい",
+            "support_samples": [
+              1879376,
+              1881616
+            ],
+            "local_seconds": [
+              2.0299999713897705,
+              2.1700000762939453
+            ],
+            "side": "following"
+          },
+          {
+            "label": "です",
+            "support_samples": [
+              1881616,
+              1884656
+            ],
+            "local_seconds": [
+              2.1700000762939453,
+              2.359999895095825
+            ],
+            "side": "following"
+          },
+          {
+            "label": "よ",
+            "support_samples": [
+              1884656,
+              1888016
+            ],
+            "local_seconds": [
+              2.359999895095825,
+              2.569999933242798
+            ],
+            "side": "following"
+          }
+        ],
+        "phone_intervals": [
+          {
+            "label": "m",
+            "support_samples": [
+              1846896,
+              1847536
+            ],
+            "local_seconds": [
+              0.0,
+              0.03999999910593033
+            ],
+            "side": "current",
+            "word": "メール"
+          },
+          {
+            "label": "eː",
+            "support_samples": [
+              1847536,
+              1850416
+            ],
+            "local_seconds": [
+              0.03999999910593033,
+              0.2199999988079071
+            ],
+            "side": "current",
+            "word": "メール"
+          },
+          {
+            "label": "ɾ",
+            "support_samples": [
+              1850416,
+              1850896
+            ],
+            "local_seconds": [
+              0.2199999988079071,
+              0.25
+            ],
+            "side": "current",
+            "word": "メール"
+          },
+          {
+            "label": "ɯ",
+            "support_samples": [
+              1850896,
+              1851856
+            ],
+            "local_seconds": [
+              0.25,
+              0.3100000023841858
+            ],
+            "side": "current",
+            "word": "メール"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              1851856,
+              1852496
+            ],
+            "local_seconds": [
+              0.3100000023841858,
+              0.3499999940395355
+            ],
+            "side": "current",
+            "word": "で"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              1852496,
+              1853776
+            ],
+            "local_seconds": [
+              0.3499999940395355,
+              0.4300000071525574
+            ],
+            "side": "current",
+            "word": "で"
+          },
+          {
+            "label": "m",
+            "support_samples": [
+              1853776,
+              1855056
+            ],
+            "local_seconds": [
+              0.4300000071525574,
+              0.5099999904632568
+            ],
+            "side": "current",
+            "word": "も"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              1855056,
+              1856496
+            ],
+            "local_seconds": [
+              0.5099999904632568,
+              0.6000000238418579
+            ],
+            "side": "current",
+            "word": "も"
+          },
+          {
+            "label": "iː",
+            "support_samples": [
+              1856496,
+              1858576
+            ],
+            "local_seconds": [
+              0.6000000238418579,
+              0.7300000190734863
+            ],
+            "side": "current",
+            "word": "いい"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              1858576,
+              1859216
+            ],
+            "local_seconds": [
+              0.7300000190734863,
+              0.7699999809265137
+            ],
+            "side": "current",
+            "word": "です"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              1859216,
+              1860176
+            ],
+            "local_seconds": [
+              0.7699999809265137,
+              0.8299999833106995
+            ],
+            "side": "current",
+            "word": "です"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              1860176,
+              1861616
+            ],
+            "local_seconds": [
+              0.8299999833106995,
+              0.9200000166893005
+            ],
+            "side": "current",
+            "word": "です"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              1861616,
+              1863056
+            ],
+            "local_seconds": [
+              0.9200000166893005,
+              1.0099999904632568
+            ],
+            "side": "current",
+            "word": "か"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              1863056,
+              1866416
+            ],
+            "local_seconds": [
+              1.0099999904632568,
+              1.2200000286102295
+            ],
+            "side": "current",
+            "word": "か"
+          },
+          {
+            "label": "h",
+            "support_samples": [
+              1871216,
+              1872336
+            ],
+            "local_seconds": [
+              1.5199999809265137,
+              1.590000033378601
+            ],
+            "side": "following",
+            "word": "はい"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              1872336,
+              1874256
+            ],
+            "local_seconds": [
+              1.590000033378601,
+              1.7100000381469727
+            ],
+            "side": "following",
+            "word": "はい"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              1874256,
+              1876976
+            ],
+            "local_seconds": [
+              1.7100000381469727,
+              1.8799999952316284
+            ],
+            "side": "following",
+            "word": "はい"
+          },
+          {
+            "label": "iː",
+            "support_samples": [
+              1879376,
+              1881616
+            ],
+            "local_seconds": [
+              2.0299999713897705,
+              2.1700000762939453
+            ],
+            "side": "following",
+            "word": "いい"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              1881616,
+              1882096
+            ],
+            "local_seconds": [
+              2.1700000762939453,
+              2.200000047683716
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              1882096,
+              1883056
+            ],
+            "local_seconds": [
+              2.200000047683716,
+              2.259999990463257
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              1883056,
+              1884176
+            ],
+            "local_seconds": [
+              2.259999990463257,
+              2.3299999237060547
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              1884176,
+              1884656
+            ],
+            "local_seconds": [
+              2.3299999237060547,
+              2.359999895095825
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "j",
+            "support_samples": [
+              1884656,
+              1885136
+            ],
+            "local_seconds": [
+              2.359999895095825,
+              2.390000104904175
+            ],
+            "side": "following",
+            "word": "よ"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              1885136,
+              1888016
+            ],
+            "local_seconds": [
+              2.390000104904175,
+              2.569999933242798
+            ],
+            "side": "following",
+            "word": "よ"
+          }
+        ],
+        "phones_in_transfer": [
+          {
+            "label": "a",
+            "support_samples": [
+              1863056,
+              1866416
+            ],
+            "local_seconds": [
+              1.0099999904632568,
+              1.2200000286102295
+            ],
+            "side": "current",
+            "word": "か",
+            "overlap_samples": 320
+          },
+          {
+            "label": "h",
+            "support_samples": [
+              1871216,
+              1872336
+            ],
+            "local_seconds": [
+              1.5199999809265137,
+              1.590000033378601
+            ],
+            "side": "following",
+            "word": "はい",
+            "overlap_samples": 688
+          }
+        ],
+        "transfer_phone_overlap_samples": {
+          "current": 320,
+          "following": 688,
+          "nonlexical_or_silence": 0,
+          "unknown": 0,
+          "unassigned": 0
+        },
+        "transfer_uncovered_samples": 4800,
+        "word_support": {
+          "current": {
+            "total": 6,
+            "intersecting": [
+              {
+                "label": "か",
+                "support_samples": [
+                  1861616,
+                  1866416
+                ],
+                "local_seconds": [
+                  0.9200000166893005,
+                  1.2200000286102295
+                ],
+                "side": "current",
+                "overlap_samples": 320
+              }
+            ],
+            "wholly_inside_count": 0
+          },
+          "following": {
+            "total": 4,
+            "intersecting": [
+              {
+                "label": "はい",
+                "support_samples": [
+                  1871216,
+                  1876976
+                ],
+                "local_seconds": [
+                  1.5199999809265137,
+                  1.8799999952316284
+                ],
+                "side": "following",
+                "overlap_samples": 688
+              }
+            ],
+            "wholly_inside_count": 0
+          }
+        },
+        "alignment_sha256": "385153aa0e7ba3b476cb12229bdbea93e515a43f50fe217a110e460756a6cb7b",
+        "alignment_path": "/Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-aligned/F-item-002/F-item-002.json"
+      },
+      "comparison": {
+        "ctc_forced_measured": true,
+        "ctc_exact_greedy_joint": false,
+        "ctc_forced_current_peaks_in_transfer": 0,
+        "ctc_forced_following_peaks_in_transfer": 1,
+        "mfa_exact_word_mapping": true,
+        "mfa_transfer_phone_overlap_samples": {
+          "current": 320,
+          "following": 688,
+          "nonlexical_or_silence": 0,
+          "unknown": 0,
+          "unassigned": 0
+        },
+        "note": "Do not infer correctness from absence of an anchor or a silence label; forced models may place targets on weak audio."
+      }
+    },
+    {
+      "case_id": "F-item-005",
+      "source_sha256": "04bfde8b8635b2e19a4af3f090f286fe4ae045981c70c1b5632f84141ff63458",
+      "identity": {
+        "index": 202,
+        "text": "そうですか？",
+        "source_sentence_index": 178,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "following_identity": {
+        "index": 203,
+        "text": "2日もかかるのは困るのでなんとか教授にそちらに伺います",
+        "source_sentence_index": 179,
+        "start_char": 0,
+        "end_char": 27
+      },
+      "target_texts": [
+        "そうですか",
+        "2日もかかるのは困るのでなんとか教授にそちらに伺います"
+      ],
+      "whole_pair_range": [
+        19941456,
+        20060736
+      ],
+      "transferred_range": [
+        19960424,
+        19977152
+      ],
+      "transferred_ms": 1045.5,
+      "automatic_action": "ABSTAIN",
+      "pcm_sha256": "e84713620084446a8dfa43493621a49397b8e9fa4aea15bbfdb2d56cc90f71a7",
+      "ctc": {
+        "status": "MEASURED",
+        "geometry": {
+          "width": 400,
+          "hop": 320
+        },
+        "emission_shape": [
+          372,
+          2341
+        ],
+        "target_tokens": {
+          "current": [
+            "そ",
+            "う",
+            "で",
+            "す",
+            "か"
+          ],
+          "following": [
+            "2",
+            "日",
+            "も",
+            "か",
+            "か",
+            "る",
+            "の",
+            "は",
+            "困",
+            "る",
+            "の",
+            "で",
+            "な",
+            "ん",
+            "と",
+            "か",
+            "教",
+            "授",
+            "に",
+            "そ",
+            "ち",
+            "ら",
+            "に",
+            "伺",
+            "い",
+            "ま",
+            "す"
+          ]
+        },
+        "greedy_clean": "そうですかつかもかかるのは困るので何とか教準にそちらに伺います",
+        "greedy_exact_joint_target": false,
+        "greedy_runs": [
+          {
+            "token_id": 45,
+            "token": "そ",
+            "first_frame": 1,
+            "last_frame": 1,
+            "support_samples": [
+              19941776,
+              19942176
+            ]
+          },
+          {
+            "token_id": 24,
+            "token": "う",
+            "first_frame": 8,
+            "last_frame": 9,
+            "support_samples": [
+              19944016,
+              19944736
+            ]
+          },
+          {
+            "token_id": 54,
+            "token": "で",
+            "first_frame": 17,
+            "last_frame": 17,
+            "support_samples": [
+              19946896,
+              19947296
+            ]
+          },
+          {
+            "token_id": 41,
+            "token": "す",
+            "first_frame": 24,
+            "last_frame": 24,
+            "support_samples": [
+              19949136,
+              19949536
+            ]
+          },
+          {
+            "token_id": 27,
+            "token": "か",
+            "first_frame": 33,
+            "last_frame": 33,
+            "support_samples": [
+              19952016,
+              19952416
+            ]
+          },
+          {
+            "token_id": 51,
+            "token": "つ",
+            "first_frame": 111,
+            "last_frame": 111,
+            "support_samples": [
+              19976976,
+              19977376
+            ]
+          },
+          {
+            "token_id": 27,
+            "token": "か",
+            "first_frame": 117,
+            "last_frame": 117,
+            "support_samples": [
+              19978896,
+              19979296
+            ]
+          },
+          {
+            "token_id": 80,
+            "token": "も",
+            "first_frame": 124,
+            "last_frame": 124,
+            "support_samples": [
+              19981136,
+              19981536
+            ]
+          },
+          {
+            "token_id": 27,
+            "token": "か",
+            "first_frame": 130,
+            "last_frame": 130,
+            "support_samples": [
+              19983056,
+              19983456
+            ]
+          },
+          {
+            "token_id": 27,
+            "token": "か",
+            "first_frame": 137,
+            "last_frame": 137,
+            "support_samples": [
+              19985296,
+              19985696
+            ]
+          },
+          {
+            "token_id": 89,
+            "token": "る",
+            "first_frame": 143,
+            "last_frame": 143,
+            "support_samples": [
+              19987216,
+              19987616
+            ]
+          },
+          {
+            "token_id": 61,
+            "token": "の",
+            "first_frame": 149,
+            "last_frame": 149,
+            "support_samples": [
+              19989136,
+              19989536
+            ]
+          },
+          {
+            "token_id": 62,
+            "token": "は",
+            "first_frame": 155,
+            "last_frame": 155,
+            "support_samples": [
+              19991056,
+              19991456
+            ]
+          },
+          {
+            "token_id": 531,
+            "token": "困",
+            "first_frame": 162,
+            "last_frame": 162,
+            "support_samples": [
+              19993296,
+              19993696
+            ]
+          },
+          {
+            "token_id": 89,
+            "token": "る",
+            "first_frame": 175,
+            "last_frame": 175,
+            "support_samples": [
+              19997456,
+              19997856
+            ]
+          },
+          {
+            "token_id": 61,
+            "token": "の",
+            "first_frame": 181,
+            "last_frame": 181,
+            "support_samples": [
+              19999376,
+              19999776
+            ]
+          },
+          {
+            "token_id": 54,
+            "token": "で",
+            "first_frame": 188,
+            "last_frame": 188,
+            "support_samples": [
+              20001616,
+              20002016
+            ]
+          },
+          {
+            "token_id": 252,
+            "token": "何",
+            "first_frame": 239,
+            "last_frame": 239,
+            "support_samples": [
+              20017936,
+              20018336
+            ]
+          },
+          {
+            "token_id": 55,
+            "token": "と",
+            "first_frame": 249,
+            "last_frame": 249,
+            "support_samples": [
+              20021136,
+              20021536
+            ]
+          },
+          {
+            "token_id": 27,
+            "token": "か",
+            "first_frame": 254,
+            "last_frame": 254,
+            "support_samples": [
+              20022736,
+              20023136
+            ]
+          },
+          {
+            "token_id": 1028,
+            "token": "教",
+            "first_frame": 264,
+            "last_frame": 264,
+            "support_samples": [
+              20025936,
+              20026336
+            ]
+          },
+          {
+            "token_id": 1311,
+            "token": "準",
+            "first_frame": 276,
+            "last_frame": 276,
+            "support_samples": [
+              20029776,
+              20030176
+            ]
+          },
+          {
+            "token_id": 58,
+            "token": "に",
+            "first_frame": 284,
+            "last_frame": 284,
+            "support_samples": [
+              20032336,
+              20032736
+            ]
+          },
+          {
+            "token_id": 45,
+            "token": "そ",
+            "first_frame": 291,
+            "last_frame": 291,
+            "support_samples": [
+              20034576,
+              20034976
+            ]
+          },
+          {
+            "token_id": 49,
+            "token": "ち",
+            "first_frame": 298,
+            "last_frame": 298,
+            "support_samples": [
+              20036816,
+              20037216
+            ]
+          },
+          {
+            "token_id": 87,
+            "token": "ら",
+            "first_frame": 303,
+            "last_frame": 303,
+            "support_samples": [
+              20038416,
+              20038816
+            ]
+          },
+          {
+            "token_id": 58,
+            "token": "に",
+            "first_frame": 309,
+            "last_frame": 309,
+            "support_samples": [
+              20040336,
+              20040736
+            ]
+          },
+          {
+            "token_id": 243,
+            "token": "伺",
+            "first_frame": 317,
+            "last_frame": 317,
+            "support_samples": [
+              20042896,
+              20043296
+            ]
+          },
+          {
+            "token_id": 23,
+            "token": "い",
+            "first_frame": 329,
+            "last_frame": 329,
+            "support_samples": [
+              20046736,
+              20047136
+            ]
+          },
+          {
+            "token_id": 76,
+            "token": "ま",
+            "first_frame": 333,
+            "last_frame": 333,
+            "support_samples": [
+              20048016,
+              20048416
+            ]
+          },
+          {
+            "token_id": 41,
+            "token": "す",
+            "first_frame": 340,
+            "last_frame": 340,
+            "support_samples": [
+              20050256,
+              20050656
+            ]
+          },
+          {
+            "token_id": 4,
+            "token": "|",
+            "first_frame": 371,
+            "last_frame": 371,
+            "support_samples": [
+              20060176,
+              20060576
+            ]
+          }
+        ],
+        "greedy_owned_support": null,
+        "greedy_unassigned_runs_in_transfer": [
+          {
+            "token_id": 51,
+            "token": "つ",
+            "first_frame": 111,
+            "last_frame": 111,
+            "support_samples": [
+              19976976,
+              19977376
+            ]
+          }
+        ],
+        "forced_anchors": [
+          {
+            "token": "そ",
+            "token_id": 45,
+            "target_index": 0,
+            "frame": 1,
+            "probability": 0.9978133674917717,
+            "side": "current",
+            "support_samples": [
+              19941776,
+              19942176
+            ]
+          },
+          {
+            "token": "う",
+            "token_id": 24,
+            "target_index": 1,
+            "frame": 9,
+            "probability": 0.9903325609529106,
+            "side": "current",
+            "support_samples": [
+              19944336,
+              19944736
+            ]
+          },
+          {
+            "token": "で",
+            "token_id": 54,
+            "target_index": 2,
+            "frame": 17,
+            "probability": 0.9999965429424904,
+            "side": "current",
+            "support_samples": [
+              19946896,
+              19947296
+            ]
+          },
+          {
+            "token": "す",
+            "token_id": 41,
+            "target_index": 3,
+            "frame": 24,
+            "probability": 0.9999537489348336,
+            "side": "current",
+            "support_samples": [
+              19949136,
+              19949536
+            ]
+          },
+          {
+            "token": "か",
+            "token_id": 27,
+            "target_index": 4,
+            "frame": 33,
+            "probability": 0.9999448091463223,
+            "side": "current",
+            "support_samples": [
+              19952016,
+              19952416
+            ]
+          },
+          {
+            "token": "2",
+            "token_id": 8,
+            "target_index": 5,
+            "frame": 111,
+            "probability": 0.00018482400144594757,
+            "side": "following",
+            "support_samples": [
+              19976976,
+              19977376
+            ]
+          },
+          {
+            "token": "日",
+            "token_id": 1054,
+            "target_index": 6,
+            "frame": 117,
+            "probability": 0.011307437776508437,
+            "side": "following",
+            "support_samples": [
+              19978896,
+              19979296
+            ]
+          },
+          {
+            "token": "も",
+            "token_id": 80,
+            "target_index": 7,
+            "frame": 124,
+            "probability": 0.9998556583877783,
+            "side": "following",
+            "support_samples": [
+              19981136,
+              19981536
+            ]
+          },
+          {
+            "token": "か",
+            "token_id": 27,
+            "target_index": 8,
+            "frame": 130,
+            "probability": 0.24162376811790331,
+            "side": "following",
+            "support_samples": [
+              19983056,
+              19983456
+            ]
+          },
+          {
+            "token": "か",
+            "token_id": 27,
+            "target_index": 9,
+            "frame": 137,
+            "probability": 0.970299175177892,
+            "side": "following",
+            "support_samples": [
+              19985296,
+              19985696
+            ]
+          },
+          {
+            "token": "る",
+            "token_id": 89,
+            "target_index": 10,
+            "frame": 143,
+            "probability": 0.9990711502998317,
+            "side": "following",
+            "support_samples": [
+              19987216,
+              19987616
+            ]
+          },
+          {
+            "token": "の",
+            "token_id": 61,
+            "target_index": 11,
+            "frame": 149,
+            "probability": 0.9999531529452337,
+            "side": "following",
+            "support_samples": [
+              19989136,
+              19989536
+            ]
+          },
+          {
+            "token": "は",
+            "token_id": 62,
+            "target_index": 12,
+            "frame": 155,
+            "probability": 0.9992921597972498,
+            "side": "following",
+            "support_samples": [
+              19991056,
+              19991456
+            ]
+          },
+          {
+            "token": "困",
+            "token_id": 531,
+            "target_index": 13,
+            "frame": 162,
+            "probability": 0.9997758175901453,
+            "side": "following",
+            "support_samples": [
+              19993296,
+              19993696
+            ]
+          },
+          {
+            "token": "る",
+            "token_id": 89,
+            "target_index": 14,
+            "frame": 175,
+            "probability": 0.9999970197767496,
+            "side": "following",
+            "support_samples": [
+              19997456,
+              19997856
+            ]
+          },
+          {
+            "token": "の",
+            "token_id": 61,
+            "target_index": 15,
+            "frame": 181,
+            "probability": 0.9999895096921129,
+            "side": "following",
+            "support_samples": [
+              19999376,
+              19999776
+            ]
+          },
+          {
+            "token": "で",
+            "token_id": 54,
+            "target_index": 16,
+            "frame": 188,
+            "probability": 0.999979138810205,
+            "side": "following",
+            "support_samples": [
+              20001616,
+              20002016
+            ]
+          },
+          {
+            "token": "な",
+            "token_id": 57,
+            "target_index": 17,
+            "frame": 239,
+            "probability": 0.0007878953009249255,
+            "side": "following",
+            "support_samples": [
+              20017936,
+              20018336
+            ]
+          },
+          {
+            "token": "ん",
+            "token_id": 94,
+            "target_index": 18,
+            "frame": 246,
+            "probability": 0.002017811274823504,
+            "side": "following",
+            "support_samples": [
+              20020176,
+              20020576
+            ]
+          },
+          {
+            "token": "と",
+            "token_id": 55,
+            "target_index": 19,
+            "frame": 249,
+            "probability": 0.9999530337451736,
+            "side": "following",
+            "support_samples": [
+              20021136,
+              20021536
+            ]
+          },
+          {
+            "token": "か",
+            "token_id": 27,
+            "target_index": 20,
+            "frame": 254,
+            "probability": 0.9999929667012066,
+            "side": "following",
+            "support_samples": [
+              20022736,
+              20023136
+            ]
+          },
+          {
+            "token": "教",
+            "token_id": 1028,
+            "target_index": 21,
+            "frame": 264,
+            "probability": 0.3480057521625281,
+            "side": "following",
+            "support_samples": [
+              20025936,
+              20026336
+            ]
+          },
+          {
+            "token": "授",
+            "token_id": 975,
+            "target_index": 22,
+            "frame": 276,
+            "probability": 0.05576240787316554,
+            "side": "following",
+            "support_samples": [
+              20029776,
+              20030176
+            ]
+          },
+          {
+            "token": "に",
+            "token_id": 58,
+            "target_index": 23,
+            "frame": 284,
+            "probability": 0.999910362648254,
+            "side": "following",
+            "support_samples": [
+              20032336,
+              20032736
+            ]
+          },
+          {
+            "token": "そ",
+            "token_id": 45,
+            "target_index": 24,
+            "frame": 291,
+            "probability": 0.9998119231248912,
+            "side": "following",
+            "support_samples": [
+              20034576,
+              20034976
+            ]
+          },
+          {
+            "token": "ち",
+            "token_id": 49,
+            "target_index": 25,
+            "frame": 298,
+            "probability": 0.9498861523589918,
+            "side": "following",
+            "support_samples": [
+              20036816,
+              20037216
+            ]
+          },
+          {
+            "token": "ら",
+            "token_id": 87,
+            "target_index": 26,
+            "frame": 303,
+            "probability": 0.9999719866022398,
+            "side": "following",
+            "support_samples": [
+              20038416,
+              20038816
+            ]
+          },
+          {
+            "token": "に",
+            "token_id": 58,
+            "target_index": 27,
+            "frame": 309,
+            "probability": 0.9998292022712378,
+            "side": "following",
+            "support_samples": [
+              20040336,
+              20040736
+            ]
+          },
+          {
+            "token": "伺",
+            "token_id": 243,
+            "target_index": 28,
+            "frame": 317,
+            "probability": 0.9951317053709035,
+            "side": "following",
+            "support_samples": [
+              20042896,
+              20043296
+            ]
+          },
+          {
+            "token": "い",
+            "token_id": 23,
+            "target_index": 29,
+            "frame": 329,
+            "probability": 0.9999991655356624,
+            "side": "following",
+            "support_samples": [
+              20046736,
+              20047136
+            ]
+          },
+          {
+            "token": "ま",
+            "token_id": 76,
+            "target_index": 30,
+            "frame": 333,
+            "probability": 0.9999994039539004,
+            "side": "following",
+            "support_samples": [
+              20048016,
+              20048416
+            ]
+          },
+          {
+            "token": "す",
+            "token_id": 41,
+            "target_index": 31,
+            "frame": 340,
+            "probability": 0.9999995231630692,
+            "side": "following",
+            "support_samples": [
+              20050256,
+              20050656
+            ]
+          }
+        ],
+        "forced_owned_support": {
+          "current": {
+            "total": 5,
+            "intersecting": [],
+            "wholly_inside_count": 0
+          },
+          "following": {
+            "total": 27,
+            "intersecting": [
+              {
+                "token": "2",
+                "token_id": 8,
+                "target_index": 5,
+                "frame": 111,
+                "probability": 0.00018482400144594757,
+                "side": "following",
+                "support_samples": [
+                  19976976,
+                  19977376
+                ],
+                "overlap_samples": 176
+              }
+            ],
+            "wholly_inside_count": 0
+          }
+        }
+      },
+      "mfa_input_words": {
+        "current": [
+          "そう",
+          "です",
+          "か"
+        ],
+        "following": [
+          "2",
+          "日",
+          "も",
+          "かかる",
+          "の",
+          "は",
+          "困る",
+          "の",
+          "で",
+          "なん",
+          "と",
+          "か",
+          "教授",
+          "に",
+          "そちら",
+          "に",
+          "伺い",
+          "ます"
+        ]
+      },
+      "mfa_wav_sha256": "1375fe4f683cfa0ea7b92c8fcc242661742fc315eaea6e589f4f4dedb1b95dd5",
+      "mfa_lab_sha256": "8e2001a86b6cab982542c7cfaa712a06fdc4ffcd651846206f579d03bb6df3fd",
+      "mfa": {
+        "status": "MAPPED",
+        "word_tier": "words",
+        "phone_tier": "phones",
+        "expected_words": [
+          "そう",
+          "です",
+          "か",
+          "2",
+          "日",
+          "も",
+          "かかる",
+          "の",
+          "は",
+          "困る",
+          "の",
+          "で",
+          "なん",
+          "と",
+          "か",
+          "教授",
+          "に",
+          "そちら",
+          "に",
+          "伺い",
+          "ます"
+        ],
+        "observed_words": [
+          "そう",
+          "です",
+          "か",
+          "2",
+          "日",
+          "も",
+          "かかる",
+          "の",
+          "は",
+          "困る",
+          "の",
+          "で",
+          "なん",
+          "と",
+          "か",
+          "教授",
+          "に",
+          "そちら",
+          "に",
+          "伺い",
+          "ます"
+        ],
+        "word_sequence_exact": true,
+        "word_intervals": [
+          {
+            "label": "そう",
+            "support_samples": [
+              19941456,
+              19946256
+            ],
+            "local_seconds": [
+              0.0,
+              0.30000001192092896
+            ],
+            "side": "current"
+          },
+          {
+            "label": "です",
+            "support_samples": [
+              19946256,
+              19950096
+            ],
+            "local_seconds": [
+              0.30000001192092896,
+              0.5400000214576721
+            ],
+            "side": "current"
+          },
+          {
+            "label": "か",
+            "support_samples": [
+              19950096,
+              19960656
+            ],
+            "local_seconds": [
+              0.5400000214576721,
+              1.2000000476837158
+            ],
+            "side": "current"
+          },
+          {
+            "label": "2",
+            "support_samples": [
+              19974576,
+              19978416
+            ],
+            "local_seconds": [
+              2.069999933242798,
+              2.309999942779541
+            ],
+            "side": "following"
+          },
+          {
+            "label": "日",
+            "support_samples": [
+              19978416,
+              19980656
+            ],
+            "local_seconds": [
+              2.309999942779541,
+              2.450000047683716
+            ],
+            "side": "following"
+          },
+          {
+            "label": "も",
+            "support_samples": [
+              19980656,
+              19982576
+            ],
+            "local_seconds": [
+              2.450000047683716,
+              2.569999933242798
+            ],
+            "side": "following"
+          },
+          {
+            "label": "かかる",
+            "support_samples": [
+              19982576,
+              19988656
+            ],
+            "local_seconds": [
+              2.569999933242798,
+              2.950000047683716
+            ],
+            "side": "following"
+          },
+          {
+            "label": "の",
+            "support_samples": [
+              19988656,
+              19990896
+            ],
+            "local_seconds": [
+              2.950000047683716,
+              3.0899999141693115
+            ],
+            "side": "following"
+          },
+          {
+            "label": "は",
+            "support_samples": [
+              19990896,
+              19992816
+            ],
+            "local_seconds": [
+              3.0899999141693115,
+              3.2100000381469727
+            ],
+            "side": "following"
+          },
+          {
+            "label": "困る",
+            "support_samples": [
+              19992816,
+              19998896
+            ],
+            "local_seconds": [
+              3.2100000381469727,
+              3.5899999141693115
+            ],
+            "side": "following"
+          },
+          {
+            "label": "の",
+            "support_samples": [
+              19998896,
+              20001136
+            ],
+            "local_seconds": [
+              3.5899999141693115,
+              3.7300000190734863
+            ],
+            "side": "following"
+          },
+          {
+            "label": "で",
+            "support_samples": [
+              20001136,
+              20006096
+            ],
+            "local_seconds": [
+              3.7300000190734863,
+              4.039999961853027
+            ],
+            "side": "following"
+          },
+          {
+            "label": "なん",
+            "support_samples": [
+              20016976,
+              20020656
+            ],
+            "local_seconds": [
+              4.71999979019165,
+              4.949999809265137
+            ],
+            "side": "following"
+          },
+          {
+            "label": "と",
+            "support_samples": [
+              20020656,
+              20022576
+            ],
+            "local_seconds": [
+              4.949999809265137,
+              5.070000171661377
+            ],
+            "side": "following"
+          },
+          {
+            "label": "か",
+            "support_samples": [
+              20022576,
+              20024816
+            ],
+            "local_seconds": [
+              5.070000171661377,
+              5.210000038146973
+            ],
+            "side": "following"
+          },
+          {
+            "label": "教授",
+            "support_samples": [
+              20024816,
+              20031696
+            ],
+            "local_seconds": [
+              5.210000038146973,
+              5.639999866485596
+            ],
+            "side": "following"
+          },
+          {
+            "label": "に",
+            "support_samples": [
+              20031696,
+              20034096
+            ],
+            "local_seconds": [
+              5.639999866485596,
+              5.789999961853027
+            ],
+            "side": "following"
+          },
+          {
+            "label": "そちら",
+            "support_samples": [
+              20034096,
+              20039696
+            ],
+            "local_seconds": [
+              5.789999961853027,
+              6.139999866485596
+            ],
+            "side": "following"
+          },
+          {
+            "label": "に",
+            "support_samples": [
+              20039696,
+              20041936
+            ],
+            "local_seconds": [
+              6.139999866485596,
+              6.28000020980835
+            ],
+            "side": "following"
+          },
+          {
+            "label": "伺い",
+            "support_samples": [
+              20041936,
+              20047536
+            ],
+            "local_seconds": [
+              6.28000020980835,
+              6.630000114440918
+            ],
+            "side": "following"
+          },
+          {
+            "label": "ます",
+            "support_samples": [
+              20047536,
+              20053296
+            ],
+            "local_seconds": [
+              6.630000114440918,
+              6.989999771118164
+            ],
+            "side": "following"
+          }
+        ],
+        "phone_intervals": [
+          {
+            "label": "s",
+            "support_samples": [
+              19941456,
+              19942256
+            ],
+            "local_seconds": [
+              0.0,
+              0.05000000074505806
+            ],
+            "side": "current",
+            "word": "そう"
+          },
+          {
+            "label": "oː",
+            "support_samples": [
+              19942256,
+              19946256
+            ],
+            "local_seconds": [
+              0.05000000074505806,
+              0.30000001192092896
+            ],
+            "side": "current",
+            "word": "そう"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              19946256,
+              19947056
+            ],
+            "local_seconds": [
+              0.30000001192092896,
+              0.3499999940395355
+            ],
+            "side": "current",
+            "word": "です"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              19947056,
+              19948336
+            ],
+            "local_seconds": [
+              0.3499999940395355,
+              0.4300000071525574
+            ],
+            "side": "current",
+            "word": "です"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              19948336,
+              19950096
+            ],
+            "local_seconds": [
+              0.4300000071525574,
+              0.5400000214576721
+            ],
+            "side": "current",
+            "word": "です"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              19950096,
+              19952496
+            ],
+            "local_seconds": [
+              0.5400000214576721,
+              0.6899999976158142
+            ],
+            "side": "current",
+            "word": "か"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              19952496,
+              19960656
+            ],
+            "local_seconds": [
+              0.6899999976158142,
+              1.2000000476837158
+            ],
+            "side": "current",
+            "word": "か"
+          },
+          {
+            "label": "spn",
+            "support_samples": [
+              19974576,
+              19978416
+            ],
+            "local_seconds": [
+              2.069999933242798,
+              2.309999942779541
+            ],
+            "side": "unknown"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              19978416,
+              19979376
+            ],
+            "local_seconds": [
+              2.309999942779541,
+              2.369999885559082
+            ],
+            "side": "following",
+            "word": "日"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              19979376,
+              19980656
+            ],
+            "local_seconds": [
+              2.369999885559082,
+              2.450000047683716
+            ],
+            "side": "following",
+            "word": "日"
+          },
+          {
+            "label": "m",
+            "support_samples": [
+              19980656,
+              19981456
+            ],
+            "local_seconds": [
+              2.450000047683716,
+              2.5
+            ],
+            "side": "following",
+            "word": "も"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              19981456,
+              19982576
+            ],
+            "local_seconds": [
+              2.5,
+              2.569999933242798
+            ],
+            "side": "following",
+            "word": "も"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              19982576,
+              19983536
+            ],
+            "local_seconds": [
+              2.569999933242798,
+              2.630000114440918
+            ],
+            "side": "following",
+            "word": "かかる"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              19983536,
+              19984816
+            ],
+            "local_seconds": [
+              2.630000114440918,
+              2.7100000381469727
+            ],
+            "side": "following",
+            "word": "かかる"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              19984816,
+              19985776
+            ],
+            "local_seconds": [
+              2.7100000381469727,
+              2.7699999809265137
+            ],
+            "side": "following",
+            "word": "かかる"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              19985776,
+              19987056
+            ],
+            "local_seconds": [
+              2.7699999809265137,
+              2.8499999046325684
+            ],
+            "side": "following",
+            "word": "かかる"
+          },
+          {
+            "label": "ɾ",
+            "support_samples": [
+              19987056,
+              19987696
+            ],
+            "local_seconds": [
+              2.8499999046325684,
+              2.890000104904175
+            ],
+            "side": "following",
+            "word": "かかる"
+          },
+          {
+            "label": "ɯ",
+            "support_samples": [
+              19987696,
+              19988656
+            ],
+            "local_seconds": [
+              2.890000104904175,
+              2.950000047683716
+            ],
+            "side": "following",
+            "word": "かかる"
+          },
+          {
+            "label": "n",
+            "support_samples": [
+              19988656,
+              19989776
+            ],
+            "local_seconds": [
+              2.950000047683716,
+              3.0199999809265137
+            ],
+            "side": "following",
+            "word": "の"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              19989776,
+              19990896
+            ],
+            "local_seconds": [
+              3.0199999809265137,
+              3.0899999141693115
+            ],
+            "side": "following",
+            "word": "の"
+          },
+          {
+            "label": "w",
+            "support_samples": [
+              19990896,
+              19991856
+            ],
+            "local_seconds": [
+              3.0899999141693115,
+              3.1500000953674316
+            ],
+            "side": "following",
+            "word": "は"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              19991856,
+              19992816
+            ],
+            "local_seconds": [
+              3.1500000953674316,
+              3.2100000381469727
+            ],
+            "side": "following",
+            "word": "は"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              19992816,
+              19994096
+            ],
+            "local_seconds": [
+              3.2100000381469727,
+              3.2899999618530273
+            ],
+            "side": "following",
+            "word": "困る"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              19994096,
+              19994736
+            ],
+            "local_seconds": [
+              3.2899999618530273,
+              3.3299999237060547
+            ],
+            "side": "following",
+            "word": "困る"
+          },
+          {
+            "label": "m",
+            "support_samples": [
+              19994736,
+              19996016
+            ],
+            "local_seconds": [
+              3.3299999237060547,
+              3.4100000858306885
+            ],
+            "side": "following",
+            "word": "困る"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              19996016,
+              19997296
+            ],
+            "local_seconds": [
+              3.4100000858306885,
+              3.490000009536743
+            ],
+            "side": "following",
+            "word": "困る"
+          },
+          {
+            "label": "ɾ",
+            "support_samples": [
+              19997296,
+              19997936
+            ],
+            "local_seconds": [
+              3.490000009536743,
+              3.5299999713897705
+            ],
+            "side": "following",
+            "word": "困る"
+          },
+          {
+            "label": "ɯ",
+            "support_samples": [
+              19997936,
+              19998896
+            ],
+            "local_seconds": [
+              3.5299999713897705,
+              3.5899999141693115
+            ],
+            "side": "following",
+            "word": "困る"
+          },
+          {
+            "label": "n",
+            "support_samples": [
+              19998896,
+              19999856
+            ],
+            "local_seconds": [
+              3.5899999141693115,
+              3.6500000953674316
+            ],
+            "side": "following",
+            "word": "の"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              19999856,
+              20001136
+            ],
+            "local_seconds": [
+              3.6500000953674316,
+              3.7300000190734863
+            ],
+            "side": "following",
+            "word": "の"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              20001136,
+              20001936
+            ],
+            "local_seconds": [
+              3.7300000190734863,
+              3.7799999713897705
+            ],
+            "side": "following",
+            "word": "で"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              20001936,
+              20006096
+            ],
+            "local_seconds": [
+              3.7799999713897705,
+              4.039999961853027
+            ],
+            "side": "following",
+            "word": "で"
+          },
+          {
+            "label": "n",
+            "support_samples": [
+              20016976,
+              20018736
+            ],
+            "local_seconds": [
+              4.71999979019165,
+              4.829999923706055
+            ],
+            "side": "following",
+            "word": "なん"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              20018736,
+              20019856
+            ],
+            "local_seconds": [
+              4.829999923706055,
+              4.900000095367432
+            ],
+            "side": "following",
+            "word": "なん"
+          },
+          {
+            "label": "ɴ",
+            "support_samples": [
+              20019856,
+              20020656
+            ],
+            "local_seconds": [
+              4.900000095367432,
+              4.949999809265137
+            ],
+            "side": "following",
+            "word": "なん"
+          },
+          {
+            "label": "t",
+            "support_samples": [
+              20020656,
+              20021456
+            ],
+            "local_seconds": [
+              4.949999809265137,
+              5.0
+            ],
+            "side": "following",
+            "word": "と"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              20021456,
+              20022576
+            ],
+            "local_seconds": [
+              5.0,
+              5.070000171661377
+            ],
+            "side": "following",
+            "word": "と"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              20022576,
+              20023376
+            ],
+            "local_seconds": [
+              5.070000171661377,
+              5.119999885559082
+            ],
+            "side": "following",
+            "word": "か"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              20023376,
+              20024816
+            ],
+            "local_seconds": [
+              5.119999885559082,
+              5.210000038146973
+            ],
+            "side": "following",
+            "word": "か"
+          },
+          {
+            "label": "c",
+            "support_samples": [
+              20024816,
+              20027216
+            ],
+            "local_seconds": [
+              5.210000038146973,
+              5.360000133514404
+            ],
+            "side": "following",
+            "word": "教授"
+          },
+          {
+            "label": "oː",
+            "support_samples": [
+              20027216,
+              20029136
+            ],
+            "local_seconds": [
+              5.360000133514404,
+              5.480000019073486
+            ],
+            "side": "following",
+            "word": "教授"
+          },
+          {
+            "label": "ʑ",
+            "support_samples": [
+              20029136,
+              20030096
+            ],
+            "local_seconds": [
+              5.480000019073486,
+              5.539999961853027
+            ],
+            "side": "following",
+            "word": "教授"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              20030096,
+              20031696
+            ],
+            "local_seconds": [
+              5.539999961853027,
+              5.639999866485596
+            ],
+            "side": "following",
+            "word": "教授"
+          },
+          {
+            "label": "ɲ",
+            "support_samples": [
+              20031696,
+              20032976
+            ],
+            "local_seconds": [
+              5.639999866485596,
+              5.71999979019165
+            ],
+            "side": "following",
+            "word": "に"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              20032976,
+              20034096
+            ],
+            "local_seconds": [
+              5.71999979019165,
+              5.789999961853027
+            ],
+            "side": "following",
+            "word": "に"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              20034096,
+              20035216
+            ],
+            "local_seconds": [
+              5.789999961853027,
+              5.860000133514404
+            ],
+            "side": "following",
+            "word": "そちら"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              20035216,
+              20036176
+            ],
+            "local_seconds": [
+              5.860000133514404,
+              5.920000076293945
+            ],
+            "side": "following",
+            "word": "そちら"
+          },
+          {
+            "label": "tɕ",
+            "support_samples": [
+              20036176,
+              20037456
+            ],
+            "local_seconds": [
+              5.920000076293945,
+              6.0
+            ],
+            "side": "following",
+            "word": "そちら"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              20037456,
+              20038256
+            ],
+            "local_seconds": [
+              6.0,
+              6.050000190734863
+            ],
+            "side": "following",
+            "word": "そちら"
+          },
+          {
+            "label": "ɾ",
+            "support_samples": [
+              20038256,
+              20039056
+            ],
+            "local_seconds": [
+              6.050000190734863,
+              6.099999904632568
+            ],
+            "side": "following",
+            "word": "そちら"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              20039056,
+              20039696
+            ],
+            "local_seconds": [
+              6.099999904632568,
+              6.139999866485596
+            ],
+            "side": "following",
+            "word": "そちら"
+          },
+          {
+            "label": "ɲ",
+            "support_samples": [
+              20039696,
+              20040816
+            ],
+            "local_seconds": [
+              6.139999866485596,
+              6.210000038146973
+            ],
+            "side": "following",
+            "word": "に"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              20040816,
+              20041936
+            ],
+            "local_seconds": [
+              6.210000038146973,
+              6.28000020980835
+            ],
+            "side": "following",
+            "word": "に"
+          },
+          {
+            "label": "ɯ",
+            "support_samples": [
+              20041936,
+              20042736
+            ],
+            "local_seconds": [
+              6.28000020980835,
+              6.329999923706055
+            ],
+            "side": "following",
+            "word": "伺い"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              20042736,
+              20043536
+            ],
+            "local_seconds": [
+              6.329999923706055,
+              6.380000114440918
+            ],
+            "side": "following",
+            "word": "伺い"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              20043536,
+              20044816
+            ],
+            "local_seconds": [
+              6.380000114440918,
+              6.460000038146973
+            ],
+            "side": "following",
+            "word": "伺い"
+          },
+          {
+            "label": "ɡ",
+            "support_samples": [
+              20044816,
+              20045616
+            ],
+            "local_seconds": [
+              6.460000038146973,
+              6.510000228881836
+            ],
+            "side": "following",
+            "word": "伺い"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              20045616,
+              20046416
+            ],
+            "local_seconds": [
+              6.510000228881836,
+              6.559999942779541
+            ],
+            "side": "following",
+            "word": "伺い"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              20046416,
+              20047536
+            ],
+            "local_seconds": [
+              6.559999942779541,
+              6.630000114440918
+            ],
+            "side": "following",
+            "word": "伺い"
+          },
+          {
+            "label": "m",
+            "support_samples": [
+              20047536,
+              20048656
+            ],
+            "local_seconds": [
+              6.630000114440918,
+              6.699999809265137
+            ],
+            "side": "following",
+            "word": "ます"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              20048656,
+              20049936
+            ],
+            "local_seconds": [
+              6.699999809265137,
+              6.78000020980835
+            ],
+            "side": "following",
+            "word": "ます"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              20049936,
+              20051856
+            ],
+            "local_seconds": [
+              6.78000020980835,
+              6.900000095367432
+            ],
+            "side": "following",
+            "word": "ます"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              20051856,
+              20053296
+            ],
+            "local_seconds": [
+              6.900000095367432,
+              6.989999771118164
+            ],
+            "side": "following",
+            "word": "ます"
+          }
+        ],
+        "phones_in_transfer": [
+          {
+            "label": "a",
+            "support_samples": [
+              19952496,
+              19960656
+            ],
+            "local_seconds": [
+              0.6899999976158142,
+              1.2000000476837158
+            ],
+            "side": "current",
+            "word": "か",
+            "overlap_samples": 232
+          },
+          {
+            "label": "spn",
+            "support_samples": [
+              19974576,
+              19978416
+            ],
+            "local_seconds": [
+              2.069999933242798,
+              2.309999942779541
+            ],
+            "side": "unknown",
+            "overlap_samples": 2576
+          }
+        ],
+        "transfer_phone_overlap_samples": {
+          "current": 232,
+          "following": 0,
+          "nonlexical_or_silence": 0,
+          "unknown": 2576,
+          "unassigned": 0
+        },
+        "transfer_uncovered_samples": 13920,
+        "word_support": {
+          "current": {
+            "total": 3,
+            "intersecting": [
+              {
+                "label": "か",
+                "support_samples": [
+                  19950096,
+                  19960656
+                ],
+                "local_seconds": [
+                  0.5400000214576721,
+                  1.2000000476837158
+                ],
+                "side": "current",
+                "overlap_samples": 232
+              }
+            ],
+            "wholly_inside_count": 0
+          },
+          "following": {
+            "total": 18,
+            "intersecting": [
+              {
+                "label": "2",
+                "support_samples": [
+                  19974576,
+                  19978416
+                ],
+                "local_seconds": [
+                  2.069999933242798,
+                  2.309999942779541
+                ],
+                "side": "following",
+                "overlap_samples": 2576
+              }
+            ],
+            "wholly_inside_count": 0
+          }
+        },
+        "alignment_sha256": "d499d01d32cc954727a2bfc883c5dd4c6a6f028253e84331a31d43145b7a0c54",
+        "alignment_path": "/Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-aligned/F-item-005/F-item-005.json"
+      },
+      "comparison": {
+        "ctc_forced_measured": true,
+        "ctc_exact_greedy_joint": false,
+        "ctc_forced_current_peaks_in_transfer": 0,
+        "ctc_forced_following_peaks_in_transfer": 1,
+        "mfa_exact_word_mapping": true,
+        "mfa_transfer_phone_overlap_samples": {
+          "current": 232,
+          "following": 0,
+          "nonlexical_or_silence": 0,
+          "unknown": 2576,
+          "unassigned": 0
+        },
+        "note": "Do not infer correctness from absence of an anchor or a silence label; forced models may place targets on weak audio."
+      }
+    },
+    {
+      "case_id": "F-item-012",
+      "source_sha256": "04bfde8b8635b2e19a4af3f090f286fe4ae045981c70c1b5632f84141ff63458",
+      "identity": {
+        "index": 375,
+        "text": "すみません",
+        "source_sentence_index": 338,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "following_identity": {
+        "index": 376,
+        "text": "さっきペンキがついちゃってここ胸のあたり少しだけなんですが、茶色のペンキですか白いドレスだから",
+        "source_sentence_index": 339,
+        "start_char": 0,
+        "end_char": 47
+      },
+      "target_texts": [
+        "すみません",
+        "さっきペンキがついちゃってここ胸のあたり少しだけなんですが、茶色のペンキですか白いドレスだから"
+      ],
+      "whole_pair_range": [
+        38805792,
+        38979776
+      ],
+      "transferred_range": [
+        38816992,
+        38827280
+      ],
+      "transferred_ms": 643.0,
+      "automatic_action": "ABSTAIN",
+      "pcm_sha256": "31a6558baaf938b31f997fb771945f4d35cd02525f283ca7b3f4a6fb52667f06",
+      "ctc": {
+        "status": "MEASURED",
+        "geometry": {
+          "width": 400,
+          "hop": 320
+        },
+        "emission_shape": [
+          543,
+          2341
+        ],
+        "target_tokens": {
+          "current": [
+            "す",
+            "み",
+            "ま",
+            "せ",
+            "ん"
+          ],
+          "following": [
+            "さ",
+            "っ",
+            "き",
+            "ペ",
+            "ン",
+            "キ",
+            "が",
+            "つ",
+            "い",
+            "ち",
+            "ゃ",
+            "っ",
+            "て",
+            "こ",
+            "こ",
+            "胸",
+            "の",
+            "あ",
+            "た",
+            "り",
+            "少",
+            "し",
+            "だ",
+            "け",
+            "な",
+            "ん",
+            "で",
+            "す",
+            "が",
+            "茶",
+            "色",
+            "の",
+            "ペ",
+            "ン",
+            "キ",
+            "で",
+            "す",
+            "か",
+            "白",
+            "い",
+            "ド",
+            "レ",
+            "ス",
+            "だ",
+            "か",
+            "ら"
+          ]
+        },
+        "greedy_clean": "さみません先刻天気がついちゃってここ胸のあたり少しだけなんですが茶色のペ気ですか白いド列だから",
+        "greedy_exact_joint_target": false,
+        "greedy_runs": [
+          {
+            "token_id": 37,
+            "token": "さ",
+            "first_frame": 1,
+            "last_frame": 1,
+            "support_samples": [
+              38806112,
+              38806512
+            ]
+          },
+          {
+            "token_id": 77,
+            "token": "み",
+            "first_frame": 6,
+            "last_frame": 6,
+            "support_samples": [
+              38807712,
+              38808112
+            ]
+          },
+          {
+            "token_id": 76,
+            "token": "ま",
+            "first_frame": 12,
+            "last_frame": 13,
+            "support_samples": [
+              38809632,
+              38810352
+            ]
+          },
+          {
+            "token_id": 43,
+            "token": "せ",
+            "first_frame": 21,
+            "last_frame": 21,
+            "support_samples": [
+              38812512,
+              38812912
+            ]
+          },
+          {
+            "token_id": 94,
+            "token": "ん",
+            "first_frame": 25,
+            "last_frame": 27,
+            "support_samples": [
+              38813792,
+              38814832
+            ]
+          },
+          {
+            "token_id": 316,
+            "token": "先",
+            "first_frame": 67,
+            "last_frame": 67,
+            "support_samples": [
+              38827232,
+              38827632
+            ]
+          },
+          {
+            "token_id": 367,
+            "token": "刻",
+            "first_frame": 79,
+            "last_frame": 79,
+            "support_samples": [
+              38831072,
+              38831472
+            ]
+          },
+          {
+            "token_id": 593,
+            "token": "天",
+            "first_frame": 100,
+            "last_frame": 100,
+            "support_samples": [
+              38837792,
+              38838192
+            ]
+          },
+          {
+            "token_id": 1222,
+            "token": "気",
+            "first_frame": 111,
+            "last_frame": 111,
+            "support_samples": [
+              38841312,
+              38841712
+            ]
+          },
+          {
+            "token_id": 28,
+            "token": "が",
+            "first_frame": 116,
+            "last_frame": 116,
+            "support_samples": [
+              38842912,
+              38843312
+            ]
+          },
+          {
+            "token_id": 51,
+            "token": "つ",
+            "first_frame": 125,
+            "last_frame": 125,
+            "support_samples": [
+              38845792,
+              38846192
+            ]
+          },
+          {
+            "token_id": 23,
+            "token": "い",
+            "first_frame": 130,
+            "last_frame": 131,
+            "support_samples": [
+              38847392,
+              38848112
+            ]
+          },
+          {
+            "token_id": 49,
+            "token": "ち",
+            "first_frame": 136,
+            "last_frame": 136,
+            "support_samples": [
+              38849312,
+              38849712
+            ]
+          },
+          {
+            "token_id": 81,
+            "token": "ゃ",
+            "first_frame": 138,
+            "last_frame": 139,
+            "support_samples": [
+              38849952,
+              38850672
+            ]
+          },
+          {
+            "token_id": 50,
+            "token": "っ",
+            "first_frame": 144,
+            "last_frame": 145,
+            "support_samples": [
+              38851872,
+              38852592
+            ]
+          },
+          {
+            "token_id": 53,
+            "token": "て",
+            "first_frame": 146,
+            "last_frame": 146,
+            "support_samples": [
+              38852512,
+              38852912
+            ]
+          },
+          {
+            "token_id": 35,
+            "token": "こ",
+            "first_frame": 201,
+            "last_frame": 201,
+            "support_samples": [
+              38870112,
+              38870512
+            ]
+          },
+          {
+            "token_id": 35,
+            "token": "こ",
+            "first_frame": 207,
+            "last_frame": 207,
+            "support_samples": [
+              38872032,
+              38872432
+            ]
+          },
+          {
+            "token_id": 1732,
+            "token": "胸",
+            "first_frame": 232,
+            "last_frame": 232,
+            "support_samples": [
+              38880032,
+              38880432
+            ]
+          },
+          {
+            "token_id": 61,
+            "token": "の",
+            "first_frame": 248,
+            "last_frame": 248,
+            "support_samples": [
+              38885152,
+              38885552
+            ]
+          },
+          {
+            "token_id": 22,
+            "token": "あ",
+            "first_frame": 253,
+            "last_frame": 253,
+            "support_samples": [
+              38886752,
+              38887152
+            ]
+          },
+          {
+            "token_id": 47,
+            "token": "た",
+            "first_frame": 259,
+            "last_frame": 259,
+            "support_samples": [
+              38888672,
+              38889072
+            ]
+          },
+          {
+            "token_id": 88,
+            "token": "り",
+            "first_frame": 265,
+            "last_frame": 265,
+            "support_samples": [
+              38890592,
+              38890992
+            ]
+          },
+          {
+            "token_id": 700,
+            "token": "少",
+            "first_frame": 300,
+            "last_frame": 300,
+            "support_samples": [
+              38901792,
+              38902192
+            ]
+          },
+          {
+            "token_id": 39,
+            "token": "し",
+            "first_frame": 308,
+            "last_frame": 308,
+            "support_samples": [
+              38904352,
+              38904752
+            ]
+          },
+          {
+            "token_id": 48,
+            "token": "だ",
+            "first_frame": 313,
+            "last_frame": 313,
+            "support_samples": [
+              38905952,
+              38906352
+            ]
+          },
+          {
+            "token_id": 33,
+            "token": "け",
+            "first_frame": 319,
+            "last_frame": 319,
+            "support_samples": [
+              38907872,
+              38908272
+            ]
+          },
+          {
+            "token_id": 57,
+            "token": "な",
+            "first_frame": 324,
+            "last_frame": 324,
+            "support_samples": [
+              38909472,
+              38909872
+            ]
+          },
+          {
+            "token_id": 94,
+            "token": "ん",
+            "first_frame": 330,
+            "last_frame": 331,
+            "support_samples": [
+              38911392,
+              38912112
+            ]
+          },
+          {
+            "token_id": 54,
+            "token": "で",
+            "first_frame": 333,
+            "last_frame": 334,
+            "support_samples": [
+              38912352,
+              38913072
+            ]
+          },
+          {
+            "token_id": 41,
+            "token": "す",
+            "first_frame": 339,
+            "last_frame": 339,
+            "support_samples": [
+              38914272,
+              38914672
+            ]
+          },
+          {
+            "token_id": 28,
+            "token": "が",
+            "first_frame": 345,
+            "last_frame": 345,
+            "support_samples": [
+              38916192,
+              38916592
+            ]
+          },
+          {
+            "token_id": 1789,
+            "token": "茶",
+            "first_frame": 380,
+            "last_frame": 380,
+            "support_samples": [
+              38927392,
+              38927792
+            ]
+          },
+          {
+            "token_id": 1775,
+            "token": "色",
+            "first_frame": 393,
+            "last_frame": 393,
+            "support_samples": [
+              38931552,
+              38931952
+            ]
+          },
+          {
+            "token_id": 61,
+            "token": "の",
+            "first_frame": 399,
+            "last_frame": 399,
+            "support_samples": [
+              38933472,
+              38933872
+            ]
+          },
+          {
+            "token_id": 149,
+            "token": "ペ",
+            "first_frame": 407,
+            "last_frame": 407,
+            "support_samples": [
+              38936032,
+              38936432
+            ]
+          },
+          {
+            "token_id": 1222,
+            "token": "気",
+            "first_frame": 417,
+            "last_frame": 417,
+            "support_samples": [
+              38939232,
+              38939632
+            ]
+          },
+          {
+            "token_id": 54,
+            "token": "で",
+            "first_frame": 422,
+            "last_frame": 422,
+            "support_samples": [
+              38940832,
+              38941232
+            ]
+          },
+          {
+            "token_id": 41,
+            "token": "す",
+            "first_frame": 429,
+            "last_frame": 429,
+            "support_samples": [
+              38943072,
+              38943472
+            ]
+          },
+          {
+            "token_id": 27,
+            "token": "か",
+            "first_frame": 435,
+            "last_frame": 435,
+            "support_samples": [
+              38944992,
+              38945392
+            ]
+          },
+          {
+            "token_id": 1474,
+            "token": "白",
+            "first_frame": 484,
+            "last_frame": 484,
+            "support_samples": [
+              38960672,
+              38961072
+            ]
+          },
+          {
+            "token_id": 23,
+            "token": "い",
+            "first_frame": 497,
+            "last_frame": 497,
+            "support_samples": [
+              38964832,
+              38965232
+            ]
+          },
+          {
+            "token_id": 132,
+            "token": "ド",
+            "first_frame": 502,
+            "last_frame": 502,
+            "support_samples": [
+              38966432,
+              38966832
+            ]
+          },
+          {
+            "token_id": 357,
+            "token": "列",
+            "first_frame": 507,
+            "last_frame": 507,
+            "support_samples": [
+              38968032,
+              38968432
+            ]
+          },
+          {
+            "token_id": 48,
+            "token": "だ",
+            "first_frame": 518,
+            "last_frame": 518,
+            "support_samples": [
+              38971552,
+              38971952
+            ]
+          },
+          {
+            "token_id": 27,
+            "token": "か",
+            "first_frame": 525,
+            "last_frame": 525,
+            "support_samples": [
+              38973792,
+              38974192
+            ]
+          },
+          {
+            "token_id": 87,
+            "token": "ら",
+            "first_frame": 529,
+            "last_frame": 530,
+            "support_samples": [
+              38975072,
+              38975792
+            ]
+          },
+          {
+            "token_id": 4,
+            "token": "|",
+            "first_frame": 542,
+            "last_frame": 542,
+            "support_samples": [
+              38979232,
+              38979632
+            ]
+          }
+        ],
+        "greedy_owned_support": null,
+        "greedy_unassigned_runs_in_transfer": [
+          {
+            "token_id": 316,
+            "token": "先",
+            "first_frame": 67,
+            "last_frame": 67,
+            "support_samples": [
+              38827232,
+              38827632
+            ]
+          }
+        ],
+        "forced_anchors": [
+          {
+            "token": "す",
+            "token_id": 41,
+            "target_index": 0,
+            "frame": 1,
+            "probability": 0.0008087336784529791,
+            "side": "current",
+            "support_samples": [
+              38806112,
+              38806512
+            ]
+          },
+          {
+            "token": "み",
+            "token_id": 77,
+            "target_index": 1,
+            "frame": 6,
+            "probability": 0.9999059527170496,
+            "side": "current",
+            "support_samples": [
+              38807712,
+              38808112
+            ]
+          },
+          {
+            "token": "ま",
+            "token_id": 76,
+            "target_index": 2,
+            "frame": 12,
+            "probability": 0.9999991655356624,
+            "side": "current",
+            "support_samples": [
+              38809632,
+              38810032
+            ]
+          },
+          {
+            "token": "せ",
+            "token_id": 43,
+            "target_index": 3,
+            "frame": 21,
+            "probability": 0.9999966621509202,
+            "side": "current",
+            "support_samples": [
+              38812512,
+              38812912
+            ]
+          },
+          {
+            "token": "ん",
+            "token_id": 94,
+            "target_index": 4,
+            "frame": 26,
+            "probability": 0.9999995231630692,
+            "side": "current",
+            "support_samples": [
+              38814112,
+              38814512
+            ]
+          },
+          {
+            "token": "さ",
+            "token_id": 37,
+            "target_index": 5,
+            "frame": 67,
+            "probability": 0.15652485444566933,
+            "side": "following",
+            "support_samples": [
+              38827232,
+              38827632
+            ]
+          },
+          {
+            "token": "っ",
+            "token_id": 50,
+            "target_index": 6,
+            "frame": 76,
+            "probability": 4.864258384270319e-05,
+            "side": "following",
+            "support_samples": [
+              38830112,
+              38830512
+            ]
+          },
+          {
+            "token": "き",
+            "token_id": 29,
+            "target_index": 7,
+            "frame": 79,
+            "probability": 0.0017081734015923099,
+            "side": "following",
+            "support_samples": [
+              38831072,
+              38831472
+            ]
+          },
+          {
+            "token": "ペ",
+            "token_id": 149,
+            "target_index": 8,
+            "frame": 100,
+            "probability": 0.00028205229948809516,
+            "side": "following",
+            "support_samples": [
+              38837792,
+              38838192
+            ]
+          },
+          {
+            "token": "ン",
+            "token_id": 170,
+            "target_index": 9,
+            "frame": 107,
+            "probability": 1.3133403641345047e-05,
+            "side": "following",
+            "support_samples": [
+              38840032,
+              38840432
+            ]
+          },
+          {
+            "token": "キ",
+            "token_id": 107,
+            "target_index": 10,
+            "frame": 111,
+            "probability": 2.781408933603726e-06,
+            "side": "following",
+            "support_samples": [
+              38841312,
+              38841712
+            ]
+          },
+          {
+            "token": "が",
+            "token_id": 28,
+            "target_index": 11,
+            "frame": 116,
+            "probability": 0.9999797348316635,
+            "side": "following",
+            "support_samples": [
+              38842912,
+              38843312
+            ]
+          },
+          {
+            "token": "つ",
+            "token_id": 51,
+            "target_index": 12,
+            "frame": 125,
+            "probability": 0.9758942051915621,
+            "side": "following",
+            "support_samples": [
+              38845792,
+              38846192
+            ]
+          },
+          {
+            "token": "い",
+            "token_id": 23,
+            "target_index": 13,
+            "frame": 130,
+            "probability": 0.9996982531610897,
+            "side": "following",
+            "support_samples": [
+              38847392,
+              38847792
+            ]
+          },
+          {
+            "token": "ち",
+            "token_id": 49,
+            "target_index": 14,
+            "frame": 136,
+            "probability": 0.8988826089052581,
+            "side": "following",
+            "support_samples": [
+              38849312,
+              38849712
+            ]
+          },
+          {
+            "token": "ゃ",
+            "token_id": 81,
+            "target_index": 15,
+            "frame": 138,
+            "probability": 0.9839742763627739,
+            "side": "following",
+            "support_samples": [
+              38849952,
+              38850352
+            ]
+          },
+          {
+            "token": "っ",
+            "token_id": 50,
+            "target_index": 16,
+            "frame": 145,
+            "probability": 0.9990717452694368,
+            "side": "following",
+            "support_samples": [
+              38852192,
+              38852592
+            ]
+          },
+          {
+            "token": "て",
+            "token_id": 53,
+            "target_index": 17,
+            "frame": 146,
+            "probability": 0.9998168088818611,
+            "side": "following",
+            "support_samples": [
+              38852512,
+              38852912
+            ]
+          },
+          {
+            "token": "こ",
+            "token_id": 35,
+            "target_index": 18,
+            "frame": 201,
+            "probability": 0.9999877215940446,
+            "side": "following",
+            "support_samples": [
+              38870112,
+              38870512
+            ]
+          },
+          {
+            "token": "こ",
+            "token_id": 35,
+            "target_index": 19,
+            "frame": 207,
+            "probability": 0.9999673377228697,
+            "side": "following",
+            "support_samples": [
+              38872032,
+              38872432
+            ]
+          },
+          {
+            "token": "胸",
+            "token_id": 1732,
+            "target_index": 20,
+            "frame": 232,
+            "probability": 0.52983707861284,
+            "side": "following",
+            "support_samples": [
+              38880032,
+              38880432
+            ]
+          },
+          {
+            "token": "の",
+            "token_id": 61,
+            "target_index": 21,
+            "frame": 248,
+            "probability": 0.9999964237340748,
+            "side": "following",
+            "support_samples": [
+              38885152,
+              38885552
+            ]
+          },
+          {
+            "token": "あ",
+            "token_id": 22,
+            "target_index": 22,
+            "frame": 253,
+            "probability": 0.9102869158467983,
+            "side": "following",
+            "support_samples": [
+              38886752,
+              38887152
+            ]
+          },
+          {
+            "token": "た",
+            "token_id": 47,
+            "target_index": 23,
+            "frame": 259,
+            "probability": 0.9704412845511345,
+            "side": "following",
+            "support_samples": [
+              38888672,
+              38889072
+            ]
+          },
+          {
+            "token": "り",
+            "token_id": 88,
+            "target_index": 24,
+            "frame": 265,
+            "probability": 0.9999930859092101,
+            "side": "following",
+            "support_samples": [
+              38890592,
+              38890992
+            ]
+          },
+          {
+            "token": "少",
+            "token_id": 700,
+            "target_index": 25,
+            "frame": 300,
+            "probability": 0.9999994039539004,
+            "side": "following",
+            "support_samples": [
+              38901792,
+              38902192
+            ]
+          },
+          {
+            "token": "し",
+            "token_id": 39,
+            "target_index": 26,
+            "frame": 308,
+            "probability": 0.9999996423722521,
+            "side": "following",
+            "support_samples": [
+              38904352,
+              38904752
+            ]
+          },
+          {
+            "token": "だ",
+            "token_id": 48,
+            "target_index": 27,
+            "frame": 313,
+            "probability": 0.99996769532457,
+            "side": "following",
+            "support_samples": [
+              38905952,
+              38906352
+            ]
+          },
+          {
+            "token": "け",
+            "token_id": 33,
+            "target_index": 28,
+            "frame": 319,
+            "probability": 0.999994397195003,
+            "side": "following",
+            "support_samples": [
+              38907872,
+              38908272
+            ]
+          },
+          {
+            "token": "な",
+            "token_id": 57,
+            "target_index": 29,
+            "frame": 324,
+            "probability": 0.9999980926550052,
+            "side": "following",
+            "support_samples": [
+              38909472,
+              38909872
+            ]
+          },
+          {
+            "token": "ん",
+            "token_id": 94,
+            "target_index": 30,
+            "frame": 331,
+            "probability": 0.9999954700677164,
+            "side": "following",
+            "support_samples": [
+              38911712,
+              38912112
+            ]
+          },
+          {
+            "token": "で",
+            "token_id": 54,
+            "target_index": 31,
+            "frame": 333,
+            "probability": 0.9999991655356624,
+            "side": "following",
+            "support_samples": [
+              38912352,
+              38912752
+            ]
+          },
+          {
+            "token": "す",
+            "token_id": 41,
+            "target_index": 32,
+            "frame": 339,
+            "probability": 0.9999997615814777,
+            "side": "following",
+            "support_samples": [
+              38914272,
+              38914672
+            ]
+          },
+          {
+            "token": "が",
+            "token_id": 28,
+            "target_index": 33,
+            "frame": 345,
+            "probability": 0.9998750842669973,
+            "side": "following",
+            "support_samples": [
+              38916192,
+              38916592
+            ]
+          },
+          {
+            "token": "茶",
+            "token_id": 1789,
+            "target_index": 34,
+            "frame": 380,
+            "probability": 0.5353651586916283,
+            "side": "following",
+            "support_samples": [
+              38927392,
+              38927792
+            ]
+          },
+          {
+            "token": "色",
+            "token_id": 1775,
+            "target_index": 35,
+            "frame": 393,
+            "probability": 0.9995568571235138,
+            "side": "following",
+            "support_samples": [
+              38931552,
+              38931952
+            ]
+          },
+          {
+            "token": "の",
+            "token_id": 61,
+            "target_index": 36,
+            "frame": 399,
+            "probability": 0.9999994039539004,
+            "side": "following",
+            "support_samples": [
+              38933472,
+              38933872
+            ]
+          },
+          {
+            "token": "ペ",
+            "token_id": 149,
+            "target_index": 37,
+            "frame": 407,
+            "probability": 0.5205664085988787,
+            "side": "following",
+            "support_samples": [
+              38936032,
+              38936432
+            ]
+          },
+          {
+            "token": "ン",
+            "token_id": 170,
+            "target_index": 38,
+            "frame": 412,
+            "probability": 0.3853886578253808,
+            "side": "following",
+            "support_samples": [
+              38937632,
+              38938032
+            ]
+          },
+          {
+            "token": "キ",
+            "token_id": 107,
+            "target_index": 39,
+            "frame": 417,
+            "probability": 0.0005290178255281148,
+            "side": "following",
+            "support_samples": [
+              38939232,
+              38939632
+            ]
+          },
+          {
+            "token": "で",
+            "token_id": 54,
+            "target_index": 40,
+            "frame": 422,
+            "probability": 1.0,
+            "side": "following",
+            "support_samples": [
+              38940832,
+              38941232
+            ]
+          },
+          {
+            "token": "す",
+            "token_id": 41,
+            "target_index": 41,
+            "frame": 429,
+            "probability": 0.9999998807907247,
+            "side": "following",
+            "support_samples": [
+              38943072,
+              38943472
+            ]
+          },
+          {
+            "token": "か",
+            "token_id": 27,
+            "target_index": 42,
+            "frame": 435,
+            "probability": 0.9999969005680498,
+            "side": "following",
+            "support_samples": [
+              38944992,
+              38945392
+            ]
+          },
+          {
+            "token": "白",
+            "token_id": 1474,
+            "target_index": 43,
+            "frame": 484,
+            "probability": 0.9999713905890374,
+            "side": "following",
+            "support_samples": [
+              38960672,
+              38961072
+            ]
+          },
+          {
+            "token": "い",
+            "token_id": 23,
+            "target_index": 44,
+            "frame": 497,
+            "probability": 0.9999990463265931,
+            "side": "following",
+            "support_samples": [
+              38964832,
+              38965232
+            ]
+          },
+          {
+            "token": "ド",
+            "token_id": 132,
+            "target_index": 45,
+            "frame": 502,
+            "probability": 0.9996809785326457,
+            "side": "following",
+            "support_samples": [
+              38966432,
+              38966832
+            ]
+          },
+          {
+            "token": "レ",
+            "token_id": 167,
+            "target_index": 46,
+            "frame": 507,
+            "probability": 0.07317335302447876,
+            "side": "following",
+            "support_samples": [
+              38968032,
+              38968432
+            ]
+          },
+          {
+            "token": "ス",
+            "token_id": 119,
+            "target_index": 47,
+            "frame": 513,
+            "probability": 0.0011510641851919198,
+            "side": "following",
+            "support_samples": [
+              38969952,
+              38970352
+            ]
+          },
+          {
+            "token": "だ",
+            "token_id": 48,
+            "target_index": 48,
+            "frame": 518,
+            "probability": 0.9997621148606896,
+            "side": "following",
+            "support_samples": [
+              38971552,
+              38971952
+            ]
+          },
+          {
+            "token": "か",
+            "token_id": 27,
+            "target_index": 49,
+            "frame": 525,
+            "probability": 0.9999991655356624,
+            "side": "following",
+            "support_samples": [
+              38973792,
+              38974192
+            ]
+          },
+          {
+            "token": "ら",
+            "token_id": 87,
+            "target_index": 50,
+            "frame": 529,
+            "probability": 0.9999904633477849,
+            "side": "following",
+            "support_samples": [
+              38975072,
+              38975472
+            ]
+          }
+        ],
+        "forced_owned_support": {
+          "current": {
+            "total": 5,
+            "intersecting": [],
+            "wholly_inside_count": 0
+          },
+          "following": {
+            "total": 46,
+            "intersecting": [
+              {
+                "token": "さ",
+                "token_id": 37,
+                "target_index": 5,
+                "frame": 67,
+                "probability": 0.15652485444566933,
+                "side": "following",
+                "support_samples": [
+                  38827232,
+                  38827632
+                ],
+                "overlap_samples": 48
+              }
+            ],
+            "wholly_inside_count": 0
+          }
+        }
+      },
+      "mfa_input_words": {
+        "current": [
+          "すみ",
+          "ませ",
+          "ん"
+        ],
+        "following": [
+          "さっき",
+          "ペンキ",
+          "が",
+          "つい",
+          "ちゃっ",
+          "て",
+          "ここ",
+          "胸",
+          "の",
+          "あたり",
+          "少し",
+          "だけ",
+          "な",
+          "ん",
+          "です",
+          "が",
+          "茶",
+          "色",
+          "の",
+          "ペンキ",
+          "です",
+          "か",
+          "白い",
+          "ドレス",
+          "だ",
+          "から"
+        ]
+      },
+      "mfa_wav_sha256": "fbd3c0b04c072060b70e2a3bb2bed829eb08bc167dcdabb6142fdf3c54b9f681",
+      "mfa_lab_sha256": "171aec8b34f2131900ca438b8dbb1acb76f31fec0e4ed43880265a21abea99e3",
+      "mfa": {
+        "status": "MAPPED",
+        "word_tier": "words",
+        "phone_tier": "phones",
+        "expected_words": [
+          "すみ",
+          "ませ",
+          "ん",
+          "さっき",
+          "ペンキ",
+          "が",
+          "つい",
+          "ちゃっ",
+          "て",
+          "ここ",
+          "胸",
+          "の",
+          "あたり",
+          "少し",
+          "だけ",
+          "な",
+          "ん",
+          "です",
+          "が",
+          "茶",
+          "色",
+          "の",
+          "ペンキ",
+          "です",
+          "か",
+          "白い",
+          "ドレス",
+          "だ",
+          "から"
+        ],
+        "observed_words": [
+          "すみ",
+          "ませ",
+          "ん",
+          "さっき",
+          "ペンキ",
+          "が",
+          "つい",
+          "ちゃっ",
+          "て",
+          "ここ",
+          "胸",
+          "の",
+          "あたり",
+          "少し",
+          "だけ",
+          "な",
+          "ん",
+          "です",
+          "が",
+          "茶",
+          "色",
+          "の",
+          "ペンキ",
+          "です",
+          "か",
+          "白い",
+          "ドレス",
+          "だ",
+          "から"
+        ],
+        "word_sequence_exact": true,
+        "word_intervals": [
+          {
+            "label": "すみ",
+            "support_samples": [
+              38805792,
+              38809312
+            ],
+            "local_seconds": [
+              0.0,
+              0.2199999988079071
+            ],
+            "side": "current"
+          },
+          {
+            "label": "ませ",
+            "support_samples": [
+              38809312,
+              38814752
+            ],
+            "local_seconds": [
+              0.2199999988079071,
+              0.5600000023841858
+            ],
+            "side": "current"
+          },
+          {
+            "label": "ん",
+            "support_samples": [
+              38814752,
+              38816832
+            ],
+            "local_seconds": [
+              0.5600000023841858,
+              0.6899999976158142
+            ],
+            "side": "current"
+          },
+          {
+            "label": "さっき",
+            "support_samples": [
+              38826112,
+              38833152
+            ],
+            "local_seconds": [
+              1.2699999809265137,
+              1.7100000381469727
+            ],
+            "side": "following"
+          },
+          {
+            "label": "ペンキ",
+            "support_samples": [
+              38833152,
+              38842912
+            ],
+            "local_seconds": [
+              1.7100000381469727,
+              2.319999933242798
+            ],
+            "side": "following"
+          },
+          {
+            "label": "が",
+            "support_samples": [
+              38842912,
+              38844992
+            ],
+            "local_seconds": [
+              2.319999933242798,
+              2.450000047683716
+            ],
+            "side": "following"
+          },
+          {
+            "label": "つい",
+            "support_samples": [
+              38844992,
+              38848672
+            ],
+            "local_seconds": [
+              2.450000047683716,
+              2.680000066757202
+            ],
+            "side": "following"
+          },
+          {
+            "label": "ちゃっ",
+            "support_samples": [
+              38848672,
+              38851072
+            ],
+            "local_seconds": [
+              2.680000066757202,
+              2.8299999237060547
+            ],
+            "side": "following"
+          },
+          {
+            "label": "て",
+            "support_samples": [
+              38851072,
+              38856832
+            ],
+            "local_seconds": [
+              2.8299999237060547,
+              3.190000057220459
+            ],
+            "side": "following"
+          },
+          {
+            "label": "ここ",
+            "support_samples": [
+              38869792,
+              38876992
+            ],
+            "local_seconds": [
+              4.0,
+              4.449999809265137
+            ],
+            "side": "following"
+          },
+          {
+            "label": "胸",
+            "support_samples": [
+              38879392,
+              38884512
+            ],
+            "local_seconds": [
+              4.599999904632568,
+              4.920000076293945
+            ],
+            "side": "following"
+          },
+          {
+            "label": "の",
+            "support_samples": [
+              38884512,
+              38886752
+            ],
+            "local_seconds": [
+              4.920000076293945,
+              5.059999942779541
+            ],
+            "side": "following"
+          },
+          {
+            "label": "あたり",
+            "support_samples": [
+              38886752,
+              38895712
+            ],
+            "local_seconds": [
+              5.059999942779541,
+              5.619999885559082
+            ],
+            "side": "following"
+          },
+          {
+            "label": "少し",
+            "support_samples": [
+              38898912,
+              38905792
+            ],
+            "local_seconds": [
+              5.820000171661377,
+              6.25
+            ],
+            "side": "following"
+          },
+          {
+            "label": "だけ",
+            "support_samples": [
+              38905792,
+              38909312
+            ],
+            "local_seconds": [
+              6.25,
+              6.46999979019165
+            ],
+            "side": "following"
+          },
+          {
+            "label": "な",
+            "support_samples": [
+              38909312,
+              38911552
+            ],
+            "local_seconds": [
+              6.46999979019165,
+              6.610000133514404
+            ],
+            "side": "following"
+          },
+          {
+            "label": "ん",
+            "support_samples": [
+              38911552,
+              38912192
+            ],
+            "local_seconds": [
+              6.610000133514404,
+              6.650000095367432
+            ],
+            "side": "following"
+          },
+          {
+            "label": "です",
+            "support_samples": [
+              38912192,
+              38915872
+            ],
+            "local_seconds": [
+              6.650000095367432,
+              6.880000114440918
+            ],
+            "side": "following"
+          },
+          {
+            "label": "が",
+            "support_samples": [
+              38915872,
+              38919712
+            ],
+            "local_seconds": [
+              6.880000114440918,
+              7.119999885559082
+            ],
+            "side": "following"
+          },
+          {
+            "label": "茶",
+            "support_samples": [
+              38926752,
+              38930272
+            ],
+            "local_seconds": [
+              7.559999942779541,
+              7.78000020980835
+            ],
+            "side": "following"
+          },
+          {
+            "label": "色",
+            "support_samples": [
+              38930272,
+              38933152
+            ],
+            "local_seconds": [
+              7.78000020980835,
+              7.960000038146973
+            ],
+            "side": "following"
+          },
+          {
+            "label": "の",
+            "support_samples": [
+              38933152,
+              38935392
+            ],
+            "local_seconds": [
+              7.960000038146973,
+              8.100000381469727
+            ],
+            "side": "following"
+          },
+          {
+            "label": "ペンキ",
+            "support_samples": [
+              38935392,
+              38940512
+            ],
+            "local_seconds": [
+              8.100000381469727,
+              8.420000076293945
+            ],
+            "side": "following"
+          },
+          {
+            "label": "です",
+            "support_samples": [
+              38940512,
+              38944512
+            ],
+            "local_seconds": [
+              8.420000076293945,
+              8.670000076293945
+            ],
+            "side": "following"
+          },
+          {
+            "label": "か",
+            "support_samples": [
+              38944512,
+              38949952
+            ],
+            "local_seconds": [
+              8.670000076293945,
+              9.010000228881836
+            ],
+            "side": "following"
+          },
+          {
+            "label": "白い",
+            "support_samples": [
+              38960352,
+              38966112
+            ],
+            "local_seconds": [
+              9.65999984741211,
+              10.020000457763672
+            ],
+            "side": "following"
+          },
+          {
+            "label": "ドレス",
+            "support_samples": [
+              38966112,
+              38971232
+            ],
+            "local_seconds": [
+              10.020000457763672,
+              10.34000015258789
+            ],
+            "side": "following"
+          },
+          {
+            "label": "だ",
+            "support_samples": [
+              38971232,
+              38973152
+            ],
+            "local_seconds": [
+              10.34000015258789,
+              10.460000038146973
+            ],
+            "side": "following"
+          },
+          {
+            "label": "から",
+            "support_samples": [
+              38973152,
+              38979072
+            ],
+            "local_seconds": [
+              10.460000038146973,
+              10.829999923706055
+            ],
+            "side": "following"
+          }
+        ],
+        "phone_intervals": [
+          {
+            "label": "s",
+            "support_samples": [
+              38805792,
+              38806432
+            ],
+            "local_seconds": [
+              0.0,
+              0.03999999910593033
+            ],
+            "side": "current",
+            "word": "すみ"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              38806432,
+              38807232
+            ],
+            "local_seconds": [
+              0.03999999910593033,
+              0.09000000357627869
+            ],
+            "side": "current",
+            "word": "すみ"
+          },
+          {
+            "label": "mʲ",
+            "support_samples": [
+              38807232,
+              38808352
+            ],
+            "local_seconds": [
+              0.09000000357627869,
+              0.1599999964237213
+            ],
+            "side": "current",
+            "word": "すみ"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              38808352,
+              38809312
+            ],
+            "local_seconds": [
+              0.1599999964237213,
+              0.2199999988079071
+            ],
+            "side": "current",
+            "word": "すみ"
+          },
+          {
+            "label": "m",
+            "support_samples": [
+              38809312,
+              38810272
+            ],
+            "local_seconds": [
+              0.2199999988079071,
+              0.2800000011920929
+            ],
+            "side": "current",
+            "word": "ませ"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38810272,
+              38811392
+            ],
+            "local_seconds": [
+              0.2800000011920929,
+              0.3499999940395355
+            ],
+            "side": "current",
+            "word": "ませ"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              38811392,
+              38812672
+            ],
+            "local_seconds": [
+              0.3499999940395355,
+              0.4300000071525574
+            ],
+            "side": "current",
+            "word": "ませ"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              38812672,
+              38814752
+            ],
+            "local_seconds": [
+              0.4300000071525574,
+              0.5600000023841858
+            ],
+            "side": "current",
+            "word": "ませ"
+          },
+          {
+            "label": "ɴ",
+            "support_samples": [
+              38814752,
+              38816832
+            ],
+            "local_seconds": [
+              0.5600000023841858,
+              0.6899999976158142
+            ],
+            "side": "current",
+            "word": "ん"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              38826112,
+              38827712
+            ],
+            "local_seconds": [
+              1.2699999809265137,
+              1.3700000047683716
+            ],
+            "side": "following",
+            "word": "さっき"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38827712,
+              38829152
+            ],
+            "local_seconds": [
+              1.3700000047683716,
+              1.4600000381469727
+            ],
+            "side": "following",
+            "word": "さっき"
+          },
+          {
+            "label": "cː",
+            "support_samples": [
+              38829152,
+              38831232
+            ],
+            "local_seconds": [
+              1.4600000381469727,
+              1.590000033378601
+            ],
+            "side": "following",
+            "word": "さっき"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              38831232,
+              38833152
+            ],
+            "local_seconds": [
+              1.590000033378601,
+              1.7100000381469727
+            ],
+            "side": "following",
+            "word": "さっき"
+          },
+          {
+            "label": "p",
+            "support_samples": [
+              38833152,
+              38838272
+            ],
+            "local_seconds": [
+              1.7100000381469727,
+              2.0299999713897705
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              38838272,
+              38839872
+            ],
+            "local_seconds": [
+              2.0299999713897705,
+              2.130000114440918
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "ɲ",
+            "support_samples": [
+              38839872,
+              38840832
+            ],
+            "local_seconds": [
+              2.130000114440918,
+              2.190000057220459
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "c",
+            "support_samples": [
+              38840832,
+              38841792
+            ],
+            "local_seconds": [
+              2.190000057220459,
+              2.25
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "i̥",
+            "support_samples": [
+              38841792,
+              38842912
+            ],
+            "local_seconds": [
+              2.25,
+              2.319999933242798
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "ɡ",
+            "support_samples": [
+              38842912,
+              38843392
+            ],
+            "local_seconds": [
+              2.319999933242798,
+              2.3499999046325684
+            ],
+            "side": "following",
+            "word": "が"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38843392,
+              38844992
+            ],
+            "local_seconds": [
+              2.3499999046325684,
+              2.450000047683716
+            ],
+            "side": "following",
+            "word": "が"
+          },
+          {
+            "label": "ts",
+            "support_samples": [
+              38844992,
+              38846272
+            ],
+            "local_seconds": [
+              2.450000047683716,
+              2.5299999713897705
+            ],
+            "side": "following",
+            "word": "つい"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              38846272,
+              38847392
+            ],
+            "local_seconds": [
+              2.5299999713897705,
+              2.5999999046325684
+            ],
+            "side": "following",
+            "word": "つい"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              38847392,
+              38848672
+            ],
+            "local_seconds": [
+              2.5999999046325684,
+              2.680000066757202
+            ],
+            "side": "following",
+            "word": "つい"
+          },
+          {
+            "label": "tɕ",
+            "support_samples": [
+              38848672,
+              38849792
+            ],
+            "local_seconds": [
+              2.680000066757202,
+              2.75
+            ],
+            "side": "following",
+            "word": "ちゃっ"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38849792,
+              38850592
+            ],
+            "local_seconds": [
+              2.75,
+              2.799999952316284
+            ],
+            "side": "following",
+            "word": "ちゃっ"
+          },
+          {
+            "label": "ʔ",
+            "support_samples": [
+              38850592,
+              38851072
+            ],
+            "local_seconds": [
+              2.799999952316284,
+              2.8299999237060547
+            ],
+            "side": "following",
+            "word": "ちゃっ"
+          },
+          {
+            "label": "t",
+            "support_samples": [
+              38851072,
+              38852992
+            ],
+            "local_seconds": [
+              2.8299999237060547,
+              2.950000047683716
+            ],
+            "side": "following",
+            "word": "て"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              38852992,
+              38856832
+            ],
+            "local_seconds": [
+              2.950000047683716,
+              3.190000057220459
+            ],
+            "side": "following",
+            "word": "て"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              38869792,
+              38870752
+            ],
+            "local_seconds": [
+              4.0,
+              4.059999942779541
+            ],
+            "side": "following",
+            "word": "ここ"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              38870752,
+              38871392
+            ],
+            "local_seconds": [
+              4.059999942779541,
+              4.099999904632568
+            ],
+            "side": "following",
+            "word": "ここ"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              38871392,
+              38872512
+            ],
+            "local_seconds": [
+              4.099999904632568,
+              4.170000076293945
+            ],
+            "side": "following",
+            "word": "ここ"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              38872512,
+              38876992
+            ],
+            "local_seconds": [
+              4.170000076293945,
+              4.449999809265137
+            ],
+            "side": "following",
+            "word": "ここ"
+          },
+          {
+            "label": "m",
+            "support_samples": [
+              38879392,
+              38880672
+            ],
+            "local_seconds": [
+              4.599999904632568,
+              4.679999828338623
+            ],
+            "side": "following",
+            "word": "胸"
+          },
+          {
+            "label": "ɯ",
+            "support_samples": [
+              38880672,
+              38882432
+            ],
+            "local_seconds": [
+              4.679999828338623,
+              4.789999961853027
+            ],
+            "side": "following",
+            "word": "胸"
+          },
+          {
+            "label": "n",
+            "support_samples": [
+              38882432,
+              38883232
+            ],
+            "local_seconds": [
+              4.789999961853027,
+              4.840000152587891
+            ],
+            "side": "following",
+            "word": "胸"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              38883232,
+              38884512
+            ],
+            "local_seconds": [
+              4.840000152587891,
+              4.920000076293945
+            ],
+            "side": "following",
+            "word": "胸"
+          },
+          {
+            "label": "n",
+            "support_samples": [
+              38884512,
+              38885632
+            ],
+            "local_seconds": [
+              4.920000076293945,
+              4.989999771118164
+            ],
+            "side": "following",
+            "word": "の"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              38885632,
+              38886752
+            ],
+            "local_seconds": [
+              4.989999771118164,
+              5.059999942779541
+            ],
+            "side": "following",
+            "word": "の"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38886752,
+              38888192
+            ],
+            "local_seconds": [
+              5.059999942779541,
+              5.150000095367432
+            ],
+            "side": "following",
+            "word": "あたり"
+          },
+          {
+            "label": "t",
+            "support_samples": [
+              38888192,
+              38889152
+            ],
+            "local_seconds": [
+              5.150000095367432,
+              5.210000038146973
+            ],
+            "side": "following",
+            "word": "あたり"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38889152,
+              38890272
+            ],
+            "local_seconds": [
+              5.210000038146973,
+              5.28000020980835
+            ],
+            "side": "following",
+            "word": "あたり"
+          },
+          {
+            "label": "ɾʲ",
+            "support_samples": [
+              38890272,
+              38891072
+            ],
+            "local_seconds": [
+              5.28000020980835,
+              5.329999923706055
+            ],
+            "side": "following",
+            "word": "あたり"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              38891072,
+              38895712
+            ],
+            "local_seconds": [
+              5.329999923706055,
+              5.619999885559082
+            ],
+            "side": "following",
+            "word": "あたり"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              38898912,
+              38900832
+            ],
+            "local_seconds": [
+              5.820000171661377,
+              5.940000057220459
+            ],
+            "side": "following",
+            "word": "少し"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              38900832,
+              38902432
+            ],
+            "local_seconds": [
+              5.940000057220459,
+              6.039999961853027
+            ],
+            "side": "following",
+            "word": "少し"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              38902432,
+              38903552
+            ],
+            "local_seconds": [
+              6.039999961853027,
+              6.110000133514404
+            ],
+            "side": "following",
+            "word": "少し"
+          },
+          {
+            "label": "ɕ",
+            "support_samples": [
+              38903552,
+              38904992
+            ],
+            "local_seconds": [
+              6.110000133514404,
+              6.199999809265137
+            ],
+            "side": "following",
+            "word": "少し"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              38904992,
+              38905792
+            ],
+            "local_seconds": [
+              6.199999809265137,
+              6.25
+            ],
+            "side": "following",
+            "word": "少し"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              38905792,
+              38906432
+            ],
+            "local_seconds": [
+              6.25,
+              6.289999961853027
+            ],
+            "side": "following",
+            "word": "だけ"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38906432,
+              38907552
+            ],
+            "local_seconds": [
+              6.289999961853027,
+              6.360000133514404
+            ],
+            "side": "following",
+            "word": "だけ"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              38907552,
+              38908512
+            ],
+            "local_seconds": [
+              6.360000133514404,
+              6.420000076293945
+            ],
+            "side": "following",
+            "word": "だけ"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              38908512,
+              38909312
+            ],
+            "local_seconds": [
+              6.420000076293945,
+              6.46999979019165
+            ],
+            "side": "following",
+            "word": "だけ"
+          },
+          {
+            "label": "n",
+            "support_samples": [
+              38909312,
+              38910112
+            ],
+            "local_seconds": [
+              6.46999979019165,
+              6.519999980926514
+            ],
+            "side": "following",
+            "word": "な"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38910112,
+              38911552
+            ],
+            "local_seconds": [
+              6.519999980926514,
+              6.610000133514404
+            ],
+            "side": "following",
+            "word": "な"
+          },
+          {
+            "label": "n",
+            "support_samples": [
+              38911552,
+              38912192
+            ],
+            "local_seconds": [
+              6.610000133514404,
+              6.650000095367432
+            ],
+            "side": "following",
+            "word": "ん"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              38912192,
+              38912992
+            ],
+            "local_seconds": [
+              6.650000095367432,
+              6.699999809265137
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              38912992,
+              38913792
+            ],
+            "local_seconds": [
+              6.699999809265137,
+              6.75
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              38913792,
+              38915392
+            ],
+            "local_seconds": [
+              6.75,
+              6.849999904632568
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              38915392,
+              38915872
+            ],
+            "local_seconds": [
+              6.849999904632568,
+              6.880000114440918
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "ɡ",
+            "support_samples": [
+              38915872,
+              38916832
+            ],
+            "local_seconds": [
+              6.880000114440918,
+              6.940000057220459
+            ],
+            "side": "following",
+            "word": "が"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38916832,
+              38919712
+            ],
+            "local_seconds": [
+              6.940000057220459,
+              7.119999885559082
+            ],
+            "side": "following",
+            "word": "が"
+          },
+          {
+            "label": "tɕ",
+            "support_samples": [
+              38926752,
+              38928352
+            ],
+            "local_seconds": [
+              7.559999942779541,
+              7.659999847412109
+            ],
+            "side": "following",
+            "word": "茶"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38928352,
+              38930272
+            ],
+            "local_seconds": [
+              7.659999847412109,
+              7.78000020980835
+            ],
+            "side": "following",
+            "word": "茶"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              38930272,
+              38931552
+            ],
+            "local_seconds": [
+              7.78000020980835,
+              7.860000133514404
+            ],
+            "side": "following",
+            "word": "色"
+          },
+          {
+            "label": "ɾ",
+            "support_samples": [
+              38931552,
+              38932512
+            ],
+            "local_seconds": [
+              7.860000133514404,
+              7.920000076293945
+            ],
+            "side": "following",
+            "word": "色"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              38932512,
+              38933152
+            ],
+            "local_seconds": [
+              7.920000076293945,
+              7.960000038146973
+            ],
+            "side": "following",
+            "word": "色"
+          },
+          {
+            "label": "n",
+            "support_samples": [
+              38933152,
+              38934272
+            ],
+            "local_seconds": [
+              7.960000038146973,
+              8.029999732971191
+            ],
+            "side": "following",
+            "word": "の"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              38934272,
+              38935392
+            ],
+            "local_seconds": [
+              8.029999732971191,
+              8.100000381469727
+            ],
+            "side": "following",
+            "word": "の"
+          },
+          {
+            "label": "p",
+            "support_samples": [
+              38935392,
+              38936352
+            ],
+            "local_seconds": [
+              8.100000381469727,
+              8.15999984741211
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              38936352,
+              38937792
+            ],
+            "local_seconds": [
+              8.15999984741211,
+              8.25
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "ɲ",
+            "support_samples": [
+              38937792,
+              38938752
+            ],
+            "local_seconds": [
+              8.25,
+              8.3100004196167
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "c",
+            "support_samples": [
+              38938752,
+              38939712
+            ],
+            "local_seconds": [
+              8.3100004196167,
+              8.369999885559082
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "i̥",
+            "support_samples": [
+              38939712,
+              38940512
+            ],
+            "local_seconds": [
+              8.369999885559082,
+              8.420000076293945
+            ],
+            "side": "following",
+            "word": "ペンキ"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              38940512,
+              38941312
+            ],
+            "local_seconds": [
+              8.420000076293945,
+              8.470000267028809
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              38941312,
+              38942432
+            ],
+            "local_seconds": [
+              8.470000267028809,
+              8.539999961853027
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              38942432,
+              38943392
+            ],
+            "local_seconds": [
+              8.539999961853027,
+              8.600000381469727
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              38943392,
+              38944512
+            ],
+            "local_seconds": [
+              8.600000381469727,
+              8.670000076293945
+            ],
+            "side": "following",
+            "word": "です"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              38944512,
+              38945792
+            ],
+            "local_seconds": [
+              8.670000076293945,
+              8.75
+            ],
+            "side": "following",
+            "word": "か"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38945792,
+              38949952
+            ],
+            "local_seconds": [
+              8.75,
+              9.010000228881836
+            ],
+            "side": "following",
+            "word": "か"
+          },
+          {
+            "label": "ɕ",
+            "support_samples": [
+              38960352,
+              38961792
+            ],
+            "local_seconds": [
+              9.65999984741211,
+              9.75
+            ],
+            "side": "following",
+            "word": "白い"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              38961792,
+              38962752
+            ],
+            "local_seconds": [
+              9.75,
+              9.8100004196167
+            ],
+            "side": "following",
+            "word": "白い"
+          },
+          {
+            "label": "ɾ",
+            "support_samples": [
+              38962752,
+              38963712
+            ],
+            "local_seconds": [
+              9.8100004196167,
+              9.869999885559082
+            ],
+            "side": "following",
+            "word": "白い"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              38963712,
+              38964992
+            ],
+            "local_seconds": [
+              9.869999885559082,
+              9.949999809265137
+            ],
+            "side": "following",
+            "word": "白い"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              38964992,
+              38966112
+            ],
+            "local_seconds": [
+              9.949999809265137,
+              10.020000457763672
+            ],
+            "side": "following",
+            "word": "白い"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              38966112,
+              38966752
+            ],
+            "local_seconds": [
+              10.020000457763672,
+              10.0600004196167
+            ],
+            "side": "following",
+            "word": "ドレス"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              38966752,
+              38967712
+            ],
+            "local_seconds": [
+              10.0600004196167,
+              10.119999885559082
+            ],
+            "side": "following",
+            "word": "ドレス"
+          },
+          {
+            "label": "ɾ",
+            "support_samples": [
+              38967712,
+              38968512
+            ],
+            "local_seconds": [
+              10.119999885559082,
+              10.170000076293945
+            ],
+            "side": "following",
+            "word": "ドレス"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              38968512,
+              38969632
+            ],
+            "local_seconds": [
+              10.170000076293945,
+              10.239999771118164
+            ],
+            "side": "following",
+            "word": "ドレス"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              38969632,
+              38970432
+            ],
+            "local_seconds": [
+              10.239999771118164,
+              10.289999961853027
+            ],
+            "side": "following",
+            "word": "ドレス"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              38970432,
+              38971232
+            ],
+            "local_seconds": [
+              10.289999961853027,
+              10.34000015258789
+            ],
+            "side": "following",
+            "word": "ドレス"
+          },
+          {
+            "label": "d",
+            "support_samples": [
+              38971232,
+              38972032
+            ],
+            "local_seconds": [
+              10.34000015258789,
+              10.390000343322754
+            ],
+            "side": "following",
+            "word": "だ"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38972032,
+              38973152
+            ],
+            "local_seconds": [
+              10.390000343322754,
+              10.460000038146973
+            ],
+            "side": "following",
+            "word": "だ"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              38973152,
+              38974272
+            ],
+            "local_seconds": [
+              10.460000038146973,
+              10.529999732971191
+            ],
+            "side": "following",
+            "word": "から"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38974272,
+              38975072
+            ],
+            "local_seconds": [
+              10.529999732971191,
+              10.579999923706055
+            ],
+            "side": "following",
+            "word": "から"
+          },
+          {
+            "label": "ɾ",
+            "support_samples": [
+              38975072,
+              38975712
+            ],
+            "local_seconds": [
+              10.579999923706055,
+              10.619999885559082
+            ],
+            "side": "following",
+            "word": "から"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              38975712,
+              38979072
+            ],
+            "local_seconds": [
+              10.619999885559082,
+              10.829999923706055
+            ],
+            "side": "following",
+            "word": "から"
+          }
+        ],
+        "phones_in_transfer": [
+          {
+            "label": "s",
+            "support_samples": [
+              38826112,
+              38827712
+            ],
+            "local_seconds": [
+              1.2699999809265137,
+              1.3700000047683716
+            ],
+            "side": "following",
+            "word": "さっき",
+            "overlap_samples": 1168
+          }
+        ],
+        "transfer_phone_overlap_samples": {
+          "current": 0,
+          "following": 1168,
+          "nonlexical_or_silence": 0,
+          "unknown": 0,
+          "unassigned": 0
+        },
+        "transfer_uncovered_samples": 9120,
+        "word_support": {
+          "current": {
+            "total": 3,
+            "intersecting": [],
+            "wholly_inside_count": 0
+          },
+          "following": {
+            "total": 26,
+            "intersecting": [
+              {
+                "label": "さっき",
+                "support_samples": [
+                  38826112,
+                  38833152
+                ],
+                "local_seconds": [
+                  1.2699999809265137,
+                  1.7100000381469727
+                ],
+                "side": "following",
+                "overlap_samples": 1168
+              }
+            ],
+            "wholly_inside_count": 0
+          }
+        },
+        "alignment_sha256": "ea0b8aa7d3df1d4738cbfa041eb6bde84512bf8477bc4415592e2aea68de4873",
+        "alignment_path": "/Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-aligned/F-item-012/F-item-012.json"
+      },
+      "comparison": {
+        "ctc_forced_measured": true,
+        "ctc_exact_greedy_joint": false,
+        "ctc_forced_current_peaks_in_transfer": 0,
+        "ctc_forced_following_peaks_in_transfer": 1,
+        "mfa_exact_word_mapping": true,
+        "mfa_transfer_phone_overlap_samples": {
+          "current": 0,
+          "following": 1168,
+          "nonlexical_or_silence": 0,
+          "unknown": 0,
+          "unassigned": 0
+        },
+        "note": "Do not infer correctness from absence of an anchor or a silence label; forced models may place targets on weak audio."
+      }
+    },
+    {
+      "case_id": "G-item-008",
+      "source_sha256": "876bcb0464f424145d7b8cf0746089317b44df778a2a570593e5b443b2669ce9",
+      "identity": {
+        "index": 193,
+        "text": "すみません",
+        "source_sentence_index": 186,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "following_identity": {
+        "index": 194,
+        "text": "今回はやめておきます",
+        "source_sentence_index": 187,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "target_texts": [
+        "すみません",
+        "今回はやめておきます"
+      ],
+      "whole_pair_range": [
+        17090112,
+        17128800
+      ],
+      "transferred_range": [
+        17098752,
+        17105264
+      ],
+      "transferred_ms": 407.0,
+      "automatic_action": "ABSTAIN",
+      "pcm_sha256": "7fc0d300b9df9773e6efc827db0fc6a8fae620bcf0af24f8f4e251f1688feac4",
+      "ctc": {
+        "status": "MEASURED",
+        "geometry": {
+          "width": 400,
+          "hop": 320
+        },
+        "emission_shape": [
+          120,
+          2341
+        ],
+        "target_tokens": {
+          "current": [
+            "す",
+            "み",
+            "ま",
+            "せ",
+            "ん"
+          ],
+          "following": [
+            "今",
+            "回",
+            "は",
+            "や",
+            "め",
+            "て",
+            "お",
+            "き",
+            "ま",
+            "す"
+          ]
+        },
+        "greedy_clean": "すみません今会はーやめておきま",
+        "greedy_exact_joint_target": false,
+        "greedy_runs": [
+          {
+            "token_id": 41,
+            "token": "す",
+            "first_frame": 1,
+            "last_frame": 1,
+            "support_samples": [
+              17090432,
+              17090832
+            ]
+          },
+          {
+            "token_id": 77,
+            "token": "み",
+            "first_frame": 5,
+            "last_frame": 5,
+            "support_samples": [
+              17091712,
+              17092112
+            ]
+          },
+          {
+            "token_id": 76,
+            "token": "ま",
+            "first_frame": 10,
+            "last_frame": 10,
+            "support_samples": [
+              17093312,
+              17093712
+            ]
+          },
+          {
+            "token_id": 43,
+            "token": "せ",
+            "first_frame": 17,
+            "last_frame": 17,
+            "support_samples": [
+              17095552,
+              17095952
+            ]
+          },
+          {
+            "token_id": 94,
+            "token": "ん",
+            "first_frame": 22,
+            "last_frame": 23,
+            "support_samples": [
+              17097152,
+              17097872
+            ]
+          },
+          {
+            "token_id": 219,
+            "token": "今",
+            "first_frame": 46,
+            "last_frame": 46,
+            "support_samples": [
+              17104832,
+              17105232
+            ]
+          },
+          {
+            "token_id": 238,
+            "token": "会",
+            "first_frame": 55,
+            "last_frame": 55,
+            "support_samples": [
+              17107712,
+              17108112
+            ]
+          },
+          {
+            "token_id": 62,
+            "token": "は",
+            "first_frame": 65,
+            "last_frame": 65,
+            "support_samples": [
+              17110912,
+              17111312
+            ]
+          },
+          {
+            "token_id": 174,
+            "token": "ー",
+            "first_frame": 71,
+            "last_frame": 71,
+            "support_samples": [
+              17112832,
+              17113232
+            ]
+          },
+          {
+            "token_id": 82,
+            "token": "や",
+            "first_frame": 81,
+            "last_frame": 81,
+            "support_samples": [
+              17116032,
+              17116432
+            ]
+          },
+          {
+            "token_id": 79,
+            "token": "め",
+            "first_frame": 87,
+            "last_frame": 87,
+            "support_samples": [
+              17117952,
+              17118352
+            ]
+          },
+          {
+            "token_id": 53,
+            "token": "て",
+            "first_frame": 94,
+            "last_frame": 94,
+            "support_samples": [
+              17120192,
+              17120592
+            ]
+          },
+          {
+            "token_id": 26,
+            "token": "お",
+            "first_frame": 99,
+            "last_frame": 99,
+            "support_samples": [
+              17121792,
+              17122192
+            ]
+          },
+          {
+            "token_id": 29,
+            "token": "き",
+            "first_frame": 104,
+            "last_frame": 104,
+            "support_samples": [
+              17123392,
+              17123792
+            ]
+          },
+          {
+            "token_id": 76,
+            "token": "ま",
+            "first_frame": 111,
+            "last_frame": 111,
+            "support_samples": [
+              17125632,
+              17126032
+            ]
+          },
+          {
+            "token_id": 4,
+            "token": "|",
+            "first_frame": 119,
+            "last_frame": 119,
+            "support_samples": [
+              17128192,
+              17128592
+            ]
+          }
+        ],
+        "greedy_owned_support": null,
+        "greedy_unassigned_runs_in_transfer": [
+          {
+            "token_id": 219,
+            "token": "今",
+            "first_frame": 46,
+            "last_frame": 46,
+            "support_samples": [
+              17104832,
+              17105232
+            ]
+          }
+        ],
+        "forced_anchors": [
+          {
+            "token": "す",
+            "token_id": 41,
+            "target_index": 0,
+            "frame": 1,
+            "probability": 0.9996629897405469,
+            "side": "current",
+            "support_samples": [
+              17090432,
+              17090832
+            ]
+          },
+          {
+            "token": "み",
+            "token_id": 77,
+            "target_index": 1,
+            "frame": 5,
+            "probability": 0.9999513649749275,
+            "side": "current",
+            "support_samples": [
+              17091712,
+              17092112
+            ]
+          },
+          {
+            "token": "ま",
+            "token_id": 76,
+            "target_index": 2,
+            "frame": 10,
+            "probability": 0.9999994039539004,
+            "side": "current",
+            "support_samples": [
+              17093312,
+              17093712
+            ]
+          },
+          {
+            "token": "せ",
+            "token_id": 43,
+            "target_index": 3,
+            "frame": 17,
+            "probability": 0.9999983310727032,
+            "side": "current",
+            "support_samples": [
+              17095552,
+              17095952
+            ]
+          },
+          {
+            "token": "ん",
+            "token_id": 94,
+            "target_index": 4,
+            "frame": 22,
+            "probability": 0.999994397195003,
+            "side": "current",
+            "support_samples": [
+              17097152,
+              17097552
+            ]
+          },
+          {
+            "token": "今",
+            "token_id": 219,
+            "target_index": 5,
+            "frame": 46,
+            "probability": 0.9938820498500339,
+            "side": "following",
+            "support_samples": [
+              17104832,
+              17105232
+            ]
+          },
+          {
+            "token": "回",
+            "token_id": 528,
+            "target_index": 6,
+            "frame": 55,
+            "probability": 0.12283552099578073,
+            "side": "following",
+            "support_samples": [
+              17107712,
+              17108112
+            ]
+          },
+          {
+            "token": "は",
+            "token_id": 62,
+            "target_index": 7,
+            "frame": 65,
+            "probability": 0.9344130350989788,
+            "side": "following",
+            "support_samples": [
+              17110912,
+              17111312
+            ]
+          },
+          {
+            "token": "や",
+            "token_id": 82,
+            "target_index": 8,
+            "frame": 81,
+            "probability": 0.9985098427574659,
+            "side": "following",
+            "support_samples": [
+              17116032,
+              17116432
+            ]
+          },
+          {
+            "token": "め",
+            "token_id": 79,
+            "target_index": 9,
+            "frame": 87,
+            "probability": 0.9996168889688386,
+            "side": "following",
+            "support_samples": [
+              17117952,
+              17118352
+            ]
+          },
+          {
+            "token": "て",
+            "token_id": 53,
+            "target_index": 10,
+            "frame": 94,
+            "probability": 0.9998699595757519,
+            "side": "following",
+            "support_samples": [
+              17120192,
+              17120592
+            ]
+          },
+          {
+            "token": "お",
+            "token_id": 26,
+            "target_index": 11,
+            "frame": 99,
+            "probability": 0.9999665033109116,
+            "side": "following",
+            "support_samples": [
+              17121792,
+              17122192
+            ]
+          },
+          {
+            "token": "き",
+            "token_id": 29,
+            "target_index": 12,
+            "frame": 104,
+            "probability": 0.9786482770887447,
+            "side": "following",
+            "support_samples": [
+              17123392,
+              17123792
+            ]
+          },
+          {
+            "token": "ま",
+            "token_id": 76,
+            "target_index": 13,
+            "frame": 111,
+            "probability": 0.999998927117538,
+            "side": "following",
+            "support_samples": [
+              17125632,
+              17126032
+            ]
+          },
+          {
+            "token": "す",
+            "token_id": 41,
+            "target_index": 14,
+            "frame": 118,
+            "probability": 0.283017819570435,
+            "side": "following",
+            "support_samples": [
+              17127872,
+              17128272
+            ]
+          }
+        ],
+        "forced_owned_support": {
+          "current": {
+            "total": 5,
+            "intersecting": [],
+            "wholly_inside_count": 0
+          },
+          "following": {
+            "total": 10,
+            "intersecting": [
+              {
+                "token": "今",
+                "token_id": 219,
+                "target_index": 5,
+                "frame": 46,
+                "probability": 0.9938820498500339,
+                "side": "following",
+                "support_samples": [
+                  17104832,
+                  17105232
+                ],
+                "overlap_samples": 400
+              }
+            ],
+            "wholly_inside_count": 1
+          }
+        }
+      },
+      "mfa_input_words": {
+        "current": [
+          "すみ",
+          "ませ",
+          "ん"
+        ],
+        "following": [
+          "今回",
+          "は",
+          "やめ",
+          "て",
+          "おき",
+          "ます"
+        ]
+      },
+      "mfa_wav_sha256": "e1ba16f4677cdb3d7538bbda0081edc4423ee89659498960d4d0da3f9e6e9896",
+      "mfa_lab_sha256": "d348a33a531a8166687b89be80da7c60a2105562da2ed870213409096373211f",
+      "mfa": {
+        "status": "MAPPED",
+        "word_tier": "words",
+        "phone_tier": "phones",
+        "expected_words": [
+          "すみ",
+          "ませ",
+          "ん",
+          "今回",
+          "は",
+          "やめ",
+          "て",
+          "おき",
+          "ます"
+        ],
+        "observed_words": [
+          "すみ",
+          "ませ",
+          "ん",
+          "今回",
+          "は",
+          "やめ",
+          "て",
+          "おき",
+          "ます"
+        ],
+        "word_sequence_exact": true,
+        "word_intervals": [
+          {
+            "label": "すみ",
+            "support_samples": [
+              17090112,
+              17093152
+            ],
+            "local_seconds": [
+              0.0,
+              0.1899999976158142
+            ],
+            "side": "current"
+          },
+          {
+            "label": "ませ",
+            "support_samples": [
+              17093152,
+              17097792
+            ],
+            "local_seconds": [
+              0.1899999976158142,
+              0.47999998927116394
+            ],
+            "side": "current"
+          },
+          {
+            "label": "ん",
+            "support_samples": [
+              17097792,
+              17098432
+            ],
+            "local_seconds": [
+              0.47999998927116394,
+              0.5199999809265137
+            ],
+            "side": "current"
+          },
+          {
+            "label": "今回",
+            "support_samples": [
+              17104832,
+              17110432
+            ],
+            "local_seconds": [
+              0.9200000166893005,
+              1.2699999809265137
+            ],
+            "side": "following"
+          },
+          {
+            "label": "は",
+            "support_samples": [
+              17110432,
+              17114592
+            ],
+            "local_seconds": [
+              1.2699999809265137,
+              1.5299999713897705
+            ],
+            "side": "following"
+          },
+          {
+            "label": "やめ",
+            "support_samples": [
+              17114592,
+              17119872
+            ],
+            "local_seconds": [
+              1.5299999713897705,
+              1.8600000143051147
+            ],
+            "side": "following"
+          },
+          {
+            "label": "て",
+            "support_samples": [
+              17119872,
+              17121952
+            ],
+            "local_seconds": [
+              1.8600000143051147,
+              1.9900000095367432
+            ],
+            "side": "following"
+          },
+          {
+            "label": "おき",
+            "support_samples": [
+              17121952,
+              17124992
+            ],
+            "local_seconds": [
+              1.9900000095367432,
+              2.180000066757202
+            ],
+            "side": "following"
+          },
+          {
+            "label": "ます",
+            "support_samples": [
+              17124992,
+              17128800
+            ],
+            "local_seconds": [
+              2.180000066757202,
+              2.418
+            ],
+            "side": "following"
+          }
+        ],
+        "phone_intervals": [
+          {
+            "label": "s",
+            "support_samples": [
+              17090112,
+              17090752
+            ],
+            "local_seconds": [
+              0.0,
+              0.03999999910593033
+            ],
+            "side": "current",
+            "word": "すみ"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              17090752,
+              17091392
+            ],
+            "local_seconds": [
+              0.03999999910593033,
+              0.07999999821186066
+            ],
+            "side": "current",
+            "word": "すみ"
+          },
+          {
+            "label": "mʲ",
+            "support_samples": [
+              17091392,
+              17092192
+            ],
+            "local_seconds": [
+              0.07999999821186066,
+              0.12999999523162842
+            ],
+            "side": "current",
+            "word": "すみ"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              17092192,
+              17093152
+            ],
+            "local_seconds": [
+              0.12999999523162842,
+              0.1899999976158142
+            ],
+            "side": "current",
+            "word": "すみ"
+          },
+          {
+            "label": "m",
+            "support_samples": [
+              17093152,
+              17093632
+            ],
+            "local_seconds": [
+              0.1899999976158142,
+              0.2199999988079071
+            ],
+            "side": "current",
+            "word": "ませ"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              17093632,
+              17094752
+            ],
+            "local_seconds": [
+              0.2199999988079071,
+              0.28999999165534973
+            ],
+            "side": "current",
+            "word": "ませ"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              17094752,
+              17096032
+            ],
+            "local_seconds": [
+              0.28999999165534973,
+              0.3700000047683716
+            ],
+            "side": "current",
+            "word": "ませ"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              17096032,
+              17097792
+            ],
+            "local_seconds": [
+              0.3700000047683716,
+              0.47999998927116394
+            ],
+            "side": "current",
+            "word": "ませ"
+          },
+          {
+            "label": "ɴ",
+            "support_samples": [
+              17097792,
+              17098432
+            ],
+            "local_seconds": [
+              0.47999998927116394,
+              0.5199999809265137
+            ],
+            "side": "current",
+            "word": "ん"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              17104832,
+              17105472
+            ],
+            "local_seconds": [
+              0.9200000166893005,
+              0.9599999785423279
+            ],
+            "side": "following",
+            "word": "今回"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              17105472,
+              17106112
+            ],
+            "local_seconds": [
+              0.9599999785423279,
+              1.0
+            ],
+            "side": "following",
+            "word": "今回"
+          },
+          {
+            "label": "ŋ",
+            "support_samples": [
+              17106112,
+              17107392
+            ],
+            "local_seconds": [
+              1.0,
+              1.0800000429153442
+            ],
+            "side": "following",
+            "word": "今回"
+          },
+          {
+            "label": "k",
+            "support_samples": [
+              17107392,
+              17108352
+            ],
+            "local_seconds": [
+              1.0800000429153442,
+              1.1399999856948853
+            ],
+            "side": "following",
+            "word": "今回"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              17108352,
+              17109632
+            ],
+            "local_seconds": [
+              1.1399999856948853,
+              1.2200000286102295
+            ],
+            "side": "following",
+            "word": "今回"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              17109632,
+              17110432
+            ],
+            "local_seconds": [
+              1.2200000286102295,
+              1.2699999809265137
+            ],
+            "side": "following",
+            "word": "今回"
+          },
+          {
+            "label": "w",
+            "support_samples": [
+              17110432,
+              17110912
+            ],
+            "local_seconds": [
+              1.2699999809265137,
+              1.2999999523162842
+            ],
+            "side": "following",
+            "word": "は"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              17110912,
+              17114592
+            ],
+            "local_seconds": [
+              1.2999999523162842,
+              1.5299999713897705
+            ],
+            "side": "following",
+            "word": "は"
+          },
+          {
+            "label": "j",
+            "support_samples": [
+              17114592,
+              17116832
+            ],
+            "local_seconds": [
+              1.5299999713897705,
+              1.6699999570846558
+            ],
+            "side": "following",
+            "word": "やめ"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              17116832,
+              17117632
+            ],
+            "local_seconds": [
+              1.6699999570846558,
+              1.7200000286102295
+            ],
+            "side": "following",
+            "word": "やめ"
+          },
+          {
+            "label": "m",
+            "support_samples": [
+              17117632,
+              17118592
+            ],
+            "local_seconds": [
+              1.7200000286102295,
+              1.7799999713897705
+            ],
+            "side": "following",
+            "word": "やめ"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              17118592,
+              17119872
+            ],
+            "local_seconds": [
+              1.7799999713897705,
+              1.8600000143051147
+            ],
+            "side": "following",
+            "word": "やめ"
+          },
+          {
+            "label": "t",
+            "support_samples": [
+              17119872,
+              17120832
+            ],
+            "local_seconds": [
+              1.8600000143051147,
+              1.9199999570846558
+            ],
+            "side": "following",
+            "word": "て"
+          },
+          {
+            "label": "e",
+            "support_samples": [
+              17120832,
+              17121952
+            ],
+            "local_seconds": [
+              1.9199999570846558,
+              1.9900000095367432
+            ],
+            "side": "following",
+            "word": "て"
+          },
+          {
+            "label": "o",
+            "support_samples": [
+              17121952,
+              17122912
+            ],
+            "local_seconds": [
+              1.9900000095367432,
+              2.049999952316284
+            ],
+            "side": "following",
+            "word": "おき"
+          },
+          {
+            "label": "c",
+            "support_samples": [
+              17122912,
+              17124192
+            ],
+            "local_seconds": [
+              2.049999952316284,
+              2.130000114440918
+            ],
+            "side": "following",
+            "word": "おき"
+          },
+          {
+            "label": "i",
+            "support_samples": [
+              17124192,
+              17124992
+            ],
+            "local_seconds": [
+              2.130000114440918,
+              2.180000066757202
+            ],
+            "side": "following",
+            "word": "おき"
+          },
+          {
+            "label": "m",
+            "support_samples": [
+              17124992,
+              17126272
+            ],
+            "local_seconds": [
+              2.180000066757202,
+              2.259999990463257
+            ],
+            "side": "following",
+            "word": "ます"
+          },
+          {
+            "label": "a",
+            "support_samples": [
+              17126272,
+              17127872
+            ],
+            "local_seconds": [
+              2.259999990463257,
+              2.359999895095825
+            ],
+            "side": "following",
+            "word": "ます"
+          },
+          {
+            "label": "s",
+            "support_samples": [
+              17127872,
+              17128352
+            ],
+            "local_seconds": [
+              2.359999895095825,
+              2.390000104904175
+            ],
+            "side": "following",
+            "word": "ます"
+          },
+          {
+            "label": "ɨ",
+            "support_samples": [
+              17128352,
+              17128800
+            ],
+            "local_seconds": [
+              2.390000104904175,
+              2.418
+            ],
+            "side": "following",
+            "word": "ます"
+          }
+        ],
+        "phones_in_transfer": [
+          {
+            "label": "k",
+            "support_samples": [
+              17104832,
+              17105472
+            ],
+            "local_seconds": [
+              0.9200000166893005,
+              0.9599999785423279
+            ],
+            "side": "following",
+            "word": "今回",
+            "overlap_samples": 432
+          }
+        ],
+        "transfer_phone_overlap_samples": {
+          "current": 0,
+          "following": 432,
+          "nonlexical_or_silence": 0,
+          "unknown": 0,
+          "unassigned": 0
+        },
+        "transfer_uncovered_samples": 6080,
+        "word_support": {
+          "current": {
+            "total": 3,
+            "intersecting": [],
+            "wholly_inside_count": 0
+          },
+          "following": {
+            "total": 6,
+            "intersecting": [
+              {
+                "label": "今回",
+                "support_samples": [
+                  17104832,
+                  17110432
+                ],
+                "local_seconds": [
+                  0.9200000166893005,
+                  1.2699999809265137
+                ],
+                "side": "following",
+                "overlap_samples": 432
+              }
+            ],
+            "wholly_inside_count": 0
+          }
+        },
+        "alignment_sha256": "4a1ceff0932027986289a505972d6a5ff338d92ad101e0fa0e56ef3ce1fd43b8",
+        "alignment_path": "/Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-aligned/G-item-008/G-item-008.json"
+      },
+      "comparison": {
+        "ctc_forced_measured": true,
+        "ctc_exact_greedy_joint": false,
+        "ctc_forced_current_peaks_in_transfer": 0,
+        "ctc_forced_following_peaks_in_transfer": 1,
+        "mfa_exact_word_mapping": true,
+        "mfa_transfer_phone_overlap_samples": {
+          "current": 0,
+          "following": 432,
+          "nonlexical_or_silence": 0,
+          "unknown": 0,
+          "unassigned": 0
+        },
+        "note": "Do not infer correctness from absence of an anchor or a silence label; forced models may place targets on weak audio."
+      }
+    }
+  ],
+  "limitations": [
+    "The cohort is already reviewed, development only; no generalization claim.",
+    "MFA transcript is externally tokenized with frozen Sudachi A; exact MFA word mapping required. Two speakers in a clip may affect alignment.",
+    "Forced CTC/MFA placement is conditional on supplied text and cannot by itself prove a phone is audible or belongs to that cue.",
+    "No repairs or decisions."
+  ]
+}

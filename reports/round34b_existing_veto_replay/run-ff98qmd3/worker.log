@@ -1,0 +1,38 @@
+Matplotlib is building the font cache; this may take a moment.
+/Users/vicky/code/language/jp-learning-platform/.venv/lib/python3.12/site-packages/pyannote/audio/core/io.py:212: UserWarning: torchaudio._backend.list_audio_backends has been deprecated. This deprecation is part of a large refactoring effort to transition TorchAudio into a maintenance phase. The decoding and encoding capabilities of PyTorch for both audio and video are being consolidated into TorchCodec. Please see https://github.com/pytorch/audio/issues/3902 for more information. It will be removed from the 2.9 release. 
+  torchaudio.list_audio_backends()
+/Users/vicky/code/language/jp-learning-platform/.venv/lib/python3.12/site-packages/speechbrain/utils/torch_audio_backend.py:64: UserWarning: torchaudio._backend.list_audio_backends has been deprecated. This deprecation is part of a large refactoring effort to transition TorchAudio into a maintenance phase. The decoding and encoding capabilities of PyTorch for both audio and video are being consolidated into TorchCodec. Please see https://github.com/pytorch/audio/issues/3902 for more information. It will be removed from the 2.9 release. 
+  available_backends = torchaudio.list_audio_backends()
+[NeMo W 2026-12-18 19:50:56 megatron_init:62] Megatron num_microbatches_calculator not found, using Apex version.
+W1218 19:50:56.098000 16887 torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+context 24.0 0 1343.341 1407.62
+context 24.0 1 2010.551 2069.569
+context 24.0 2 46.53 108.019
+context 24.0 3 529.841 588.4
+context 24.0 4 2692.402 2746.878
+context 24.0 5 46.22 107.699
+context 24.0 6 411.281 477.12
+context 24.0 7 1103.263 1157.38
+context 24.0 8 1200.423 1253.94
+context 24.0 9 2410.343 2465.36
+context 24.0 10 2561.86 2617.7
+context 32.0 0 1335.341 1415.62
+context 32.0 1 2002.551 2077.569
+context 32.0 2 38.53 116.019
+context 32.0 3 521.841 596.4
+context 32.0 4 2684.402 2754.878
+context 32.0 5 38.22 115.699
+context 32.0 6 403.281 485.12
+context 32.0 7 1095.263 1165.38
+context 32.0 8 1192.423 1261.94
+context 32.0 9 2402.343 2473.36
+context 32.0 10 2553.86 2625.7
+finished 11 cases 579.705 seconds
+Exception ignored in: <function ResourceTracker.__del__ at 0x137f2a160>
+Traceback (most recent call last):
+  File "/Users/vicky/code/language/jp-learning-platform/.venv/lib/python3.12/site-packages/multiprocess/resource_tracker.py", line 80, in __del__
+  File "/Users/vicky/code/language/jp-learning-platform/.venv/lib/python3.12/site-packages/multiprocess/resource_tracker.py", line 89, in _stop
+  File "/Users/vicky/code/language/jp-learning-platform/.venv/lib/python3.12/site-packages/multiprocess/resource_tracker.py", line 102, in _stop_locked
+AttributeError: '_thread.RLock' object has no attribute '_recursion_count'

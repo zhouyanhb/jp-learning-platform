@@ -1,0 +1,87 @@
+{
+  "task": "Task 3: Specific playback times for five target samples",
+  "samples": {
+    "sample_026": {
+      "folder": "2012年07月N2听力",
+      "description": "Two numbers merged into 22 (cross_sentence_quantity_unit)",
+      "subtitle_matches": [],
+      "playback_time_ranges": []
+    },
+    "sample_030": {
+      "folder": "2015年12月N2听力",
+      "description": "Two standalone \"1\" numbers (positions 331→272, 332→273)",
+      "subtitle_matches": [
+        {
+          "index": 325,
+          "text": "1",
+          "start_seconds": 1909.229,
+          "end_seconds": 1909.4,
+          "source_sentence_index": 297
+        },
+        {
+          "index": 326,
+          "text": "1 ヨーグルトの味の評判",
+          "start_seconds": 1909.44,
+          "end_seconds": 1912.479,
+          "source_sentence_index": 298
+        }
+      ],
+      "playback_time_ranges": []
+    },
+    "sample_031": {
+      "folder": "2012年12月N2听力",
+      "description": "cross_asr_numbering_body decision (not cross_sentence_quantity_unit)",
+      "subtitle_match": {
+        "index": 379,
+        "text": "1今休むのは難しいよね？",
+        "start_seconds": 2217.849,
+        "end_seconds": 2221.229
+      },
+      "expected_text": "今休むのは難しいよね",
+      "expected_time": [
+        2217.849,
+        2217.871
+      ]
+    },
+    "sample_032": {
+      "folder": "2013年07月N2听力",
+      "description": "Sample 032 (specific details needed)",
+      "sample_subtitles": [
+        {
+          "index": 1,
+          "text": "1番",
+          "start_seconds": 3.841,
+          "end_seconds": 4.521
+        },
+        {
+          "index": 2,
+          "text": "会社で女の人と男の人が話しています。",
+          "start_seconds": 5.464,
+          "end_seconds": 9.639
+        },
+        {
+          "index": 3,
+          "text": "男の人は打ち合わせに何を持っていきますか?",
+          "start_seconds": 9.639,
+          "end_seconds": 13.88
+        }
+      ],
+      "note": "Specific target text/time not provided in audit context"
+    },
+    "sample_038": {
+      "folder": "2012年12月N2听力",
+      "description": "cross_asr_numbering_body decision (not cross_sentence_quantity_unit)",
+      "subtitle_match": {
+        "index": 396,
+        "text": "3ようやく雨、弱まってきたんですね。",
+        "start_seconds": 2330.993,
+        "end_seconds": 2334.75
+      },
+      "expected_text": "ようやく雨、弱まってきたんですね。",
+      "expected_time": [
+        2330.993,
+        2331.015
+      ]
+    }
+  }
+}

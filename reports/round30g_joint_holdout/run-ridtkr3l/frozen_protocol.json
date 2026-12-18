@@ -1,0 +1,13 @@
+{
+  "schema": "round30g-frozen-joint-holdout-v1",
+  "round30f_evidence_sha256": "7cd4585fa9565d2df25a14aa3b6d7bdb679fcbdf81802795ce2df5d5960fdc6d",
+  "raw_population": "All raw ANALYZED REVIEW_ONLY recommendations with CTC OK, TARGET_MATCH and earlier end. Preserve old current start.",
+  "topology": "Reuse exact Round30F topology(): valid nonempty original and shortened current and following ranges, exact shared old boundary, zero third-cue intersections with pair outer interval.",
+  "current_ctc": "Reuse Round30E compact_ctc(): original and tail-only measured with same raw local context, both real finite CTC scores and tail-only TARGET_MATCH; preserve exact candidate/PCM/WAV identities.",
+  "proposal": "Move only common boundary to raw recommendation end. Preserve current start, following end and joint PCM exactly.",
+  "next_ctc": "Reuse Round30F compare_next() on joint interval plus 80ms, 30s research computation cap; diagnostic only, no next-text or score-delta selection.",
+  "review": "All individually prepared pairs, both original and proposed current AND following clips, blind mapping, location-specific labels.",
+  "conflicts": "Test each pair separately against original timeline; record shared-cue conflicts, never infer simultaneous safety.",
+  "noneligible": "Count exclusions without review, never infer their acoustic correctness or false-negative rate.",
+  "automatic_action": "ABSTAIN"
+}

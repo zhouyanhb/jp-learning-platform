@@ -1,0 +1,43 @@
+{
+  "source": "/Users/vicky/code/language/jp-learning-platform/input/source/2014年12月N2听力.mp3",
+  "sample_rate": 16000,
+  "diagnostic_window": {
+    "start": 1740.5,
+    "end": 1741.44
+  },
+  "target_text": "2",
+  "ctc_target_text": "二",
+  "char_alignments": [
+    {
+      "char": "二",
+      "frame": 8,
+      "time": 1740.6634782608696,
+      "probability": 0.999833
+    }
+  ],
+  "provenance": {
+    "validation_scope": "historical_metadata_only",
+    "recording_path_basis": "generator script directory assumed as historical cwd",
+    "historical_cwd_recorded": false,
+    "historical_audio_digest_verified": false,
+    "source_file_exists": true,
+    "decode_basis": "seek-window decode; full-PCM equivalence not yet verified",
+    "diagnostic_samples": 15040,
+    "diagnostic_samples_basis": "probe results.txt directly records PCM samples",
+    "ctc_frames": 46,
+    "ctc_frames_basis": "complete contiguous CSV series for every declared character",
+    "frame_duration_seconds": 0.02043478260869565,
+    "mapping_basis": "original target declaration + explicit historical generator token selection",
+    "historical_txt_time": "1740.663",
+    "historical_txt_time_precision_seconds": 0.001,
+    "coordinate_basis": "full precision CSV checked against generator formula",
+    "token_id": null,
+    "evidence_sha256": {
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round19b-acoustic-region-v2/results.txt": "464c90a35e0778b4b27e58a6a2544993e7604811fdec31280fc4af1b5711ef4c",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round19b-acoustic-region-v2/recover_regions.py": "568fcb4a3ffc71e998ee7e48a98adc0eacae03e4e417f21229a78a63cb0b21f7",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round19-single-span-probe/ctc_probs.csv": "63f407456f5d366e602311a16659e16843ee345a2b569058f45aaa550e7b9c59",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round19-single-span-probe/probe.py": "f614160833629a6a06020583148e5f5a280eef04e73b03e21a207f5052b0537c",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round19-single-span-probe/results.txt": "6f617b5438d40da8d2b8ccfdf4ec72f7023adc0d669d194054fa0e1021808fba"
+    }
+  }
+}

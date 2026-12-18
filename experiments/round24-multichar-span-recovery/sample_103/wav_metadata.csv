@@ -1,0 +1,7 @@
+label,output_file,start_time,end_time,start_sample,end_sample,num_frames,expected_frames,actual_frames,frames_match,sample_rate,channels,pcm_match,sha256,threshold_pct,region_count,touches_start_edge,touches_end_edge,internal_gaps
+baseline_01_left,baseline_01_left.wav,247.47,247.83,3959520,3965280,5760,5760,5760,True,16000,1,True,0578b12aac32ffcb61971dc6fad1e9aff95797d4d6c58700332c7f76ebb9672c,,,,,
+baseline_01_union,baseline_01_union.wav,247.47,248.31,3959520,3972960,13440,13440,13440,True,16000,1,True,3eab51449a29177e2d960ebde5e5696c3aff3cb772b6d74741791902803f5bc4,,,,,
+context,context.wav,245.47,250.31,3927520,4004960,77440,77440,77440,True,16000,1,True,b879a1133b5e334856fd11e6ed5c2daff92dcf4a5f3cd906035bc4bcf9873246,,,,,
+candidate_1pct,candidate_1pct.wav,247.34,248.39999999999998,3957440,3974400,16960,16960,16960,True,16000,1,True,e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0,0.01,1,False,False,[]
+candidate_3pct,candidate_3pct.wav,247.34,248.36999999999998,3957440,3973920,16480,16480,16480,True,16000,1,True,6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503,0.03,2,False,False,[]
+candidate_5pct,candidate_5pct.wav,247.34,248.34,3957440,3973440,16000,16000,16000,True,16000,1,True,4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28,0.05,2,False,False,[]

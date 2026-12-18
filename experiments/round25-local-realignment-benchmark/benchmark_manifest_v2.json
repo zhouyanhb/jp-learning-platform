@@ -1,0 +1,2129 @@
+{
+  "benchmark_name": "Round 25B: LocalAcousticRealigner Core Evaluation Dataset (v2)",
+  "round": "25B",
+  "description": "Updated benchmark with stage data, true repetition controls, and label normalization",
+  "samples": [
+    {
+      "sample_id": "028",
+      "source_audio": "input/source/2014年12月N2听力.mp3",
+      "target_text": "2",
+      "candidates": [
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "experiments/round19b-acoustic-region-v2/candidate_1pct.wav",
+          "start_time": 1740.6,
+          "end_time": 1740.8799999999999,
+          "duration_ms": 279.9999999999727,
+          "sha256": "5ac05a07813dfa4edd95527e8cb752bd61df495f728f2779e990406c9d1ab981",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round19b-acoustic-region-v2",
+          "threshold_pct": 0.01,
+          "validated_audio_info": {
+            "frames": 4480,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.28
+          }
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "experiments/round19b-acoustic-region-v2/candidate_3pct.wav",
+          "start_time": 1740.6,
+          "end_time": 1740.87,
+          "duration_ms": 269.9999999999818,
+          "sha256": "0f226c16c0fe6a12fb5a3d22907d8d9141ca8173e306fccb1ff1a4c0437b1021",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round19b-acoustic-region-v2",
+          "threshold_pct": 0.03,
+          "validated_audio_info": {
+            "frames": 4320,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.27
+          }
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "experiments/round19b-acoustic-region-v2/candidate_5pct.wav",
+          "start_time": 1740.6,
+          "end_time": 1740.86,
+          "duration_ms": 259.9999999999909,
+          "sha256": "276634d77bb4778163883dbcd4004f346e9809961ee3540c7966a84b5f553ed7",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round19b-acoustic-region-v2",
+          "threshold_pct": 0.05,
+          "validated_audio_info": {
+            "frames": 4160,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.26
+          }
+        }
+      ],
+      "evidence_paths": [
+        "experiments/round19b-acoustic-region-v2/wav_metadata.csv",
+        "experiments/round19b-acoustic-region-v2/results.txt"
+      ],
+      "stage_01": [
+        {
+          "position": 285,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "2",
+              "time_range": {
+                "end_seconds": 1741.44,
+                "start_seconds": 1741.04
+              },
+              "words": [
+                {
+                  "confidence": 0.988409161567688,
+                  "text": "2",
+                  "time_range": {
+                    "end_seconds": 1741.44,
+                    "start_seconds": 1741.04
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "2",
+          "time_range": {
+            "end_seconds": 1741.44,
+            "start_seconds": 1741.04
+          }
+        }
+      ],
+      "stage_02": [
+        {
+          "position": 295,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "2",
+              "time_range": {
+                "end_seconds": 1741.061,
+                "start_seconds": 1741.04
+              },
+              "words": [
+                {
+                  "confidence": 0.0,
+                  "text": "2",
+                  "time_range": {
+                    "end_seconds": 1741.061,
+                    "start_seconds": 1741.04
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "2",
+          "time_range": {
+            "end_seconds": 1741.061,
+            "start_seconds": 1741.04
+          }
+        }
+      ],
+      "text_decision": "keep",
+      "expected_timing_action": "repair",
+      "target_occurrence_count": 1,
+      "original_text_note": "原始文本2，CTC表示二",
+      "evaluation_group": "exploratory",
+      "ctc_target_text": "二",
+      "legacy_original_ranges": {
+        "01": null,
+        "02": null,
+        "01_union": null
+      },
+      "legacy_original_ranges_note": "Legacy ranges with errors/gaps. Use stage_01 and stage_02 as primary input."
+    },
+    {
+      "sample_id": "026",
+      "source_audio": "input/source/2016年07月N2听力.mp3",
+      "target_text": "2",
+      "candidates": [
+        {
+          "candidate_id": "baseline_02",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/baseline_02.wav",
+          "start_time": 1768.626,
+          "end_time": 1768.647,
+          "duration_ms": 20.999999999958163,
+          "sha256": "ed641053dac16bd0df8b232844fb39110f3fb331dc1e5461014b9011eb38e86c",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": null,
+          "validated_audio_info": {
+            "frames": 336,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.021
+          }
+        },
+        {
+          "candidate_id": "baseline_01_union",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/baseline_01_union.wav",
+          "start_time": 1768.31,
+          "end_time": 1768.77,
+          "duration_ms": 460.0000000000364,
+          "sha256": "09048e86ad5e89a537e1fb8945a1fdf062f3d7002c331197ff0bcefed35f6cd2",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": null,
+          "validated_audio_info": {
+            "frames": 7360,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.46
+          }
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/candidate_1pct.wav",
+          "start_time": 1768.55,
+          "end_time": 1768.84,
+          "duration_ms": 289.9999999999636,
+          "sha256": "abb9d0f578e3e8aaabebcd03523782843968d5491aadb8f74286492613bf5570",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": 0.01,
+          "validated_audio_info": {
+            "frames": 4640,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.29
+          }
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/candidate_3pct.wav",
+          "start_time": 1768.55,
+          "end_time": 1768.83,
+          "duration_ms": 279.9999999999727,
+          "sha256": "cfcbb15f3997a9728e546632a96f4f5a5730de7599226d127ae96be40801c5f6",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": 0.03,
+          "validated_audio_info": {
+            "frames": 4480,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.28
+          }
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/candidate_5pct.wav",
+          "start_time": 1768.56,
+          "end_time": 1768.82,
+          "duration_ms": 259.9999999999909,
+          "sha256": "68026ccd461ad9b2f91c94038882a5f7e84ea57c15bbf488ab292c593c82ae88",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": 0.05,
+          "validated_audio_info": {
+            "frames": 4160,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.26
+          }
+        }
+      ],
+      "evidence_paths": [
+        "experiments/round20-acoustic-span-generalization/sample_026/wav_metadata.csv",
+        "experiments/round20-acoustic-span-generalization/sample_026/results.txt"
+      ],
+      "stage_01": [
+        {
+          "position": 200,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "2",
+              "time_range": {
+                "end_seconds": 1768.71,
+                "start_seconds": 1768.31
+              },
+              "words": [
+                {
+                  "confidence": 0.9959690570831299,
+                  "text": "2",
+                  "time_range": {
+                    "end_seconds": 1768.71,
+                    "start_seconds": 1768.31
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "2",
+          "time_range": {
+            "end_seconds": 1768.71,
+            "start_seconds": 1768.31
+          }
+        },
+        {
+          "position": 201,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [
+                1
+              ],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "2 用事が終わったらまた来れば",
+              "time_range": {
+                "end_seconds": 1771.5,
+                "start_seconds": 1768.71
+              },
+              "words": [
+                {
+                  "confidence": 0.33434203267097473,
+                  "text": "2",
+                  "time_range": {
+                    "end_seconds": 1768.77,
+                    "start_seconds": 1768.71
+                  }
+                },
+                {
+                  "confidence": 0.9888080954551697,
+                  "text": "用",
+                  "time_range": {
+                    "end_seconds": 1770.02,
+                    "start_seconds": 1769.52
+                  }
+                },
+                {
+                  "confidence": 0.996063768863678,
+                  "text": "事",
+                  "time_range": {
+                    "end_seconds": 1770.12,
+                    "start_seconds": 1770.02
+                  }
+                },
+                {
+                  "confidence": 0.9994555115699768,
+                  "text": "が",
+                  "time_range": {
+                    "end_seconds": 1770.26,
+                    "start_seconds": 1770.12
+                  }
+                },
+                {
+                  "confidence": 0.9994400143623352,
+                  "text": "終",
+                  "time_range": {
+                    "end_seconds": 1770.38,
+                    "start_seconds": 1770.26
+                  }
+                },
+                {
+                  "confidence": 0.9998313188552856,
+                  "text": "わ",
+                  "time_range": {
+                    "end_seconds": 1770.46,
+                    "start_seconds": 1770.38
+                  }
+                },
+                {
+                  "confidence": 0.9999381303787231,
+                  "text": "った",
+                  "time_range": {
+                    "end_seconds": 1770.58,
+                    "start_seconds": 1770.46
+                  }
+                },
+                {
+                  "confidence": 0.9999864101409912,
+                  "text": "ら",
+                  "time_range": {
+                    "end_seconds": 1770.78,
+                    "start_seconds": 1770.58
+                  }
+                },
+                {
+                  "confidence": 0.9836974740028381,
+                  "text": "また",
+                  "time_range": {
+                    "end_seconds": 1771.06,
+                    "start_seconds": 1770.78
+                  }
+                },
+                {
+                  "confidence": 0.9301967024803162,
+                  "text": "来",
+                  "time_range": {
+                    "end_seconds": 1771.2,
+                    "start_seconds": 1771.06
+                  }
+                },
+                {
+                  "confidence": 0.9998650550842285,
+                  "text": "れ",
+                  "time_range": {
+                    "end_seconds": 1771.32,
+                    "start_seconds": 1771.2
+                  }
+                },
+                {
+                  "confidence": 0.999913215637207,
+                  "text": "ば",
+                  "time_range": {
+                    "end_seconds": 1771.5,
+                    "start_seconds": 1771.32
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.5,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "stage_02": [
+        {
+          "position": 200,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "2",
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              },
+              "words": [
+                {
+                  "confidence": 0.0,
+                  "text": "2",
+                  "time_range": {
+                    "end_seconds": 1768.647,
+                    "start_seconds": 1768.626
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "2",
+          "time_range": {
+            "end_seconds": 1768.647,
+            "start_seconds": 1768.626
+          }
+        },
+        {
+          "position": 201,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [
+                1
+              ],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "2 用事が終わったらまた来れば",
+              "time_range": {
+                "end_seconds": 1771.4,
+                "start_seconds": 1768.71
+              },
+              "words": [
+                {
+                  "confidence": 0.983,
+                  "text": "2",
+                  "time_range": {
+                    "end_seconds": 1769.874,
+                    "start_seconds": 1768.71
+                  }
+                },
+                {
+                  "confidence": 0.954,
+                  "text": "用",
+                  "time_range": {
+                    "end_seconds": 1770.095,
+                    "start_seconds": 1769.874
+                  }
+                },
+                {
+                  "confidence": 0.88,
+                  "text": "事",
+                  "time_range": {
+                    "end_seconds": 1770.175,
+                    "start_seconds": 1770.095
+                  }
+                },
+                {
+                  "confidence": 0.858,
+                  "text": "が",
+                  "time_range": {
+                    "end_seconds": 1770.316,
+                    "start_seconds": 1770.175
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "終",
+                  "time_range": {
+                    "end_seconds": 1770.356,
+                    "start_seconds": 1770.316
+                  }
+                },
+                {
+                  "confidence": 0.999,
+                  "text": "わ",
+                  "time_range": {
+                    "end_seconds": 1770.516,
+                    "start_seconds": 1770.356
+                  }
+                },
+                {
+                  "confidence": 0.901,
+                  "text": "っ",
+                  "time_range": {
+                    "end_seconds": 1770.557,
+                    "start_seconds": 1770.516
+                  }
+                },
+                {
+                  "confidence": 0.907,
+                  "text": "た",
+                  "time_range": {
+                    "end_seconds": 1770.677,
+                    "start_seconds": 1770.557
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "ら",
+                  "time_range": {
+                    "end_seconds": 1770.898,
+                    "start_seconds": 1770.677
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "ま",
+                  "time_range": {
+                    "end_seconds": 1771.018,
+                    "start_seconds": 1770.898
+                  }
+                },
+                {
+                  "confidence": 0.996,
+                  "text": "た",
+                  "time_range": {
+                    "end_seconds": 1771.139,
+                    "start_seconds": 1771.018
+                  }
+                },
+                {
+                  "confidence": 0.601,
+                  "text": "来",
+                  "time_range": {
+                    "end_seconds": 1771.239,
+                    "start_seconds": 1771.139
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "れ",
+                  "time_range": {
+                    "end_seconds": 1771.38,
+                    "start_seconds": 1771.239
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "ば",
+                  "time_range": {
+                    "end_seconds": 1771.4,
+                    "start_seconds": 1771.38
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "text_decision": "deduplicate",
+      "expected_timing_action": "repair",
+      "target_occurrence_count": 1,
+      "original_text_note": "原始目标2",
+      "evaluation_group": "exploratory",
+      "legacy_original_ranges": {
+        "01": [
+          1768.31,
+          1768.71,
+          1768.71,
+          1768.77
+        ],
+        "02": [
+          1768.626,
+          1768.647
+        ],
+        "01_union": [
+          1768.31,
+          1768.77
+        ]
+      },
+      "legacy_original_ranges_note": "Legacy ranges with errors/gaps. Use stage_01 and stage_02 as primary input."
+    },
+    {
+      "sample_id": "030",
+      "source_audio": "input/source/2015年12月N2听力.mp3",
+      "target_text": "1",
+      "candidates": [
+        {
+          "candidate_id": "baseline_02",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/baseline_02.wav",
+          "start_time": 1909.229,
+          "end_time": 1909.251,
+          "duration_ms": 21.999999999934516,
+          "sha256": "d05656e6365b358df0704d5411558ee417758702a10cdbedd74122445cf555d3",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "validated_audio_info": {
+            "frames": 352,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.022
+          }
+        },
+        {
+          "candidate_id": "baseline_01_union",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/baseline_01_union.wav",
+          "start_time": 1909.04,
+          "end_time": 1909.52,
+          "duration_ms": 480.0000000000182,
+          "sha256": "963e0f446d46dc5389659793a07e94af4d7f75b83648c78a8cc626c8af070360",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "validated_audio_info": {
+            "frames": 7680,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.48
+          }
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/candidate_1pct.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.34,
+          "duration_ms": 129.99999999988177,
+          "sha256": "98fcb04f8afb913eda6f5c8b896935b564b9d5086e9f02ab7e4b4bebb4d797dd",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "threshold_pct": 0.01,
+          "validated_audio_info": {
+            "frames": 2080,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.13
+          }
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/candidate_3pct.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.33,
+          "duration_ms": 119.99999999989086,
+          "sha256": "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "threshold_pct": 0.03,
+          "validated_audio_info": {
+            "frames": 1920,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.12
+          }
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/candidate_5pct.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.33,
+          "duration_ms": 119.99999999989086,
+          "sha256": "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "threshold_pct": 0.05,
+          "validated_audio_info": {
+            "frames": 1920,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.12
+          }
+        },
+        {
+          "candidate_id": "region_next",
+          "audio_path": "experiments/round22-multi-region-diagnosis/sample_030/region_next.wav",
+          "start_time": 1909.3700000000001,
+          "end_time": 1909.59,
+          "duration_ms": 219.9999999997999,
+          "sha256": "923be15d81066ca1269739f4af9e07dbdc1d1f2853981da105c534f09ac91f10",
+          "span_completeness": "partial_target",
+          "extra_speech": "no",
+          "source_experiment": "round22-multi-region-diagnosis",
+          "validated_audio_info": {
+            "frames": 3520,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.22
+          }
+        },
+        {
+          "candidate_id": "candidate_anchor_next",
+          "audio_path": "experiments/round22-multi-region-diagnosis/sample_030/candidate_anchor_next.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.59,
+          "duration_ms": 379.99999999988177,
+          "sha256": "402b265dac4bcd6d687bf06df45e78465437629d06ced64f21fd7b68c5567202",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round22-multi-region-diagnosis",
+          "validated_audio_info": {
+            "frames": 6080,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.38
+          }
+        }
+      ],
+      "evidence_paths": [
+        "experiments/round21-acoustic-span-generalization/sample_030/wav_metadata.csv",
+        "experiments/round21-acoustic-span-generalization/sample_030/results.txt",
+        "experiments/round22-multi-region-diagnosis/sample_030/results.json",
+        "experiments/round23-candidate-completeness/sample_030/results.json"
+      ],
+      "stage_01": [
+        {
+          "position": 331,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "1",
+              "time_range": {
+                "end_seconds": 1909.44,
+                "start_seconds": 1909.04
+              },
+              "words": [
+                {
+                  "confidence": 0.8703811168670654,
+                  "text": "1",
+                  "time_range": {
+                    "end_seconds": 1909.44,
+                    "start_seconds": 1909.04
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "1",
+          "time_range": {
+            "end_seconds": 1909.44,
+            "start_seconds": 1909.04
+          }
+        },
+        {
+          "position": 332,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [
+                1,
+                11,
+                12
+              ],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+              "time_range": {
+                "end_seconds": 1918.33,
+                "start_seconds": 1909.44
+              },
+              "words": [
+                {
+                  "confidence": 0.1417534202337265,
+                  "text": "1",
+                  "time_range": {
+                    "end_seconds": 1909.52,
+                    "start_seconds": 1909.44
+                  }
+                },
+                {
+                  "confidence": 0.7312385588884354,
+                  "text": "ヨ",
+                  "time_range": {
+                    "end_seconds": 1910.73,
+                    "start_seconds": 1909.71
+                  }
+                },
+                {
+                  "confidence": 0.9985325336456299,
+                  "text": "ー",
+                  "time_range": {
+                    "end_seconds": 1910.83,
+                    "start_seconds": 1910.73
+                  }
+                },
+                {
+                  "confidence": 0.9990899562835693,
+                  "text": "グ",
+                  "time_range": {
+                    "end_seconds": 1910.93,
+                    "start_seconds": 1910.83
+                  }
+                },
+                {
+                  "confidence": 0.9996963739395142,
+                  "text": "ル",
+                  "time_range": {
+                    "end_seconds": 1911.05,
+                    "start_seconds": 1910.93
+                  }
+                },
+                {
+                  "confidence": 0.9996901750564575,
+                  "text": "ト",
+                  "time_range": {
+                    "end_seconds": 1911.17,
+                    "start_seconds": 1911.05
+                  }
+                },
+                {
+                  "confidence": 0.9973416924476624,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 1911.33,
+                    "start_seconds": 1911.17
+                  }
+                },
+                {
+                  "confidence": 0.9992653727531433,
+                  "text": "味",
+                  "time_range": {
+                    "end_seconds": 1911.59,
+                    "start_seconds": 1911.33
+                  }
+                },
+                {
+                  "confidence": 0.9998291730880737,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 1911.79,
+                    "start_seconds": 1911.59
+                  }
+                },
+                {
+                  "confidence": 0.9995294809341431,
+                  "text": "評",
+                  "time_range": {
+                    "end_seconds": 1912.01,
+                    "start_seconds": 1911.79
+                  }
+                },
+                {
+                  "confidence": 0.9993823170661926,
+                  "text": "判",
+                  "time_range": {
+                    "end_seconds": 1912.27,
+                    "start_seconds": 1912.01
+                  }
+                },
+                {
+                  "confidence": 0.28295713663101196,
+                  "text": "2",
+                  "time_range": {
+                    "end_seconds": 1915.52,
+                    "start_seconds": 1914.48
+                  }
+                },
+                {
+                  "confidence": 0.9442335367202759,
+                  "text": "ヨ",
+                  "time_range": {
+                    "end_seconds": 1916.56,
+                    "start_seconds": 1915.52
+                  }
+                },
+                {
+                  "confidence": 0.9999333620071411,
+                  "text": "ー",
+                  "time_range": {
+                    "end_seconds": 1916.87,
+                    "start_seconds": 1916.75
+                  }
+                },
+                {
+                  "confidence": 0.9999457597732544,
+                  "text": "グ",
+                  "time_range": {
+                    "end_seconds": 1916.97,
+                    "start_seconds": 1916.87
+                  }
+                },
+                {
+                  "confidence": 0.9999382495880127,
+                  "text": "ル",
+                  "time_range": {
+                    "end_seconds": 1917.09,
+                    "start_seconds": 1916.97
+                  }
+                },
+                {
+                  "confidence": 0.9999517202377319,
+                  "text": "ト",
+                  "time_range": {
+                    "end_seconds": 1917.19,
+                    "start_seconds": 1917.09
+                  }
+                },
+                {
+                  "confidence": 0.9998822212219238,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 1917.39,
+                    "start_seconds": 1917.19
+                  }
+                },
+                {
+                  "confidence": 0.8314531445503235,
+                  "text": "蓋",
+                  "time_range": {
+                    "end_seconds": 1917.67,
+                    "start_seconds": 1917.39
+                  }
+                },
+                {
+                  "confidence": 0.9999402761459351,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 1917.83,
+                    "start_seconds": 1917.67
+                  }
+                },
+                {
+                  "confidence": 0.9995064735412598,
+                  "text": "改",
+                  "time_range": {
+                    "end_seconds": 1918.07,
+                    "start_seconds": 1917.83
+                  }
+                },
+                {
+                  "confidence": 0.999046266078949,
+                  "text": "良",
+                  "time_range": {
+                    "end_seconds": 1918.33,
+                    "start_seconds": 1918.07
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.33,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "stage_02": [
+        {
+          "position": 331,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "1",
+              "time_range": {
+                "end_seconds": 1909.251,
+                "start_seconds": 1909.229
+              },
+              "words": [
+                {
+                  "confidence": 0.0,
+                  "text": "1",
+                  "time_range": {
+                    "end_seconds": 1909.251,
+                    "start_seconds": 1909.229
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "1",
+          "time_range": {
+            "end_seconds": 1909.251,
+            "start_seconds": 1909.229
+          }
+        },
+        {
+          "position": 332,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [
+                1,
+                11,
+                12
+              ],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+              "time_range": {
+                "end_seconds": 1918.19,
+                "start_seconds": 1909.44
+              },
+              "words": [
+                {
+                  "confidence": 0.983,
+                  "text": "1",
+                  "time_range": {
+                    "end_seconds": 1910.621,
+                    "start_seconds": 1909.44
+                  }
+                },
+                {
+                  "confidence": 0.86,
+                  "text": "ヨ",
+                  "time_range": {
+                    "end_seconds": 1910.761,
+                    "start_seconds": 1910.621
+                  }
+                },
+                {
+                  "confidence": 0.833,
+                  "text": "ー",
+                  "time_range": {
+                    "end_seconds": 1910.882,
+                    "start_seconds": 1910.761
+                  }
+                },
+                {
+                  "confidence": 0.802,
+                  "text": "グ",
+                  "time_range": {
+                    "end_seconds": 1910.982,
+                    "start_seconds": 1910.882
+                  }
+                },
+                {
+                  "confidence": 0.882,
+                  "text": "ル",
+                  "time_range": {
+                    "end_seconds": 1911.122,
+                    "start_seconds": 1910.982
+                  }
+                },
+                {
+                  "confidence": 0.857,
+                  "text": "ト",
+                  "time_range": {
+                    "end_seconds": 1911.262,
+                    "start_seconds": 1911.122
+                  }
+                },
+                {
+                  "confidence": 0.938,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 1911.562,
+                    "start_seconds": 1911.262
+                  }
+                },
+                {
+                  "confidence": 0.947,
+                  "text": "味",
+                  "time_range": {
+                    "end_seconds": 1911.683,
+                    "start_seconds": 1911.562
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 1911.843,
+                    "start_seconds": 1911.683
+                  }
+                },
+                {
+                  "confidence": 0.926,
+                  "text": "評",
+                  "time_range": {
+                    "end_seconds": 1912.103,
+                    "start_seconds": 1911.843
+                  }
+                },
+                {
+                  "confidence": 0.994,
+                  "text": "判",
+                  "time_range": {
+                    "end_seconds": 1915.447,
+                    "start_seconds": 1912.103
+                  }
+                },
+                {
+                  "confidence": 0.983,
+                  "text": "2",
+                  "time_range": {
+                    "end_seconds": 1916.648,
+                    "start_seconds": 1915.447
+                  }
+                },
+                {
+                  "confidence": 0.866,
+                  "text": "ヨ",
+                  "time_range": {
+                    "end_seconds": 1916.788,
+                    "start_seconds": 1916.648
+                  }
+                },
+                {
+                  "confidence": 0.857,
+                  "text": "ー",
+                  "time_range": {
+                    "end_seconds": 1916.928,
+                    "start_seconds": 1916.788
+                  }
+                },
+                {
+                  "confidence": 0.752,
+                  "text": "グ",
+                  "time_range": {
+                    "end_seconds": 1917.009,
+                    "start_seconds": 1916.928
+                  }
+                },
+                {
+                  "confidence": 0.875,
+                  "text": "ル",
+                  "time_range": {
+                    "end_seconds": 1917.169,
+                    "start_seconds": 1917.009
+                  }
+                },
+                {
+                  "confidence": 0.834,
+                  "text": "ト",
+                  "time_range": {
+                    "end_seconds": 1917.289,
+                    "start_seconds": 1917.169
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 1917.449,
+                    "start_seconds": 1917.289
+                  }
+                },
+                {
+                  "confidence": 0.995,
+                  "text": "蓋",
+                  "time_range": {
+                    "end_seconds": 1917.729,
+                    "start_seconds": 1917.449
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 1917.91,
+                    "start_seconds": 1917.729
+                  }
+                },
+                {
+                  "confidence": 0.923,
+                  "text": "改",
+                  "time_range": {
+                    "end_seconds": 1918.17,
+                    "start_seconds": 1917.91
+                  }
+                },
+                {
+                  "confidence": 0.0,
+                  "text": "良",
+                  "time_range": {
+                    "end_seconds": 1918.19,
+                    "start_seconds": 1918.17
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "text_decision": "deduplicate",
+      "expected_timing_action": "repair",
+      "target_occurrence_count": 1,
+      "original_text_note": "原始目标1",
+      "evaluation_group": "exploratory",
+      "legacy_original_ranges": {
+        "01": [
+          1909.04,
+          1909.44,
+          1909.44,
+          1909.52
+        ],
+        "02": [
+          1909.229,
+          1909.251
+        ],
+        "01_union": [
+          1909.04,
+          1909.52
+        ]
+      },
+      "legacy_original_ranges_note": "Legacy ranges with errors/gaps. Use stage_01 and stage_02 as primary input."
+    },
+    {
+      "sample_id": "103",
+      "source_audio": "input/source/2016年07月N2听力.mp3",
+      "target_text": "ありがとうございます",
+      "candidates": [
+        {
+          "candidate_id": "baseline_01_left",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/baseline_01_left.wav",
+          "start_time": 247.47,
+          "end_time": 247.83,
+          "duration_ms": 360.00000000001364,
+          "sha256": "0578b12aac32ffcb61971dc6fad1e9aff95797d4d6c58700332c7f76ebb9672c",
+          "span_completeness": "truncated_both",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "validated_audio_info": {
+            "frames": 5760,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.36
+          }
+        },
+        {
+          "candidate_id": "baseline_01_union",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/baseline_01_union.wav",
+          "start_time": 247.47,
+          "end_time": 248.31,
+          "duration_ms": 840.0000000000034,
+          "sha256": "3eab51449a29177e2d960ebde5e5696c3aff3cb772b6d74741791902803f5bc4",
+          "span_completeness": "truncated_start",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "validated_audio_info": {
+            "frames": 13440,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.84
+          }
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/candidate_1pct.wav",
+          "start_time": 247.34,
+          "end_time": 248.39999999999998,
+          "duration_ms": 1059.9999999999739,
+          "sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "threshold_pct": 0.01,
+          "validated_audio_info": {
+            "frames": 16960,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 1.06
+          }
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/candidate_3pct.wav",
+          "start_time": 247.34,
+          "end_time": 248.36999999999998,
+          "duration_ms": 1029.9999999999727,
+          "sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "threshold_pct": 0.03,
+          "validated_audio_info": {
+            "frames": 16480,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 1.03
+          }
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/candidate_5pct.wav",
+          "start_time": 247.34,
+          "end_time": 248.34,
+          "duration_ms": 1000.0,
+          "sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "threshold_pct": 0.05,
+          "validated_audio_info": {
+            "frames": 16000,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 1.0
+          }
+        }
+      ],
+      "evidence_paths": [
+        "experiments/round24-multichar-span-recovery/sample_103/results.json",
+        "experiments/round24-multichar-span-recovery/sample_103/wav_metadata.csv"
+      ],
+      "stage_01": [
+        {
+          "position": 36,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "ありがとうございます",
+              "time_range": {
+                "end_seconds": 247.83,
+                "start_seconds": 247.47
+              },
+              "words": [
+                {
+                  "confidence": 0.9938706159591675,
+                  "text": "ありがとうございます",
+                  "time_range": {
+                    "end_seconds": 247.83,
+                    "start_seconds": 247.47
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "ありがとうございます",
+          "time_range": {
+            "end_seconds": 247.83,
+            "start_seconds": 247.47
+          }
+        },
+        {
+          "position": 37,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [
+                6
+              ],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+              "time_range": {
+                "end_seconds": 260.03,
+                "start_seconds": 247.83
+              },
+              "words": [
+                {
+                  "confidence": 0.21755489706993103,
+                  "text": "ございます",
+                  "time_range": {
+                    "end_seconds": 248.31,
+                    "start_seconds": 247.83
+                  }
+                },
+                {
+                  "confidence": 0.7706725597381592,
+                  "text": "早",
+                  "time_range": {
+                    "end_seconds": 249.11,
+                    "start_seconds": 248.31
+                  }
+                },
+                {
+                  "confidence": 0.9996116757392883,
+                  "text": "速",
+                  "time_range": {
+                    "end_seconds": 249.31,
+                    "start_seconds": 249.11
+                  }
+                },
+                {
+                  "confidence": 0.9756946563720703,
+                  "text": "やって",
+                  "time_range": {
+                    "end_seconds": 249.67,
+                    "start_seconds": 249.31
+                  }
+                },
+                {
+                  "confidence": 0.9983367919921875,
+                  "text": "み",
+                  "time_range": {
+                    "end_seconds": 249.79,
+                    "start_seconds": 249.67
+                  }
+                },
+                {
+                  "confidence": 0.998134970664978,
+                  "text": "ます",
+                  "time_range": {
+                    "end_seconds": 250.07,
+                    "start_seconds": 249.79
+                  }
+                },
+                {
+                  "confidence": 0.991706371307373,
+                  "text": "女",
+                  "time_range": {
+                    "end_seconds": 256.41,
+                    "start_seconds": 255.83
+                  }
+                },
+                {
+                  "confidence": 0.9985328912734985,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 256.57,
+                    "start_seconds": 256.41
+                  }
+                },
+                {
+                  "confidence": 0.9831907153129578,
+                  "text": "先生",
+                  "time_range": {
+                    "end_seconds": 256.93,
+                    "start_seconds": 256.57
+                  }
+                },
+                {
+                  "confidence": 0.999653697013855,
+                  "text": "は",
+                  "time_range": {
+                    "end_seconds": 257.31,
+                    "start_seconds": 256.93
+                  }
+                },
+                {
+                  "confidence": 0.9982979893684387,
+                  "text": "この",
+                  "time_range": {
+                    "end_seconds": 258.03,
+                    "start_seconds": 257.31
+                  }
+                },
+                {
+                  "confidence": 0.9663209319114685,
+                  "text": "後",
+                  "time_range": {
+                    "end_seconds": 258.27,
+                    "start_seconds": 258.03
+                  }
+                },
+                {
+                  "confidence": 0.999135434627533,
+                  "text": "まず",
+                  "time_range": {
+                    "end_seconds": 258.65,
+                    "start_seconds": 258.27
+                  }
+                },
+                {
+                  "confidence": 0.9954695701599121,
+                  "text": "何",
+                  "time_range": {
+                    "end_seconds": 259.21,
+                    "start_seconds": 258.65
+                  }
+                },
+                {
+                  "confidence": 0.9981088638305664,
+                  "text": "を",
+                  "time_range": {
+                    "end_seconds": 259.41,
+                    "start_seconds": 259.21
+                  }
+                },
+                {
+                  "confidence": 0.9961214661598206,
+                  "text": "します",
+                  "time_range": {
+                    "end_seconds": 259.73,
+                    "start_seconds": 259.41
+                  }
+                },
+                {
+                  "confidence": 0.999596893787384,
+                  "text": "か",
+                  "time_range": {
+                    "end_seconds": 260.03,
+                    "start_seconds": 259.73
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+          "time_range": {
+            "end_seconds": 260.03,
+            "start_seconds": 247.83
+          }
+        }
+      ],
+      "stage_02": [
+        {
+          "position": 36,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "ありがとうございます",
+              "time_range": {
+                "end_seconds": 247.83,
+                "start_seconds": 247.47
+              },
+              "words": [
+                {
+                  "confidence": 0.061,
+                  "text": "あ",
+                  "time_range": {
+                    "end_seconds": 247.491,
+                    "start_seconds": 247.47
+                  }
+                },
+                {
+                  "confidence": 0.978,
+                  "text": "り",
+                  "time_range": {
+                    "end_seconds": 247.597,
+                    "start_seconds": 247.491
+                  }
+                },
+                {
+                  "confidence": 0.843,
+                  "text": "が",
+                  "time_range": {
+                    "end_seconds": 247.682,
+                    "start_seconds": 247.597
+                  }
+                },
+                {
+                  "confidence": 0.0,
+                  "text": "と",
+                  "time_range": {
+                    "end_seconds": 247.703,
+                    "start_seconds": 247.682
+                  }
+                },
+                {
+                  "confidence": 0.0,
+                  "text": "う",
+                  "time_range": {
+                    "end_seconds": 247.724,
+                    "start_seconds": 247.703
+                  }
+                },
+                {
+                  "confidence": 0.0,
+                  "text": "ご",
+                  "time_range": {
+                    "end_seconds": 247.745,
+                    "start_seconds": 247.724
+                  }
+                },
+                {
+                  "confidence": 0.0,
+                  "text": "ざ",
+                  "time_range": {
+                    "end_seconds": 247.766,
+                    "start_seconds": 247.745
+                  }
+                },
+                {
+                  "confidence": 0.0,
+                  "text": "い",
+                  "time_range": {
+                    "end_seconds": 247.788,
+                    "start_seconds": 247.766
+                  }
+                },
+                {
+                  "confidence": 0.0,
+                  "text": "ま",
+                  "time_range": {
+                    "end_seconds": 247.809,
+                    "start_seconds": 247.788
+                  }
+                },
+                {
+                  "confidence": 0.0,
+                  "text": "す",
+                  "time_range": {
+                    "end_seconds": 247.83,
+                    "start_seconds": 247.809
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "ありがとうございます",
+          "time_range": {
+            "end_seconds": 247.83,
+            "start_seconds": 247.47
+          }
+        },
+        {
+          "position": 37,
+          "sentences": [
+            {
+              "anomaly_kinds": [],
+              "asr_boundary_word_indexes": [
+                13
+              ],
+              "excluded_from_language_evaluation": false,
+              "is_question": false,
+              "learning_words": [],
+              "learning_words_suppressed": false,
+              "text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+              "time_range": {
+                "end_seconds": 259.91,
+                "start_seconds": 247.89
+              },
+              "words": [
+                {
+                  "confidence": 1.0,
+                  "text": "ご",
+                  "time_range": {
+                    "end_seconds": 248.01,
+                    "start_seconds": 247.89
+                  }
+                },
+                {
+                  "confidence": 0.803,
+                  "text": "ざ",
+                  "time_range": {
+                    "end_seconds": 248.11,
+                    "start_seconds": 248.01
+                  }
+                },
+                {
+                  "confidence": 0.859,
+                  "text": "い",
+                  "time_range": {
+                    "end_seconds": 248.191,
+                    "start_seconds": 248.11
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "ま",
+                  "time_range": {
+                    "end_seconds": 248.311,
+                    "start_seconds": 248.191
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "す",
+                  "time_range": {
+                    "end_seconds": 248.972,
+                    "start_seconds": 248.311
+                  }
+                },
+                {
+                  "confidence": 0.935,
+                  "text": "早",
+                  "time_range": {
+                    "end_seconds": 249.292,
+                    "start_seconds": 248.972
+                  }
+                },
+                {
+                  "confidence": 0.889,
+                  "text": "速",
+                  "time_range": {
+                    "end_seconds": 249.473,
+                    "start_seconds": 249.292
+                  }
+                },
+                {
+                  "confidence": 0.997,
+                  "text": "や",
+                  "time_range": {
+                    "end_seconds": 249.633,
+                    "start_seconds": 249.473
+                  }
+                },
+                {
+                  "confidence": 0.998,
+                  "text": "っ",
+                  "time_range": {
+                    "end_seconds": 249.653,
+                    "start_seconds": 249.633
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "て",
+                  "time_range": {
+                    "end_seconds": 249.733,
+                    "start_seconds": 249.653
+                  }
+                },
+                {
+                  "confidence": 0.972,
+                  "text": "み",
+                  "time_range": {
+                    "end_seconds": 249.853,
+                    "start_seconds": 249.733
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "ま",
+                  "time_range": {
+                    "end_seconds": 249.974,
+                    "start_seconds": 249.853
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "す",
+                  "time_range": {
+                    "end_seconds": 256.184,
+                    "start_seconds": 249.974
+                  }
+                },
+                {
+                  "confidence": 0.999,
+                  "text": "女",
+                  "time_range": {
+                    "end_seconds": 256.504,
+                    "start_seconds": 256.184
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 256.664,
+                    "start_seconds": 256.504
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "先",
+                  "time_range": {
+                    "end_seconds": 256.945,
+                    "start_seconds": 256.664
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "生",
+                  "time_range": {
+                    "end_seconds": 257.185,
+                    "start_seconds": 256.945
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "は",
+                  "time_range": {
+                    "end_seconds": 257.846,
+                    "start_seconds": 257.185
+                  }
+                },
+                {
+                  "confidence": 0.995,
+                  "text": "こ",
+                  "time_range": {
+                    "end_seconds": 257.987,
+                    "start_seconds": 257.846
+                  }
+                },
+                {
+                  "confidence": 0.982,
+                  "text": "の",
+                  "time_range": {
+                    "end_seconds": 258.267,
+                    "start_seconds": 257.987
+                  }
+                },
+                {
+                  "confidence": 0.808,
+                  "text": "後",
+                  "time_range": {
+                    "end_seconds": 258.427,
+                    "start_seconds": 258.267
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "ま",
+                  "time_range": {
+                    "end_seconds": 258.608,
+                    "start_seconds": 258.427
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "ず",
+                  "time_range": {
+                    "end_seconds": 259.068,
+                    "start_seconds": 258.608
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "何",
+                  "time_range": {
+                    "end_seconds": 259.349,
+                    "start_seconds": 259.068
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "を",
+                  "time_range": {
+                    "end_seconds": 259.509,
+                    "start_seconds": 259.349
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "し",
+                  "time_range": {
+                    "end_seconds": 259.649,
+                    "start_seconds": 259.509
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "ま",
+                  "time_range": {
+                    "end_seconds": 259.77,
+                    "start_seconds": 259.649
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "す",
+                  "time_range": {
+                    "end_seconds": 259.89,
+                    "start_seconds": 259.77
+                  }
+                },
+                {
+                  "confidence": 1.0,
+                  "text": "か",
+                  "time_range": {
+                    "end_seconds": 259.91,
+                    "start_seconds": 259.89
+                  }
+                }
+              ]
+            }
+          ],
+          "text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+          "time_range": {
+            "end_seconds": 259.91,
+            "start_seconds": 247.89
+          }
+        }
+      ],
+      "text_decision": "deduplicate",
+      "expected_timing_action": "repair",
+      "target_occurrence_count": 1,
+      "original_text_note": "原始目标ありがとうございます，重复部分ございます",
+      "evaluation_group": "exploratory",
+      "legacy_original_ranges": {
+        "01": [
+          247.47,
+          247.83
+        ],
+        "02": [
+          247.83,
+          248.31
+        ],
+        "01_union": [
+          247.47,
+          248.31
+        ]
+      },
+      "legacy_original_ranges_note": "Legacy ranges with errors/gaps. Use stage_01 and stage_02 as primary input."
+    },
+    {
+      "sample_id": "true_rep_1",
+      "sample_type": "true_repetition_control",
+      "stable_id": "2022年12月N2听力_nov13_6b38f0bf_237_238",
+      "recording": "2022年12月N2听力",
+      "source_audio": "experiments/boundary-candidate-extraction-20251211-v2/annotation_output_v3/audio/sample_007.mp3",
+      "context_audio": "experiments/round16-true-repetition-controls/candidate_1/context.mp3",
+      "repeat_target": "アンさん",
+      "left_text": "あれアンさん",
+      "right_text": "アンさんに会うの大学を卒業して以来だよね",
+      "text_decision": "keep",
+      "target_occurrence_count": 2,
+      "speaker_relation": "same",
+      "expected_timing_action": "unknown",
+      "actually_pronounced_twice": true,
+      "same_speaker": true,
+      "stage_01": {
+        "left": {
+          "position": 237,
+          "text": "あれアンさん",
+          "time_range": [
+            1965.91,
+            1967.09
+          ]
+        },
+        "right": {
+          "position": 238,
+          "text": "アンさんに会うの大学を卒業して以来だよね",
+          "time_range": [
+            1967.61,
+            1970.89
+          ]
+        }
+      },
+      "stage_02": null,
+      "stage_02_note": "Round17 does not provide stage_02 data",
+      "stage_04": {
+        "left": {
+          "position": 237,
+          "text": "あれアンさん",
+          "time_range": [
+            1966.073,
+            1967.049
+          ]
+        },
+        "right": {
+          "position": 238,
+          "text": "アンさんに会うの大学を卒業して以来だよね",
+          "time_range": [
+            1967.992,
+            1970.81
+          ]
+        }
+      },
+      "audio_window": {
+        "start_seconds": 1966.073,
+        "end_seconds": 1970.81,
+        "duration_seconds": 4.736999999999853,
+        "sample_start": 31457168,
+        "sample_end_exclusive": 31532960,
+        "samples": 75792,
+        "sha256": "824affbc9649753035099b233a1cf0c78123753fb699d79e68dd13db55a15619"
+      },
+      "evidence_paths": [
+        "experiments/round16-true-repetition-controls/results.json",
+        "experiments/round17-ctc-true-repetition-validation/results.json"
+      ],
+      "source_rounds": [
+        "round16",
+        "round17"
+      ],
+      "human_confirmation_status": "confirmed",
+      "evaluation_group": "exploratory"
+    },
+    {
+      "sample_id": "true_rep_2",
+      "sample_type": "true_repetition_control",
+      "stable_id": "2015年07月N2听力_nov13_6b38f0bf_107_108",
+      "recording": "2015年07月N2听力",
+      "source_audio": "input/source/2015年07月N2听力.mp3 (extracted 801.186s-809.88s)",
+      "context_audio": "experiments/round16-true-repetition-controls/candidate_2/context.wav",
+      "repeat_target": "吉田さん",
+      "left_text": "吉田さん",
+      "right_text": "吉田さんって前はIT企業に勤めてたんでしょ",
+      "text_decision": "keep",
+      "target_occurrence_count": 2,
+      "speaker_relation": "same",
+      "expected_timing_action": "unknown",
+      "actually_pronounced_twice": true,
+      "same_speaker": true,
+      "stage_01": {
+        "left": {
+          "position": 107,
+          "text": "吉田さん",
+          "time_range": [
+            802.92,
+            803.76
+          ]
+        },
+        "right": {
+          "position": 108,
+          "text": "吉田さんって前はIT企業に勤めてたんでしょ",
+          "time_range": [
+            804.26,
+            807.94
+          ]
+        }
+      },
+      "stage_02": null,
+      "stage_02_note": "Round17 does not provide stage_02 data",
+      "stage_04": {
+        "left": {
+          "position": 107,
+          "text": "吉田さん",
+          "time_range": [
+            803.186,
+            803.617
+          ]
+        },
+        "right": {
+          "position": 108,
+          "text": "吉田さんって前はIT企業に勤めてたんでしょ",
+          "time_range": [
+            804.542,
+            807.88
+          ]
+        }
+      },
+      "audio_window": {
+        "start_seconds": 803.186,
+        "end_seconds": 807.88,
+        "duration_seconds": 4.69399999999996,
+        "sample_start": 12850976,
+        "sample_end_exclusive": 12926080,
+        "samples": 75104,
+        "sha256": "ce8ca55822be822fc893fe3bbdbfc7653bbd362bc9c82b9738bd50a694b932c3"
+      },
+      "evidence_paths": [
+        "experiments/round16-true-repetition-controls/results.json",
+        "experiments/round17-ctc-true-repetition-validation/results.json",
+        "experiments/round17-ctc-true-repetition-validation-v2/results.json"
+      ],
+      "source_rounds": [
+        "round16",
+        "round17",
+        "round17-v2"
+      ],
+      "human_confirmation_status": "confirmed",
+      "evaluation_group": "exploratory",
+      "it_transformation_note": "IT→アイティー for CTC scoring only"
+    }
+  ],
+  "statistics": {
+    "total_samples": 6,
+    "total_candidates": 20,
+    "total_wav_records_validated": 20,
+    "distinct_audio_contents": 19,
+    "validation_issues": 0,
+    "source_experiments": [
+      "round20-acoustic-span-generalization",
+      "round21-acoustic-span-generalization",
+      "round19b-acoustic-region-v2",
+      "round22-multi-region-diagnosis",
+      "round24-multichar-span-recovery"
+    ],
+    "source_experiments_added": [
+      "round16",
+      "round17",
+      "round17-v2"
+    ]
+  },
+  "updated_at": "2026-12-14T11:35:35.999811",
+  "shared_audio_relationships": [
+    {
+      "sha256": "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+      "candidates": [
+        "030/candidate_3pct",
+        "030/candidate_5pct"
+      ]
+    }
+  ]
+}

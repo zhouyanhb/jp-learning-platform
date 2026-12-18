@@ -1,0 +1,140 @@
+[
+  {
+    "recording": "2016年07月N2听力",
+    "left_position": 280,
+    "right_position": 281,
+    "left_text": "2",
+    "right_text": "2 店のインテリアを変える",
+    "left_last_word": "2",
+    "right_first_word": "2",
+    "left_time": {
+      "end_seconds": 2349.266,
+      "start_seconds": 2349.245
+    },
+    "right_time": {
+      "end_seconds": 2352.11,
+      "start_seconds": 2349.33
+    },
+    "type": "numeric",
+    "reason": "与026相似的数字重复模式"
+  },
+  {
+    "recording": "2019年12月N2听力",
+    "left_position": 278,
+    "right_position": 279,
+    "left_text": "1",
+    "right_text": "1 留学の後もずっと?すごいね",
+    "left_last_word": "1",
+    "right_first_word": "1",
+    "left_time": {
+      "end_seconds": 1733.872,
+      "start_seconds": 1733.851
+    },
+    "right_time": {
+      "end_seconds": 1737.539,
+      "start_seconds": 1734.04
+    },
+    "type": "numeric",
+    "reason": "数字重复，左侧为独立数字"
+  },
+  {
+    "recording": "2016年07月N2听力",
+    "left_position": 36,
+    "right_position": 37,
+    "left_full_text": "ありがとうございます",
+    "right_full_text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+    "repeat_text": "ございます",
+    "repeat_length": 5,
+    "left_words": [
+      "あ",
+      "り",
+      "が",
+      "と",
+      "う",
+      "ご",
+      "ざ",
+      "い",
+      "ま",
+      "す"
+    ],
+    "right_words": [
+      "ご",
+      "ざ",
+      "い",
+      "ま",
+      "す",
+      "早",
+      "速",
+      "や",
+      "っ",
+      "て",
+      "み",
+      "ま",
+      "す",
+      "女",
+      "の",
+      "先",
+      "生",
+      "は",
+      "こ",
+      "の",
+      "後",
+      "ま",
+      "ず",
+      "何",
+      "を",
+      "し",
+      "ま",
+      "す",
+      "か"
+    ],
+    "left_time": {
+      "end_seconds": 247.83,
+      "start_seconds": 247.47
+    },
+    "right_time": {
+      "end_seconds": 259.91,
+      "start_seconds": 247.89
+    },
+    "type": "text",
+    "reason": "日语文字重复，\"ございます\"跨Segment"
+  },
+  {
+    "recording": "2010年12月N2听力",
+    "left_position": 452,
+    "right_position": 453,
+    "left_full_text": "ちょっと人が多そうだね",
+    "right_full_text": "そうだね",
+    "repeat_text": "そうだね",
+    "repeat_length": 4,
+    "left_words": [
+      "ち",
+      "ょ",
+      "っ",
+      "と",
+      "人",
+      "が",
+      "多",
+      "そ",
+      "う",
+      "だ",
+      "ね"
+    ],
+    "right_words": [
+      "そ",
+      "う",
+      "だ",
+      "ね"
+    ],
+    "left_time": {
+      "end_seconds": 2600.928,
+      "start_seconds": 2599.371
+    },
+    "right_time": {
+      "end_seconds": 2602.087,
+      "start_seconds": 2601.436
+    },
+    "type": "text",
+    "reason": "日语文字重复，\"そうだね\"跨Segment"
+  }
+]

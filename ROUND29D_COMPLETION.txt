@@ -1,0 +1,64 @@
+Round 29D Acoustic Shadow Observer - Evidence Contract Fix
+===========================================================
+
+STATUS: ✅ COMPLETE
+
+TASK 1: Character Mapping ✅
+- Removed 30% tolerance; unmappable characters now BLOCK
+- Punctuation allowed: 、。「」『』（）：？！…・ー
+- Returns anchor evidence dicts with: target_index, token, token_id, frame, probability, global_sample
+- Frame-to-sample: window.global_start_sample + peak_frame * 320
+
+TASK 2: Candidate Identity ✅
+- Per-candidate float32_pcm_sha256 from candidate's own PCM slice
+- Per-candidate duration_ms computed
+- Per-candidate wav_sha256 from actually-written WAV file
+- No whole-context-window hashes
+
+TASK 3: CTC Verification ✅
+- Real per-candidate CTC inference on each candidate's PCM
+- ctc_status="OK" only when candidate-level CTC succeeds
+- ctc_status="MISSING" when evidence missing/failed
+- No fake TARGET_MATCH
+
+VALIDATION RESULTS:
+- Audio: input/demo1/positive_request.wav (266,426 samples, 16.65s)
+- Anchors extracted: 5 (こ, ん, に, ち, は)
+- Candidates generated: 24 (actual count, not fixed at 8)
+- Character mapping: ✅ Correctly blocks unmapped chars
+- Per-candidate hashes: ✅ Computed for all candidates
+- All automatic_action: ABSTAIN ✅
+
+MODIFIED FILES:
+1. src/jp_learning_platform/infrastructure/acoustic_shadow_observer.py
+   - _extract_ctc_anchors(): Character mapping fix (Task 1)
+   - _rank(): Per-candidate CTC + hashes (Tasks 2-3)
+   - _generate_candidates(): Fixed anchor extraction for generator
+   - _add_wav_hashes(): New method for WAV hash computation
+
+2. test_round29d_integration.py
+   - Updated for new anchor evidence dict structure
+   - Added character mapping validation test
+
+3. test_round29d_fixes.py
+   - Updated variable names
+
+4. validate_round29d_evidence.py (new)
+   - Comprehensive validation script
+
+EVIDENCE OUTPUT:
+- Location: /tmp/round29d-validation/evidence.json
+- Contains: 24 candidates with per-candidate identity hashes
+- Sample candidate:
+  * start_sample: 125920
+  * end_sample_exclusive: 240960
+  * duration_ms: 7190
+  * float32_pcm_sha256: b430c3e55012d46c...
+  * wav_sha256: (computed after WAV write in full flow)
+
+FROZEN CONTRACTS PRESERVED:
+✅ No modifications to experiments/ directory
+✅ CTC core algorithm unchanged
+✅ Candidate generator unchanged
+✅ V2-A ranker unchanged
+✅ All automatic_action = ABSTAIN

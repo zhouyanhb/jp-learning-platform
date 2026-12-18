@@ -1,0 +1,1797 @@
+{
+  "scope": "round28d_ctc_alias_diagnostics_development_only",
+  "status": "OK",
+  "joint_sha256": "a0a8680e9a874649403a97a7deee2207bae75fa91a22b7f4879b71636f5dfe18",
+  "pilot_report_sha256": "2edc8ae9f8146249ac56029a0f0299911fb8649774bed97e1d1b374930368664",
+  "manual_review_sha256": "a882248659680532e1f03c89a968e778dd5edab75d891c15efa11080a38fdcee",
+  "pool_sha256": "182e645b5b1a89e188ff9486e763c7cc6ba6ceee42ee0bd63f7d1c4b4574183d",
+  "model": {
+    "model_name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+    "model_type": "wav2vec2",
+    "model_state_sha256": "af70337d6f0110b9089249e6b81add437d7eee8ed239ef37337683dc179201b4",
+    "config_sha256": "a9baa4bfc88e6b3b570b824098402ffec8f80f883cfb90e4defd079edd31fbff",
+    "dictionary_sha256": "0350bd644be059159e5df4c3f13f15a2c1e877e6ceb189f883a3513c0d8d41b3",
+    "torch_version": "2.8.0",
+    "whisperx_version": "3.7.9",
+    "transformers_version": "4.57.6",
+    "device": "cpu",
+    "blank_id": 0,
+    "vocab_size": 2341,
+    "conv_width": 400,
+    "conv_hop": 320,
+    "input": "raw mono float32 16kHz; no external normalization or padding"
+  },
+  "unique_full_decodes": 6,
+  "lexical_alternatives": {
+    "ほんと": [
+      "ほんと",
+      "ほんとう",
+      "本当"
+    ],
+    "一": [
+      "一",
+      "いち"
+    ],
+    "二": [
+      "二",
+      "に"
+    ],
+    "三": [
+      "三",
+      "さん"
+    ],
+    "三番": [
+      "三番",
+      "さんばん"
+    ]
+  },
+  "samples": [
+    {
+      "sample_id": 11,
+      "stable_id": "2013年12月N2听力_nov13_4e39ec6a_139_140",
+      "target": "ほんと",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 12966912,
+          "end_sample_exclusive": 12975344,
+          "wav_sha256": "de00bfae598f207c418b4ec0ed89576a43f154c0b1a7342fadc4167d61104405",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "ほんと",
+              "ほんとう",
+              "本当"
+            ],
+            "variants": [
+              {
+                "surface": "ほんと",
+                "ids": [
+                  73,
+                  94,
+                  55
+                ],
+                "logp": -40.17805480957031
+              },
+              {
+                "surface": "ほんと|",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  4
+                ],
+                "logp": -33.98134231567383
+              },
+              {
+                "surface": "ほんとう",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  24
+                ],
+                "logp": -54.11677932739258
+              },
+              {
+                "surface": "ほんとう|",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  24,
+                  4
+                ],
+                "logp": -48.54887771606445
+              },
+              {
+                "surface": "本当",
+                "ids": [
+                  1110,
+                  808
+                ],
+                "logp": -6.201871395111084
+              },
+              {
+                "surface": "本当|",
+                "ids": [
+                  1110,
+                  808,
+                  4
+                ],
+                "logp": -0.00514370109885931
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -0.003109688673627567,
+            "alias_minus_blank": 31.991841559495317,
+            "alias_logp_per_frame": -0.0001196034105241372,
+            "alias_minus_greedy": 0.002034012425231743,
+            "greedy_relation": "TARGET_MATCH",
+            "greedy_suffix": null,
+            "emission_sha256": "eb562d670f6ef72914b2954e3f169f359ea33254131fd15b1912e2ac58f88a05"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 12963232,
+          "end_sample_exclusive": 12979024,
+          "wav_sha256": "d3b8117dd4463928c3a5ae4545fc084685dc72e6bf27ae6504cffa83ce82498c",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "ほんと",
+              "ほんとう",
+              "本当"
+            ],
+            "variants": [
+              {
+                "surface": "ほんと",
+                "ids": [
+                  73,
+                  94,
+                  55
+                ],
+                "logp": -39.10964584350586
+              },
+              {
+                "surface": "ほんと|",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  4
+                ],
+                "logp": -26.82002830505371
+              },
+              {
+                "surface": "ほんとう",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  24
+                ],
+                "logp": -49.71158981323242
+              },
+              {
+                "surface": "ほんとう|",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  24,
+                  4
+                ],
+                "logp": -37.68967056274414
+              },
+              {
+                "surface": "本当",
+                "ids": [
+                  1110,
+                  808
+                ],
+                "logp": -12.292778015136719
+              },
+              {
+                "surface": "本当|",
+                "ids": [
+                  1110,
+                  808,
+                  4
+                ],
+                "logp": -0.003160979365929961
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -0.003156380122982244,
+            "alias_minus_blank": 39.840563102298894,
+            "alias_logp_per_frame": -6.441592087718866e-05,
+            "alias_minus_greedy": 4.599242947717162e-06,
+            "greedy_relation": "TARGET_MATCH",
+            "greedy_suffix": null,
+            "emission_sha256": "d9fa1fc9677145fdb00f6452c2936f45e4a3c03f74c9f432c1b4ad3f98fc7e28"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 12968832,
+          "end_sample_exclusive": 12973424,
+          "wav_sha256": "15b9a83ac692c2fd3434b19cef7007ba1abc2e5ebccc2855f0ced5a21b6f0a2e",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "ほんと",
+              "ほんとう",
+              "本当"
+            ],
+            "variants": [
+              {
+                "surface": "ほんと",
+                "ids": [
+                  73,
+                  94,
+                  55
+                ],
+                "logp": -11.865577697753906
+              },
+              {
+                "surface": "ほんと|",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  4
+                ],
+                "logp": -29.069345474243164
+              },
+              {
+                "surface": "ほんとう",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  24
+                ],
+                "logp": -27.53444480895996
+              },
+              {
+                "surface": "ほんとう|",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  24,
+                  4
+                ],
+                "logp": -47.99765396118164
+              },
+              {
+                "surface": "本当",
+                "ids": [
+                  1110,
+                  808
+                ],
+                "logp": -4.269838333129883
+              },
+              {
+                "surface": "本当|",
+                "ids": [
+                  1110,
+                  808,
+                  4
+                ],
+                "logp": -21.47163963317871
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -4.2693358372490815,
+            "alias_minus_blank": 3.8667706538397857,
+            "alias_logp_per_frame": -0.30495255980350583,
+            "alias_minus_greedy": -3.8539926122467927,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "0d632cde33385305fba3965adf090af7b4aa4292b3867b54a4d84fdd8b8ffe94"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 12963232,
+          "end_sample_exclusive": 12990560,
+          "wav_sha256": "502995fb9faf6deb049b2dc25d42f4707ed729a95ea84c0034782cee3e64a72a",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "ほんと",
+              "ほんとう",
+              "本当"
+            ],
+            "variants": [
+              {
+                "surface": "ほんと",
+                "ids": [
+                  73,
+                  94,
+                  55
+                ],
+                "logp": -93.86479949951172
+              },
+              {
+                "surface": "ほんと|",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  4
+                ],
+                "logp": -87.79924774169922
+              },
+              {
+                "surface": "ほんとう",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  24
+                ],
+                "logp": -96.25476837158203
+              },
+              {
+                "surface": "ほんとう|",
+                "ids": [
+                  73,
+                  94,
+                  55,
+                  24,
+                  4
+                ],
+                "logp": -90.18930053710938
+              },
+              {
+                "surface": "本当",
+                "ids": [
+                  1110,
+                  808
+                ],
+                "logp": -70.03191375732422
+              },
+              {
+                "surface": "本当|",
+                "ids": [
+                  1110,
+                  808,
+                  4
+                ],
+                "logp": -63.96635437011719
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -63.9640356014348,
+            "alias_minus_blank": 32.92334690588942,
+            "alias_logp_per_frame": -0.752518065899233,
+            "alias_minus_greedy": -63.9247157136775,
+            "greedy_relation": "EXTRA_TEXT_HINT",
+            "greedy_suffix": "じゃ",
+            "emission_sha256": "f92a027af869cc96c5b234530e13c8562053be74dd67ddc7d786f19f8acf8d2b"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 27,
+      "stable_id": "2017年12月N2听力_nov13_9a63fae3_225_226",
+      "target": "二",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 23445520,
+          "end_sample_exclusive": 23457056,
+          "wav_sha256": "1b267beb87c43db9db70e765b54869144e568faf7cb360b23ef0c3d6a84d84d2",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "二",
+              "に"
+            ],
+            "variants": [
+              {
+                "surface": "二",
+                "ids": [
+                  208
+                ],
+                "logp": -9.535356521606445
+              },
+              {
+                "surface": "二|",
+                "ids": [
+                  208,
+                  4
+                ],
+                "logp": -0.021719280630350113
+              },
+              {
+                "surface": "に",
+                "ids": [
+                  58
+                ],
+                "logp": -17.6381893157959
+              },
+              {
+                "surface": "に|",
+                "ids": [
+                  58,
+                  4
+                ],
+                "logp": -8.124551773071289
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -0.02134281058633384,
+            "alias_minus_blank": 16.85850185494101,
+            "alias_logp_per_frame": -0.0006097945881809668,
+            "alias_minus_greedy": 0.00037647004401627354,
+            "greedy_relation": "TARGET_MATCH",
+            "greedy_suffix": null,
+            "emission_sha256": "f4dfce233f62b37f04a2b41932d10523f8d637aee156bf3141920a9795ac669b"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 23451120,
+          "end_sample_exclusive": 23451456,
+          "wav_sha256": "46ff355a5899d5338444956f3ddcdda782a9880dde75ce79f2dbd7b17d5046be",
+          "crop": {
+            "status": "BLOCKED",
+            "reason": "PCM shorter than convolution support"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 23449200,
+          "end_sample_exclusive": 23453376,
+          "wav_sha256": "2cf365eda1f0bd99bf01f14c2219f294fc07851ef536fc3fc3d50f2428030bdd",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "二",
+              "に"
+            ],
+            "variants": [
+              {
+                "surface": "二",
+                "ids": [
+                  208
+                ],
+                "logp": -2.952268362045288
+              },
+              {
+                "surface": "二|",
+                "ids": [
+                  208,
+                  4
+                ],
+                "logp": -12.15677547454834
+              },
+              {
+                "surface": "に",
+                "ids": [
+                  58
+                ],
+                "logp": -4.059090614318848
+              },
+              {
+                "surface": "に|",
+                "ids": [
+                  58,
+                  4
+                ],
+                "logp": -13.257572174072266
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -2.6665317390667775,
+            "alias_minus_blank": -2.4868379954802373,
+            "alias_logp_per_frame": -0.2222109782555648,
+            "alias_minus_greedy": -2.4868379954802373,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "de4766134e1b78e127bc3baa48b68fc71c1e2de5a4b50e9a53f2ff620804fd00"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 29,
+      "stable_id": "2011年07月N2听力_nov13_34ff7f98_65_66",
+      "target": "三番",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 5864960,
+          "end_sample_exclusive": 5876160,
+          "wav_sha256": "fe4cb482129efa8a651ca06a6fa6da46963a978d648c9be6b78dd16c2bb433e6",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -51.83208465576172
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -44.888038635253906
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -89.66401672363281
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -90.4737548828125
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -44.8870747400769,
+            "alias_minus_blank": -36.08740547432983,
+            "alias_logp_per_frame": -1.320208080590497,
+            "alias_minus_greedy": -44.88692395169066,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "bf46001395527b7a7ef4290cbfb41c503e2aef66c79523c01734ea10e845aa99"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 5861280,
+          "end_sample_exclusive": 5879840,
+          "wav_sha256": "4e55f928db151b45427e0bef32f7c3d9399a3d2c2d57260e41cf3a95188329c6",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -50.9223518371582
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -44.01741027832031
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -90.62842559814453
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -91.6870346069336
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -44.01640796312369,
+            "alias_minus_blank": -34.78763198503531,
+            "alias_logp_per_frame": -0.7722176835635736,
+            "alias_minus_greedy": -44.01630973949306,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "b2f1c6aeee16fbaf3e215163db4866773780c7ebe29ff114dc896c0bc4a7de2e"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 5866880,
+          "end_sample_exclusive": 5874240,
+          "wav_sha256": "69a03059d1e6498e68b763c683b00e20199d90848d7212f96924ab2833a22d7c",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -50.99726867675781
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -46.005821228027344
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -89.86389923095703
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -91.90814208984375
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -45.99904839476243,
+            "alias_minus_blank": -40.194830102526105,
+            "alias_logp_per_frame": -2.090865836125565,
+            "alias_minus_greedy": -45.99602897572935,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "85e11dda9d7d9289b3a85492edf179d2595744574959de24b9792ddd7dd9f0d4"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 5861280,
+          "end_sample_exclusive": 5884640,
+          "wav_sha256": "467ef7bf23b563ca2492c72543d5157a2c9b717d88f2598f4a5b66b1553d3ba2",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -49.96696090698242
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -43.100242614746094
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -91.25650024414062
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -92.21055603027344
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -43.099201266496465,
+            "alias_minus_blank": -33.738608424394414,
+            "alias_logp_per_frame": -0.5986000175902286,
+            "alias_minus_greedy": -43.099114843465,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "d4b7f8f6c949f7d317057e0601edd535c8a0e5c0d2ab2edfd8592145f5e363ba"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 31,
+      "stable_id": "2012年12月N2听力_nov13_d3e30053_333_334",
+      "target": "一",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 35483664,
+          "end_sample_exclusive": 35487856,
+          "wav_sha256": "de93c23601d73e42eb3f54a23d7bb93fcbc0c76b019d70bae038c8b2e749c4fc",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "一",
+              "いち"
+            ],
+            "variants": [
+              {
+                "surface": "一",
+                "ids": [
+                  175
+                ],
+                "logp": -10.756443977355957
+              },
+              {
+                "surface": "一|",
+                "ids": [
+                  175,
+                  4
+                ],
+                "logp": -6.666438102722168
+              },
+              {
+                "surface": "いち",
+                "ids": [
+                  23,
+                  49
+                ],
+                "logp": -17.345203399658203
+              },
+              {
+                "surface": "いち|",
+                "ids": [
+                  23,
+                  49,
+                  4
+                ],
+                "logp": -13.256503105163574
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -6.6484644856099235,
+            "alias_minus_blank": -1.9948232617024528,
+            "alias_logp_per_frame": -0.5540387071341603,
+            "alias_minus_greedy": -6.084833070242797,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "8be15281a33b2a17e956e16552178b6b3fd2e8c49fc0dd1b014afaae01725fe9"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 35479984,
+          "end_sample_exclusive": 35491536,
+          "wav_sha256": "605e9c808dbba35e5c0e15733160837c292d947be98cbf0411f0208d1ac4a51b",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "一",
+              "いち"
+            ],
+            "variants": [
+              {
+                "surface": "一",
+                "ids": [
+                  175
+                ],
+                "logp": -8.329893112182617
+              },
+              {
+                "surface": "一|",
+                "ids": [
+                  175,
+                  4
+                ],
+                "logp": -0.7567981481552124
+              },
+              {
+                "surface": "いち",
+                "ids": [
+                  23,
+                  49
+                ],
+                "logp": -13.945572853088379
+              },
+              {
+                "surface": "いち|",
+                "ids": [
+                  23,
+                  49,
+                  4
+                ],
+                "logp": -6.372478008270264
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -0.7526504574321625,
+            "alias_minus_blank": 13.397611421535123,
+            "alias_logp_per_frame": -0.021504298783776073,
+            "alias_minus_greedy": 0.004147690723049879,
+            "greedy_relation": "TARGET_MATCH",
+            "greedy_suffix": null,
+            "emission_sha256": "c7ad581932eaa4b1496f22c9fe160f0437333eea7e4d677c3a1126f56a57ff99"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 35479984,
+          "end_sample_exclusive": 35513184,
+          "wav_sha256": "3f2015dbaa24c80d36446d35c325a02474b6cdf7c6528e1ce5a548eaab823da2",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "一",
+              "いち"
+            ],
+            "variants": [
+              {
+                "surface": "一",
+                "ids": [
+                  175
+                ],
+                "logp": -14.861615180969238
+              },
+              {
+                "surface": "一|",
+                "ids": [
+                  175,
+                  4
+                ],
+                "logp": -21.179475784301758
+              },
+              {
+                "surface": "いち",
+                "ids": [
+                  23,
+                  49
+                ],
+                "logp": -22.579036712646484
+              },
+              {
+                "surface": "いち|",
+                "ids": [
+                  23,
+                  49,
+                  4
+                ],
+                "logp": -33.812042236328125
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -14.859368894889707,
+            "alias_minus_blank": 4.878771211311465,
+            "alias_logp_per_frame": -0.14426571742611366,
+            "alias_minus_greedy": -14.76245832879817,
+            "greedy_relation": "EXTRA_TEXT_HINT",
+            "greedy_suffix": "今や",
+            "emission_sha256": "469b9f28f2829f8a18b1ce97ac26f911b2516d73e58c958893c170f451e90b9d"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 35485584,
+          "end_sample_exclusive": 35485936,
+          "wav_sha256": "18204124e80784424ca9ef667589fb836823dfe3ba7b30e37d87c98559afdf15",
+          "crop": {
+            "status": "BLOCKED",
+            "reason": "PCM shorter than convolution support"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 32,
+      "stable_id": "2020年12月N2听力_nov13_814961b1_163_164",
+      "target": "三番",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 21179648,
+          "end_sample_exclusive": 21195776,
+          "wav_sha256": "242cd1614888ccb8aa7cbc8cc6274c2c15ce5c89e0c3e5efc80b06376d8d9beb",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -11.521882057189941
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -0.017423590645194054
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -72.20310974121094
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -69.84720611572266
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -0.017413505666599185,
+            "alias_minus_blank": 36.685040107614654,
+            "alias_logp_per_frame": -0.0003482701133319837,
+            "alias_minus_greedy": 1.0084978594868815e-05,
+            "greedy_relation": "TARGET_MATCH",
+            "greedy_suffix": null,
+            "emission_sha256": "ffb211c58bb60cfe3b5977f3c1882e12a20abce9879da4ed079ca63830b02714"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 21183328,
+          "end_sample_exclusive": 21192096,
+          "wav_sha256": "236291be15669214558f4d3f5a92dc8886515dfcfab78f5e0a882915c00588f4",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -4.983726978302002
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -0.025663863867521286
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -54.447227478027344
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -50.55978775024414
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -0.018661910622608562,
+            "alias_minus_blank": 27.182513779074657,
+            "alias_logp_per_frame": -0.0006911818749114283,
+            "alias_minus_greedy": 0.007001953244912724,
+            "greedy_relation": "TARGET_MATCH",
+            "greedy_suffix": null,
+            "emission_sha256": "a3a2a239a94d1b1c9897e133e6ee44cdc0c5cfcb82128b64b32598a41898673c"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 21179648,
+          "end_sample_exclusive": 21214912,
+          "wav_sha256": "66e990665f3299b6d0a2af237ba4380011a9e4e5224f2e8bb51c8da145467cc8",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -7.27659273147583
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -17.54501724243164
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -60.51663589477539
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -76.15033721923828
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -7.276558020057503,
+            "alias_minus_blank": 19.289068124351676,
+            "alias_logp_per_frame": -0.06675741302805048,
+            "alias_minus_greedy": -6.459083893241707,
+            "greedy_relation": "EXTRA_TEXT_HINT",
+            "greedy_suffix": "何時",
+            "emission_sha256": "3e5ec3171709f91554b001eec8d94c6b50062dc11375d520afb5fa43d15f5d67"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 21185248,
+          "end_sample_exclusive": 21190176,
+          "wav_sha256": "76c6de781536fd5f0a27f798328b4e6252d74fa455e0304c3eaed5fc02d321aa",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -8.844009399414062
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -19.925643920898438
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -27.915916442871094
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -41.40275192260742
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -8.843994001885362,
+            "alias_minus_blank": -7.737472633858628,
+            "alias_logp_per_frame": -0.5895996001256908,
+            "alias_minus_greedy": -7.737472633858628,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "9e94a4cc7cebd3a67026cb9ce0ab047112cb34c71af1a5f842e69539637702eb"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 36,
+      "stable_id": "2014年07月N2听力_nov13_a5fe0a9c_257_258",
+      "target": "三番",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 26366272,
+          "end_sample_exclusive": 26403088,
+          "wav_sha256": "9156dca2ebdf80c0cb0f204d2c4b510a9c46ecc514dbaa326252fc493f4006c5",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -20.822967529296875
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -14.677154541015625
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -58.40191650390625
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -52.25981140136719
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -14.67501439934296,
+            "alias_minus_blank": 21.109333134836728,
+            "alias_logp_per_frame": -0.12872819648546455,
+            "alias_minus_greedy": -14.56886965071482,
+            "greedy_relation": "EXTRA_TEXT_HINT",
+            "greedy_suffix": "忙",
+            "emission_sha256": "c323d34bfe37f24c627668b1871a7f1a398f3f5ed41bc8970205aa0ad31679db"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 26371872,
+          "end_sample_exclusive": 26376752,
+          "wav_sha256": "a96432063749da87af948ce0827f1770afbe296fc0539def283d520cbc875753",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -8.159706115722656
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -19.42135238647461
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -26.74081802368164
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -40.2653923034668
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -8.159693250597781,
+            "alias_minus_blank": -6.620720276774234,
+            "alias_logp_per_frame": -0.5439795500398521,
+            "alias_minus_greedy": -6.620720276774234,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "40c7428704de6f02589ee18130da1719b7864f1ff9df19c0771a74bf61056241"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 26369952,
+          "end_sample_exclusive": 26378672,
+          "wav_sha256": "5833a38900f09fbf257eefcc3354cb0d31eeafe60202905ce7defd95cca883f8",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -5.341924667358398
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -0.018842807039618492
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -56.3342399597168
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -51.73982620239258
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -0.01397696631373448,
+            "alias_minus_blank": 26.265056694574938,
+            "alias_logp_per_frame": -0.000517665419027203,
+            "alias_minus_greedy": 0.004865840725884012,
+            "greedy_relation": "TARGET_MATCH",
+            "greedy_suffix": null,
+            "emission_sha256": "e78a400e2acc1af6f566c715d8a69c81e9581787d3e87394de0279b297ab19da"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 26366272,
+          "end_sample_exclusive": 26382352,
+          "wav_sha256": "5e08fee3860872264ad46b3f7d10e704c54dfdc4d0eb72f1887431452de0c905",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三番",
+              "さんばん"
+            ],
+            "variants": [
+              {
+                "surface": "三番",
+                "ids": [
+                  180,
+                  1447
+                ],
+                "logp": -11.4608793258667
+              },
+              {
+                "surface": "三番|",
+                "ids": [
+                  180,
+                  1447,
+                  4
+                ],
+                "logp": -0.017614133656024933
+              },
+              {
+                "surface": "さんばん",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94
+                ],
+                "logp": -72.55805206298828
+              },
+              {
+                "surface": "さんばん|",
+                "ids": [
+                  37,
+                  94,
+                  63,
+                  94,
+                  4
+                ],
+                "logp": -70.27437591552734
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -0.01760341227467018,
+            "alias_minus_blank": 36.30061100422924,
+            "alias_logp_per_frame": -0.00035206824549340363,
+            "alias_minus_greedy": 1.0721381354751591e-05,
+            "greedy_relation": "TARGET_MATCH",
+            "greedy_suffix": null,
+            "emission_sha256": "07a71be47e3184dc2f0cbd540d100e6b343f35c062c1e7cf2c030b657a636576"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 38,
+      "stable_id": "2012年12月N2听力_nov13_d3e30053_361_362",
+      "target": "三",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 37290288,
+          "end_sample_exclusive": 37321312,
+          "wav_sha256": "27423ab6c89ef447a4c0ca0b991b806fd4dcc846cf9fe3b25c09dda428c841ec",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三",
+              "さん"
+            ],
+            "variants": [
+              {
+                "surface": "三",
+                "ids": [
+                  180
+                ],
+                "logp": -29.68490219116211
+              },
+              {
+                "surface": "三|",
+                "ids": [
+                  180,
+                  4
+                ],
+                "logp": -30.43161964416504
+              },
+              {
+                "surface": "さん",
+                "ids": [
+                  37,
+                  94
+                ],
+                "logp": -10.802482604980469
+              },
+              {
+                "surface": "さん|",
+                "ids": [
+                  37,
+                  94,
+                  4
+                ],
+                "logp": -11.548585891723633
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -10.414359788879999,
+            "alias_minus_blank": 22.77295710565125,
+            "alias_logp_per_frame": -0.10848291446749998,
+            "alias_minus_greedy": -9.928053300366052,
+            "greedy_relation": "EXTRA_TEXT_HINT",
+            "greedy_suffix": "よ",
+            "emission_sha256": "3da5496b2d61d77207c2cee4ec21dd897946b6ecb01adc36848739b2cde30997"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 37293968,
+          "end_sample_exclusive": 37298160,
+          "wav_sha256": "df91653480f2262a069e60501906b96a4377a11d3282051d1754f44fa50197ec",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三",
+              "さん"
+            ],
+            "variants": [
+              {
+                "surface": "三",
+                "ids": [
+                  180
+                ],
+                "logp": -9.395231246948242
+              },
+              {
+                "surface": "三|",
+                "ids": [
+                  180,
+                  4
+                ],
+                "logp": -12.846923828125
+              },
+              {
+                "surface": "さん",
+                "ids": [
+                  37,
+                  94
+                ],
+                "logp": -16.275508880615234
+              },
+              {
+                "surface": "さん|",
+                "ids": [
+                  37,
+                  94,
+                  4
+                ],
+                "logp": -19.727991104125977
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -9.363003816888593,
+            "alias_minus_blank": -8.780501690194868,
+            "alias_logp_per_frame": -0.7802503180740494,
+            "alias_minus_greedy": -8.780501690194868,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "590e8067cf2efc445bad65c15585e23619ecc4a92b8a8d749dd41fd7c4243a2f"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 37290288,
+          "end_sample_exclusive": 37301840,
+          "wav_sha256": "14193a90f7d9227b3efe4079518ea1f4b63a2b477a98856ebd7d0940ff2d5195",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "三",
+              "さん"
+            ],
+            "variants": [
+              {
+                "surface": "三",
+                "ids": [
+                  180
+                ],
+                "logp": -48.19367599487305
+              },
+              {
+                "surface": "三|",
+                "ids": [
+                  180,
+                  4
+                ],
+                "logp": -38.25724411010742
+              },
+              {
+                "surface": "さん",
+                "ids": [
+                  37,
+                  94
+                ],
+                "logp": -9.939223289489746
+              },
+              {
+                "surface": "さん|",
+                "ids": [
+                  37,
+                  94,
+                  4
+                ],
+                "logp": -0.0027890594210475683
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -0.00274068108367283,
+            "alias_minus_blank": 47.379320323555,
+            "alias_logp_per_frame": -7.830517381922371e-05,
+            "alias_minus_greedy": 4.837833737473835e-05,
+            "greedy_relation": "TARGET_MATCH",
+            "greedy_suffix": null,
+            "emission_sha256": "cc8ad8228d424ecee7e482f67c0eaab8f7065653ac1c1f0ad3c1b9ec381280b4"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 37295888,
+          "end_sample_exclusive": 37296240,
+          "wav_sha256": "41b469490f3a2678dc624e9f8838f82d6f37444a8b083aa8421346bc5bff1592",
+          "crop": {
+            "status": "BLOCKED",
+            "reason": "PCM shorter than convolution support"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "uncertain",
+          "extra_speech": "no",
+          "target_occurrence": "uncertain",
+          "notes": "有个极端的声音，不确定是发的哪个"
+        }
+      }
+    }
+  ]
+}

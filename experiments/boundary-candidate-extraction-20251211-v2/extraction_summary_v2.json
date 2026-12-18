@@ -1,0 +1,155 @@
+{
+  "run_version": "v2",
+  "total_recordings": 32,
+  "recordings_with_artifacts": 33,
+  "missing_recordings": [],
+  "total_candidates": 12838,
+  "tier_counts": {
+    "all_boundaries": 12838,
+    "noun_ending_left": 2373,
+    "noun_ending_right": 2373,
+    "numeric_label": 1822,
+    "coarse_candidate": 5717,
+    "scored": 9873,
+    "meets_threshold": 745,
+    "within_allowed_gap": 3134,
+    "has_veto": 2965
+  },
+  "acceptance_tests_passed": 7,
+  "acceptance_tests_total": 7,
+  "known_cases_found": 4,
+  "artifact_mapping": {
+    "2010年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2010年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "a79f4050ade75a1dd64aaaa516a989548f26c709eaa333b7af95df3c84193823"
+    },
+    "2010年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2010年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "321c471bf1bf103f0f731b8aed1f76688bfbccbd2bdba9ffabdbe20ae5d40dc2"
+    },
+    "2011年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2011年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "34ff7f98438a3468ba2b6635a3f629d40cbf12d39dc5fa26a5c8819df98faa07"
+    },
+    "2011年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2011年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "63aa8c7189a9f622380c4584192ecb5a72644c02741b9e3495dca58856f4c54d"
+    },
+    "2012年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2012年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "eb9a8c16019afb08c9c66855a48e488d11c3ce422ad77af2c9f44293ab57c91b"
+    },
+    "2012年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2012年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "d3e300536c47f35fe317578dc81b16a5a5bc2cde7a9d6d24aaab58fed733cafc"
+    },
+    "2013年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2013年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "3deed28c84a8964154f6b5ef42e89d2c5435be9c83d93bb0f68988dab3ae0170"
+    },
+    "2013年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2013年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "4e39ec6a3493746b07929ef08c9794723639f76f38a77d6e9de39bb15575edf2"
+    },
+    "2014年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2014年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "a5fe0a9cb51c561c9d129323cad6e792972ff1fd7ae56e9a39b2ab26388715f2"
+    },
+    "2014年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2014年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "663f67435ac1700d5f065f815c733c7e1622121053734c444f9c03f4a17c0c1b"
+    },
+    "2015年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2015年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "b31cdc540e3dd2936c142083c8f564b2e8b119ad179e0620e5075db6b99f70d6"
+    },
+    "2015年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2015年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "f1538b611eb6ae70cfb6b183be64e6a7576321fa3f1cd28980f29ebfce9b171e"
+    },
+    "2016年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2016年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "27b37ae60b7deeb18be6aa1f229c5afb4b71f84211154baf1e8f5f0b8f7cdb9b"
+    },
+    "2016年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2016年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "0eb2df01e68c7231fa12ef4bd4e0b6b6a6476d9fcd17047ca6ca486008306b85"
+    },
+    "2017年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2017年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "68eec3e518d175935fb0fbc13fd5772232ac69f88a3707cd2c40bfe3a1154b86"
+    },
+    "2017年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2017年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "9a63fae3cdd8d0f95200fd4fa04bdd8f1c39ce3c30368474e302340743eb3b8b"
+    },
+    "2018年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2018年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "aaa4ae59c300a2a27ce1834a289e40bcffe1075b154d15958352bfebfe4ba80a"
+    },
+    "2018年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2018年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "9a6f7ff5e0ab6cfc49dfd24fc4b47f7024481e9f4fe182015dd4ee2d97d3aa8e"
+    },
+    "2019年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2019年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "e46bfe8f24fec5b498f809197344c3b045e5a12ba3a87c2134fb81b3f3a0deab"
+    },
+    "2019年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2019年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "c8c801b35ae500e07f6fe2de359e2a58e43b1d1c9fea21fff1ac5584c562d4aa"
+    },
+    "2020年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2020年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "814961b1d6abaf9854853d239a8fd3056b033dd41cdb368f6d5de87217648860"
+    },
+    "2021年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2021年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "c2c6b0fc35f45b3adc53e0415ec5fb712f8ab425b234d805a1d788de59dde752"
+    },
+    "2021年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2021年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "bc43dc41a5f8a33ad285e4582bc103a862634e0f48b533ea1c77e4c011a1e2d2"
+    },
+    "2022年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2022年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "e69662d82d01ec6a9d5cee923a3595712aba0bad33d7742760672c534d57481a"
+    },
+    "2022年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2022年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "6b38f0bfb2c4f54fdff24c1d9e8e2870e7b20cb720b6fb6d454c5198452938e7"
+    },
+    "2023年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2023年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "bf8c0ccfc8c74c6a739d00f6b8584020ad6a2f102d241d845430484f815f9436"
+    },
+    "2023年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2023年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "c04f712370ffab6f9dd36b045a5b59b746f35fee42e9a467d59150e6986be41a"
+    },
+    "2024年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2024年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "c779a0aa057206d60364ee160317291c4ad78c8c490cf31db2860776b76136cd"
+    },
+    "2024年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2024年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "cc2032c521829b2d84569d9957b53e1f8948e9b9335272fdff382b3ec73e06d5"
+    },
+    "2025年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2025年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "d98dcd0b520f02076023a79920d2b0d65d53f715d66bedd65a5ce861dc4cd8fc"
+    },
+    "2025年12月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2025年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "1f219b266c389463c93cc69eea83dc89ee6b8e06572d7bcd8ac49cb5258e5466"
+    },
+    "2026年07月N2听力": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2026年07月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "55971f4fc54bd772dd4bb8c43cf3ce3db508e63e19c204a069b08238281f551d"
+    },
+    "2025年12月N2听力_dec8": {
+      "path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261208_234039_892714/2025年12月N2听力/04d_transcript_omission_shadow.json",
+      "sha256": "8242b64d80afa414ec164f627dd1230951e3af829d5f70e8d9aac6bcc5fde33e"
+    }
+  }
+}

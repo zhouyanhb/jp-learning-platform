@@ -1,0 +1,41 @@
+{
+  "source": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+  "sample_rate": 16000,
+  "diagnostic_window": {
+    "start": 1767.81,
+    "end": 1769.27
+  },
+  "target_text": "2",
+  "ctc_target_text": "二",
+  "char_alignments": [
+    {
+      "char": "二",
+      "frame": 40,
+      "time": 1768.621111111111,
+      "probability": 0.99977475
+    }
+  ],
+  "provenance": {
+    "validation_scope": "historical_metadata_only",
+    "recording_path_basis": "generator script directory assumed as historical cwd",
+    "historical_cwd_recorded": false,
+    "historical_audio_digest_verified": false,
+    "source_file_exists": true,
+    "decode_basis": "full decode then sample slice; actual PCM not available",
+    "diagnostic_samples": 23360,
+    "diagnostic_samples_basis": "generator rounded slice endpoints; checked against complete CSV lattice (not independently logged)",
+    "ctc_frames": 72,
+    "ctc_frames_basis": "complete contiguous CSV series for every declared character",
+    "frame_duration_seconds": 0.02027777777777778,
+    "mapping_basis": "original target declaration + explicit historical generator token selection",
+    "historical_txt_time": "1768.621",
+    "historical_txt_time_precision_seconds": 0.001,
+    "coordinate_basis": "full precision CSV checked against generator formula",
+    "token_id": null,
+    "evidence_sha256": {
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/results.txt": "ce18e713d418651582007dc0ceabc7aa8abbad133309f98f5d0feb99e5878fde",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/run_round20.py": "98fd1e24c858dc0514f05357045b51871c06a02042e3afd893cf7dad6fc8c407",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/ctc_probs.csv": "e8615418ad6d4f322ca8aa37823d05c8e79e50c6444a284e11617f19df920ee2"
+    }
+  }
+}

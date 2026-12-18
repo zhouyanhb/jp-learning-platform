@@ -1,0 +1,423 @@
+{
+  "benchmark_name": "Round 27A: Acoustic Candidate Recall Benchmark",
+  "round": "27A",
+  "description": "Evaluate candidate generation recall on real audio",
+  "total_samples": 6,
+  "valid_samples": 3,
+  "blocked_samples": 3,
+  "failed_samples": 0,
+  "average_recall": 1.0,
+  "samples": [
+    {
+      "sample_id": "028",
+      "status": "OK",
+      "target_text": "2",
+      "source_audio": "input/source/2014\u5e7412\u6708N2\u542c\u529b.mp3",
+      "has_ctc_anchor": true,
+      "anchor_frame": 8,
+      "anchor_time": 1740.663,
+      "anchor_probability": 0.999833,
+      "window_start_time": 1740.54,
+      "window_end_time": 1741.94,
+      "window_duration_ms": 1400.0,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 2,
+      "regions_3pct_count": 2,
+      "regions_5pct_count": 2,
+      "candidate_count": 2,
+      "candidate_details": [
+        {
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27854080,
+          "start_time": 1740.6,
+          "end_time": 1740.88,
+          "duration_ms": 280.0,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27871040,
+          "start_time": 1740.6,
+          "end_time": 1741.94,
+          "duration_ms": 1340.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "touches_window_edge": true,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        }
+      ],
+      "ground_truth_candidates": [
+        {
+          "candidate_id": "candidate_1pct",
+          "start_time": 1740.6,
+          "end_time": 1740.8799999999999,
+          "span_completeness": "complete"
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "start_time": 1740.6,
+          "end_time": 1740.87,
+          "span_completeness": "complete"
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "start_time": 1740.6,
+          "end_time": 1740.86,
+          "span_completeness": "complete"
+        }
+      ],
+      "correct_candidates_recalled": 3,
+      "recall_rate": 1.0,
+      "extra_speech_risk": true,
+      "anchor_coverage": 1.0,
+      "failure_reason": null,
+      "requires_human_listening": true,
+      "intermediate_data": {
+        "ctc_evidence": {
+          "frame": 8,
+          "time": 1740.663,
+          "probability": 0.999833
+        },
+        "total_audio_duration": 2471.6549433106575,
+        "target_range": [
+          1741.04,
+          1741.44
+        ],
+        "repeat_range": [
+          1741.04,
+          1741.44
+        ]
+      }
+    },
+    {
+      "sample_id": "026",
+      "status": "OK",
+      "target_text": "2",
+      "source_audio": "input/source/2016\u5e7407\u6708N2\u542c\u529b.mp3",
+      "has_ctc_anchor": true,
+      "anchor_frame": 40,
+      "anchor_time": 1768.621,
+      "anchor_probability": 0.999775,
+      "window_start_time": 1767.81,
+      "window_end_time": 1772.0,
+      "window_duration_ms": 4190.0,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 3,
+      "regions_3pct_count": 6,
+      "regions_5pct_count": 6,
+      "candidate_count": 3,
+      "candidate_details": [
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28301440,
+          "start_time": 1768.55,
+          "end_time": 1768.84,
+          "duration_ms": 290.0,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28327680,
+          "start_time": 1768.55,
+          "end_time": 1770.48,
+          "duration_ms": 1930.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28346240,
+          "start_time": 1768.55,
+          "end_time": 1771.64,
+          "duration_ms": 3090.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        }
+      ],
+      "ground_truth_candidates": [
+        {
+          "candidate_id": "baseline_02",
+          "start_time": 1768.626,
+          "end_time": 1768.647,
+          "span_completeness": "truncated_end"
+        },
+        {
+          "candidate_id": "baseline_01_union",
+          "start_time": 1768.31,
+          "end_time": 1768.77,
+          "span_completeness": "complete"
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "start_time": 1768.55,
+          "end_time": 1768.84,
+          "span_completeness": "complete"
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "start_time": 1768.55,
+          "end_time": 1768.83,
+          "span_completeness": "complete"
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "start_time": 1768.56,
+          "end_time": 1768.82,
+          "span_completeness": "complete"
+        }
+      ],
+      "correct_candidates_recalled": 5,
+      "recall_rate": 1.0,
+      "extra_speech_risk": true,
+      "anchor_coverage": 1.0,
+      "failure_reason": null,
+      "requires_human_listening": true,
+      "intermediate_data": {
+        "ctc_evidence": {
+          "frame": 40,
+          "time": 1768.621,
+          "probability": 0.999775
+        },
+        "total_audio_duration": 2542.03346875,
+        "target_range": [
+          1768.31,
+          1768.71
+        ],
+        "repeat_range": [
+          1768.71,
+          1771.5
+        ]
+      }
+    },
+    {
+      "sample_id": "030",
+      "status": "OK",
+      "target_text": "1",
+      "source_audio": "input/source/2015\u5e7412\u6708N2\u542c\u529b.mp3",
+      "has_ctc_anchor": true,
+      "anchor_frame": 34,
+      "anchor_time": 1909.229,
+      "anchor_probability": 0.998897,
+      "window_start_time": 1908.54,
+      "window_end_time": 1918.83,
+      "window_duration_ms": 10290.0,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 6,
+      "regions_3pct_count": 7,
+      "regions_5pct_count": 9,
+      "candidate_count": 4,
+      "candidate_details": [
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30549120,
+          "start_time": 1909.2,
+          "end_time": 1909.32,
+          "duration_ms": 120.0,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30553280,
+          "start_time": 1909.2,
+          "end_time": 1909.58,
+          "duration_ms": 380.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30597760,
+          "start_time": 1909.2,
+          "end_time": 1912.36,
+          "duration_ms": 3160.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30649760,
+          "start_time": 1909.2,
+          "end_time": 1915.61,
+          "duration_ms": 6410.0,
+          "generation_method": "extend_after_3",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        }
+      ],
+      "ground_truth_candidates": [
+        {
+          "candidate_id": "baseline_02",
+          "start_time": 1909.229,
+          "end_time": 1909.251,
+          "span_completeness": "truncated_end"
+        },
+        {
+          "candidate_id": "baseline_01_union",
+          "start_time": 1909.04,
+          "end_time": 1909.52,
+          "span_completeness": "complete"
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "start_time": 1909.21,
+          "end_time": 1909.34,
+          "span_completeness": "truncated_end"
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "start_time": 1909.21,
+          "end_time": 1909.33,
+          "span_completeness": "truncated_end"
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "start_time": 1909.21,
+          "end_time": 1909.33,
+          "span_completeness": "truncated_end"
+        },
+        {
+          "candidate_id": "region_next",
+          "start_time": 1909.3700000000001,
+          "end_time": 1909.59,
+          "span_completeness": "partial_target"
+        },
+        {
+          "candidate_id": "candidate_anchor_next",
+          "start_time": 1909.21,
+          "end_time": 1909.59,
+          "span_completeness": "complete"
+        }
+      ],
+      "correct_candidates_recalled": 7,
+      "recall_rate": 1.0,
+      "extra_speech_risk": true,
+      "anchor_coverage": 1.0,
+      "failure_reason": null,
+      "requires_human_listening": true,
+      "intermediate_data": {
+        "ctc_evidence": {
+          "frame": 34,
+          "time": 1909.229,
+          "probability": 0.998897
+        },
+        "total_audio_duration": 3118.0449791666665,
+        "target_range": [
+          1909.04,
+          1909.44
+        ],
+        "repeat_range": [
+          1909.44,
+          1918.33
+        ]
+      }
+    },
+    {
+      "sample_id": "103",
+      "status": "BLOCKED",
+      "target_text": "\u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3059",
+      "source_audio": "input/source/2016\u5e7407\u6708N2\u542c\u529b.mp3",
+      "has_ctc_anchor": false,
+      "anchor_frame": null,
+      "anchor_time": null,
+      "anchor_probability": null,
+      "window_start_time": null,
+      "window_end_time": null,
+      "window_duration_ms": null,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 0,
+      "regions_3pct_count": 0,
+      "regions_5pct_count": 0,
+      "candidate_count": 0,
+      "candidate_details": [],
+      "ground_truth_candidates": [],
+      "correct_candidates_recalled": 0,
+      "recall_rate": 0.0,
+      "extra_speech_risk": false,
+      "anchor_coverage": 0.0,
+      "failure_reason": "No CTC anchor evidence available",
+      "requires_human_listening": true,
+      "intermediate_data": {}
+    },
+    {
+      "sample_id": "true_rep_1",
+      "status": "BLOCKED",
+      "target_text": "\u30a2\u30f3\u3055\u3093",
+      "source_audio": "experiments/boundary-candidate-extraction-20251211-v2/annotation_output_v3/audio/sample_007.mp3",
+      "has_ctc_anchor": false,
+      "anchor_frame": null,
+      "anchor_time": null,
+      "anchor_probability": null,
+      "window_start_time": null,
+      "window_end_time": null,
+      "window_duration_ms": null,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 0,
+      "regions_3pct_count": 0,
+      "regions_5pct_count": 0,
+      "candidate_count": 0,
+      "candidate_details": [],
+      "ground_truth_candidates": [],
+      "correct_candidates_recalled": 0,
+      "recall_rate": 0.0,
+      "extra_speech_risk": false,
+      "anchor_coverage": 0.0,
+      "failure_reason": "True repetition samples lack CTC anchor evidence",
+      "requires_human_listening": true,
+      "intermediate_data": {}
+    },
+    {
+      "sample_id": "true_rep_2",
+      "status": "BLOCKED",
+      "target_text": "\u5409\u7530\u3055\u3093",
+      "source_audio": "input/source/2015\u5e7407\u6708N2\u542c\u529b.mp3 (extracted 801.186s-809.88s)",
+      "has_ctc_anchor": false,
+      "anchor_frame": null,
+      "anchor_time": null,
+      "anchor_probability": null,
+      "window_start_time": null,
+      "window_end_time": null,
+      "window_duration_ms": null,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 0,
+      "regions_3pct_count": 0,
+      "regions_5pct_count": 0,
+      "candidate_count": 0,
+      "candidate_details": [],
+      "ground_truth_candidates": [],
+      "correct_candidates_recalled": 0,
+      "recall_rate": 0.0,
+      "extra_speech_risk": false,
+      "anchor_coverage": 0.0,
+      "failure_reason": "True repetition samples lack CTC anchor evidence",
+      "requires_human_listening": true,
+      "intermediate_data": {}
+    }
+  ]
+}

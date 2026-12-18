@@ -1,0 +1,107 @@
+{
+  "scope": "RETROSPECTIVE_R31C_ONLY_NOT_INDEPENDENT_HOLDOUT",
+  "protocol": {
+    "schema": "round32a-extension-holdout-v1",
+    "recordings": [
+      "2017年12月N2听力",
+      "2018年12月N2听力",
+      "2020年12月N2听力"
+    ],
+    "per_recording": 20,
+    "seed": "round32a-holdout-independent-extension-v1-20261218",
+    "selection": "SHA256(seed|recording|subtitle_index); first 20 from exact old hull-blocked population, before CTC. Failed/capped cases not replaced.",
+    "policy": "Run complete R31B generation and R31C four-direction comparison unchanged; post-filter only selected non-shared HEAD_EXTEND or TAIL_EXTEND; no fallback. Veto both if simultaneous proposals overlap.",
+    "acceptance": {
+      "min_review_pairs": 20,
+      "min_confirmed_improvements": 5,
+      "min_recordings_with_improvements": 2,
+      "max_observed_regressions": 0,
+      "max_unresolved_safety": 0
+    },
+    "stop": "One fixed holdout; no replacement, extra recording, threshold fitting or repeat. A pass permits discussion of feature-flagged limited rollout only, not default automatic repair.",
+    "automatic_action": "ABSTAIN"
+  },
+  "script_sha256": "cec87cccd6a3ce419379039ebe88edd198f7e0ee07a9a5401499757385f896e6",
+  "source_evidence_sha256": "c2212d07b02f1506f75bdc7545a13e30eaed9693bf1c6a41a37b3583bb324044",
+  "source_review_key_sha256": "4ef30a05323b72716fd2a01ed87d47a1acfe4bc96d62d8503b7658a6a3ae3559",
+  "source_review_sha256": "1349926fa12d5a7a1df9c3c712750b3556f329cd343c70d7a763f1b08b96569d",
+  "review_count": 10,
+  "outcome_counts": {
+    "PRESERVED_CLEAN": 6,
+    "CONFIRMED_IMPROVEMENT": 4
+  },
+  "rows": [
+    {
+      "item_id": "R31A-015",
+      "year": "2025",
+      "direction": "HEAD_EXTEND",
+      "outcome": "PRESERVED_CLEAN",
+      "ownership": "静音或非语言声"
+    },
+    {
+      "item_id": "R31A-023",
+      "year": "2025",
+      "direction": "HEAD_EXTEND",
+      "outcome": "PRESERVED_CLEAN",
+      "ownership": "无法判断"
+    },
+    {
+      "item_id": "R31A-036",
+      "year": "2025",
+      "direction": "TAIL_EXTEND",
+      "outcome": "CONFIRMED_IMPROVEMENT",
+      "ownership": "当前句发音"
+    },
+    {
+      "item_id": "R31A-047",
+      "year": "2025",
+      "direction": "HEAD_EXTEND",
+      "outcome": "PRESERVED_CLEAN",
+      "ownership": "无法判断"
+    },
+    {
+      "item_id": "R31A-052",
+      "year": "2025",
+      "direction": "HEAD_EXTEND",
+      "outcome": "PRESERVED_CLEAN",
+      "ownership": "当前句发音"
+    },
+    {
+      "item_id": "R31A-005",
+      "year": "2024",
+      "direction": "TAIL_EXTEND",
+      "outcome": "CONFIRMED_IMPROVEMENT",
+      "ownership": "当前句发音"
+    },
+    {
+      "item_id": "R31A-007",
+      "year": "2024",
+      "direction": "HEAD_EXTEND",
+      "outcome": "CONFIRMED_IMPROVEMENT",
+      "ownership": "当前句发音"
+    },
+    {
+      "item_id": "R31A-057",
+      "year": "2024",
+      "direction": "HEAD_EXTEND",
+      "outcome": "PRESERVED_CLEAN",
+      "ownership": "当前句发音"
+    },
+    {
+      "item_id": "R31A-003",
+      "year": "2023",
+      "direction": "HEAD_EXTEND",
+      "outcome": "CONFIRMED_IMPROVEMENT",
+      "ownership": "当前句发音"
+    },
+    {
+      "item_id": "R31A-046",
+      "year": "2023",
+      "direction": "TAIL_EXTEND",
+      "outcome": "PRESERVED_CLEAN",
+      "ownership": "无法判断"
+    }
+  ],
+  "actual_holdout": "NOT_RUN",
+  "automatic_action": "ABSTAIN"
+}

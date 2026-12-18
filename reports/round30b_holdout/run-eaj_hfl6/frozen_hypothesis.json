@@ -1,0 +1,10 @@
+{
+  "version": "round30b-frozen-tail-hypothesis-v1",
+  "selection": "all raw TARGET_MATCH recommendations, no label access",
+  "structural": "all Round 30A tail-extension hypothesis checks true",
+  "paired": "MEASURED; original relation != TARGET_MATCH; candidate relation TARGET_MATCH; candidate tail RMS lower; target logp/expected-frame higher",
+  "neighbor": "for each expanded edge: adjacent cue exists; full adjacent cue original range + gap within frozen local-window duration limit; actual adjacent original crop TARGET_MATCH with valid scores; complete adjacent Viterbi convolution supports contained in adjacent original range and none intersects newly added audio",
+  "failure": "missing or failed measurement -> abstain; no edited/alternate candidate",
+  "automatic_action": "ABSTAIN",
+  "interpretation": "A hypothesis-positive is not an automatic repair approval. CTC support is not phoneme duration and unseen speech in gaps remains possible."
+}

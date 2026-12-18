@@ -1,0 +1,580 @@
+{
+  "experiment_a_baseline": {
+    "2016年07月N2听力_nov13_27b37ae6_200_201": {
+      "manifest_record": {
+        "sample_id": 26,
+        "stable_id": "2016年07月N2听力_nov13_27b37ae6_200_201",
+        "category": "numeric_label_control",
+        "recording": "2016年07月N2听力",
+        "run_version": "nov13",
+        "input_sha256": "27b37ae60b7deeb18be6aa1f229c5afb4b71f84211154baf1e8f5f0b8f7cdb9b",
+        "artifact_path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2016年07月N2听力/04d_transcript_omission_shadow.json",
+        "left_segment_position": 200,
+        "right_segment_position": 201,
+        "left_text": "2",
+        "right_text": "2 用事が終わったらまた来れば",
+        "left_end_seconds": 1768.647,
+        "right_start_seconds": 1768.71,
+        "alignment_gap_seconds": 0.06300000000010186,
+        "merge_score": 1,
+        "veto_conditions": [],
+        "left_noun_ending": true,
+        "manual_annotation_status": "unknown",
+        "audio_file": "audio/sample_026.mp3",
+        "audio_start_seconds": 1766.626,
+        "audio_end_seconds": 1773.4,
+        "left_sentence_start": 1768.626,
+        "left_sentence_end": 1768.647,
+        "right_sentence_start": 1768.71,
+        "right_sentence_end": 1771.4
+      },
+      "input_segments": {
+        "left": {
+          "position": 200,
+          "text": "2",
+          "time_range": {
+            "start": 1768.626,
+            "end": 1768.647
+          },
+          "sentence_text": "2",
+          "sentence_words": [
+            "2"
+          ]
+        },
+        "right": {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "start": 1768.71,
+            "end": 1771.4
+          },
+          "sentence_text": "2 用事が終わったらまた来れば",
+          "sentence_words": [
+            "2",
+            "用",
+            "事",
+            "が",
+            "終",
+            "わ",
+            "っ",
+            "た",
+            "ら",
+            "ま",
+            "た",
+            "来",
+            "れ",
+            "ば"
+          ]
+        }
+      },
+      "condition_analysis": {
+        "left_text": "2",
+        "right_words": [
+          "2",
+          "用",
+          "事",
+          "が",
+          "終",
+          "わ",
+          "っ",
+          "た",
+          "ら",
+          "ま",
+          "た",
+          "来",
+          "れ",
+          "ば"
+        ],
+        "candidates": [],
+        "candidate_details": [],
+        "condition_checks": [],
+        "single_char_check": {
+          "repeated_char": "2",
+          "unicode_category": "Nd",
+          "is_Lo": false,
+          "gap_seconds": 0.06300000000010186,
+          "gap_in_range": true,
+          "left_text_ends_with_repeated": true
+        }
+      },
+      "proven_prefix_result": {
+        "prefix_count": 0,
+        "reason": "",
+        "evidence": []
+      },
+      "clean_result": {
+        "decisions_count": 0,
+        "decisions": [],
+        "output_segments_count": 2,
+        "output_segments": [
+          {
+            "position": 200,
+            "text": "2",
+            "time_range": {
+              "start": 1768.626,
+              "end": 1768.647
+            }
+          },
+          {
+            "position": 201,
+            "text": "2 用事が終わったらまた来れば",
+            "time_range": {
+              "start": 1768.71,
+              "end": 1771.4
+            }
+          }
+        ]
+      }
+    },
+    "2015年12月N2听力_nov13_f1538b61_331_332": {
+      "manifest_record": {
+        "sample_id": 30,
+        "stable_id": "2015年12月N2听力_nov13_f1538b61_331_332",
+        "category": "numeric_label_control",
+        "recording": "2015年12月N2听力",
+        "run_version": "nov13",
+        "input_sha256": "f1538b611eb6ae70cfb6b183be64e6a7576321fa3f1cd28980f29ebfce9b171e",
+        "artifact_path": "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/.work/20261113_105032_585579/2015年12月N2听力/04d_transcript_omission_shadow.json",
+        "left_segment_position": 331,
+        "right_segment_position": 332,
+        "left_text": "1",
+        "right_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+        "left_end_seconds": 1909.251,
+        "right_start_seconds": 1909.44,
+        "alignment_gap_seconds": 0.18900000000007822,
+        "merge_score": 1,
+        "veto_conditions": [],
+        "left_noun_ending": true,
+        "manual_annotation_status": "unknown",
+        "audio_file": "audio/sample_030.mp3",
+        "audio_start_seconds": 1907.229,
+        "audio_end_seconds": 1920.19,
+        "left_sentence_start": 1909.229,
+        "left_sentence_end": 1909.251,
+        "right_sentence_start": 1909.44,
+        "right_sentence_end": 1918.19
+      },
+      "input_segments": {
+        "left": {
+          "position": 331,
+          "text": "1",
+          "time_range": {
+            "start": 1909.229,
+            "end": 1909.251
+          },
+          "sentence_text": "1",
+          "sentence_words": [
+            "1"
+          ]
+        },
+        "right": {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "start": 1909.44,
+            "end": 1918.19
+          },
+          "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "sentence_words": [
+            "1",
+            "ヨ",
+            "ー",
+            "グ",
+            "ル",
+            "ト",
+            "の",
+            "味",
+            "の",
+            "評",
+            "判",
+            "2",
+            "ヨ",
+            "ー",
+            "グ",
+            "ル",
+            "ト",
+            "の",
+            "蓋",
+            "の",
+            "改",
+            "良"
+          ]
+        }
+      },
+      "condition_analysis": {
+        "left_text": "1",
+        "right_words": [
+          "1",
+          "ヨ",
+          "ー",
+          "グ",
+          "ル",
+          "ト",
+          "の",
+          "味",
+          "の",
+          "評",
+          "判",
+          "2",
+          "ヨ",
+          "ー",
+          "グ",
+          "ル",
+          "ト",
+          "の",
+          "蓋",
+          "の",
+          "改",
+          "良"
+        ],
+        "candidates": [],
+        "candidate_details": [],
+        "condition_checks": [],
+        "single_char_check": {
+          "repeated_char": "1",
+          "unicode_category": "Nd",
+          "is_Lo": false,
+          "gap_seconds": 0.18900000000007822,
+          "gap_in_range": false,
+          "left_text_ends_with_repeated": true
+        }
+      },
+      "proven_prefix_result": {
+        "prefix_count": 0,
+        "reason": "",
+        "evidence": []
+      },
+      "clean_result": {
+        "decisions_count": 0,
+        "decisions": [],
+        "output_segments_count": 2,
+        "output_segments": [
+          {
+            "position": 331,
+            "text": "1",
+            "time_range": {
+              "start": 1909.229,
+              "end": 1909.251
+            }
+          },
+          {
+            "position": 332,
+            "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+            "time_range": {
+              "start": 1909.44,
+              "end": 1918.19
+            }
+          }
+        ]
+      }
+    }
+  },
+  "experiment_b_counterfactual": {
+    "2016年07月N2听力_nov13_27b37ae6_200_201": {
+      "config": {
+        "min_duplicate_characters": 1,
+        "max_contiguous_gap_seconds": 0.1,
+        "max_single_character_gap_seconds": 0.25,
+        "anomalous_seconds_per_character": 1.5
+      },
+      "condition_analysis": {
+        "left_text": "2",
+        "right_words": [
+          "2",
+          "用",
+          "事",
+          "が",
+          "終",
+          "わ",
+          "っ",
+          "た",
+          "ら",
+          "ま",
+          "た",
+          "来",
+          "れ",
+          "ば"
+        ],
+        "candidates": [
+          1
+        ],
+        "candidate_details": [
+          {
+            "index": 1,
+            "prefix": "2",
+            "prefix_length": 1,
+            "left_ends_with_prefix": true
+          }
+        ],
+        "condition_checks": [
+          {
+            "count": 1,
+            "words": [
+              "2"
+            ],
+            "all_time_overlap": false,
+            "boundary_gap_seconds": 0.06300000000010186,
+            "contiguous_gap": true,
+            "anomalous_duration": false,
+            "contiguous_timing": true
+          }
+        ],
+        "single_char_check": {
+          "repeated_char": "2",
+          "unicode_category": "Nd",
+          "is_Lo": false,
+          "gap_seconds": 0.06300000000010186,
+          "gap_in_range": true,
+          "left_text_ends_with_repeated": true
+        }
+      },
+      "proven_prefix_result": {
+        "prefix_count": 1,
+        "reason": "exact_boundary_words_with_contiguous_timing",
+        "evidence": [
+          "exact_boundary_words",
+          "contiguous_timing"
+        ]
+      },
+      "clean_result": {
+        "decisions_count": 1,
+        "decisions": [
+          {
+            "previous_segment_position": 200,
+            "segment_position": 201,
+            "original_text": "2 用事が終わったらまた来れば",
+            "deleted_text": "2",
+            "deletion_start": 0,
+            "deletion_end": 1,
+            "deleted_time_range": {
+              "start": 1768.71,
+              "end": 1769.874
+            },
+            "time_overlap_seconds": 0.0,
+            "boundary_gap_seconds": 0.06300000000010186,
+            "reason": "exact_boundary_words_with_contiguous_timing",
+            "evidence": [
+              "exact_boundary_words",
+              "contiguous_timing"
+            ]
+          }
+        ],
+        "output_segments_count": 2,
+        "output_segments": [
+          {
+            "position": 200,
+            "text": "2",
+            "time_range": {
+              "start": 1768.626,
+              "end": 1768.647
+            },
+            "sentences": [
+              {
+                "text": "2",
+                "time_range": {
+                  "start": 1768.626,
+                  "end": 1768.647
+                },
+                "words": [
+                  "2"
+                ]
+              }
+            ]
+          },
+          {
+            "position": 201,
+            "text": "用事が終わったらまた来れば",
+            "time_range": {
+              "start": 1769.874,
+              "end": 1771.4
+            },
+            "sentences": [
+              {
+                "text": "用事が終わったらまた来れば",
+                "time_range": {
+                  "start": 1769.874,
+                  "end": 1771.4
+                },
+                "words": [
+                  "用",
+                  "事",
+                  "が",
+                  "終",
+                  "わ",
+                  "っ",
+                  "た",
+                  "ら",
+                  "ま",
+                  "た",
+                  "来",
+                  "れ",
+                  "ば"
+                ]
+              }
+            ]
+          }
+        ],
+        "deleted_words": [
+          "2"
+        ],
+        "remaining_words": [
+          "用",
+          "事",
+          "が",
+          "終",
+          "わ",
+          "っ",
+          "た",
+          "ら",
+          "ま",
+          "た",
+          "来",
+          "れ",
+          "ば"
+        ]
+      }
+    },
+    "2015年12月N2听力_nov13_f1538b61_331_332": {
+      "config": {
+        "min_duplicate_characters": 1,
+        "max_contiguous_gap_seconds": 0.1,
+        "max_single_character_gap_seconds": 0.25,
+        "anomalous_seconds_per_character": 1.5
+      },
+      "condition_analysis": {
+        "left_text": "1",
+        "right_words": [
+          "1",
+          "ヨ",
+          "ー",
+          "グ",
+          "ル",
+          "ト",
+          "の",
+          "味",
+          "の",
+          "評",
+          "判",
+          "2",
+          "ヨ",
+          "ー",
+          "グ",
+          "ル",
+          "ト",
+          "の",
+          "蓋",
+          "の",
+          "改",
+          "良"
+        ],
+        "candidates": [
+          1
+        ],
+        "candidate_details": [
+          {
+            "index": 1,
+            "prefix": "1",
+            "prefix_length": 1,
+            "left_ends_with_prefix": true
+          }
+        ],
+        "condition_checks": [
+          {
+            "count": 1,
+            "words": [
+              "1"
+            ],
+            "all_time_overlap": false,
+            "boundary_gap_seconds": 0.18900000000007822,
+            "contiguous_gap": false,
+            "anomalous_duration": false,
+            "contiguous_timing": false
+          }
+        ],
+        "single_char_check": {
+          "repeated_char": "1",
+          "unicode_category": "Nd",
+          "is_Lo": false,
+          "gap_seconds": 0.18900000000007822,
+          "gap_in_range": false,
+          "left_text_ends_with_repeated": true
+        }
+      },
+      "proven_prefix_result": {
+        "prefix_count": 0,
+        "reason": "",
+        "evidence": []
+      },
+      "clean_result": {
+        "decisions_count": 0,
+        "decisions": [],
+        "output_segments_count": 2,
+        "output_segments": [
+          {
+            "position": 331,
+            "text": "1",
+            "time_range": {
+              "start": 1909.229,
+              "end": 1909.251
+            },
+            "sentences": [
+              {
+                "text": "1",
+                "time_range": {
+                  "start": 1909.229,
+                  "end": 1909.251
+                },
+                "words": [
+                  "1"
+                ]
+              }
+            ]
+          },
+          {
+            "position": 332,
+            "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+            "time_range": {
+              "start": 1909.44,
+              "end": 1918.19
+            },
+            "sentences": [
+              {
+                "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+                "time_range": {
+                  "start": 1909.44,
+                  "end": 1918.19
+                },
+                "words": [
+                  "1",
+                  "ヨ",
+                  "ー",
+                  "グ",
+                  "ル",
+                  "ト",
+                  "の",
+                  "味",
+                  "の",
+                  "評",
+                  "判",
+                  "2",
+                  "ヨ",
+                  "ー",
+                  "グ",
+                  "ル",
+                  "ト",
+                  "の",
+                  "蓋",
+                  "の",
+                  "改",
+                  "良"
+                ]
+              }
+            ]
+          }
+        ],
+        "deleted_words": [],
+        "remaining_words": []
+      }
+    }
+  }
+}

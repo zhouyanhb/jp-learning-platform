@@ -1,0 +1,185 @@
+/Users/vicky/.pyenv/versions/3.12.0/lib/python3.12/site-packages/transformers/configuration_utils.py:335: UserWarning: Passing `gradient_checkpointing` to a config initialization is deprecated and will be removed in v5 Transformers. Using `model.gradient_checkpointing_enable()` instead, or if you are using the `Trainer` API, pass `gradient_checkpointing=True` in your `TrainingArguments`.
+  warnings.warn(
+Loading alignment model...
+Model loaded.
+
+================================================================================
+TEST 1: Original 400ms window with RELATIVE time (0-based)
+================================================================================
+
+================================================================================
+Analysis: '2' at 1741.040s - 1741.440s
+Relative time mode: True
+================================================================================
+
+Audio segment duration: 0.400s
+Span passed to aligner: start=0.000, end=0.400
+
+Result:
+  Text: '2'
+  Start: 0.000
+  End: 0.021
+  Duration: 0.021s
+
+  Word: '2'
+    Start: 0.0
+    End: 0.021
+    Duration: 0.021s
+    Score: 0.0
+
+  Characters aligned: 1
+    Char 0: '2' [0.0, 0.021] score=0.0
+
+================================================================================
+TEST 2: Original 400ms window with ABSOLUTE time
+================================================================================
+
+================================================================================
+Analysis: '2' at 1741.040s - 1741.440s
+Relative time mode: False
+================================================================================
+
+Audio segment duration: 0.400s
+Span passed to aligner: start=1741.040, end=1741.440
+2026-12-13 09:55:38 - whisperx.alignment - WARNING - Failed to align segment ("2"): original start time longer than audio duration, skipping
+
+Result:
+  Text: '2'
+  Start: 1741.040
+  End: 1741.440
+  Duration: 0.400s
+
+================================================================================
+TEST 3: Expanded window (1740.5 - 1742.0) with RELATIVE time
+================================================================================
+
+================================================================================
+Analysis: '2' at 1740.500s - 1742.000s
+Relative time mode: True
+================================================================================
+
+Audio segment duration: 1.500s
+Span passed to aligner: start=0.000, end=1.500
+
+Result:
+  Text: '2'
+  Start: 0.162
+  End: 0.182
+  Duration: 0.020s
+
+  Word: '2'
+    Start: 0.162
+    End: 0.182
+    Duration: 0.020s
+    Score: 0.0
+
+  Characters aligned: 1
+    Char 0: '2' [0.162, 0.182] score=0.0
+
+================================================================================
+TEST 4: Different character representations (relative time)
+================================================================================
+
+================================================================================
+Analysis: '2' at 1741.040s - 1741.440s
+Relative time mode: True
+================================================================================
+
+Audio segment duration: 0.400s
+Span passed to aligner: start=0.000, end=0.400
+
+Result:
+  Text: '2'
+  Start: 0.000
+  End: 0.021
+  Duration: 0.021s
+
+  Word: '2'
+    Start: 0.0
+    End: 0.021
+    Duration: 0.021s
+    Score: 0.0
+
+  Characters aligned: 1
+    Char 0: '2' [0.0, 0.021] score=0.0
+
+================================================================================
+Analysis: 'に' at 1741.040s - 1741.440s
+Relative time mode: True
+================================================================================
+
+Audio segment duration: 0.400s
+Span passed to aligner: start=0.000, end=0.400
+
+Result:
+  Text: 'に'
+  Start: 0.000
+  End: 0.021
+  Duration: 0.021s
+
+  Word: 'に'
+    Start: 0.0
+    End: 0.021
+    Duration: 0.021s
+    Score: 0.0
+
+  Characters aligned: 1
+    Char 0: 'に' [0.0, 0.021] score=0.0
+
+================================================================================
+Analysis: '二' at 1741.040s - 1741.440s
+Relative time mode: True
+================================================================================
+
+Audio segment duration: 0.400s
+Span passed to aligner: start=0.000, end=0.400
+
+Result:
+  Text: '二'
+  Start: 0.379
+  End: 0.400
+  Duration: 0.021s
+
+  Word: '二'
+    Start: 0.379
+    End: 0.4
+    Duration: 0.021s
+    Score: 0.0
+
+  Characters aligned: 1
+    Char 0: '二' [0.379, 0.4] score=0.0
+
+================================================================================
+Analysis: '２' at 1741.040s - 1741.440s
+Relative time mode: True
+================================================================================
+
+Audio segment duration: 0.400s
+Span passed to aligner: start=0.000, end=0.400
+
+Result:
+  Text: '２'
+  Start: 0.000
+  End: 0.021
+  Duration: 0.021s
+
+  Word: '２'
+    Start: 0.0
+    End: 0.021
+    Duration: 0.021s
+    Score: 0.0
+
+  Characters aligned: 1
+    Char 0: '２' [0.0, 0.021] score=0.0
+
+================================================================================
+SUMMARY
+================================================================================
+
+Relative time (0-based):
+  Duration: 0.021s
+  Score: 0.0
+
+Expanded window (1.5s):
+  Duration: 0.020s
+  Score: 0.0

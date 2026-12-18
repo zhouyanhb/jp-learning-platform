@@ -1,0 +1,777 @@
+{
+ "round": 8,
+ "purpose": "CTC contrast on two retained digits (031 window widening, 038 kanji vs ascii)",
+ "source_audio": {
+  "path": "input/source/2012年12月N2听力.mp3",
+  "sha256": "74c9e9024c7eb156798bf8bc00f5b74101c2fce4b54324ab1563b3b26ec3d51a",
+  "decode": "ffmpeg -f f32le -ac 1 -ar 16000 pipe:1",
+  "decoded_samples": 46523136
+ },
+ "model": {
+  "name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+  "language": "ja",
+  "type": "huggingface",
+  "device": "cpu",
+  "dictionary_size": 2341,
+  "blank_id": 0,
+  "loaded_once_for_all_runs": true
+ },
+ "method": {
+  "whisperx_call": "whisperx.align(..., return_char_alignments=True)",
+  "ctc_call": "backtrack(get_trellis(emission, [target_id], blank_id), emission, [target_id], blank_id)",
+  "blank_handling": "tokens contains only the target char; blank_id is a separate argument and is never appended to tokens",
+  "frame_rate_note": "frame times derived from window duration / frame count",
+  "score_caveat": "whisperx word/char score is a mean over the token's frames; a single-frame token yields score equal to that frame's log-prob. A high score does not imply a complete pronunciation span.",
+  "emission_kind": "log_softmax",
+  "probability_kind": "exp(log_softmax)"
+ },
+ "runs": [
+  {
+   "experiment_id": "A1_1",
+   "sample_id": "sample_031",
+   "window_id": "A1",
+   "input_window": {
+    "start": 2217.66,
+    "end": 2218.06,
+    "duration": 0.40000000000009095,
+    "sample_start": 35482560,
+    "sample_end_exclusive": 35488960,
+    "samples": 6400
+   },
+   "target_text": "1",
+   "target_char_id": 7,
+   "blank_id": 0,
+   "tokens_passed_to_backtrack": [
+    7
+   ],
+   "blank_passed_separately": true,
+   "whisperx": {
+    "segment_text": "1",
+    "words": [
+     {
+      "word": "1",
+      "start": 2217.849,
+      "end": 2217.871,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ],
+    "chars": [
+     {
+      "char": "1",
+      "start": 2217.849,
+      "end": 2217.871,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ]
+   },
+   "ctc_backtrack": {
+    "start_frame": 9,
+    "end_frame_exclusive": 10,
+    "frames": 1,
+    "score": 6.686451570203644e-08,
+    "score_kind": "mean of per-frame target-token PROBABILITY (backtrack already exp'd emission)",
+    "per_frame_probabilities": [
+     6.686451570203644e-08
+    ],
+    "start_seconds_in_window": 0.1894736842105694,
+    "end_seconds_in_window": 0.21052631578952155
+   },
+   "ctc_backtrack_unrounded": {
+    "frames": 1,
+    "mean_probability": 6.686451570203644e-08,
+    "min_probability": 6.686451570203644e-08,
+    "mean_log_probability": -18.96159553527832,
+    "rounded_to_3dp_as_whisperx_reports": 0.0,
+    "all_probabilities_within_0_1": true
+   },
+   "target_probability_peak": {
+    "frame_index": 9,
+    "probability": 6.686451570203644e-08,
+    "log_probability": -16.520597457885742,
+    "seconds_in_window": 0.1894736842105694,
+    "seconds_absolute": 2217.8494736842104,
+    "window_frame_count": 19
+   },
+   "agreement_check": {
+    "window_frame_count": 19,
+    "ms_per_frame": 21.052631578952155,
+    "backtrack_start_frame": 9,
+    "backtrack_frames": 1,
+    "whisperx_word_start_absolute": 2217.849,
+    "backtrack_start_absolute": 2217.849,
+    "start_matches_within_one_frame": true,
+    "whisperx_score_rounded": 0.0,
+    "direct_mean_probability": 6.686451570203644e-08,
+    "score_matches_after_3dp_rounding": true,
+    "char_alignment_matches_word": true,
+    "note": "agreement is about harness correctness, not about whether the character is actually present in the audio"
+   }
+  },
+  {
+   "experiment_id": "A1_kanji1",
+   "sample_id": "sample_031",
+   "window_id": "A1",
+   "input_window": {
+    "start": 2217.66,
+    "end": 2218.06,
+    "duration": 0.40000000000009095,
+    "sample_start": 35482560,
+    "sample_end_exclusive": 35488960,
+    "samples": 6400
+   },
+   "target_text": "一",
+   "target_char_id": 175,
+   "blank_id": 0,
+   "tokens_passed_to_backtrack": [
+    175
+   ],
+   "blank_passed_separately": true,
+   "whisperx": {
+    "segment_text": "一",
+    "words": [
+     {
+      "word": "一",
+      "start": 2217.849,
+      "end": 2217.871,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ],
+    "chars": [
+     {
+      "char": "一",
+      "start": 2217.849,
+      "end": 2217.871,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ]
+   },
+   "ctc_backtrack": {
+    "start_frame": 9,
+    "end_frame_exclusive": 10,
+    "frames": 1,
+    "score": 9.964043101717834e-07,
+    "score_kind": "mean of per-frame target-token PROBABILITY (backtrack already exp'd emission)",
+    "per_frame_probabilities": [
+     9.964043101717834e-07
+    ],
+    "start_seconds_in_window": 0.1894736842105694,
+    "end_seconds_in_window": 0.21052631578952155
+   },
+   "ctc_backtrack_unrounded": {
+    "frames": 1,
+    "mean_probability": 9.964043101717834e-07,
+    "min_probability": 9.964043101717834e-07,
+    "mean_log_probability": -15.42542839050293,
+    "rounded_to_3dp_as_whisperx_reports": 0.0,
+    "all_probabilities_within_0_1": true
+   },
+   "target_probability_peak": {
+    "frame_index": 9,
+    "probability": 9.964043101717834e-07,
+    "log_probability": -13.819112777709961,
+    "seconds_in_window": 0.1894736842105694,
+    "seconds_absolute": 2217.8494736842104,
+    "window_frame_count": 19
+   },
+   "agreement_check": {
+    "window_frame_count": 19,
+    "ms_per_frame": 21.052631578952155,
+    "backtrack_start_frame": 9,
+    "backtrack_frames": 1,
+    "whisperx_word_start_absolute": 2217.849,
+    "backtrack_start_absolute": 2217.849,
+    "start_matches_within_one_frame": true,
+    "whisperx_score_rounded": 0.0,
+    "direct_mean_probability": 9.964043101717834e-07,
+    "score_matches_after_3dp_rounding": true,
+    "char_alignment_matches_word": true,
+    "note": "agreement is about harness correctness, not about whether the character is actually present in the audio"
+   }
+  },
+  {
+   "experiment_id": "A1_full1",
+   "sample_id": "sample_031",
+   "window_id": "A1",
+   "input_window": {
+    "start": 2217.66,
+    "end": 2218.06,
+    "duration": 0.40000000000009095,
+    "sample_start": 35482560,
+    "sample_end_exclusive": 35488960,
+    "samples": 6400
+   },
+   "target_text": "１",
+   "target_char_id": 2331,
+   "blank_id": 0,
+   "tokens_passed_to_backtrack": [
+    2331
+   ],
+   "blank_passed_separately": true,
+   "whisperx": {
+    "segment_text": "１",
+    "words": [
+     {
+      "word": "１",
+      "start": 2217.849,
+      "end": 2217.871,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ],
+    "chars": [
+     {
+      "char": "１",
+      "start": 2217.849,
+      "end": 2217.871,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ]
+   },
+   "ctc_backtrack": {
+    "start_frame": 9,
+    "end_frame_exclusive": 10,
+    "frames": 1,
+    "score": 5.729818894906202e-07,
+    "score_kind": "mean of per-frame target-token PROBABILITY (backtrack already exp'd emission)",
+    "per_frame_probabilities": [
+     5.729818894906202e-07
+    ],
+    "start_seconds_in_window": 0.1894736842105694,
+    "end_seconds_in_window": 0.21052631578952155
+   },
+   "ctc_backtrack_unrounded": {
+    "frames": 1,
+    "mean_probability": 5.729818894906202e-07,
+    "min_probability": 5.729818894906202e-07,
+    "mean_log_probability": -19.9515323638916,
+    "rounded_to_3dp_as_whisperx_reports": 0.0,
+    "all_probabilities_within_0_1": true
+   },
+   "target_probability_peak": {
+    "frame_index": 9,
+    "probability": 5.729818894906202e-07,
+    "log_probability": -14.372411727905273,
+    "seconds_in_window": 0.1894736842105694,
+    "seconds_absolute": 2217.8494736842104,
+    "window_frame_count": 19
+   },
+   "agreement_check": {
+    "window_frame_count": 19,
+    "ms_per_frame": 21.052631578952155,
+    "backtrack_start_frame": 9,
+    "backtrack_frames": 1,
+    "whisperx_word_start_absolute": 2217.849,
+    "backtrack_start_absolute": 2217.849,
+    "start_matches_within_one_frame": true,
+    "whisperx_score_rounded": 0.0,
+    "direct_mean_probability": 5.729818894906202e-07,
+    "score_matches_after_3dp_rounding": true,
+    "char_alignment_matches_word": true,
+    "note": "agreement is about harness correctness, not about whether the character is actually present in the audio"
+   }
+  },
+  {
+   "experiment_id": "A2_1",
+   "sample_id": "sample_031",
+   "window_id": "A2",
+   "input_window": {
+    "start": 2217.66,
+    "end": 2219.06,
+    "duration": 1.400000000000091,
+    "sample_start": 35482560,
+    "sample_end_exclusive": 35504960,
+    "samples": 22400
+   },
+   "target_text": "1",
+   "target_char_id": 7,
+   "blank_id": 0,
+   "tokens_passed_to_backtrack": [
+    7
+   ],
+   "blank_passed_separately": true,
+   "whisperx": {
+    "segment_text": "1",
+    "words": [
+     {
+      "word": "1",
+      "start": 2217.843,
+      "end": 2217.863,
+      "duration": 0.01999999999998181,
+      "score": 0.005
+     }
+    ],
+    "chars": [
+     {
+      "char": "1",
+      "start": 2217.843,
+      "end": 2217.863,
+      "duration": 0.01999999999998181,
+      "score": 0.005
+     }
+    ]
+   },
+   "ctc_backtrack": {
+    "start_frame": 9,
+    "end_frame_exclusive": 10,
+    "frames": 1,
+    "score": 0.005146321374922991,
+    "score_kind": "mean of per-frame target-token PROBABILITY (backtrack already exp'd emission)",
+    "per_frame_probabilities": [
+     0.005146321374922991
+    ],
+    "start_seconds_in_window": 0.18260869565218577,
+    "end_seconds_in_window": 0.20289855072465085
+   },
+   "ctc_backtrack_unrounded": {
+    "frames": 1,
+    "mean_probability": 0.005146321374922991,
+    "min_probability": 0.005146321374922991,
+    "mean_log_probability": -19.370433807373047,
+    "rounded_to_3dp_as_whisperx_reports": 0.005,
+    "all_probabilities_within_0_1": true
+   },
+   "target_probability_peak": {
+    "frame_index": 9,
+    "probability": 0.005146321374922991,
+    "log_probability": -5.269473075866699,
+    "seconds_in_window": 0.18260869565218577,
+    "seconds_absolute": 2217.842608695652,
+    "window_frame_count": 69
+   },
+   "agreement_check": {
+    "window_frame_count": 69,
+    "ms_per_frame": 20.289855072465084,
+    "backtrack_start_frame": 9,
+    "backtrack_frames": 1,
+    "whisperx_word_start_absolute": 2217.843,
+    "backtrack_start_absolute": 2217.843,
+    "start_matches_within_one_frame": true,
+    "whisperx_score_rounded": 0.005,
+    "direct_mean_probability": 0.005146321374922991,
+    "score_matches_after_3dp_rounding": true,
+    "char_alignment_matches_word": true,
+    "note": "agreement is about harness correctness, not about whether the character is actually present in the audio"
+   }
+  },
+  {
+   "experiment_id": "A2_kanji1",
+   "sample_id": "sample_031",
+   "window_id": "A2",
+   "input_window": {
+    "start": 2217.66,
+    "end": 2219.06,
+    "duration": 1.400000000000091,
+    "sample_start": 35482560,
+    "sample_end_exclusive": 35504960,
+    "samples": 22400
+   },
+   "target_text": "一",
+   "target_char_id": 175,
+   "blank_id": 0,
+   "tokens_passed_to_backtrack": [
+    175
+   ],
+   "blank_passed_separately": true,
+   "whisperx": {
+    "segment_text": "一",
+    "words": [
+     {
+      "word": "一",
+      "start": 2217.843,
+      "end": 2217.863,
+      "duration": 0.01999999999998181,
+      "score": 0.383
+     }
+    ],
+    "chars": [
+     {
+      "char": "一",
+      "start": 2217.843,
+      "end": 2217.863,
+      "duration": 0.01999999999998181,
+      "score": 0.383
+     }
+    ]
+   },
+   "ctc_backtrack": {
+    "start_frame": 9,
+    "end_frame_exclusive": 10,
+    "frames": 1,
+    "score": 0.38276174664497375,
+    "score_kind": "mean of per-frame target-token PROBABILITY (backtrack already exp'd emission)",
+    "per_frame_probabilities": [
+     0.38276174664497375
+    ],
+    "start_seconds_in_window": 0.18260869565218577,
+    "end_seconds_in_window": 0.20289855072465085
+   },
+   "ctc_backtrack_unrounded": {
+    "frames": 1,
+    "mean_probability": 0.38276174664497375,
+    "min_probability": 0.38276174664497375,
+    "mean_log_probability": -13.636347770690918,
+    "rounded_to_3dp_as_whisperx_reports": 0.383,
+    "all_probabilities_within_0_1": true
+   },
+   "target_probability_peak": {
+    "frame_index": 9,
+    "probability": 0.38276174664497375,
+    "log_probability": -0.960342526435852,
+    "seconds_in_window": 0.18260869565218577,
+    "seconds_absolute": 2217.842608695652,
+    "window_frame_count": 69
+   },
+   "agreement_check": {
+    "window_frame_count": 69,
+    "ms_per_frame": 20.289855072465084,
+    "backtrack_start_frame": 9,
+    "backtrack_frames": 1,
+    "whisperx_word_start_absolute": 2217.843,
+    "backtrack_start_absolute": 2217.843,
+    "start_matches_within_one_frame": true,
+    "whisperx_score_rounded": 0.383,
+    "direct_mean_probability": 0.38276174664497375,
+    "score_matches_after_3dp_rounding": true,
+    "char_alignment_matches_word": true,
+    "note": "agreement is about harness correctness, not about whether the character is actually present in the audio"
+   }
+  },
+  {
+   "experiment_id": "A2_full1",
+   "sample_id": "sample_031",
+   "window_id": "A2",
+   "input_window": {
+    "start": 2217.66,
+    "end": 2219.06,
+    "duration": 1.400000000000091,
+    "sample_start": 35482560,
+    "sample_end_exclusive": 35504960,
+    "samples": 22400
+   },
+   "target_text": "１",
+   "target_char_id": 2331,
+   "blank_id": 0,
+   "tokens_passed_to_backtrack": [
+    2331
+   ],
+   "blank_passed_separately": true,
+   "whisperx": {
+    "segment_text": "１",
+    "words": [
+     {
+      "word": "１",
+      "start": 2217.843,
+      "end": 2217.863,
+      "duration": 0.01999999999998181,
+      "score": 0.001
+     }
+    ],
+    "chars": [
+     {
+      "char": "１",
+      "start": 2217.843,
+      "end": 2217.863,
+      "duration": 0.01999999999998181,
+      "score": 0.001
+     }
+    ]
+   },
+   "ctc_backtrack": {
+    "start_frame": 9,
+    "end_frame_exclusive": 10,
+    "frames": 1,
+    "score": 0.0010779434815049171,
+    "score_kind": "mean of per-frame target-token PROBABILITY (backtrack already exp'd emission)",
+    "per_frame_probabilities": [
+     0.0010779434815049171
+    ],
+    "start_seconds_in_window": 0.18260869565218577,
+    "end_seconds_in_window": 0.20289855072465085
+   },
+   "ctc_backtrack_unrounded": {
+    "frames": 1,
+    "mean_probability": 0.0010779434815049171,
+    "min_probability": 0.0010779434815049171,
+    "mean_log_probability": -24.46866798400879,
+    "rounded_to_3dp_as_whisperx_reports": 0.001,
+    "all_probabilities_within_0_1": true
+   },
+   "target_probability_peak": {
+    "frame_index": 9,
+    "probability": 0.0010779434815049171,
+    "log_probability": -6.832700252532959,
+    "seconds_in_window": 0.18260869565218577,
+    "seconds_absolute": 2217.842608695652,
+    "window_frame_count": 69
+   },
+   "agreement_check": {
+    "window_frame_count": 69,
+    "ms_per_frame": 20.289855072465084,
+    "backtrack_start_frame": 9,
+    "backtrack_frames": 1,
+    "whisperx_word_start_absolute": 2217.843,
+    "backtrack_start_absolute": 2217.843,
+    "start_matches_within_one_frame": true,
+    "whisperx_score_rounded": 0.001,
+    "direct_mean_probability": 0.0010779434815049171,
+    "score_matches_after_3dp_rounding": true,
+    "char_alignment_matches_word": true,
+    "note": "agreement is about harness correctness, not about whether the character is actually present in the audio"
+   }
+  },
+  {
+   "experiment_id": "B1_3",
+   "sample_id": "sample_038",
+   "window_id": "B1",
+   "input_window": {
+    "start": 2330.95,
+    "end": 2331.21,
+    "duration": 0.2600000000002183,
+    "sample_start": 37295200,
+    "sample_end_exclusive": 37299360,
+    "samples": 4160
+   },
+   "target_text": "3",
+   "target_char_id": 9,
+   "blank_id": 0,
+   "tokens_passed_to_backtrack": [
+    9
+   ],
+   "blank_passed_separately": true,
+   "whisperx": {
+    "segment_text": "3",
+    "words": [
+     {
+      "word": "3",
+      "start": 2330.993,
+      "end": 2331.015,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ],
+    "chars": [
+     {
+      "char": "3",
+      "start": 2330.993,
+      "end": 2331.015,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ]
+   },
+   "ctc_backtrack": {
+    "start_frame": 2,
+    "end_frame_exclusive": 3,
+    "frames": 1,
+    "score": 5.187933311390225e-06,
+    "score_kind": "mean of per-frame target-token PROBABILITY (backtrack already exp'd emission)",
+    "per_frame_probabilities": [
+     5.187933311390225e-06
+    ],
+    "start_seconds_in_window": 0.043333333333369715,
+    "end_seconds_in_window": 0.06500000000005457
+   },
+   "ctc_backtrack_unrounded": {
+    "frames": 1,
+    "mean_probability": 5.187933311390225e-06,
+    "min_probability": 5.187933311390225e-06,
+    "mean_log_probability": -20.52069854736328,
+    "rounded_to_3dp_as_whisperx_reports": 0.0,
+    "all_probabilities_within_0_1": true
+   },
+   "target_probability_peak": {
+    "frame_index": 2,
+    "probability": 5.187933311390225e-06,
+    "log_probability": -12.169175148010254,
+    "seconds_in_window": 0.043333333333369715,
+    "seconds_absolute": 2330.9933333333333,
+    "window_frame_count": 12
+   },
+   "agreement_check": {
+    "window_frame_count": 12,
+    "ms_per_frame": 21.666666666684858,
+    "backtrack_start_frame": 2,
+    "backtrack_frames": 1,
+    "whisperx_word_start_absolute": 2330.993,
+    "backtrack_start_absolute": 2330.993,
+    "start_matches_within_one_frame": true,
+    "whisperx_score_rounded": 0.0,
+    "direct_mean_probability": 5.187933311390225e-06,
+    "score_matches_after_3dp_rounding": true,
+    "char_alignment_matches_word": true,
+    "note": "agreement is about harness correctness, not about whether the character is actually present in the audio"
+   }
+  },
+  {
+   "experiment_id": "B1_kanji3",
+   "sample_id": "sample_038",
+   "window_id": "B1",
+   "input_window": {
+    "start": 2330.95,
+    "end": 2331.21,
+    "duration": 0.2600000000002183,
+    "sample_start": 37295200,
+    "sample_end_exclusive": 37299360,
+    "samples": 4160
+   },
+   "target_text": "三",
+   "target_char_id": 180,
+   "blank_id": 0,
+   "tokens_passed_to_backtrack": [
+    180
+   ],
+   "blank_passed_separately": true,
+   "whisperx": {
+    "segment_text": "三",
+    "words": [
+     {
+      "word": "三",
+      "start": 2330.993,
+      "end": 2331.015,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ],
+    "chars": [
+     {
+      "char": "三",
+      "start": 2330.993,
+      "end": 2331.015,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ]
+   },
+   "ctc_backtrack": {
+    "start_frame": 2,
+    "end_frame_exclusive": 3,
+    "frames": 1,
+    "score": 0.0002595866098999977,
+    "score_kind": "mean of per-frame target-token PROBABILITY (backtrack already exp'd emission)",
+    "per_frame_probabilities": [
+     0.0002595866098999977
+    ],
+    "start_seconds_in_window": 0.043333333333369715,
+    "end_seconds_in_window": 0.06500000000005457
+   },
+   "ctc_backtrack_unrounded": {
+    "frames": 1,
+    "mean_probability": 0.0002595866098999977,
+    "min_probability": 0.0002595866098999977,
+    "mean_log_probability": -19.845155715942383,
+    "rounded_to_3dp_as_whisperx_reports": 0.0,
+    "all_probabilities_within_0_1": true
+   },
+   "target_probability_peak": {
+    "frame_index": 2,
+    "probability": 0.0002595866098999977,
+    "log_probability": -8.256420135498047,
+    "seconds_in_window": 0.043333333333369715,
+    "seconds_absolute": 2330.9933333333333,
+    "window_frame_count": 12
+   },
+   "agreement_check": {
+    "window_frame_count": 12,
+    "ms_per_frame": 21.666666666684858,
+    "backtrack_start_frame": 2,
+    "backtrack_frames": 1,
+    "whisperx_word_start_absolute": 2330.993,
+    "backtrack_start_absolute": 2330.993,
+    "start_matches_within_one_frame": true,
+    "whisperx_score_rounded": 0.0,
+    "direct_mean_probability": 0.0002595866098999977,
+    "score_matches_after_3dp_rounding": true,
+    "char_alignment_matches_word": true,
+    "note": "agreement is about harness correctness, not about whether the character is actually present in the audio"
+   }
+  },
+  {
+   "experiment_id": "B1_full3",
+   "sample_id": "sample_038",
+   "window_id": "B1",
+   "input_window": {
+    "start": 2330.95,
+    "end": 2331.21,
+    "duration": 0.2600000000002183,
+    "sample_start": 37295200,
+    "sample_end_exclusive": 37299360,
+    "samples": 4160
+   },
+   "target_text": "３",
+   "target_char_id": 2333,
+   "blank_id": 0,
+   "tokens_passed_to_backtrack": [
+    2333
+   ],
+   "blank_passed_separately": true,
+   "whisperx": {
+    "segment_text": "３",
+    "words": [
+     {
+      "word": "３",
+      "start": 2330.993,
+      "end": 2331.015,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ],
+    "chars": [
+     {
+      "char": "３",
+      "start": 2330.993,
+      "end": 2331.015,
+      "duration": 0.021999999999934516,
+      "score": 0.0
+     }
+    ]
+   },
+   "ctc_backtrack": {
+    "start_frame": 2,
+    "end_frame_exclusive": 3,
+    "frames": 1,
+    "score": 6.009198841638863e-05,
+    "score_kind": "mean of per-frame target-token PROBABILITY (backtrack already exp'd emission)",
+    "per_frame_probabilities": [
+     6.009198841638863e-05
+    ],
+    "start_seconds_in_window": 0.043333333333369715,
+    "end_seconds_in_window": 0.06500000000005457
+   },
+   "ctc_backtrack_unrounded": {
+    "frames": 1,
+    "mean_probability": 6.009198841638863e-05,
+    "min_probability": 6.009198841638863e-05,
+    "mean_log_probability": -20.00523567199707,
+    "rounded_to_3dp_as_whisperx_reports": 0.0,
+    "all_probabilities_within_0_1": true
+   },
+   "target_probability_peak": {
+    "frame_index": 2,
+    "probability": 6.009198841638863e-05,
+    "log_probability": -9.719634056091309,
+    "seconds_in_window": 0.043333333333369715,
+    "seconds_absolute": 2330.9933333333333,
+    "window_frame_count": 12
+   },
+   "agreement_check": {
+    "window_frame_count": 12,
+    "ms_per_frame": 21.666666666684858,
+    "backtrack_start_frame": 2,
+    "backtrack_frames": 1,
+    "whisperx_word_start_absolute": 2330.993,
+    "backtrack_start_absolute": 2330.993,
+    "start_matches_within_one_frame": true,
+    "whisperx_score_rounded": 0.0,
+    "direct_mean_probability": 6.009198841638863e-05,
+    "score_matches_after_3dp_rounding": true,
+    "char_alignment_matches_word": true,
+    "note": "agreement is about harness correctness, not about whether the character is actually present in the audio"
+   }
+  }
+ ]
+}

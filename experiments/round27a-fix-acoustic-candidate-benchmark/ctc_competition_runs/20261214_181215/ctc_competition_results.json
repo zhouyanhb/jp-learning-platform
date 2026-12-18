@@ -1,0 +1,641 @@
+{
+  "scope": "round28c_ctc_competition_diagnostic_only",
+  "status": "OK",
+  "candidate_report_sha256": "a13083bb8cc99b72064d81a5b8c70fef5b814e2ba273f58f23c2cfdc472f7c9c",
+  "manual_review_sha256": "5ac3d513a5956a698d3c85652a2b47239d16282efa7dd2078431ab8a0c8a17bc",
+  "manifest_sha256": "e03d3d15662fa70a24f7fe51df2465796375543cd435896324e8274e0187f04b",
+  "preflight_sha256": "30cb0d5c9024d874019ee7102b10eb8de34558319eef4c2da80903b711682c82",
+  "model": {
+    "model_name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+    "model_type": "wav2vec2",
+    "model_state_sha256": "af70337d6f0110b9089249e6b81add437d7eee8ed239ef37337683dc179201b4",
+    "config_sha256": "a9baa4bfc88e6b3b570b824098402ffec8f80f883cfb90e4defd079edd31fbff",
+    "dictionary_sha256": "0350bd644be059159e5df4c3f13f15a2c1e877e6ceb189f883a3513c0d8d41b3",
+    "torch_version": "2.8.0",
+    "whisperx_version": "3.7.9",
+    "transformers_version": "4.57.6",
+    "device": "cpu",
+    "blank_id": 0,
+    "vocab_size": 2341,
+    "conv_width": 400,
+    "conv_hop": 320,
+    "input": "raw mono float32 16kHz; no external normalization or padding"
+  },
+  "unique_full_decodes": 3,
+  "samples": [
+    {
+      "sample_id": "028",
+      "target_tokens": [
+        "二"
+      ],
+      "target_ids": [
+        208
+      ],
+      "full_frames": 46,
+      "full_emission_sha256": "eeb29fc995ea7cdb854a2e2364b30eacca00049b3c74ff8d2f56da599fb1eb18",
+      "full_logp_target": -9.511696815490723,
+      "candidates": [
+        {
+          "candidate_id": "candidate_000",
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27853760,
+          "wav_sha256": "276634d77bb4778163883dbcd4004f346e9809961ee3540c7966a84b5f553ed7",
+          "crop": {
+            "status": "OK",
+            "frames": 12,
+            "emission_sha256": "de69cd50bdc4d36a6075f8f73aedaaf7eb773fb52b09ddfb1c1595e471c51062",
+            "logp_blank": -1.347206473350525,
+            "logp_target": -3.6491942405700684,
+            "logp_double_target": -19.366348266601562,
+            "target_minus_blank": -2.3019877672195435,
+            "target_minus_double": 15.717154026031494,
+            "logp_target_per_frame": -0.3040995200475057
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 13,
+              "status": "OK",
+              "logp": -9.511696815490723,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 12,
+              "status": "OK",
+              "logp": -9.511696815490723,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_001",
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27853920,
+          "wav_sha256": "0f226c16c0fe6a12fb5a3d22907d8d9141ca8173e306fccb1ff1a4c0437b1021",
+          "crop": {
+            "status": "OK",
+            "frames": 13,
+            "emission_sha256": "d25b74467668b6935a9af09a54bc644e11b904e8aa2319290f79a29bcfc9f9a7",
+            "logp_blank": -3.575079917907715,
+            "logp_target": -3.000589370727539,
+            "logp_double_target": -19.966142654418945,
+            "target_minus_blank": 0.5744905471801758,
+            "target_minus_double": 16.965553283691406,
+            "logp_target_per_frame": -0.23081456697904146
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 13,
+              "status": "OK",
+              "logp": -9.511696815490723,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 13,
+              "status": "OK",
+              "logp": -9.511696815490723,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_002",
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27854080,
+          "wav_sha256": "5ac05a07813dfa4edd95527e8cb752bd61df495f728f2779e990406c9d1ab981",
+          "crop": {
+            "status": "OK",
+            "frames": 13,
+            "emission_sha256": "dfe6d694b5c7673bd89b8d75915d42570d179f711549f91ed266b919d04fb7a6",
+            "logp_blank": -3.5750820636749268,
+            "logp_target": -3.0006015300750732,
+            "logp_double_target": -19.966154098510742,
+            "target_minus_blank": 0.5744805335998535,
+            "target_minus_double": 16.96555256843567,
+            "logp_target_per_frame": -0.23081550231346717
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 14,
+              "status": "OK",
+              "logp": -9.511696815490723,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 13,
+              "status": "OK",
+              "logp": -9.511696815490723,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        }
+      ],
+      "labels": {
+        "candidate_000": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_001": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_002": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": "026",
+      "target_tokens": [
+        "二"
+      ],
+      "target_ids": [
+        208
+      ],
+      "full_frames": 72,
+      "full_emission_sha256": "37051b689cef39883b4e1af805398e4cad284038b1ad92823847b932be843606",
+      "full_logp_target": -9.22932243347168,
+      "candidates": [
+        {
+          "candidate_id": "candidate_000",
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28301280,
+          "wav_sha256": "cfcbb15f3997a9728e546632a96f4f5a5730de7599226d127ae96be40801c5f6",
+          "crop": {
+            "status": "OK",
+            "frames": 13,
+            "emission_sha256": "89ebb8ccdbb17b69108c77bee3fea8824caccd80858261f74c93168af703b177",
+            "logp_blank": -1.2728440761566162,
+            "logp_target": -2.066258192062378,
+            "logp_double_target": -19.197242736816406,
+            "target_minus_blank": -0.7934141159057617,
+            "target_minus_double": 17.13098454475403,
+            "logp_target_per_frame": -0.15894293785095215
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 14,
+              "status": "OK",
+              "logp": -9.22932243347168,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 13,
+              "status": "OK",
+              "logp": -9.22932243347168,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_001",
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28301440,
+          "wav_sha256": "abb9d0f578e3e8aaabebcd03523782843968d5491aadb8f74286492613bf5570",
+          "crop": {
+            "status": "OK",
+            "frames": 14,
+            "emission_sha256": "8275a53a1b0de9c3625ac44a947973b71de70d7c2f910c1f939aae0cfbfc0669",
+            "logp_blank": -5.831566333770752,
+            "logp_target": -5.430336952209473,
+            "logp_double_target": -23.72224235534668,
+            "target_minus_blank": 0.4012293815612793,
+            "target_minus_double": 18.291905403137207,
+            "logp_target_per_frame": -0.3878812108721052
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 14,
+              "status": "OK",
+              "logp": -9.22932243347168,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 14,
+              "status": "OK",
+              "logp": -9.22932243347168,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_002",
+          "start_sample": 28296960,
+          "end_sample_exclusive": 28301120,
+          "wav_sha256": "68026ccd461ad9b2f91c94038882a5f7e84ea57c15bbf488ab292c593c82ae88",
+          "crop": {
+            "status": "OK",
+            "frames": 12,
+            "emission_sha256": "36d2b41ca98c23b361eb70c8e539b35c0a373d9cfcb24c7d8ce65c92e0a3e0b1",
+            "logp_blank": -2.2926242351531982,
+            "logp_target": -6.2430572509765625,
+            "logp_double_target": -22.51662826538086,
+            "target_minus_blank": -3.9504330158233643,
+            "target_minus_double": 16.273571014404297,
+            "logp_target_per_frame": -0.5202547709147135
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 13,
+              "status": "OK",
+              "logp": -9.22932243347168,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 12,
+              "status": "OK",
+              "logp": -9.22932243347168,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        }
+      ],
+      "labels": {
+        "candidate_000": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_001": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_002": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": "030",
+      "target_tokens": [
+        "一"
+      ],
+      "target_ids": [
+        175
+      ],
+      "full_frames": 73,
+      "full_emission_sha256": "0392be8742beb1397e65bf289a9f32ff6a7cbbbe5488901e943d102a68288fe7",
+      "full_logp_target": -9.39147663116455,
+      "candidates": [
+        {
+          "candidate_id": "candidate_000",
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30549280,
+          "wav_sha256": "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+          "crop": {
+            "status": "OK",
+            "frames": 5,
+            "emission_sha256": "d9cf79d4590399e13af849a07dda286d6c0fd40fb1c10d72bac0100572b63578",
+            "logp_blank": -0.1237683892250061,
+            "logp_target": -7.682084083557129,
+            "logp_double_target": -17.86073112487793,
+            "target_minus_blank": -7.558315694332123,
+            "target_minus_double": 10.1786470413208,
+            "logp_target_per_frame": -1.5364168167114258
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 6,
+              "status": "OK",
+              "logp": -9.39147663116455,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 5,
+              "status": "OK",
+              "logp": -9.39147663116455,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_001",
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30549440,
+          "wav_sha256": "98fcb04f8afb913eda6f5c8b896935b564b9d5086e9f02ab7e4b4bebb4d797dd",
+          "crop": {
+            "status": "OK",
+            "frames": 6,
+            "emission_sha256": "e980103103b41aed74347c88106886d1f27971d160064f7522cf6cbd78d9cfd4",
+            "logp_blank": -0.10869541764259338,
+            "logp_target": -6.8951640129089355,
+            "logp_double_target": -16.884878158569336,
+            "target_minus_blank": -6.786468595266342,
+            "target_minus_double": 9.9897141456604,
+            "logp_target_per_frame": -1.1491940021514893
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 7,
+              "status": "OK",
+              "logp": -9.39147663116455,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 5,
+              "status": "OK",
+              "logp": -9.39147663116455,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_002",
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30553280,
+          "wav_sha256": "9030c2a506a67b1fd4e69d275615b3c132d2ff7d278d1d38bcbab3e11c2fa02a",
+          "crop": {
+            "status": "OK",
+            "frames": 18,
+            "emission_sha256": "78f90853a2cc2380a48450101694a046afc901fe79f6472b6d19e2fa60ab6bef",
+            "logp_blank": -13.267768859863281,
+            "logp_target": -5.242265701293945,
+            "logp_double_target": -21.45628547668457,
+            "target_minus_blank": 8.025503158569336,
+            "target_minus_double": 16.214019775390625,
+            "logp_target_per_frame": -0.2912369834052192
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 19,
+              "status": "OK",
+              "logp": -9.39147663116455,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 17,
+              "status": "OK",
+              "logp": -9.39147663116455,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_003",
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30553440,
+          "wav_sha256": "402b265dac4bcd6d687bf06df45e78465437629d06ced64f21fd7b68c5567202",
+          "crop": {
+            "status": "OK",
+            "frames": 18,
+            "emission_sha256": "2a8531f2e043ea33275d58327dac016ca5c349e9c7da157a6e7066e7f27a52fd",
+            "logp_blank": -13.267749786376953,
+            "logp_target": -5.242258548736572,
+            "logp_double_target": -21.456287384033203,
+            "target_minus_blank": 8.02549123764038,
+            "target_minus_double": 16.21402883529663,
+            "logp_target_per_frame": -0.2912365860409207
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 19,
+              "status": "OK",
+              "logp": -9.39147663116455,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 18,
+              "status": "OK",
+              "logp": -9.39147663116455,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        }
+      ],
+      "labels": {
+        "candidate_000": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_001": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_002": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_003": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": "103",
+      "target_tokens": [
+        "あ",
+        "り",
+        "が",
+        "と",
+        "う",
+        "ご",
+        "ざ",
+        "い",
+        "ま",
+        "す"
+      ],
+      "target_ids": [
+        22,
+        88,
+        28,
+        55,
+        24,
+        36,
+        38,
+        23,
+        76,
+        41
+      ],
+      "full_frames": 91,
+      "full_emission_sha256": "780b2fd1d913184e9200aa5e5e5a98cdfaafeda5410403cb3886dffd103842bf",
+      "full_logp_target": -12.9962797164917,
+      "candidates": [
+        {
+          "candidate_id": "candidate_000",
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973440,
+          "wav_sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+          "crop": {
+            "status": "OK",
+            "frames": 49,
+            "emission_sha256": "9d800c85f712dc43afc2666ea23adc92082a384cfccee2e2bf6e6d99d482f602",
+            "logp_blank": -110.802001953125,
+            "logp_target": -24.372215270996094,
+            "logp_double_target": -279.2396545410156,
+            "target_minus_blank": 86.4297866821289,
+            "target_minus_double": 254.86743927001953,
+            "logp_target_per_frame": -0.49739214838767537
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 50,
+              "status": "OK",
+              "logp": -12.9962797164917,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 49,
+              "status": "OK",
+              "logp": -12.9962797164917,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_001",
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973920,
+          "wav_sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+          "crop": {
+            "status": "OK",
+            "frames": 51,
+            "emission_sha256": "22d7ed0c3000147c421262f306d871799651f52d7272167d6cab016f96533dba",
+            "logp_blank": -117.25252532958984,
+            "logp_target": -20.109050750732422,
+            "logp_double_target": -277.9088134765625,
+            "target_minus_blank": 97.14347457885742,
+            "target_minus_double": 257.7997627258301,
+            "logp_target_per_frame": -0.3942951127594593
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 52,
+              "status": "OK",
+              "logp": -12.9962797164917,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 50,
+              "status": "OK",
+              "logp": -12.9962797164917,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_002",
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3974400,
+          "wav_sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+          "crop": {
+            "status": "OK",
+            "frames": 52,
+            "emission_sha256": "9783fbc3b676f6c52422779982b88b90bf7c83bfe6885831877d588777d65bb1",
+            "logp_blank": -120.0792236328125,
+            "logp_target": -21.25363540649414,
+            "logp_double_target": -283.068115234375,
+            "target_minus_blank": 98.82558822631836,
+            "target_minus_double": 261.81447982788086,
+            "logp_target_per_frame": -0.408723757817195
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 53,
+              "status": "OK",
+              "logp": -12.9962797164917,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 52,
+              "status": "OK",
+              "logp": -12.9962797164917,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        },
+        {
+          "candidate_id": "candidate_003",
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3980000,
+          "wav_sha256": "4f5af34f00d760136ec9df5f794442045c0ba28c838afc1f41b1ab0e74f253d5",
+          "crop": {
+            "status": "OK",
+            "frames": 70,
+            "emission_sha256": "42864e4f697f3b84b2c36002940229168445bd61029dddd2d276eb2cc7077d61",
+            "logp_blank": -156.6354217529297,
+            "logp_target": -13.95451545715332,
+            "logp_double_target": -246.72988891601562,
+            "target_minus_blank": 142.68090629577637,
+            "target_minus_double": 232.7753734588623,
+            "logp_target_per_frame": -0.199350220816476
+          },
+          "restricted": {
+            "center": {
+              "allowed_frames": 71,
+              "status": "OK",
+              "logp": -12.9962797164917,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            },
+            "full_conv_support": {
+              "allowed_frames": 69,
+              "status": "OK",
+              "logp": -12.9962797164917,
+              "log_mass_fraction": 0.0,
+              "mass_fraction": 1.0
+            }
+          }
+        }
+      ],
+      "labels": {
+        "candidate_000": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "notes": "す发音差一点点"
+        },
+        "candidate_001": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_002": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        },
+        "candidate_003": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "notes": ""
+        }
+      }
+    }
+  ]
+}

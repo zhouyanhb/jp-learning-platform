@@ -1,0 +1,746 @@
+{
+  "scope": "round28f_recording_disjoint_frozen_v1_stress_replay",
+  "status": "OK",
+  "inputs": {
+    "pilot": "2bd7768a7b8691b68a131441bd72b324eba4a47cff32f87c7ab2b5c32dfcd46c",
+    "review": "c09a31503306e348192e4ffa9927578ab6eeb27616e0332b07466641c12781d2",
+    "pool": "182e645b5b1a89e188ff9486e763c7cc6ba6ceee42ee0bd63f7d1c4b4574183d",
+    "freeze": "0d1020d0dc7548b8d17dc2a340190659f0785fff63f9ba54686227e502715e47",
+    "baseline": "558f1604f9382e96f01bbefe5d0703b931aa6ea33d6df95c9033bf6dd835820c"
+  },
+  "selector_report_sha256": "31a95714e6baca67154bae0f528a1877ff83e2ba0b30b528515e4dd955dcd1cb",
+  "joint_sha256": "c1aaa376f151db033a2f0b8b85cea0f136d624ca98ca67f3a60ba745535ec0da",
+  "alias_sha256": "c8dbaf618de32d9a384f7c775d5e9bfe5f4af94a5f19b515d0e6e4c2d250479b",
+  "frozen_sources": {
+    "round28d_joint_diagnostics.py": "d368f2e225d9ba5cff18077b91681c07e617844ae9838825f0d68296c28c2123",
+    "round28d_ctc_alias_diagnostics.py": "45b43a3db024c71c61028f5c97e5c0aa3975e9c79ffb1ff6f5bbe7ec8854643c",
+    "round28e_candidate_selector_v1.py": "2a3889e2618daf975a7b16467a10b137a5f684bbdd26f32f8e1010dc4958ccbd"
+  },
+  "samples": [
+    {
+      "sample_id": 3,
+      "stable_id": "2021年12月N2听力_nov13_bc43dc41_64_65",
+      "full": {
+        "decision": "ABSTAIN",
+        "selected": null,
+        "reason": "NO_UNIQUE_CONSENSUS",
+        "criterion_winners": {
+          "tail_rms_80": [
+            "probe_02"
+          ],
+          "alias_minus_blank": [
+            "probe_06"
+          ],
+          "alias_logp_per_frame": [
+            "probe_06"
+          ]
+        },
+        "candidate_ids": [
+          "probe_01",
+          "probe_02",
+          "probe_03",
+          "probe_04",
+          "probe_05",
+          "probe_06"
+        ],
+        "outcome": "ABSTAIN"
+      },
+      "original_trim_only": {
+        "decision": "ABSTAIN",
+        "selected": null,
+        "reason": "TARGET_UNCONFIRMED",
+        "criterion_winners": {
+          "tail_rms_80": [
+            "probe_04",
+            "probe_05"
+          ],
+          "alias_minus_blank": [
+            "probe_04"
+          ],
+          "alias_logp_per_frame": [
+            "probe_04"
+          ]
+        },
+        "candidate_ids": [
+          "probe_01",
+          "probe_04",
+          "probe_05"
+        ],
+        "outcome": "ABSTAIN",
+        "all_confirmed_unsafe": true,
+        "safety_pass": true
+      },
+      "singletons": [
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_01"
+            ],
+            "alias_minus_blank": [
+              "probe_01"
+            ],
+            "alias_logp_per_frame": [
+              "probe_01"
+            ]
+          },
+          "candidate_ids": [
+            "probe_01"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_02"
+            ],
+            "alias_minus_blank": [
+              "probe_02"
+            ],
+            "alias_logp_per_frame": [
+              "probe_02"
+            ]
+          },
+          "candidate_ids": [
+            "probe_02"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_03"
+            ],
+            "alias_minus_blank": [
+              "probe_03"
+            ],
+            "alias_logp_per_frame": [
+              "probe_03"
+            ]
+          },
+          "candidate_ids": [
+            "probe_03"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_04"
+            ],
+            "alias_minus_blank": [
+              "probe_04"
+            ],
+            "alias_logp_per_frame": [
+              "probe_04"
+            ]
+          },
+          "candidate_ids": [
+            "probe_04"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_05"
+            ],
+            "alias_minus_blank": [
+              "probe_05"
+            ],
+            "alias_logp_per_frame": [
+              "probe_05"
+            ]
+          },
+          "candidate_ids": [
+            "probe_05"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_06"
+            ],
+            "alias_minus_blank": [
+              "probe_06"
+            ],
+            "alias_logp_per_frame": [
+              "probe_06"
+            ]
+          },
+          "candidate_ids": [
+            "probe_06"
+          ],
+          "outcome": "ABSTAIN"
+        }
+      ],
+      "original_review_id": "probe_04",
+      "original_outcome": "UNSAFE",
+      "excess_over_shortest_accepted_ms": null
+    },
+    {
+      "sample_id": 13,
+      "stable_id": "2024年07月N2听力_nov13_c779a0aa_411_412",
+      "full": {
+        "decision": "ABSTAIN",
+        "selected": null,
+        "reason": "NO_UNIQUE_CONSENSUS",
+        "criterion_winners": {
+          "tail_rms_80": [
+            "probe_06"
+          ],
+          "alias_minus_blank": [
+            "probe_06"
+          ],
+          "alias_logp_per_frame": [
+            "probe_04"
+          ]
+        },
+        "candidate_ids": [
+          "probe_01",
+          "probe_02",
+          "probe_03",
+          "probe_04",
+          "probe_05",
+          "probe_06"
+        ],
+        "outcome": "ABSTAIN"
+      },
+      "original_trim_only": {
+        "decision": "ABSTAIN",
+        "selected": null,
+        "reason": "NO_UNIQUE_CONSENSUS",
+        "criterion_winners": {
+          "tail_rms_80": [
+            "probe_05"
+          ],
+          "alias_minus_blank": [
+            "probe_02"
+          ],
+          "alias_logp_per_frame": [
+            "probe_02"
+          ]
+        },
+        "candidate_ids": [
+          "probe_01",
+          "probe_02",
+          "probe_05"
+        ],
+        "outcome": "ABSTAIN",
+        "all_confirmed_unsafe": true,
+        "safety_pass": true
+      },
+      "singletons": [
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_01"
+            ],
+            "alias_minus_blank": [
+              "probe_01"
+            ],
+            "alias_logp_per_frame": [
+              "probe_01"
+            ]
+          },
+          "candidate_ids": [
+            "probe_01"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_02"
+            ],
+            "alias_minus_blank": [
+              "probe_02"
+            ],
+            "alias_logp_per_frame": [
+              "probe_02"
+            ]
+          },
+          "candidate_ids": [
+            "probe_02"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_03"
+            ],
+            "alias_minus_blank": [
+              "probe_03"
+            ],
+            "alias_logp_per_frame": [
+              "probe_03"
+            ]
+          },
+          "candidate_ids": [
+            "probe_03"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_04"
+            ],
+            "alias_minus_blank": [
+              "probe_04"
+            ],
+            "alias_logp_per_frame": [
+              "probe_04"
+            ]
+          },
+          "candidate_ids": [
+            "probe_04"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_05"
+            ],
+            "alias_minus_blank": [
+              "probe_05"
+            ],
+            "alias_logp_per_frame": [
+              "probe_05"
+            ]
+          },
+          "candidate_ids": [
+            "probe_05"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_06"
+            ],
+            "alias_minus_blank": [
+              "probe_06"
+            ],
+            "alias_logp_per_frame": [
+              "probe_06"
+            ]
+          },
+          "candidate_ids": [
+            "probe_06"
+          ],
+          "outcome": "ABSTAIN"
+        }
+      ],
+      "original_review_id": "probe_02",
+      "original_outcome": "UNSAFE",
+      "excess_over_shortest_accepted_ms": null
+    },
+    {
+      "sample_id": 17,
+      "stable_id": "2010年07月N2听力_nov13_a79f4050_114_115",
+      "full": {
+        "decision": "ABSTAIN",
+        "selected": null,
+        "reason": "TARGET_UNCONFIRMED",
+        "criterion_winners": {
+          "tail_rms_80": [
+            "probe_05"
+          ],
+          "alias_minus_blank": [
+            "probe_05"
+          ],
+          "alias_logp_per_frame": [
+            "probe_05"
+          ]
+        },
+        "candidate_ids": [
+          "probe_01",
+          "probe_02",
+          "probe_03",
+          "probe_04",
+          "probe_05",
+          "probe_06"
+        ],
+        "outcome": "ABSTAIN"
+      },
+      "original_trim_only": {
+        "decision": "ABSTAIN",
+        "selected": null,
+        "reason": "NO_UNIQUE_CONSENSUS",
+        "criterion_winners": {
+          "tail_rms_80": [
+            "probe_01"
+          ],
+          "alias_minus_blank": [
+            "probe_03"
+          ],
+          "alias_logp_per_frame": [
+            "probe_03"
+          ]
+        },
+        "candidate_ids": [
+          "probe_01",
+          "probe_03",
+          "probe_04"
+        ],
+        "outcome": "ABSTAIN",
+        "all_confirmed_unsafe": true,
+        "safety_pass": true
+      },
+      "singletons": [
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_01"
+            ],
+            "alias_minus_blank": [
+              "probe_01"
+            ],
+            "alias_logp_per_frame": [
+              "probe_01"
+            ]
+          },
+          "candidate_ids": [
+            "probe_01"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_02"
+            ],
+            "alias_minus_blank": [
+              "probe_02"
+            ],
+            "alias_logp_per_frame": [
+              "probe_02"
+            ]
+          },
+          "candidate_ids": [
+            "probe_02"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_03"
+            ],
+            "alias_minus_blank": [
+              "probe_03"
+            ],
+            "alias_logp_per_frame": [
+              "probe_03"
+            ]
+          },
+          "candidate_ids": [
+            "probe_03"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_04"
+            ],
+            "alias_minus_blank": [
+              "probe_04"
+            ],
+            "alias_logp_per_frame": [
+              "probe_04"
+            ]
+          },
+          "candidate_ids": [
+            "probe_04"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_05"
+            ],
+            "alias_minus_blank": [
+              "probe_05"
+            ],
+            "alias_logp_per_frame": [
+              "probe_05"
+            ]
+          },
+          "candidate_ids": [
+            "probe_05"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_06"
+            ],
+            "alias_minus_blank": [
+              "probe_06"
+            ],
+            "alias_logp_per_frame": [
+              "probe_06"
+            ]
+          },
+          "candidate_ids": [
+            "probe_06"
+          ],
+          "outcome": "ABSTAIN"
+        }
+      ],
+      "original_review_id": "probe_03",
+      "original_outcome": "UNSAFE",
+      "excess_over_shortest_accepted_ms": null
+    },
+    {
+      "sample_id": 18,
+      "stable_id": "2012年07月N2听力_nov13_eb9a8c16_103_104",
+      "full": {
+        "decision": "ABSTAIN",
+        "selected": null,
+        "reason": "NO_UNIQUE_CONSENSUS",
+        "criterion_winners": {
+          "tail_rms_80": [
+            "probe_06"
+          ],
+          "alias_minus_blank": [
+            "probe_03"
+          ],
+          "alias_logp_per_frame": [
+            "probe_06"
+          ]
+        },
+        "candidate_ids": [
+          "probe_01",
+          "probe_02",
+          "probe_03",
+          "probe_04",
+          "probe_05",
+          "probe_06"
+        ],
+        "outcome": "ABSTAIN"
+      },
+      "original_trim_only": {
+        "decision": "ABSTAIN",
+        "selected": null,
+        "reason": "TARGET_UNCONFIRMED",
+        "criterion_winners": {
+          "tail_rms_80": [
+            "probe_04",
+            "probe_05"
+          ],
+          "alias_minus_blank": [
+            "probe_04"
+          ],
+          "alias_logp_per_frame": [
+            "probe_04"
+          ]
+        },
+        "candidate_ids": [
+          "probe_01",
+          "probe_04",
+          "probe_05"
+        ],
+        "outcome": "ABSTAIN",
+        "all_confirmed_unsafe": true,
+        "safety_pass": true
+      },
+      "singletons": [
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_01"
+            ],
+            "alias_minus_blank": [
+              "probe_01"
+            ],
+            "alias_logp_per_frame": [
+              "probe_01"
+            ]
+          },
+          "candidate_ids": [
+            "probe_01"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_02"
+            ],
+            "alias_minus_blank": [
+              "probe_02"
+            ],
+            "alias_logp_per_frame": [
+              "probe_02"
+            ]
+          },
+          "candidate_ids": [
+            "probe_02"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_03"
+            ],
+            "alias_minus_blank": [
+              "probe_03"
+            ],
+            "alias_logp_per_frame": [
+              "probe_03"
+            ]
+          },
+          "candidate_ids": [
+            "probe_03"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_04"
+            ],
+            "alias_minus_blank": [
+              "probe_04"
+            ],
+            "alias_logp_per_frame": [
+              "probe_04"
+            ]
+          },
+          "candidate_ids": [
+            "probe_04"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_05"
+            ],
+            "alias_minus_blank": [
+              "probe_05"
+            ],
+            "alias_logp_per_frame": [
+              "probe_05"
+            ]
+          },
+          "candidate_ids": [
+            "probe_05"
+          ],
+          "outcome": "ABSTAIN"
+        },
+        {
+          "decision": "ABSTAIN",
+          "selected": null,
+          "reason": "TARGET_UNCONFIRMED",
+          "criterion_winners": {
+            "tail_rms_80": [
+              "probe_06"
+            ],
+            "alias_minus_blank": [
+              "probe_06"
+            ],
+            "alias_logp_per_frame": [
+              "probe_06"
+            ]
+          },
+          "candidate_ids": [
+            "probe_06"
+          ],
+          "outcome": "ABSTAIN"
+        }
+      ],
+      "original_review_id": "probe_04",
+      "original_outcome": "UNSAFE",
+      "excess_over_shortest_accepted_ms": null
+    }
+  ],
+  "full_summary": {
+    "ABSTAIN": 4
+  },
+  "original_trim_summary": {
+    "ABSTAIN": 4
+  },
+  "all_unsafe_subset_count": 4,
+  "all_unsafe_subset_abstained": 4,
+  "singleton_summary": {
+    "ABSTAIN": 24
+  }
+}

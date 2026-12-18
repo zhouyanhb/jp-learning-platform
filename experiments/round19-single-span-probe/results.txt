@@ -1,0 +1,46 @@
+Round 19: Single Span Probe
+Window: 1740.500 ~ 1741.440s
+Audio length: 15040 samples (0.940s)
+CTC frames: 46 (20.435ms per frame)
+
+Character '2':
+  Peak frame: 8
+  Peak time: 1740.663s
+  Peak probability: 0.000000
+  Mean probability: 0.000000
+
+Character '二':
+  Peak frame: 8
+  Peak time: 1740.663s
+  Peak probability: 0.999833
+  Mean probability: 0.021736
+
+Character 'に':
+  Peak frame: 8
+  Peak time: 1740.663s
+  Peak probability: 0.000001
+  Mean probability: 0.000000
+
+RMS Analysis:
+  Peak RMS: 0.454295 at 1740.730s
+  RMS mean: 0.086461
+
+CTC Peak vs Acoustic Activity Correlation:
+
+  Character '2':
+    CTC peak time: 1740.663s
+    Nearest RMS time: 1740.660s
+    RMS at CTC peak: 0.417840
+    RMS percentile: 90.3%
+
+  Character '二':
+    CTC peak time: 1740.663s
+    Nearest RMS time: 1740.660s
+    RMS at CTC peak: 0.417840
+    RMS percentile: 90.3%
+
+  Character 'に':
+    CTC peak time: 1740.663s
+    Nearest RMS time: 1740.660s
+    RMS at CTC peak: 0.417840
+    RMS percentile: 90.3%

@@ -1,0 +1,44 @@
+/Users/vicky/.pyenv/versions/3.12.0/lib/python3.12/site-packages/transformers/configuration_utils.py:335: UserWarning: Passing `gradient_checkpointing` to a config initialization is deprecated and will be removed in v5 Transformers. Using `model.gradient_checkpointing_enable()` instead, or if you are using the `Trainer` API, pass `gradient_checkpointing=True` in your `TrainingArguments`.
+  warnings.warn(
+================================================================================
+ROUND 4: CTC PATH TRACING DIAGNOSTIC
+================================================================================
+
+[ENVIRONMENT]
+Python: 3.12.0 (main, May 14 2026, 08:19:07) [Clang 21.0.0 (clang-2100.1.1.101)]
+Python executable: /Users/vicky/.pyenv/versions/3.12.0/bin/python3
+WhisperX version: 3.8.6
+
+Loading alignment model...
+Model loaded.
+
+================================================================================
+SEARCHING FOR POSITIVE CONTROL SAMPLE
+================================================================================
+
+Found 0 candidate samples
+No suitable positive control found!
+
+================================================================================
+EXPERIMENT A (Real speech, kanji 二)
+================================================================================
+Text: '二'
+Absolute time: 1740.500s - 1741.040s
+Duration: 0.540s
+================================================================================
+
+Audio segment: 8640 samples, 0.540s
+Traceback (most recent call last):
+  File "/Users/vicky/code/language/jp-learning-platform/diag_round4_ctc_path_tracing.py", line 432, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/vicky/code/language/jp-learning-platform/diag_round4_ctc_path_tracing.py", line 362, in main
+    result_a = trace_alignment_with_emissions(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vicky/code/language/jp-learning-platform/diag_round4_ctc_path_tracing.py", line 172, in trace_alignment_with_emissions
+    tracer = CTCPathTracer(align_model, metadata)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vicky/code/language/jp-learning-platform/diag_round4_ctc_path_tracing.py", line 44, in __init__
+    self.original_ctc_forced_align = alignment_module.ctc_forced_align
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'whisperx.alignment' has no attribute 'ctc_forced_align'

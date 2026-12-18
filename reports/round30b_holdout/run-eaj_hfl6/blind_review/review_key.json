@@ -1,0 +1,487 @@
+{
+  "schema": "round30b-blind-pairs-v1",
+  "source_mp3_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+  "report_sha256": "5f8cbfe0efe4bb917e2ceeb1d95bf4d230a5ffdad53636173c87203ad140ef00",
+  "official_sha256": "2242e6e28a622a39dc3b7356dd2b74595c55165cd8afa9c70c7d863cea681054",
+  "normalized_wav_sha256": "c2ee76b200142566eba95818a80d318f7632d26f9244edb3365676175816c208",
+  "sample_rate": 16000,
+  "scope": "all raw TARGET_MATCH recommendations; hypothesis outcomes not shown in review",
+  "decision_evidence_sha256": "30b54475880db8436a7aa99e6889e67b4cb016502d8ffde955342ffa369956e3",
+  "pairs": [
+    {
+      "pair_id": "pair-001",
+      "subtitle_index": 104,
+      "text": "まず何をしなければなりませんか？",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            8579280,
+            8619504
+          ],
+          "candidate_id": null,
+          "wav_sha256": "aaff984918c98de6d02cf7b7e6fccd20f40602cff9c97b5040d47b9d9bc70b8b"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            8578912,
+            8617632
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "9ea31238f88d8f4493080ef210854cb72b23cfcc7b6ba63d14374773b1042df5"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-002",
+      "subtitle_index": 20,
+      "text": "一番",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            1892176,
+            1922720
+          ],
+          "candidate_id": null,
+          "wav_sha256": "167e6527c8fd2cf962eeabdc546da806796f368f54461aa844d5fa9b517b0533"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            1891696,
+            1901296
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "dbf61603346cdeb5178b15908375ddb463f8558fdbe03c9b62de6c6c58646f67"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-003",
+      "subtitle_index": 157,
+      "text": "大丈夫でしょうか？",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            14117936,
+            14137552
+          ],
+          "candidate_id": null,
+          "wav_sha256": "b845863d19a8a91368d8e1cc852921ad2516506b461432d37676ccd06c378e77"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            14117936,
+            14131856
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "c92fa7ec0e66fa19ad168a18010530f22ee45a43c56fd09a2f9248bd3bf3c3c1"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-004",
+      "subtitle_index": 103,
+      "text": "女の学生は明日の朝",
+      "clips": {
+        "A": {
+          "role": "candidate",
+          "sample_range": [
+            8529568,
+            8569728
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "dfbe03b700772a39ee28d6b5dc168ccb8bb42c306359aa1362dea0412aa62112"
+        },
+        "B": {
+          "role": "original",
+          "sample_range": [
+            8529968,
+            8570128
+          ],
+          "candidate_id": null,
+          "wav_sha256": "2462431e2266240462bc3b53e10c27311db5ce19663ae89c299d63833f2e8664"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-005",
+      "subtitle_index": 189,
+      "text": "そうですね",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            17926240,
+            17938240
+          ],
+          "candidate_id": null,
+          "wav_sha256": "54dc1cd6278a96faf4eae2c721086f4cd13e8f13eb4a4028ee6823f7150dc7f8"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            17921600,
+            17937920
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "b073dfc305a60388ffc9e1f5a6cbdabddb537c77e2681c7654c96394717ebac9"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-006",
+      "subtitle_index": 6,
+      "text": "天気がいいから散歩しましょう",
+      "clips": {
+        "A": {
+          "role": "candidate",
+          "sample_range": [
+            470832,
+            510672
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "5540466a7c915cffdf45a7ea7d4b908d61480a58be0072cfa51eb1a7f117db78"
+        },
+        "B": {
+          "role": "original",
+          "sample_range": [
+            470912,
+            511072
+          ],
+          "candidate_id": null,
+          "wav_sha256": "f0d5d027503b5f5a8297cdb1939cb6d229ddc263213df76be77b5830862d5c84"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-007",
+      "subtitle_index": 313,
+      "text": "5番",
+      "clips": {
+        "A": {
+          "role": "candidate",
+          "sample_range": [
+            31189744,
+            31198704
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "34634eabdb3951c4a15d97802563be9efbd29ec1740a43a013c6c4a6c15d5a0c"
+        },
+        "B": {
+          "role": "original",
+          "sample_range": [
+            31190864,
+            31201264
+          ],
+          "candidate_id": null,
+          "wav_sha256": "d612d74e65f16b4a8491238c746748215b116e9367073476d4c7c822774a59ee"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-008",
+      "subtitle_index": 86,
+      "text": "すみません",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            7662432,
+            7677904
+          ],
+          "candidate_id": null,
+          "wav_sha256": "81f800f7f1be83cd083b17ddee5e8454b9b66af60bbecdb9ed2fc573a46aed83"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            7660992,
+            7672672
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "80566e92b114fffc334cf5c8abbfa15bf1739eba6aa265087fafdf45c5474379"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-009",
+      "subtitle_index": 206,
+      "text": "一番",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            20257616,
+            20284528
+          ],
+          "candidate_id": null,
+          "wav_sha256": "39b459fadcf17f2879b6f46c79e1e570f40d4d3ca75809cd09cc194af62048f0"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            20257136,
+            20266576
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "6942deffe67f4dba679ce980e53f4a759f3d9bccf1ab727940feb2c9c6ad4578"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-010",
+      "subtitle_index": 233,
+      "text": "その意味では安い買い物だったと思うよ",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            22511888,
+            22551504
+          ],
+          "candidate_id": null,
+          "wav_sha256": "fa05c13f6aa12711cccf15ecf7b88a61c0055f0a48c9d60319f081f04ba3b9d0"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            22511376,
+            22549616
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "b73c9fb4650f3bc3729eb67057d5e5a886a5798c4244a2fc9c8ce1f3eff6c006"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-011",
+      "subtitle_index": 80,
+      "text": "女の学生は明日の朝",
+      "clips": {
+        "A": {
+          "role": "candidate",
+          "sample_range": [
+            7354720,
+            7393920
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "afe5c2af624c577d20084b4282222e0560a1e863c58e4561425ab7fb464dd81c"
+        },
+        "B": {
+          "role": "original",
+          "sample_range": [
+            7355120,
+            7394320
+          ],
+          "candidate_id": null,
+          "wav_sha256": "a8f0efefe1fda048bf4c3920de0ed7d9a85a47a3deae54d9b6360ab6c1a86eab"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-012",
+      "subtitle_index": 365,
+      "text": "すみません",
+      "clips": {
+        "A": {
+          "role": "candidate",
+          "sample_range": [
+            36052496,
+            36065776
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "6a149259574331be5a331d4515f1a0f1644615439527755872b438c399b2e476"
+        },
+        "B": {
+          "role": "original",
+          "sample_range": [
+            36053616,
+            36075440
+          ],
+          "candidate_id": null,
+          "wav_sha256": "786e313daf0ff82d667c857bc99bcc5dc7c142fa24989cfcf992a66657e77c3b"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-013",
+      "subtitle_index": 81,
+      "text": "まず何をしなければなりませんか？",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            7403888,
+            7446368
+          ],
+          "candidate_id": null,
+          "wav_sha256": "c9eac3851b082fe5e5c995e324c2f497dd53d6db967def2f83ecee49a41fc891"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            7403848,
+            7444488
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "3c8bc465d2d41d0956f77fa26d2498ba10ab42fab7244328478bf861291a7810"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-014",
+      "subtitle_index": 4,
+      "text": "天気がいいから散歩しましょう。",
+      "clips": {
+        "A": {
+          "role": "candidate",
+          "sample_range": [
+            361056,
+            398816
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "db98e17359f593f563d17bfeec2f843fd145c229f8e80bd8c469d6691f3f49bd"
+        },
+        "B": {
+          "role": "original",
+          "sample_range": [
+            360976,
+            400176
+          ],
+          "candidate_id": null,
+          "wav_sha256": "e0c2fb5f3b11f51846e238e93e801fbed14b85a501f2d287e7033e760bb9d14e"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-015",
+      "subtitle_index": 15,
+      "text": "いつでもいいです",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            1199504,
+            1219184
+          ],
+          "candidate_id": null,
+          "wav_sha256": "618641d4dffdf913d4e74e20a330c08f13c4f7a0588d40676a566a6c1bc5ba8b"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            1199184,
+            1217264
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "77c3e87b27a14158733925fd16e062e5af7ccfb6321c1933bfb7e192322f4ed7"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-016",
+      "subtitle_index": 111,
+      "text": "一番",
+      "clips": {
+        "A": {
+          "role": "candidate",
+          "sample_range": [
+            9581280,
+            9590880
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "a18a9596e535259506b484c4f00699b1559dc1fc861a52abbb57425e64ef7ffe"
+        },
+        "B": {
+          "role": "original",
+          "sample_range": [
+            9581600,
+            9598960
+          ],
+          "candidate_id": null,
+          "wav_sha256": "1f140b6af35e7064eeb812b1da587276841d37650467c0fa0b3e42e35c4f489d"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-017",
+      "subtitle_index": 7,
+      "text": "天気がいいから散歩しましょう",
+      "clips": {
+        "A": {
+          "role": "original",
+          "sample_range": [
+            527408,
+            570560
+          ],
+          "candidate_id": null,
+          "wav_sha256": "2382cdc5f0c3b3b041690334f8bf884699b97a44be85ab92ecc83e2df05eaf57"
+        },
+        "B": {
+          "role": "candidate",
+          "sample_range": [
+            527224,
+            568344
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "56c2b9dca780a47391216baa72fc262afb3ecb8a81716a57a821bc9c76ddcf6b"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-018",
+      "subtitle_index": 108,
+      "text": "読む時間があります",
+      "clips": {
+        "A": {
+          "role": "candidate",
+          "sample_range": [
+            9138176,
+            9161376
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "6ae3365f743305736e4150b0bb7e748bae50a8798bc90da90bad86c964fc1d64"
+        },
+        "B": {
+          "role": "original",
+          "sample_range": [
+            9138656,
+            9163360
+          ],
+          "candidate_id": null,
+          "wav_sha256": "8b1bed78174c4357e0382835d08274cec97e9c85f0d6566f7793fe8094dea3fd"
+        }
+      }
+    },
+    {
+      "pair_id": "pair-019",
+      "subtitle_index": 98,
+      "text": "はい出かける前にできます",
+      "clips": {
+        "A": {
+          "role": "candidate",
+          "sample_range": [
+            8253823,
+            8285663
+          ],
+          "candidate_id": "candidate_000",
+          "wav_sha256": "a80cfde7e90c7b27fc164426265bb9bc9231c180d40098469157417e413cb6f2"
+        },
+        "B": {
+          "role": "original",
+          "sample_range": [
+            8255104,
+            8286304
+          ],
+          "candidate_id": null,
+          "wav_sha256": "c9a9f8b33a8ef07f4136d1c834944a55cc58bfb771d1f8e2937070c076dfd2f9"
+        }
+      }
+    }
+  ]
+}

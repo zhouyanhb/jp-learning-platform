@@ -1,0 +1,198 @@
+{
+  "task": "Complete trace of two number '1' values in sample_030",
+  "sample_identity": "2015年12月N2听力_nov13_f1538b61_331_332",
+  "time_range_searched": "1907-1915 seconds",
+  "target_first_one": {
+    "original_position": 331,
+    "original_time": "1909.040 ~ 1909.440",
+    "description": "First number '1' (standalone)"
+  },
+  "target_second_one": {
+    "original_position": 332,
+    "original_time": "1909.440 ~ 1909.520",
+    "description": "Second number '1' (within option text)"
+  },
+  "stage_traces": {
+    "Stage 01: Whisper ASR": {
+      "total_segments": 574,
+      "positions_found": [
+        {
+          "position": 331,
+          "time_range": "1909.040 ~ 1909.440",
+          "text": "1",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.040 ~ 1909.440"
+            }
+          ]
+        },
+        {
+          "position": 332,
+          "time_range": "1909.440 ~ 1918.330",
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.440 ~ 1909.520"
+            }
+          ]
+        }
+      ]
+    },
+    "Stage 02: Alignment": {
+      "total_segments": 574,
+      "positions_found": [
+        {
+          "position": 331,
+          "time_range": "1909.229 ~ 1909.251",
+          "text": "1",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.229 ~ 1909.251"
+            }
+          ]
+        },
+        {
+          "position": 332,
+          "time_range": "1909.440 ~ 1918.190",
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.440 ~ 1910.621"
+            }
+          ]
+        }
+      ]
+    },
+    "Stage 04: Homophone Resolution": {
+      "total_segments": 574,
+      "positions_found": [
+        {
+          "position": 331,
+          "time_range": "1909.229 ~ 1909.251",
+          "text": "1",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.229 ~ 1909.251"
+            }
+          ]
+        },
+        {
+          "position": 332,
+          "time_range": "1909.440 ~ 1918.190",
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.440 ~ 1910.621"
+            }
+          ]
+        }
+      ]
+    },
+    "Stage 04a: Overlap Text Cleanup": {
+      "total_segments": 574,
+      "positions_found": [
+        {
+          "position": 331,
+          "time_range": "1909.229 ~ 1909.251",
+          "text": "1",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.229 ~ 1909.251"
+            }
+          ]
+        },
+        {
+          "position": 332,
+          "time_range": "1909.440 ~ 1918.190",
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.440 ~ 1910.621"
+            }
+          ]
+        }
+      ]
+    },
+    "Stage 04b: Repeated Text Cleanup": {
+      "total_segments": 574,
+      "positions_found": [
+        {
+          "position": 331,
+          "time_range": "1909.229 ~ 1909.251",
+          "text": "1",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.229 ~ 1909.251"
+            }
+          ]
+        },
+        {
+          "position": 332,
+          "time_range": "1909.440 ~ 1918.190",
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.440 ~ 1910.621"
+            }
+          ]
+        }
+      ]
+    },
+    "Stage 05: Sentence Boundary Resolution": {
+      "total_segments": 460,
+      "positions_found": [
+        {
+          "position": 272,
+          "time_range": "1909.229 ~ 1909.251",
+          "text": "1",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.229 ~ 1909.251"
+            }
+          ]
+        },
+        {
+          "position": 273,
+          "time_range": "1909.440 ~ 1918.190",
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "contains_number_one": true,
+          "number_one_times": [
+            {
+              "time": "1909.440 ~ 1910.621"
+            }
+          ]
+        }
+      ],
+      "position_shift_observation": {
+        "positions_before_stage_05": "331, 332",
+        "positions_after_stage_05": "272, 273",
+        "shift_amount": -59,
+        "explanation": "Position renumbering occurred due to segment merging operations earlier in the document",
+        "explicit_merge_records_found": false,
+        "note": "No cross_segment_merges found explicitly targeting positions 331/332, but segments were merged causing renumbering"
+      }
+    }
+  },
+  "text_changes": {
+    "stage_04b": {
+      "position_331_text": "1",
+      "position_332_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良"
+    },
+    "stage_05": {
+      "position_272_text": "1",
+      "position_273_text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良"
+    },
+    "change": "Spaces removed between numbers and text in position 273 (originally 332)"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "週末の旅行｜バスが遅れて……": {
+    "found": true,
+    "match_count": 1,
+    "matches": [
+      {
+        "recording": "2025年12月N2听力",
+        "left_text": "週末の旅行",
+        "right_text": "バスが遅れて帰りの飛行機に乗り遅れるところでしたよ",
+        "left_segment_position": 245,
+        "right_segment_position": 246,
+        "match_type": "exact"
+      }
+    ],
+    "notes": "Exact match expected"
+  },
+  "林さん｜担当してるゲームの開発": {
+    "found": true,
+    "match_count": 1,
+    "matches": [
+      {
+        "recording": "2025年12月N2听力",
+        "left_text": "林さん",
+        "right_text": "担当してるゲームの開発",
+        "left_segment_position": 254,
+        "right_segment_position": 255,
+        "match_type": "exact"
+      }
+    ],
+    "notes": "Exact match expected"
+  },
+  "担当してるゲームの開発｜スケジュール通り進んでいますか": {
+    "found": true,
+    "match_count": 1,
+    "matches": [
+      {
+        "recording": "2025年12月N2听力",
+        "left_text": "担当してるゲームの開発",
+        "right_text": "スケジュール通り進んでいますか",
+        "left_segment_position": 255,
+        "right_segment_position": 256,
+        "match_type": "exact"
+      }
+    ],
+    "notes": "Exact match expected"
+  },
+  "小野さん小野さんの卒業論文の締め切り｜来週って言ってたよねなんとかなりそう": {
+    "found": true,
+    "match_count": 1,
+    "matches": [
+      {
+        "recording": "2025年12月N2听力",
+        "left_text": "小野さんの卒業論文の締め切り",
+        "right_text": "来週って言ってたよねなんとかなりそう",
+        "left_segment_position": 264,
+        "right_segment_position": 265,
+        "match_type": "alternative"
+      }
+    ],
+    "notes": "Original text had repeated \"小野さん小野さん\", cleaned to \"小野さん\" in 04b stage. Check for \"小野さんの卒業論文の締め切り\" instead."
+  }
+}

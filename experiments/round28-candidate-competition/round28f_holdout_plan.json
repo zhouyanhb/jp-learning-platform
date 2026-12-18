@@ -1,0 +1,232 @@
+{
+  "schema": "round28f_recording_disjoint_plan_v1",
+  "scope": "recording-disjoint from Round27/28D candidate development; historical context annotations already known; not a final blind production benchmark",
+  "pool_sha256": "182e645b5b1a89e188ff9486e763c7cc6ba6ceee42ee0bd63f7d1c4b4574183d",
+  "prepare_helper_sha256": "d3c8a5ad8ae9a028acda6e3cb5ab5927fcac39c2ead44810fb16804f63284b55",
+  "selector_v1_sha256": "2a3889e2618daf975a7b16467a10b137a5f684bbdd26f32f8e1010dc4958ccbd",
+  "selector_results_sha256": "097543e45aa7023a60c48399cf33c867a7e6dd9d078a1edf2af25b3b70c93fcf",
+  "selector_test_sha256": "732a53d3f9e01d26ff15ab93f16598bf1bd76cfd403b17b039a88d94b8013fe3",
+  "development_pilot_sha256": "2edc8ae9f8146249ac56029a0f0299911fb8649774bed97e1d1b374930368664",
+  "excluded_recordings": [
+    "2011年07月N2听力",
+    "2012年12月N2听力",
+    "2013年12月N2听力",
+    "2014年07月N2听力",
+    "2014年12月N2听力",
+    "2015年07月N2听力",
+    "2015年12月N2听力",
+    "2016年07月N2听力",
+    "2017年12月N2听力",
+    "2020年12月N2听力",
+    "2022年12月N2听力",
+    "2025年12月N2听力"
+  ],
+  "remaining_recording_count": 14,
+  "audio_probe_ids": [
+    3,
+    13,
+    17,
+    18
+  ],
+  "context_only_ids": [
+    5,
+    6,
+    9,
+    12,
+    14,
+    15,
+    16,
+    20,
+    22,
+    24,
+    25,
+    33,
+    34,
+    37,
+    39,
+    40
+  ],
+  "selection_policy": "All valid KEEP samples from remaining recordings, no candidate audio labels used. All other samples reserved for context tasks. Probe variants original, head/tail trim up to 200ms, pad120, pad350, right context stress; all UNASSESSED.",
+  "samples": [
+    {
+      "sample_id": 3,
+      "stable_id": "2021年12月N2听力_nov13_bc43dc41_64_65",
+      "recording": "2021年12月N2听力",
+      "left_text": "写真載せて買いたい人と直接やり取りするやつ",
+      "right_text": "お店まで持って行く必要がないから楽でいいかなって思ったんだけど",
+      "source_path_to_verify": "input/source/2021年12月N2听力.mp3",
+      "role": "audio_stress"
+    },
+    {
+      "sample_id": 5,
+      "stable_id": "2023年12月N2听力_nov13_c04f7123_47_48",
+      "recording": "2023年12月N2听力",
+      "left_text": "締め切り明日だから提出任せるね 了解",
+      "right_text": "動画作成もすぐに取り掛かんなきゃ 応募する以上は絶対出たいからね",
+      "source_path_to_verify": "input/source/2023年12月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 6,
+      "stable_id": "2017年07月N2听力_nov13_68eec3e5_66_67",
+      "recording": "2017年07月N2听力",
+      "left_text": "簡単に言うと会場の予約食べ物の準備",
+      "right_text": "プログラムの内容を決めることだよ",
+      "source_path_to_verify": "input/source/2017年07月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 9,
+      "stable_id": "2023年07月N2听力_nov13_bf8c0ccf_114_115",
+      "recording": "2023年07月N2听力",
+      "left_text": "体操動画の公開",
+      "right_text": "運動用品の支給",
+      "source_path_to_verify": "input/source/2023年07月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 12,
+      "stable_id": "2022年07月N2听力_nov13_e69662d8_313_314",
+      "recording": "2022年07月N2听力",
+      "left_text": "に書道の筆を作る体験ができます どれも面白そうだね午前と午後",
+      "right_text": "一つずつ選ぼうよ明日は天気が 良さそうだから外を歩いたり自転",
+      "source_path_to_verify": "input/source/2022年07月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 13,
+      "stable_id": "2024年07月N2听力_nov13_c779a0aa_411_412",
+      "recording": "2024年07月N2听力",
+      "left_text": "自分たちで焼いて食べられるって方",
+      "right_text": "買い物は最後にしようよ",
+      "source_path_to_verify": "input/source/2024年07月N2听力.mp3",
+      "role": "audio_stress"
+    },
+    {
+      "sample_id": 14,
+      "stable_id": "2012年07月N2听力_nov13_eb9a8c16_146_147",
+      "recording": "2012年07月N2听力",
+      "left_text": "私は父が画家でしたが小さい時は絵や彫刻に興味がなくてあれはいつだったかなぁ 初めて一人でヨーロッパを旅行した時",
+      "right_text": "ある美術館で一つの彫刻を見て",
+      "source_path_to_verify": "input/source/2012年07月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 15,
+      "stable_id": "2018年12月N2听力_nov13_9a6f7ff5_80_81",
+      "recording": "2018年12月N2听力",
+      "left_text": "過去の展覧会に出したやつ",
+      "right_text": "写真に撮って残してあるから",
+      "source_path_to_verify": "input/source/2018年12月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 16,
+      "stable_id": "2021年12月N2听力_nov13_bc43dc41_107_108",
+      "recording": "2021年12月N2听力",
+      "left_text": "こんなんじゃみんなに笑われちゃうよ ねえ今日学校休んじゃダメ",
+      "right_text": "ダメに決まってるでしょ",
+      "source_path_to_verify": "input/source/2021年12月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 17,
+      "stable_id": "2010年07月N2听力_nov13_a79f4050_114_115",
+      "recording": "2010年07月N2听力",
+      "left_text": "決めたのは先生に紹介してもらった会社",
+      "right_text": "そこだと大学で勉強したことを活かせそうなんだ",
+      "source_path_to_verify": "input/source/2010年07月N2听力.mp3",
+      "role": "audio_stress"
+    },
+    {
+      "sample_id": 18,
+      "stable_id": "2012年07月N2听力_nov13_eb9a8c16_103_104",
+      "recording": "2012年07月N2听力",
+      "left_text": "なんてね嘘嘘",
+      "right_text": "なんだ",
+      "source_path_to_verify": "input/source/2012年07月N2听力.mp3",
+      "role": "audio_stress"
+    },
+    {
+      "sample_id": 20,
+      "stable_id": "2021年12月N2听力_nov13_bc43dc41_297_298",
+      "recording": "2021年12月N2听力",
+      "left_text": "先週メールでお送りした出張の報告書",
+      "right_text": "課長ご覧いただけましたか",
+      "source_path_to_verify": "input/source/2021年12月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 22,
+      "stable_id": "2016年12月N2听力_nov13_0eb2df01_30_31",
+      "recording": "2016年12月N2听力",
+      "left_text": "そうしましたら乗車料金から払い戻しの手数料分",
+      "right_text": "100円を差し引いた900円をご返金しますので",
+      "source_path_to_verify": "input/source/2016年12月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 24,
+      "stable_id": "2018年07月N2听力_nov13_aaa4ae59_173_174",
+      "recording": "2018年07月N2听力",
+      "left_text": "普段は静かな駅ですが今日は朝から大変混雑しています この山川鉄道",
+      "right_text": "今日の最終列車の運転を最後に1世紀近くの歴史に幕を下ろすことになりました 沿線にもその姿を一目見ようとカメラを持った大勢の鉄道ファンや観光客が集まっています",
+      "source_path_to_verify": "input/source/2018年07月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 25,
+      "stable_id": "2010年07月N2听力_nov13_a79f4050_400_401",
+      "recording": "2010年07月N2听力",
+      "left_text": "それぞれ半日のコースなので午前に一つ 午後に一つ",
+      "right_text": "1日に2つのコースを自由に組み合わせて ご参加いただけます",
+      "source_path_to_verify": "input/source/2010年07月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 33,
+      "stable_id": "2026年07月N2听力_nov13_55971f4f_219_220",
+      "recording": "2026年07月N2听力",
+      "left_text": "若い社員の成長に対する思い 3",
+      "right_text": "社員全員でやってきた仕事の内容 4",
+      "source_path_to_verify": "input/source/2026年07月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 34,
+      "stable_id": "2023年12月N2听力_nov13_c04f7123_170_171",
+      "recording": "2023年12月N2听力",
+      "left_text": "農園の人は何について話していますか 1",
+      "right_text": "リンゴが収穫できる時期の変化 2",
+      "source_path_to_verify": "input/source/2023年12月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 37,
+      "stable_id": "2016年12月N2听力_nov13_0eb2df01_240_241",
+      "recording": "2016年12月N2听力",
+      "left_text": "2.働く女性の方向性",
+      "right_text": "3.シャンプーの販売実績",
+      "source_path_to_verify": "input/source/2016年12月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 39,
+      "stable_id": "2013年07月N2听力_nov13_3deed28c_152_153",
+      "recording": "2013年07月N2听力",
+      "left_text": "2.コンサート会場の変更",
+      "right_text": "3.チケットのプレゼント",
+      "source_path_to_verify": "input/source/2013年07月N2听力.mp3",
+      "role": "context_only"
+    },
+    {
+      "sample_id": 40,
+      "stable_id": "2024年12月N2听力_nov13_cc2032c5_129_130",
+      "recording": "2024年12月N2听力",
+      "left_text": "4 食料としての蜂蜜の歴史",
+      "right_text": "3番 テレビでアナウンサーの男の人と絵本の出版社の人が話しています",
+      "source_path_to_verify": "input/source/2024年12月N2听力.mp3",
+      "role": "context_only"
+    }
+  ]
+}

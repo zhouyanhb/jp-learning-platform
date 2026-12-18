@@ -1,0 +1,44 @@
+[
+  {
+    "source_report": "output/round29g-shadow/acoustic-shadow-report.json",
+    "source_report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+    "source_audio": "input/source/2025年07月N2听力.mp3",
+    "annotated_report": "/Users/vicky/code/language/jp-learning-platform/reports/round29k_policy_replay/run-gec7v7wi/annotated-01.json",
+    "raw_evidence_unchanged": true,
+    "status_counts": {
+      "NOT_ELIGIBLE": 464,
+      "REVIEW_ONLY": 14,
+      "VETO_KEEP_ORIGINAL": 2
+    },
+    "review_queue_count": 14,
+    "automatic_action": "ABSTAIN"
+  },
+  {
+    "source_report": "reports/round29i_holdout/run-21a6o7m8/acoustic-shadow-report.json",
+    "source_report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+    "source_audio": "input/source/2024年07月N2听力.mp3",
+    "annotated_report": "/Users/vicky/code/language/jp-learning-platform/reports/round29k_policy_replay/run-gec7v7wi/annotated-02.json",
+    "raw_evidence_unchanged": true,
+    "status_counts": {
+      "NOT_ELIGIBLE": 481,
+      "REVIEW_ONLY": 19,
+      "VETO_KEEP_ORIGINAL": 4
+    },
+    "review_queue_count": 19,
+    "automatic_action": "ABSTAIN"
+  },
+  {
+    "source_report": "reports/round29j_holdout/run-lcwuygpf/acoustic-shadow-report.json",
+    "source_report_sha256": "eb2eb155f48129b1988552d04c1523bbd168eec79ad45f0bbaff245b1c93617a",
+    "source_audio": "input/source/2023年07月N2听力.mp3",
+    "annotated_report": "/Users/vicky/code/language/jp-learning-platform/reports/round29k_policy_replay/run-gec7v7wi/annotated-03.json",
+    "raw_evidence_unchanged": true,
+    "status_counts": {
+      "NOT_ELIGIBLE": 364,
+      "VETO_KEEP_ORIGINAL": 1,
+      "REVIEW_ONLY": 3
+    },
+    "review_queue_count": 3,
+    "automatic_action": "ABSTAIN"
+  }
+]

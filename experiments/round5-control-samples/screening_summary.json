@@ -1,0 +1,48 @@
+{
+ "stats": {
+  "pairs_total": 235,
+  "pairs_both_loadable": 235,
+  "pairs_duplicate_artifact_skipped": 3,
+  "words_01_total": 1169461,
+  "words_02_total": 1573267,
+  "stage_01_adjacent_20_23ms_digits": 0,
+  "stage_02_21_22ms_digits": 966
+ },
+ "groups": {
+  "A": {
+   "population_before_screen": 966,
+   "population_after_independence_filter": 26,
+   "population_independent_duplicates_removed": 940,
+   "selected_count": 5,
+   "desc": "stage-02 21-22ms single ASCII digit (round-4 anomaly mechanism)"
+  },
+  "B": {
+   "population_before_screen": 11637,
+   "population_after_independence_filter": 87,
+   "population_independent_duplicates_removed": 11550,
+   "selected_count": 5,
+   "desc": "digit, historically LONG + high score in stage 01 (positive control)"
+  },
+  "C": {
+   "population_before_screen": 593950,
+   "population_after_independence_filter": 57,
+   "population_independent_duplicates_removed": 593893,
+   "selected_count": 5,
+   "desc": "non-digit single char, historically LONG + high score in stage 01"
+  },
+  "D": {
+   "population_before_screen": 574,
+   "population_after_independence_filter": 70,
+   "population_independent_duplicates_removed": 504,
+   "selected_count": 5,
+   "desc": "non-digit single char with a very short stage-01 window"
+  },
+  "E": {
+   "population_before_screen": 3560,
+   "population_after_independence_filter": 1655,
+   "population_independent_duplicates_removed": 1905,
+   "selected_count": 5,
+   "desc": "short MULTI-char word (contrasts the single-char collapse)"
+  }
+ }
+}

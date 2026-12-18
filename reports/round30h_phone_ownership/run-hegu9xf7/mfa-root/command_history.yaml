@@ -1,0 +1,13 @@
+- command: /Users/vicky/code/language/jp-learning-platform/.tools/mfa/aligner/bin/mfa
+    align /Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-corpus
+    /Users/vicky/code/language/jp-learning-platform/.tools/mfa/models/pretrained_models/dictionary/japanese_mfa.dict
+    /Users/vicky/code/language/jp-learning-platform/.tools/mfa/models/pretrained_models/acoustic/japanese_mfa.zip
+    /Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-aligned
+    --g2p_model_path /Users/vicky/code/language/jp-learning-platform/.tools/mfa/models/pretrained_models/g2p/japanese_mfa.zip
+    --output_format json --no_tokenization --num_jobs 1 --temporary_directory /Users/vicky/code/language/jp-learning-platform/reports/round30h_phone_ownership/run-hegu9xf7/mfa-temp
+    --single_speaker
+  date: 2026-12-17 19:57:10.111949
+  exception: ''
+  execution_time: 52.597123861312866
+  exit_code: 0
+  version: 3.3.10

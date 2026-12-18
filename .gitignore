@@ -52,3 +52,13 @@ models/
 .env
 .env.*
 !.env.example
+
+# Generated acoustic research artifacts
+reports/**/normalized-audio/
+reports/**/normalized/
+reports/**/normalized_audio.wav
+reports/**/mfa-temp/
+
+# Generated boundary candidate datasets
+experiments/boundary-candidate-extraction-20251211-v2/boundary_candidates_v2.json
+experiments/boundary-candidate-extraction-20251211-v2/boundary_candidates_v2.csv

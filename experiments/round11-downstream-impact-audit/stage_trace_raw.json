@@ -1,0 +1,3438 @@
+{
+  "sample_026": [
+    {
+      "stage": "01_whisper.json",
+      "total_segments": 305,
+      "found_in_segments": [
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.5,
+            "start_seconds": 1768.71
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "sentence_text": "2 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.33434203267097473,
+              "time_range": {
+                "end_seconds": 1768.77,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.5,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "01a_reviewed_transcript_corrections.json",
+      "total_segments": 305,
+      "found_in_segments": [
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.5,
+            "start_seconds": 1768.71
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "sentence_text": "2 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.33434203267097473,
+              "time_range": {
+                "end_seconds": 1768.77,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.5,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "02_align.json",
+      "total_segments": 305,
+      "found_in_segments": [
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "sentence_text": "2 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04_homophone_resolution.json",
+      "total_segments": 305,
+      "found_in_segments": [
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "sentence_text": "2 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04a_overlap_text_cleanup.json",
+      "total_segments": 305,
+      "found_in_segments": [
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "sentence_text": "2 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04b_repeated_text_cleanup.json",
+      "total_segments": 305,
+      "found_in_segments": [
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "sentence_text": "2 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04c_transcript_anomaly_analysis.json",
+      "total_segments": 305,
+      "found_in_segments": [
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "sentence_text": "2 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04d_transcript_omission_shadow.json",
+      "total_segments": 305,
+      "found_in_segments": [
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 201,
+          "text": "2 用事が終わったらまた来れば",
+          "sentence_text": "2 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.71
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05_sentence_boundary_resolution.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05a_punctuation_attribution.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05b_question_punctuation_candidates.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05c_transcript_anomaly_isolation.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05d_alignment_tail_repair.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "06_word_normalization.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "07_build.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 272,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "source_sentence_index": 243
+        }
+      ]
+    },
+    {
+      "stage": "07a_subtitle_display_normalization.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 272,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "source_sentence_index": 243
+        }
+      ]
+    },
+    {
+      "stage": "08_merge.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 272,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "source_sentence_index": 243
+        }
+      ]
+    },
+    {
+      "stage": "09_readability.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 272,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "source_sentence_index": 243
+        }
+      ]
+    },
+    {
+      "stage": "09a_reviewed_subtitle_timing.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 272,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "source_sentence_index": 243
+        }
+      ]
+    },
+    {
+      "stage": "10_validate.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 272,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "source_sentence_index": 243
+        }
+      ]
+    },
+    {
+      "stage": "11_write.json",
+      "total_segments": 271,
+      "found_in_segments": [
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 177,
+          "text": "22 用事が終わったらまた来れば",
+          "sentence_text": "22 用事が終わったらまた来れば",
+          "digit_words": [
+            {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 1768.647,
+                "start_seconds": 1768.626
+              }
+            },
+            {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1769.874,
+                "start_seconds": 1768.71
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 272,
+          "text": "22 用事が終わったらまた来れば",
+          "time_range": {
+            "end_seconds": 1771.4,
+            "start_seconds": 1768.626
+          },
+          "source_sentence_index": 243
+        }
+      ]
+    }
+  ],
+  "sample_030": [
+    {
+      "stage": "01_whisper.json",
+      "total_segments": 574,
+      "found_in_segments": [
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.33,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.1417534202337265,
+              "time_range": {
+                "end_seconds": 1909.52,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.33,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "01a_reviewed_transcript_corrections.json",
+      "total_segments": 574,
+      "found_in_segments": [
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.33,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.1417534202337265,
+              "time_range": {
+                "end_seconds": 1909.52,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.33,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "02_align.json",
+      "total_segments": 574,
+      "found_in_segments": [
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04_homophone_resolution.json",
+      "total_segments": 574,
+      "found_in_segments": [
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04a_overlap_text_cleanup.json",
+      "total_segments": 574,
+      "found_in_segments": [
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04b_repeated_text_cleanup.json",
+      "total_segments": 574,
+      "found_in_segments": [
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04c_transcript_anomaly_analysis.json",
+      "total_segments": 574,
+      "found_in_segments": [
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04d_transcript_omission_shadow.json",
+      "total_segments": 574,
+      "found_in_segments": [
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05_sentence_boundary_resolution.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05a_punctuation_attribution.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05b_question_punctuation_candidates.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05c_transcript_anomaly_isolation.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05d_alignment_tail_repair.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "06_word_normalization.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "07_build.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 323,
+          "text": "1ヨーグルトの味の評判",
+          "time_range": {
+            "end_seconds": 1912.443,
+            "start_seconds": 1909.44
+          },
+          "source_sentence_index": 294
+        }
+      ]
+    },
+    {
+      "stage": "07a_subtitle_display_normalization.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 323,
+          "text": "1ヨーグルトの味の評判",
+          "time_range": {
+            "end_seconds": 1912.443,
+            "start_seconds": 1909.44
+          },
+          "source_sentence_index": 294
+        }
+      ]
+    },
+    {
+      "stage": "08_merge.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 323,
+          "text": "1ヨーグルトの味の評判",
+          "time_range": {
+            "end_seconds": 1912.443,
+            "start_seconds": 1909.44
+          },
+          "source_sentence_index": 294
+        }
+      ]
+    },
+    {
+      "stage": "09_readability.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 323,
+          "text": "1ヨーグルトの味の評判",
+          "time_range": {
+            "end_seconds": 1912.443,
+            "start_seconds": 1909.44
+          },
+          "source_sentence_index": 294
+        }
+      ]
+    },
+    {
+      "stage": "09a_reviewed_subtitle_timing.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 323,
+          "text": "1ヨーグルトの味の評判",
+          "time_range": {
+            "end_seconds": 1912.443,
+            "start_seconds": 1909.44
+          },
+          "source_sentence_index": 294
+        }
+      ]
+    },
+    {
+      "stage": "10_validate.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 323,
+          "text": "1ヨーグルトの味の評判",
+          "time_range": {
+            "end_seconds": 1912.443,
+            "start_seconds": 1909.44
+          },
+          "source_sentence_index": 294
+        }
+      ]
+    },
+    {
+      "stage": "11_write.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          },
+          "sentence_count": 2
+        },
+        {
+          "position": 273,
+          "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "sentence_text": "1ヨーグルトの味の評判",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.983,
+              "time_range": {
+                "end_seconds": 1910.621,
+                "start_seconds": 1909.44
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 1918.19,
+            "start_seconds": 1909.44
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 323,
+          "text": "1ヨーグルトの味の評判",
+          "time_range": {
+            "end_seconds": 1912.443,
+            "start_seconds": 1909.44
+          },
+          "source_sentence_index": 294
+        }
+      ]
+    }
+  ],
+  "sample_028": [
+    {
+      "stage": "01_whisper.json",
+      "total_segments": 444,
+      "found_in_segments": [
+        {
+          "position": 286,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.56
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "01a_reviewed_transcript_corrections.json",
+      "total_segments": 444,
+      "found_in_segments": [
+        {
+          "position": 286,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.56
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "02_align.json",
+      "total_segments": 454,
+      "found_in_segments": [
+        {
+          "position": 296,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04_homophone_resolution.json",
+      "total_segments": 454,
+      "found_in_segments": [
+        {
+          "position": 296,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04a_overlap_text_cleanup.json",
+      "total_segments": 454,
+      "found_in_segments": [
+        {
+          "position": 296,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04b_repeated_text_cleanup.json",
+      "total_segments": 454,
+      "found_in_segments": [
+        {
+          "position": 296,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04c_transcript_anomaly_analysis.json",
+      "total_segments": 454,
+      "found_in_segments": [
+        {
+          "position": 296,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04d_transcript_omission_shadow.json",
+      "total_segments": 454,
+      "found_in_segments": [
+        {
+          "position": 296,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05_sentence_boundary_resolution.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05a_punctuation_attribution.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05b_question_punctuation_candidates.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05c_transcript_anomaly_isolation.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05d_alignment_tail_repair.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "06_word_normalization.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "07_build.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 281,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "source_sentence_index": 253
+        }
+      ]
+    },
+    {
+      "stage": "07a_subtitle_display_normalization.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 281,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "source_sentence_index": 253
+        }
+      ]
+    },
+    {
+      "stage": "08_merge.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 281,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "source_sentence_index": 253
+        }
+      ]
+    },
+    {
+      "stage": "09_readability.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 281,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "source_sentence_index": 253
+        }
+      ]
+    },
+    {
+      "stage": "09a_reviewed_subtitle_timing.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 281,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "source_sentence_index": 253
+        }
+      ]
+    },
+    {
+      "stage": "10_validate.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 281,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "source_sentence_index": 253
+        }
+      ]
+    },
+    {
+      "stage": "11_write.json",
+      "total_segments": 346,
+      "found_in_segments": [
+        {
+          "position": 224,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 281,
+          "text": "え、食欲なかったの?",
+          "time_range": {
+            "end_seconds": 1743.48,
+            "start_seconds": 1741.863
+          },
+          "source_sentence_index": 253
+        }
+      ]
+    }
+  ],
+  "sample_031": [
+    {
+      "stage": "01_whisper.json",
+      "total_segments": 456,
+      "found_in_segments": [
+        {
+          "position": 334,
+          "text": "今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.9,
+            "start_seconds": 2218.98
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "01a_reviewed_transcript_corrections.json",
+      "total_segments": 456,
+      "found_in_segments": [
+        {
+          "position": 334,
+          "text": "今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.9,
+            "start_seconds": 2218.98
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "02_align.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 334,
+          "text": "今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2219.324
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04_homophone_resolution.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 334,
+          "text": "今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2219.324
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04a_overlap_text_cleanup.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 334,
+          "text": "今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2219.324
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04b_repeated_text_cleanup.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 334,
+          "text": "今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2219.324
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04c_transcript_anomaly_analysis.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 334,
+          "text": "今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2219.324
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04d_transcript_omission_shadow.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 334,
+          "text": "今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2219.324
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05_sentence_boundary_resolution.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05a_punctuation_attribution.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05b_question_punctuation_candidates.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05c_transcript_anomaly_isolation.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05d_alignment_tail_repair.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "06_word_normalization.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "07_build.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 368,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "source_sentence_index": 349
+        }
+      ]
+    },
+    {
+      "stage": "07a_subtitle_display_normalization.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 368,
+          "text": "1今休むのは難しいよね？",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "source_sentence_index": 349
+        }
+      ]
+    },
+    {
+      "stage": "08_merge.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 368,
+          "text": "1今休むのは難しいよね？",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "source_sentence_index": 349
+        }
+      ]
+    },
+    {
+      "stage": "09_readability.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 368,
+          "text": "1今休むのは難しいよね？",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "source_sentence_index": 349
+        }
+      ]
+    },
+    {
+      "stage": "09a_reviewed_subtitle_timing.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 368,
+          "text": "1今休むのは難しいよね？",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "source_sentence_index": 349
+        }
+      ]
+    },
+    {
+      "stage": "10_validate.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 368,
+          "text": "1今休むのは難しいよね？",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "source_sentence_index": 349
+        }
+      ]
+    },
+    {
+      "stage": "11_write.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 299,
+          "text": "1今休むのは難しいよね",
+          "sentence_text": "1今休むのは難しいよね",
+          "digit_words": [
+            {
+              "text": "1",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2217.871,
+                "start_seconds": 2217.849
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 368,
+          "text": "1今休むのは難しいよね？",
+          "time_range": {
+            "end_seconds": 2220.839,
+            "start_seconds": 2217.849
+          },
+          "source_sentence_index": 349
+        }
+      ]
+    }
+  ],
+  "sample_038": [
+    {
+      "stage": "01_whisper.json",
+      "total_segments": 456,
+      "found_in_segments": [
+        {
+          "position": 362,
+          "text": "ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2332.13
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "01a_reviewed_transcript_corrections.json",
+      "total_segments": 456,
+      "found_in_segments": [
+        {
+          "position": 362,
+          "text": "ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2332.13
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "02_align.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 362,
+          "text": "ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2332.332
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04_homophone_resolution.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 362,
+          "text": "ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2332.332
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04a_overlap_text_cleanup.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 362,
+          "text": "ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2332.332
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04b_repeated_text_cleanup.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 362,
+          "text": "ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2332.332
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04c_transcript_anomaly_analysis.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 362,
+          "text": "ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2332.332
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "04d_transcript_omission_shadow.json",
+      "total_segments": 460,
+      "found_in_segments": [
+        {
+          "position": 362,
+          "text": "ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2332.332
+          },
+          "sentence_count": 1
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05_sentence_boundary_resolution.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05a_punctuation_attribution.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05b_question_punctuation_candidates.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05c_transcript_anomaly_isolation.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "05d_alignment_tail_repair.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "06_word_normalization.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": []
+    },
+    {
+      "stage": "07_build.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 385,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "source_sentence_index": 366
+        }
+      ]
+    },
+    {
+      "stage": "07a_subtitle_display_normalization.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 385,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "source_sentence_index": 366
+        }
+      ]
+    },
+    {
+      "stage": "08_merge.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 385,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "source_sentence_index": 366
+        }
+      ]
+    },
+    {
+      "stage": "09_readability.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 385,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "source_sentence_index": 366
+        }
+      ]
+    },
+    {
+      "stage": "09a_reviewed_subtitle_timing.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 385,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "source_sentence_index": 366
+        }
+      ]
+    },
+    {
+      "stage": "10_validate.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 385,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "source_sentence_index": 366
+        }
+      ]
+    },
+    {
+      "stage": "11_write.json",
+      "total_segments": 401,
+      "found_in_segments": [
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "sentence_count": 1
+        },
+        {
+          "position": 316,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "sentence_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_words": [
+            {
+              "text": "3",
+              "confidence": 0.0,
+              "time_range": {
+                "end_seconds": 2331.015,
+                "start_seconds": 2330.993
+              }
+            }
+          ],
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          }
+        }
+      ],
+      "found_in_subtitles": [
+        {
+          "index": 385,
+          "text": "3ようやく雨、弱まってきたんですね。",
+          "time_range": {
+            "end_seconds": 2334.51,
+            "start_seconds": 2330.993
+          },
+          "source_sentence_index": 366
+        }
+      ]
+    }
+  ]
+}

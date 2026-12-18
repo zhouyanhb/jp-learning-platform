@@ -1,0 +1,67 @@
+{
+  "total_samples": 5,
+  "executed": 0,
+  "blocked": 0,
+  "error": 0,
+  "candidate_reproduction": {
+    "total": 0,
+    "matched": 0,
+    "mismatched": 0
+  },
+  "correct_candidate_coverage": {
+    "has_recommended": 0,
+    "no_recommended": 0
+  },
+  "review_only_count": 0,
+  "recommended_with_complete_labels": 0,
+  "recommended_with_no_extra_speech": 0,
+  "truncation_count": 0,
+  "crosstalk_count": 0,
+  "abstain_count": 0,
+  "abstain_reasons": {},
+  "model_load_count": 0,
+  "audio_decode_count": 0,
+  "total_runtime_seconds": 0.4171113967895508,
+  "per_sample_details": [
+    {
+      "id": "2025-07-stationery-tail",
+      "runtime_seconds": 0.3621680736541748,
+      "status_counts": {},
+      "executed": 0,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2025-12-ano-start",
+      "runtime_seconds": 0.01389622688293457,
+      "status_counts": {},
+      "executed": 0,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2025-07-printing-boundary",
+      "runtime_seconds": 0.014018058776855469,
+      "status_counts": {},
+      "executed": 0,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2025-07-hai-handoff",
+      "runtime_seconds": 0.013376951217651367,
+      "status_counts": {},
+      "executed": 0,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2025-12-cafe-tail",
+      "runtime_seconds": 0.01365208625793457,
+      "status_counts": {},
+      "executed": 0,
+      "blocked": 0,
+      "error": 0
+    }
+  ]
+}

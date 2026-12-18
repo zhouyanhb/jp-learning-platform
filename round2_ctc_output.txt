@@ -1,0 +1,155 @@
+/Users/vicky/.pyenv/versions/3.12.0/lib/python3.12/site-packages/transformers/configuration_utils.py:335: UserWarning: Passing `gradient_checkpointing` to a config initialization is deprecated and will be removed in v5 Transformers. Using `model.gradient_checkpointing_enable()` instead, or if you are using the `Trainer` API, pass `gradient_checkpointing=True` in your `TrainingArguments`.
+  warnings.warn(
+Loading alignment model...
+Model loaded.
+
+================================================================================
+TASK 1: Analyze original 400ms window from 01_whisper
+================================================================================
+
+================================================================================
+CTC Analysis: '2' at 1741.040s - 1741.440s
+================================================================================
+
+Audio segment shape: (6400,)
+Audio segment duration: 0.400s
+Progress: 100.00%...
+2026-12-13 09:54:55 - whisperx.alignment - WARNING - Failed to align segment ("2"): original start time longer than audio duration, skipping
+
+Aligned segment:
+  Text: '2'
+  Start: 1741.04
+  End: 1741.44
+  Duration: 0.400s
+
+Words (0):
+
+Character alignments (0):
+
+================================================================================
+TASK 2: Test expanded window (1740.5 - 1742.0)
+================================================================================
+
+================================================================================
+CTC Analysis: '2' at 1740.500s - 1742.000s
+================================================================================
+
+Audio segment shape: (24000,)
+Audio segment duration: 1.500s
+Progress: 100.00%...
+2026-12-13 09:54:56 - whisperx.alignment - WARNING - Failed to align segment ("2"): original start time longer than audio duration, skipping
+
+Aligned segment:
+  Text: '2'
+  Start: 1740.5
+  End: 1742.0
+  Duration: 1.500s
+
+Words (0):
+
+Character alignments (0):
+
+================================================================================
+TASK 3: Test different character representations
+================================================================================
+
+================================================================================
+CTC Analysis: '2' at 1741.040s - 1741.440s
+================================================================================
+
+Audio segment shape: (6400,)
+Audio segment duration: 0.400s
+Progress: 100.00%...
+2026-12-13 09:54:58 - whisperx.alignment - WARNING - Failed to align segment ("2"): original start time longer than audio duration, skipping
+
+Aligned segment:
+  Text: '2'
+  Start: 1741.04
+  End: 1741.44
+  Duration: 0.400s
+
+Words (0):
+
+Character alignments (0):
+
+================================================================================
+CTC Analysis: 'に' at 1741.040s - 1741.440s
+================================================================================
+
+Audio segment shape: (6400,)
+Audio segment duration: 0.400s
+Progress: 100.00%...
+2026-12-13 09:54:59 - whisperx.alignment - WARNING - Failed to align segment ("に"): original start time longer than audio duration, skipping
+
+Aligned segment:
+  Text: 'に'
+  Start: 1741.04
+  End: 1741.44
+  Duration: 0.400s
+
+Words (0):
+
+Character alignments (0):
+
+================================================================================
+CTC Analysis: '二' at 1741.040s - 1741.440s
+================================================================================
+
+Audio segment shape: (6400,)
+Audio segment duration: 0.400s
+Progress: 100.00%...
+2026-12-13 09:55:00 - whisperx.alignment - WARNING - Failed to align segment ("二"): original start time longer than audio duration, skipping
+
+Aligned segment:
+  Text: '二'
+  Start: 1741.04
+  End: 1741.44
+  Duration: 0.400s
+
+Words (0):
+
+Character alignments (0):
+
+================================================================================
+CTC Analysis: '２' at 1741.040s - 1741.440s
+================================================================================
+
+Audio segment shape: (6400,)
+Audio segment duration: 0.400s
+Progress: 100.00%...
+2026-12-13 09:55:02 - whisperx.alignment - WARNING - Failed to align segment ("２"): original start time longer than audio duration, skipping
+
+Aligned segment:
+  Text: '２'
+  Start: 1741.04
+  End: 1741.44
+  Duration: 0.400s
+
+Words (0):
+
+Character alignments (0):
+
+================================================================================
+TASK 4: Frame-level analysis
+================================================================================
+
+================================================================================
+Frame-level probability analysis
+================================================================================
+
+Target characters and their token IDs:
+  '2': token_id=8
+  'に': token_id=58
+  '二': token_id=208
+  '２': token_id=2332
+
+Note: Detailed frame-level analysis requires instrumenting the CTC model forward pass.
+The emission matrix shape would be [batch, frames, num_tokens]
+Expected frames for 0.400s window: ~20
+(Based on 20ms hop length)
+
+================================================================================
+SUMMARY
+================================================================================
+
+Diagnostic complete.

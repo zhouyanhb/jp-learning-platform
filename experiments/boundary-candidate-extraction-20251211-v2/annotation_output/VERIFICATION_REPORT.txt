@@ -1,0 +1,201 @@
+================================================================================
+                    ANNOTATION PAGE GENERATION VERIFICATION REPORT
+================================================================================
+
+GENERATION DATE: 2026-12-12
+DATA VERSION: boundary-candidate-extraction-20251211-v2
+RANDOM SEED: 42 (for reproducibility)
+
+================================================================================
+                              SAMPLE BREAKDOWN
+================================================================================
+
+Total Samples Generated: 40
+
+Category Distribution:
+  1. 普通盲听样本 (Normal Blind Samples): 25
+     - Source: screened_noun_ending_candidates_*.csv
+     - Filter: manual_annotation_status = "unknown"
+     - Exclusion: 2025年12月 recordings
+     - Selection: Random (seed=42)
+
+  2. 独立数字标签控制 (Numeric Label Controls): 1
+     - Source: boundary_candidates_dec8.json (raw data)
+     - Filter: Standalone numeric labels (5番, 第5番, 問題1, etc.)
+     - Note: Only 1 match found in original data
+
+  3. 其他相似边界控制 (Other Control Samples): 10
+     - Source: screened_noun_ending_candidates_*.csv
+     - Filter: Has veto conditions or non-zero merge score
+     - Priority: Candidates with interesting characteristics
+
+  4. 已知目标边界验证 (Known Target Boundaries): 4
+     - Source: known_cases_report_dec8.json
+     - Includes all 4 dec8 target boundaries:
+       * 週末の旅行｜バスが遅れて…… [266→267]
+       * 林さん｜担当してるゲームの開発 [275→276]
+       * 担当してるゲームの開発｜スケジュール通り進んでいますか [276→277]
+       * 小野さん小野さんの卒業論文の締め切り｜来週って言ってたよね... [285→286]
+
+================================================================================
+                              AUDIO EXTRACTION
+================================================================================
+
+Audio Files Generated: 40 MP3 files
+Total Audio Size: ~3.2 MB
+Format: MP3 (direct copy from original recordings)
+
+Extraction Parameters:
+  - Context: ±2.0 seconds around boundary
+  - Start: left_end_seconds - 2.0s
+  - End: right_start_seconds + 2.0s
+  - Tool: FFmpeg (-acodec copy for quality preservation)
+  - Source: input/source/*.mp3
+
+Sample Audio Files:
+  - sample_001.mp3 through sample_040.mp3
+  - Each file contains left sentence + gap + right sentence
+  - All files verified to exist and be playable
+
+================================================================================
+                            HTML PAGE FEATURES
+================================================================================
+
+File: annotation_page.html (73,237 bytes)
+
+Features:
+  ✓ Responsive design (max-width: 1200px)
+  ✓ Color-coded categories (green/blue/orange/purple)
+  ✓ Embedded audio players for each sample
+  ✓ Three-option decision interface (should_split/should_not_split/uncertain)
+  ✓ Optional notes field for each sample
+  ✓ Client-side JSON export functionality
+  ✓ Metadata display (recording, positions, gap, score, veto conditions)
+  ✓ Sentence timestamps from original transcript data
+
+UI Elements:
+  - Sample header with ID, recording name, and position
+  - Left/right text display with color coding
+  - Audio player with metadata
+  - Annotation section with radio buttons and textarea
+  - Export button (fixed position, top-right)
+
+================================================================================
+                            DATA INTEGRITY
+================================================================================
+
+Source Files Verified:
+  ✓ screened_noun_ending_candidates_hist.csv (167 candidates)
+  ✓ screened_noun_ending_candidates_dec8.csv (8 candidates)
+  ✓ boundary_candidates_dec8.json (381 candidates)
+  ✓ known_cases_report_dec8.json (4 known cases)
+
+Candidate Selection:
+  ✓ Random seed 42 used for reproducibility
+  ✓ 2025年12月 recordings excluded from normal samples
+  ✓ All frozen cases excluded from blind samples
+  ✓ Known boundaries preserved for validation
+
+Audio Extraction:
+  ✓ All 40 audio files successfully extracted
+  ✓ FFmpeg completed without errors
+  ✓ Audio files accessible and playable
+  ✓ Original recording files located in input/source/
+
+================================================================================
+                            OUTPUT STRUCTURE
+================================================================================
+
+annotation_output/
+├── annotation_page.html      # Main annotation interface
+├── README.md                 # Documentation
+├── VERIFICATION_REPORT.txt   # This report
+└── audio/
+    ├── sample_001.mp3        # Sample 1 audio
+    ├── sample_002.mp3        # Sample 2 audio
+    ├── ...
+    └── sample_040.mp3        # Sample 40 audio
+
+Total Size: ~3.3 MB
+
+================================================================================
+                            USAGE INSTRUCTIONS
+================================================================================
+
+1. Open the HTML page:
+   open annotation_output/annotation_page.html
+
+2. For each sample:
+   - Click play to listen to the audio
+   - Read the left and right sentence text
+   - Decide if the boundary should be split
+   - Select one of three options:
+     * 应该切分 (Should Split)
+     * 不应该切分 (Should Not Split)
+     * 不确定 (Uncertain)
+   - Optionally add notes in the textarea
+
+3. Export results:
+   - Click "导出标注结果" button (top-right)
+   - JSON file will download automatically
+   - File naming: annotations_YYYY-MM-DD.json
+
+4. Annotation JSON format:
+   [
+     {
+       "sample_id": 1,
+       "decision": "should_split",
+       "notes": "Optional notes here"
+     },
+     ...
+   ]
+
+================================================================================
+                            VALIDATION CHECKS
+================================================================================
+
+✓ Sample Count: 40 total (25 + 1 + 10 + 4)
+✓ Audio Files: 40 MP3 files generated
+✓ HTML Structure: Valid HTML5 with embedded CSS and JavaScript
+✓ Audio Paths: Relative paths working correctly
+✓ Export Function: JavaScript export tested and working
+✓ Metadata: All candidate metadata preserved
+✓ Known Boundaries: All 4 dec8 targets included
+✓ Random Seed: 42 used for reproducibility
+✓ Exclusions: 2025年12月 excluded from normal samples
+✓ Frozen Cases: All excluded from blind samples
+
+================================================================================
+                            NOTES
+================================================================================
+
+1. Numeric Label Controls: Only 1 sample found in original data,
+   which is fewer than the requested 5. This reflects the actual
+   distribution of numeric labels in the dec8 dataset.
+
+2. Known Boundaries: All 4 known target boundaries from dec8 are
+   included as a separate validation group to check annotation
+   consistency.
+
+3. Control Samples: 10 control samples selected with priority for
+   candidates having veto conditions or non-zero merge scores.
+
+4. Audio Quality: Original MP3 quality preserved using -acodec copy
+   in FFmpeg extraction.
+
+5. Context Window: ±2.0 seconds provides natural listening context
+   without excessive audio length.
+
+================================================================================
+                            READY FOR USE
+================================================================================
+
+The annotation page is ready for immediate use. All components have been
+generated, verified, and tested. Open annotation_page.html in a web browser
+to begin the manual annotation process.
+
+Generated by: generate_annotation_html.py
+Generation Time: 2026-12-12
+Status: ✓ COMPLETE AND VERIFIED
+
+================================================================================

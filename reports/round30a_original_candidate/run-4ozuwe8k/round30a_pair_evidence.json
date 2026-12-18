@@ -1,0 +1,2685 @@
+{
+  "schema": "round30a-paired-evidence-v1",
+  "scope": "all raw TARGET_MATCH recommendations; no human labels consulted",
+  "measurement_mode": "REAL_CTC_PAIR",
+  "code_sha256": {
+    "observer": "c13b08231a9d3307b4a6bdf2c5397bbaa155be6e903144d55e2417e6e83bf05f",
+    "pcm_reader": "6207df7b72dc648a85acd2a2d84d41bd4ce88e2ffce6b9e0025b7a8f2378bc1a",
+    "aligner": "b26d33bcd12c1eeccd1738eb87526656d8e2a4fc462cdc8bf489989257a7bba8",
+    "feature_module": "52fb8ecd21f7be11dd252c61ee7722249177818460c7c30616ecf05949063792"
+  },
+  "model_load_count": 1,
+  "recordings": [
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "raw_subtitle_count": 480,
+      "selected_target_match_count": 16,
+      "status_counts": {
+        "BLOCKED_OR_ERROR": 16
+      },
+      "pcm_decode_count": 1,
+      "tail_extension_hypothesis_count": 2
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "raw_subtitle_count": 504,
+      "selected_target_match_count": 23,
+      "status_counts": {
+        "BLOCKED_OR_ERROR": 23
+      },
+      "pcm_decode_count": 1,
+      "tail_extension_hypothesis_count": 1
+    },
+    {
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_report_sha256": "eb2eb155f48129b1988552d04c1523bbd168eec79ad45f0bbaff245b1c93617a",
+      "raw_subtitle_count": 368,
+      "selected_target_match_count": 4,
+      "status_counts": {
+        "BLOCKED_OR_ERROR": 4
+      },
+      "pcm_decode_count": 1,
+      "tail_extension_hypothesis_count": 0
+    }
+  ],
+  "records": [
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 3,
+        "text": "天気がいいから散歩しましょう。",
+        "source_sentence_index": 2,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          228176,
+          265456
+        ],
+        "candidate_range_samples": [
+          228256,
+          264736
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "560c5ce6397e7e9a8fa24010709bef473a345659172960aa23220282105be2a2",
+        "candidate_wav_sha256": "8288b0d477cc6f560f87f6ccbdd48345e234ed8474d649b7f846a8943ace482d",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 262896,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 2,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 4,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 5,
+        "text": "天気がいいから散歩しましょう",
+        "source_sentence_index": 4,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          332272,
+          367152
+        ],
+        "candidate_range_samples": [
+          332112,
+          366672
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "c4f85eb295fbf19b1ecc253abf383954e1935494ecb9f1507e32485f299ffd38",
+        "candidate_wav_sha256": "29afb52bb2dcc3f06d5fb5ec97d01f043e88ae2f587e8a69b271439ee342f20c",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 365152,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 4,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 6,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 6,
+        "text": "天気がいいから散歩しましょう",
+        "source_sentence_index": 5,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          382768,
+          415680
+        ],
+        "candidate_range_samples": [
+          382584,
+          417944
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "9780c3b5210574d779cb8a46ce0c7264100f8fcae53e9501a557faaaddba3b03",
+        "candidate_wav_sha256": "dac4587e1a02b312c306ad5040038bf1b8135d9d0746635173a6d701ec00d4c4",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 2,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 415944,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 5,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 7,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": true,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": true,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 11,
+        "text": "問題用紙を開けてください",
+        "source_sentence_index": 10,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          788992,
+          816160
+        ],
+        "candidate_range_samples": [
+          788352,
+          818912
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "f6839e0fc76ea5cbcd912f31466c6ebdd55e53db899f54f403370e044b31b1d4",
+        "candidate_wav_sha256": "68b77b5fb54af652c2997b238b678577bd334ff0da2938a2c4f445cbdc948af1",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 817552,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 10,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 12,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": true,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": true,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 22,
+        "text": "メールでもいいですか？",
+        "source_sentence_index": 21,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          1778688,
+          1798528
+        ],
+        "candidate_range_samples": [
+          1778368,
+          1798048
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "bacb8fb60b3d67c44f859fd90b5f137c115977980e78bdb2116039e1d5eefad9",
+        "candidate_wav_sha256": "0436e12bef4828e6410a9631eab97a855e625319aa63760aa54abb85e9a6877d",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 1794768,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 21,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 23,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 50,
+        "text": "はい",
+        "source_sentence_index": 47,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          3711856,
+          3722256
+        ],
+        "candidate_range_samples": [
+          3711536,
+          3716816
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "027231fcca40780d3260b980d667e04b714375cc5bb881d661fa978b0a7677fb",
+        "candidate_wav_sha256": "ea1f7f0edc677e4a0c17617f05b7b6a8e260eaae69169691be74e2a80bb07c85",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 3715136,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 49,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 51,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 79,
+        "text": "その時は相談してくれたらいいですよ。",
+        "source_sentence_index": 76,
+        "start_char": 0,
+        "end_char": 18
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          5902592,
+          5946176
+        ],
+        "candidate_range_samples": [
+          5901984,
+          5937824
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "d90e8260cfffd57ea011a67cac7e6609ae36115797ef314772eb26bd3403c5ec",
+        "candidate_wav_sha256": "8c7072a34948c027ca23925eb55b32edf18e48d2ae2989eb142e7af2499e38ec",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 5935664,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [
+          {
+            "index": 78,
+            "range_samples": [
+              5881440,
+              5902592
+            ]
+          }
+        ],
+        "neighbor_evidence": [
+          {
+            "index": 78,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 80,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": false,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 135,
+        "text": "そんなことより",
+        "source_sentence_index": 129,
+        "start_char": 0,
+        "end_char": 7
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          10427408,
+          10439792
+        ],
+        "candidate_range_samples": [
+          10425648,
+          10446128
+        ],
+        "candidate_id": "candidate_001",
+        "candidate_pcm_sha256": "be4eed916a92b5bd80dbeb85837f8bfd6b560c6874d01ee41c82bf92ecc67140",
+        "candidate_wav_sha256": "8c381ee570d163e6ffb45650eb733080ffce6deba3a1e0c472352ed109775649",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 10439648,
+        "generator_flags": {
+          "adjacent_region_risk": true,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 134,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 136,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 145,
+        "text": "女の学生です",
+        "source_sentence_index": 139,
+        "start_char": 0,
+        "end_char": 6
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          11283712,
+          11305904
+        ],
+        "candidate_range_samples": [
+          11283392,
+          11304032
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "9f78b322445cfebccdd955f4a124fc3b386e44737d6ab0ef4fc3eb86c7ee055b",
+        "candidate_wav_sha256": "d9f8f577f4b894abbb623a2ee286f8dc031b5e39baa02876083222005b6dc322",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 11301072,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 144,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 146,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 157,
+        "text": "医者は何をしてはいけないと言っていますか？",
+        "source_sentence_index": 151,
+        "start_char": 0,
+        "end_char": 20
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          12604512,
+          12647712
+        ],
+        "candidate_range_samples": [
+          12604192,
+          12647872
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "4e0cbef30a5c396a27fab2c75c4f7b0bff49d692b357f697d049da438d18c11b",
+        "candidate_wav_sha256": "d25e77dc2db2700097d9883d74c127ec591fb9c4a2ef1ff30d1cf8466c47695a",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 12645392,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 156,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 158,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 160,
+        "text": "歩いてもあまり痛みは感じないです",
+        "source_sentence_index": 154,
+        "start_char": 0,
+        "end_char": 16
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          12974160,
+          13007280
+        ],
+        "candidate_range_samples": [
+          12971840,
+          13006560
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "d9ba10e578a39e876d473cdeee02a530c253981a832a42722ea04830c3535782",
+        "candidate_wav_sha256": "e1f2afe9eace499397115e0cc2b5aaeeb528c51872eb45a3ef6ffab36caa5c94",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 13005200,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 159,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 161,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 224,
+        "text": "そうですねそうしましょう",
+        "source_sentence_index": 213,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          18147200,
+          18169600
+        ],
+        "candidate_range_samples": [
+          18142880,
+          18169600
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "bda1056d79e007712742ee54ff7a23b72923581c8c1cb3baaa226702a8db3957",
+        "candidate_wav_sha256": "a8606b665bfc204267b1c489304b88deebc091d76a442a8966bde6a903754ec6",
+        "original_missing_anchor_points": 2,
+        "original_incomplete_anchor_supports": 2,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 18168080,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 223,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 225,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 242,
+        "text": "ここでちょっと休みましょう",
+        "source_sentence_index": 228,
+        "start_char": 0,
+        "end_char": 13
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          20210752,
+          20240800
+        ],
+        "candidate_range_samples": [
+          20210752,
+          20243232
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "8404f176ac83c42bc6357708321d13afb4f00ce42056142f1e5dae503328cc6f",
+        "candidate_wav_sha256": "116523646c87a690d9b0fbee723b396631925de94d90833399db3fb78b26a480",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 20241552,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 241,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 243,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": true,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 247,
+        "text": "話の前に質問はありません",
+        "source_sentence_index": 233,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          21069568,
+          21101920
+        ],
+        "candidate_range_samples": [
+          21069424,
+          21103184
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "f0e0323128051cb5f8cfcd628a448caadb0d8b953fb8c36782244dc6a7461140",
+        "candidate_wav_sha256": "4d5eb214a27abd9b951f20b6ce17f46f9fb9c8d4ad258cb8c651fe7dd09e03ef",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 2,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 21102144,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [
+          {
+            "index": 246,
+            "range_samples": [
+              20973120,
+              21069568
+            ]
+          }
+        ],
+        "neighbor_evidence": [
+          {
+            "index": 246,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 248,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": true,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": false,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 257,
+        "text": "お茶を飲みながらゆっくりと買い物ができる",
+        "source_sentence_index": 242,
+        "start_char": 0,
+        "end_char": 20
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          21975776,
+          22021216
+        ],
+        "candidate_range_samples": [
+          21975776,
+          22020576
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "f834af6fbdfadba6e05cbec5c7000df1e42d3b8c43d2b78c82b7e48a9ab01351",
+        "candidate_wav_sha256": "d00102920b4f7ad66b5eeff53dc71cca386c10bc46d25259fb5cca176984270a",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 22019376,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 256,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 258,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "report_sha256": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+      "identity": {
+        "index": 268,
+        "text": "答えはこのように書きます",
+        "source_sentence_index": 252,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          22856752,
+          22892448
+        ],
+        "candidate_range_samples": [
+          22853800,
+          22890440
+        ],
+        "candidate_id": "candidate_001",
+        "candidate_pcm_sha256": "e2229ec730f97a4559d6caf74659d37cf2f25295eef04ff1059f89bd5c8b4f3e",
+        "candidate_wav_sha256": "c1fb639b9f4f2aefb7398b99bc25c08c67e2c8851d1684b6ef60cf6b96af4c13",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 22889400,
+        "generator_flags": {
+          "adjacent_region_risk": true,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 267,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 269,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 3,
+        "text": "天気がいいから散歩しましょう。",
+        "source_sentence_index": 2,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          226272,
+          263552
+        ],
+        "candidate_range_samples": [
+          226352,
+          262832
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "0e556dd98bb58ec72a3c9efd72a8aefc844d70a99847afedb5c8d07468e5a3c6",
+        "candidate_wav_sha256": "6e4f97c9acafd46445af8a0bdea4944e082fe6085a94f4120721d63c92f24703",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 260992,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 2,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 4,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 4,
+        "text": "天気がいいから散歩しましょう",
+        "source_sentence_index": 3,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          279136,
+          314176
+        ],
+        "candidate_range_samples": [
+          279056,
+          314256
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "5e69e3206e2998eb2773019164c1057fa8f6bd28fd0c2cfedc3fbec834474ad9",
+        "candidate_wav_sha256": "9d2b3750ae6dd62e3291387010037b146b7a7ef178e429a37ad9ca4d57208081",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 312736,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 3,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 5,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 5,
+        "text": "天気がいいから散歩しましょう",
+        "source_sentence_index": 4,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          330352,
+          365232
+        ],
+        "candidate_range_samples": [
+          330192,
+          364752
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "8d1ed845c9bb59f35eb11a5d3a32024131daf153e136bdc6116dd93589d4685d",
+        "candidate_wav_sha256": "d5d1fa211e1b83eea27d3101136997d5f6cd9ae37ec7353d162d6d7a7ce347da",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 363232,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 4,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 6,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 6,
+        "text": "天気がいいから散歩しましょう",
+        "source_sentence_index": 5,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          380528,
+          413600
+        ],
+        "candidate_range_samples": [
+          380584,
+          416104
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "fd22e1105597b53b1bc0f4bb5ae061a7885fa47e9080b73bc81c506cbc742361",
+        "candidate_wav_sha256": "4219ac65881000b8fe7a782aa9b61d5445578401ec4546a42ec8b386d1b67c72",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 414104,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [
+          {
+            "index": 7,
+            "range_samples": [
+              414240,
+              424640
+            ]
+          }
+        ],
+        "neighbor_evidence": [
+          {
+            "index": 5,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 7,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": true,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": false,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 11,
+        "text": "問題用紙を開けてください",
+        "source_sentence_index": 10,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          793952,
+          821120
+        ],
+        "candidate_range_samples": [
+          793312,
+          824032
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "3c311ac36aad86369350280ea1f8d2a3dde9f78ec187dcf887a0a6f0ea4919cf",
+        "candidate_wav_sha256": "f12c5fca073ebf2386d63d8cdd22953c904ede5690495ebd8681d34cd1f54db2",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 822832,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 10,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 12,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": true,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": true,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 22,
+        "text": "メールでもいいですか？",
+        "source_sentence_index": 21,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          1783808,
+          1800000
+        ],
+        "candidate_range_samples": [
+          1783328,
+          1803168
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "85509b3e16d4bef3e76555e4d9cfe52095b329363176c688661dfa7b54096d9d",
+        "candidate_wav_sha256": "3ab159d63c26ab9bc901234d988f8662137ad38289877289da794c31d0e02e20",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 1799888,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 21,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 23,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 89,
+        "text": "よろしくお願いします",
+        "source_sentence_index": 82,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          6753600,
+          6768800
+        ],
+        "candidate_range_samples": [
+          6748000,
+          6768960
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "7155c079b15ff99aeaa47266dca35cadcc12a7e891a56793c3fe23be95492ce0",
+        "candidate_wav_sha256": "2676633a94f84f75cbf70c63ab2b6c3027be321366abffa4af93cf1e4fed82b9",
+        "original_missing_anchor_points": 3,
+        "original_incomplete_anchor_supports": 3,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 6765840,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 88,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 90,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 109,
+        "text": "5番",
+        "source_sentence_index": 101,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          8566704,
+          8577104
+        ],
+        "candidate_range_samples": [
+          8565584,
+          8574544
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "dc3af16bd54dd2eaad4f3454b6c149ecc0817f45a4027969e44f9b4de2ee94f9",
+        "candidate_wav_sha256": "23a1eff05e7afdf610b3e9bcb53672c022b9ea5c36dff9922fef0ad53b3366aa",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 8569984,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 108,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 110,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 117,
+        "text": "どうすればいいの？",
+        "source_sentence_index": 108,
+        "start_char": 0,
+        "end_char": 8
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          9148256,
+          9174912
+        ],
+        "candidate_range_samples": [
+          9147616,
+          9162976
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "173ac7e7a67482b7ae559d4b6cb6857362c228e130c92260ee9c7cf664501d64",
+        "candidate_wav_sha256": "836800ce0261a653b592664ee04601d062eb69ae2965d5baf1bb7e990259a440",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 9159536,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [
+          {
+            "index": 116,
+            "range_samples": [
+              9121280,
+              9148256
+            ]
+          }
+        ],
+        "neighbor_evidence": [
+          {
+            "index": 116,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 118,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": false,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 120,
+        "text": "よく読まなかった",
+        "source_sentence_index": 111,
+        "start_char": 0,
+        "end_char": 8
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          9333024,
+          9351744
+        ],
+        "candidate_range_samples": [
+          9332224,
+          9352224
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "8bd075942312eed9f90e3e1c567d0e45f5bfd7301787e687a597198ba23017cd",
+        "candidate_wav_sha256": "0b3b4500c0c9b244ea37b5c1977345ec4838b05fb08964d7f3577beef9403ed4",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 9349104,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 119,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 121,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 139,
+        "text": "どうしたの？",
+        "source_sentence_index": 129,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          11091232,
+          11110032
+        ],
+        "candidate_range_samples": [
+          11090432,
+          11105472
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "f6018c0861d49c089717d9e78c6f40cb4a6b64c2e843e88cc13b40607f875c4d",
+        "candidate_wav_sha256": "a3234ab1462475b7c9fddf1a86e479eb6e2c1feb69c793dde5353248a52d23a6",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 11100272,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 138,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 140,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 150,
+        "text": "そんなことより",
+        "source_sentence_index": 140,
+        "start_char": 0,
+        "end_char": 7
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          11673984,
+          11686672
+        ],
+        "candidate_range_samples": [
+          11672384,
+          11692864
+        ],
+        "candidate_id": "candidate_001",
+        "candidate_pcm_sha256": "a7ac5b69ce546b1c3f0c695c4b615fa2c533f6087852b37772726b919d59983a",
+        "candidate_wav_sha256": "8c7893524cbd75873abe5cab04530332cb39efa9df6550501889c0f37890eb72",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 11686224,
+        "generator_flags": {
+          "adjacent_region_risk": true,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 149,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 151,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 156,
+        "text": "答えはこのように書きます",
+        "source_sentence_index": 146,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          12193376,
+          12221552
+        ],
+        "candidate_range_samples": [
+          12190496,
+          12219456
+        ],
+        "candidate_id": "candidate_001",
+        "candidate_pcm_sha256": "ec84573acafbd4ae2ee62ba125f5550c7f4eae26b98fdd4f118d7ae8ce03c638",
+        "candidate_wav_sha256": "4cd795016effa25a222805160498f598c223e4593fadf2b8bb06d3023383af63",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 12218416,
+        "generator_flags": {
+          "adjacent_region_risk": true,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 155,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 157,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 171,
+        "text": "そうでしたか？",
+        "source_sentence_index": 159,
+        "start_char": 0,
+        "end_char": 6
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          13719200,
+          13745520
+        ],
+        "candidate_range_samples": [
+          13715360,
+          13733920
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "a0546ec70442e2ef793164fac0ed61e76c6bfcb8f648d7d5abfd282517035a3d",
+        "candidate_wav_sha256": "389f7da91653a423d0107d0dcbc38d568dfb5c7dafecfa3f634a128501eef5a7",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 13730480,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 170,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 172,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 203,
+        "text": "女の人です",
+        "source_sentence_index": 189,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          16575792,
+          16594336
+        ],
+        "candidate_range_samples": [
+          16575472,
+          16592432
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "2bd95820f858e6e84d6d455e037050cc65be4b79e15c149e2da9242d60053be9",
+        "candidate_wav_sha256": "c3da4408d516a01dfae3fd5280fed9cdd924f670da277aab026d20dfc00f3fc9",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 16589952,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 202,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 204,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 232,
+        "text": "そうかな",
+        "source_sentence_index": 215,
+        "start_char": 0,
+        "end_char": 4
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          19839696,
+          19860912
+        ],
+        "candidate_range_samples": [
+          19838096,
+          19864176
+        ],
+        "candidate_id": "candidate_001",
+        "candidate_pcm_sha256": "153e5d645afc10dceff5ae56729617d22e2edc0fa7f34075ccde4a00061a5d49",
+        "candidate_wav_sha256": "7e579d2c3e472f0a7d182ff666cc6cd36e6f7846346139964ee0fb45983aa385",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 19845536,
+        "generator_flags": {
+          "adjacent_region_risk": true,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [
+          {
+            "index": 233,
+            "range_samples": [
+              19860912,
+              19911952
+            ]
+          }
+        ],
+        "neighbor_evidence": [
+          {
+            "index": 231,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 233,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": false,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 242,
+        "text": "今の会社です",
+        "source_sentence_index": 225,
+        "start_char": 0,
+        "end_char": 6
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          20745680,
+          20773760
+        ],
+        "candidate_range_samples": [
+          20753680,
+          20771760
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "f52995f1bdf27df6aea023b3bc9b609e82ffce8f2e9549756a433d2bb62abd5e",
+        "candidate_wav_sha256": "a4c5e2f7386a9959daa059254996ad18ffe8a11bbc01f03650718a8ba423a747",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 20769440,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 241,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 243,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 247,
+        "text": "私の最初の転職がそうでした",
+        "source_sentence_index": 229,
+        "start_char": 0,
+        "end_char": 13
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          21617456,
+          21653136
+        ],
+        "candidate_range_samples": [
+          21617536,
+          21653696
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "3423f048e5c74c52bc8e81a597fdc555d348d093aa6d38a51c3504cf0ac1f7db",
+        "candidate_wav_sha256": "68e5ece0693bea9920d3d769680fc9ca30ea49a0ee6368c00e6a54e1f4d119b3",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 21651056,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 246,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 248,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 252,
+        "text": "そういう理由もあるんですね",
+        "source_sentence_index": 233,
+        "start_char": 0,
+        "end_char": 13
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          21967232,
+          21990880
+        ],
+        "candidate_range_samples": [
+          21965472,
+          21996672
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "65f88b7ef73feeee9d2a255d8a1411dc14ec64261273a2be3dbe44d48e7549ae",
+        "candidate_wav_sha256": "8622fc63d05ae7867aa9687b0746694225cb69edb269a35c5c8263e9c1593825",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 21990352,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 251,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 253,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 281,
+        "text": "お茶を飲みながらゆっくりと買い物ができる",
+        "source_sentence_index": 257,
+        "start_char": 0,
+        "end_char": 20
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          25719552,
+          25764992
+        ],
+        "candidate_range_samples": [
+          25719552,
+          25764512
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "64865fe97d6f19ab54a8d2d8e5a204a6c33e1088f69d8df0f2fd88a265a76438",
+        "candidate_wav_sha256": "2655528e5da4e1be5f4508d7597024cee185050d7549fee9740efe50a069524f",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 25763152,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 280,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 282,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 292,
+        "text": "答えはこのように書きます",
+        "source_sentence_index": 267,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          26600752,
+          26636320
+        ],
+        "candidate_range_samples": [
+          26597736,
+          26634376
+        ],
+        "candidate_id": "candidate_001",
+        "candidate_pcm_sha256": "2eaa58f6775e8212d405c0ad118510cb0c52d68b76886bcbd064723f5d806b6c",
+        "candidate_wav_sha256": "54bdc72a0d9bb59e597f5a81c50452f6425bc37c6a74ad82e91b20560ba0b2d5",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 26633336,
+        "generator_flags": {
+          "adjacent_region_risk": true,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 291,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 293,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 337,
+        "text": "ラジオでタレントが話しています",
+        "source_sentence_index": 307,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          31011024,
+          31052320
+        ],
+        "candidate_range_samples": [
+          31010712,
+          31050552
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "ddf3e1cc6225516b1af493f37a9c97fc02ca42b6ca18e3261d18762a9bd6d0fd",
+        "candidate_wav_sha256": "d47c3069ded792a8ef89f957f32bd5d2df4d49197b9130b2edb73564eb9ee9e1",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 31047752,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 336,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 338,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+      "identity": {
+        "index": 375,
+        "text": "答えはこのように書きます",
+        "source_sentence_index": 343,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          34584752,
+          34613744
+        ],
+        "candidate_range_samples": [
+          34582032,
+          34611792
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "d1e339fdfa944ae670f28ed0b11c6f97a4110652b658bcbf7425e777df62faab",
+        "candidate_wav_sha256": "ccd99daebbbaf0a80d248f59be02f14a12ae79f5a78572647e7bcdcb3872777b",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 34610112,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 374,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 376,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "report_sha256": "eb2eb155f48129b1988552d04c1523bbd168eec79ad45f0bbaff245b1c93617a",
+      "identity": {
+        "index": 50,
+        "text": "確認してみて",
+        "source_sentence_index": 44,
+        "start_char": 0,
+        "end_char": 6
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          3761888,
+          3776608
+        ],
+        "candidate_range_samples": [
+          3761568,
+          3782528
+        ],
+        "candidate_id": "candidate_001",
+        "candidate_pcm_sha256": "2ab9194805ff09a583c573f1f5b3d1108bae2f4bb5ba0f53d42e17411fa46f34",
+        "candidate_wav_sha256": "af6ff8cffe239299b12dd95e3e2f58c12265fe7fa3f96f60712e7b68fbadb209",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 3772528,
+        "generator_flags": {
+          "adjacent_region_risk": true,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [
+          {
+            "index": 49,
+            "range_samples": [
+              3655056,
+              3761888
+            ]
+          },
+          {
+            "index": 51,
+            "range_samples": [
+              3780512,
+              3849632
+            ]
+          }
+        ],
+        "neighbor_evidence": [
+          {
+            "index": 49,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 51,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": true,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": false,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "report_sha256": "eb2eb155f48129b1988552d04c1523bbd168eec79ad45f0bbaff245b1c93617a",
+      "identity": {
+        "index": 167,
+        "text": "今年度から始める取り組みです",
+        "source_sentence_index": 148,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          15425680,
+          15460112
+        ],
+        "candidate_range_samples": [
+          15425456,
+          15458256
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "ed4f1bc1e268b3ace7362f465448b400691829eeb43323e4d3e2c34150fd4de3",
+        "candidate_wav_sha256": "537c78a8376ab29bdac60b3b7dad71f9ff536b02a2765ff7f0717b4793310e61",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 15455776,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 166,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 168,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "report_sha256": "eb2eb155f48129b1988552d04c1523bbd168eec79ad45f0bbaff245b1c93617a",
+      "identity": {
+        "index": 191,
+        "text": "一番",
+        "source_sentence_index": 170,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          18535568,
+          18545968
+        ],
+        "candidate_range_samples": [
+          18534928,
+          18544368
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "d5538716167448ee56acacd12cef9ac4b61042e88dc1918d0ea2ebbc6d36caea",
+        "candidate_wav_sha256": "af0199f9e20b9e1518741c5fd143af3085b1027498c5440f2f862cea600af6ea",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 18540128,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 190,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 192,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    },
+    {
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "report_sha256": "eb2eb155f48129b1988552d04c1523bbd168eec79ad45f0bbaff245b1c93617a",
+      "identity": {
+        "index": 206,
+        "text": "テレビで医者が話しています",
+        "source_sentence_index": 183,
+        "start_char": 0,
+        "end_char": 13
+      },
+      "text_relation": "TARGET_MATCH",
+      "automatic_action": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          20052064,
+          20092320
+        ],
+        "candidate_range_samples": [
+          20052032,
+          20090432
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "f9a9b6cd296cad71f9912c65eb45720486b76be7880a677ea5c4f13b7c8eac99",
+        "candidate_wav_sha256": "905821b4c79ddc7eaeb4d1334b0df05d10870d59a33e02338cfe0e8daded35cb",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 20087952,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 205,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 207,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "error": "ValueError: Model target/geometry/frozen algorithm drift"
+    }
+  ],
+  "automatic_action": "ABSTAIN"
+}

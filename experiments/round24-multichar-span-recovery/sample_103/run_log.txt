@@ -1,0 +1,87 @@
+/Users/vicky/.pyenv/versions/3.12.0/lib/python3.12/site-packages/transformers/configuration_utils.py:335: UserWarning: Passing `gradient_checkpointing` to a config initialization is deprecated and will be removed in v5 Transformers. Using `model.gradient_checkpointing_enable()` instead, or if you are using the `Trainer` API, pass `gradient_checkpointing=True` in your `TrainingArguments`.
+  warnings.warn(
+Round 24: Multi-Character Pronunciation Span Recovery - sample_103
+
+Task 1: Reading real 01 and 02 target Segment, Sentence and Word records...
+  Original 01 record: 247.470 ~ 247.830s
+  Original 02 record: 247.830 ~ 248.310s
+  Union: 247.470 ~ 248.310s
+
+Task 2: Expanding window by 500ms on each side...
+  Diagnostic window: 246.970 ~ 248.810s
+  Duration: 1.840s
+
+Decoding full audio from MP3...
+  Total samples: 40672536 (2542.034s)
+  Diagnostic window samples: 29440 (1.840s)
+
+Loading CTC model...
+Running CTC forward pass...
+  CTC frames: 91
+  Frame duration: 20.220ms
+
+Task 3: Multi-character ordered alignment...
+  Target text: ありがとうございます
+  Target length: 10 characters
+  [0] 'あ' -> token ID 22
+  [1] 'り' -> token ID 88
+  [2] 'が' -> token ID 28
+  [3] 'と' -> token ID 55
+  [4] 'う' -> token ID 24
+  [5] 'ご' -> token ID 36
+  [6] 'ざ' -> token ID 38
+  [7] 'い' -> token ID 23
+  [8] 'ま' -> token ID 76
+  [9] 'す' -> token ID 41
+
+Performing CTC constrained alignment...
+  SUCCESS: Target characters found in CTC path
+
+  Aligned characters:
+    'あ': frame 19, time 247.354s, prob 0.998337
+    'り': frame 26, time 247.496s, prob 0.997232
+    'が': frame 31, time 247.597s, prob 0.954756
+    'と': frame 38, time 247.738s, prob 0.999824
+    'う': frame 42, time 247.819s, prob 0.999976
+    'ご': frame 45, time 247.880s, prob 0.999991
+    'ざ': frame 52, time 248.021s, prob 0.999905
+    'い': frame 56, time 248.102s, prob 0.746617
+    'ま': frame 61, time 248.203s, prob 1.000000
+    'す': frame 66, time 248.305s, prob 0.999999
+
+  Path statistics:
+    Mean probability: 0.969664
+    Min probability: 0.746617
+    Max probability: 1.000000
+
+Task 4: Multi-acoustic activity region diagnosis...
+Computing RMS envelope...
+  RMS frames: 183
+  RMS range: 0.000000 ~ 0.426217
+
+  Extracting regions at 1% threshold (0.004262)...
+    Found 2 regions
+      Region 0: 247.340 ~ 248.400s (1060ms), anchors=10
+      Region 1: 248.470 ~ 248.750s (280ms), anchors=0
+
+  Extracting regions at 3% threshold (0.012787)...
+    Found 2 regions
+      Region 0: 247.340 ~ 247.730s (390ms), anchors=3
+      Region 1: 247.730 ~ 248.370s (640ms), anchors=7
+
+  Extracting regions at 5% threshold (0.021311)...
+    Found 2 regions
+      Region 0: 247.340 ~ 247.710s (370ms), anchors=3
+      Region 1: 247.740 ~ 248.340s (600ms), anchors=6
+
+Task 5: Generating contrast and candidate WAV files...
+  baseline_01_left.wav: 5760 frames, SHA256: 0578b12aac32ffcb...
+  baseline_01_union.wav: 13440 frames, SHA256: 3eab51449a29177e...
+  context.wav: 77440 frames, SHA256: b879a1133b5e3348...
+  candidate_1pct.wav: 247.340 ~ 248.400s (16960 frames), SHA256: e3baea11e7804237...
+  candidate_3pct.wav: 247.340 ~ 248.370s (16480 frames), SHA256: 6793884e83ac14ab...
+  candidate_5pct.wav: 247.340 ~ 248.340s (16000 frames), SHA256: 4d111e8064a4fa91...
+
+Writing results...
+
+Results saved to experiments/round24-multichar-span-recovery/sample_103/

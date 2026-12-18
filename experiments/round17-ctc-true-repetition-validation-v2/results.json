@@ -1,0 +1,167 @@
+{
+  "round": "17-v2",
+  "created_at": "2026-12-13T23:14:27.091976",
+  "purpose": "CTC validation on true repetition negative control (Candidate 2, with IT transformation)",
+  "based_on": "Round 17 - Candidate 2 refused scoring due to OOV characters I, T",
+  "method": {
+    "model": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+    "scoring": "torch.nn.functional.ctc_loss with reduction='none', zero_infinity=False",
+    "hypothesis_generation": "Reused from Round 15 V3: find_duplicate_prefix + generate_hypotheses",
+    "it_transformation": "Consistent replacement: 'IT' -> 'アイティー' (vocabulary-supported)",
+    "audio_coverage": "Fixed window from Round 17: 803.186-807.880s",
+    "emission": "Single forward pass per sample, shared by all hypotheses"
+  },
+  "samples": [
+    {
+      "sample_id": "candidate_2",
+      "recording": "2015年07月N2听力",
+      "stable_id": "2015年07月N2听力_04_408ca6807638c93d_107_108",
+      "stable_id_method": "SHA256 of stage 04 source file (first 16 chars)",
+      "stage_04": {
+        "source_file": "output/jlpt-n2/.work/20261113_105032_585579/2015年07月N2听力/04_homophone_resolution.json",
+        "source_sha256": "408ca6807638c93d0378585fc74e613777adb047dd09d3deab32a5c2f0fb845e",
+        "left": {
+          "position": 107,
+          "text": "吉田さん",
+          "time_range": [
+            803.186,
+            803.617
+          ]
+        },
+        "right": {
+          "position": 108,
+          "text": "吉田さんって前はIT企業に勤めてたんでしょ",
+          "time_range": [
+            804.542,
+            807.88
+          ]
+        }
+      },
+      "audio_window": {
+        "start_seconds": 803.186,
+        "end_seconds": 807.88,
+        "duration_seconds": 4.69399999999996,
+        "sample_start": 12850976,
+        "sample_end_exclusive": 12926080,
+        "samples": 75104,
+        "sha256": "ce8ca55822be822fc893fe3bbdbfc7653bbd362bc9c82b9738bd50a694b932c3",
+        "note": "Fixed window from Round 17, covers both sentences per stage 04 timing"
+      },
+      "emission": {
+        "shape": [
+          234,
+          2341
+        ],
+        "sha256": "3c4bd1fbaa000eec83f5ed71baba441b710573199c88be9b7c75467e2401422d",
+        "note": "Single forward pass, shared by all hypothesis variants"
+      },
+      "it_transformation": {
+        "method": "Consistent replacement: 'IT' -> 'アイティー'",
+        "vocabulary_check": {
+          "lowercase_it": {
+            "i": "NOT_IN_VOCAB",
+            "t": "NOT_IN_VOCAB"
+          },
+          "katakana_ai_te_e_e": {
+            "ア": "IN_VOCAB",
+            "イ": "IN_VOCAB",
+            "テ": "IN_VOCAB",
+            "ィ": "IN_VOCAB",
+            "ー": "IN_VOCAB"
+          }
+        },
+        "supported_representations": [
+          "アイティー"
+        ],
+        "unsupported_representations": [
+          "it"
+        ],
+        "applied_to_both_hypotheses": true,
+        "original_subtitles_unchanged": true
+      },
+      "hypotheses": {
+        "duplicate_prefix": "吉田さん",
+        "h1_text_original": "吉田さんって前はIT企業に勤めてたんでしょ",
+        "h2_text_original": "吉田さん吉田さんって前はIT企業に勤めてたんでしょ",
+        "h1_text_transformed": "吉田さんって前はアイティー企業に勤めてたんでしょ",
+        "h2_text_transformed": "吉田さん吉田さんって前はアイティー企業に勤めてたんでしょ",
+        "h1_token_ids": [
+          460,
+          1434,
+          37,
+          94,
+          50,
+          53,
+          370,
+          62,
+          96,
+          98,
+          129,
+          97,
+          174,
+          234,
+          1171,
+          58,
+          398,
+          79,
+          53,
+          47,
+          94,
+          54,
+          39,
+          85
+        ],
+        "h2_token_ids": [
+          460,
+          1434,
+          37,
+          94,
+          460,
+          1434,
+          37,
+          94,
+          50,
+          53,
+          370,
+          62,
+          96,
+          98,
+          129,
+          97,
+          174,
+          234,
+          1171,
+          58,
+          398,
+          79,
+          53,
+          47,
+          94,
+          54,
+          39,
+          85
+        ],
+        "h1_token_count": 24,
+        "h2_token_count": 28,
+        "h1_log_probability": -143.73828125,
+        "h2_log_probability": -126.051513671875,
+        "delta_h1_minus_h2": -17.686767578125,
+        "winner": "H2",
+        "matches_human_expectation": true
+      },
+      "human_annotation": {
+        "repeat_target": "吉田さん",
+        "actually_pronounced_twice": true,
+        "same_speaker": true,
+        "both_sentences_complete": true,
+        "correct_expected": "H2"
+      },
+      "notes": [
+        "Stage 04 audio window coverage not independently confirmed",
+        "IT transformed to アイティー for CTC scoring only, original subtitles unchanged",
+        "Single emission shared by all text representations",
+        "Lowercase 'it' not supported by model vocabulary"
+      ]
+    }
+  ]
+}

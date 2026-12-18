@@ -1,0 +1,70 @@
+{
+  "週末の旅行｜バスが遅れて……": {
+    "found": true,
+    "match_count": 1,
+    "status": "merge",
+    "frozen": true,
+    "matches": [
+      {
+        "recording": "2025年12月N2听力",
+        "left_position": 245,
+        "right_position": 246,
+        "gap_seconds": 0.6839999999999691,
+        "merge_score": 0,
+        "veto_conditions": [],
+        "manual_annotation_status": "merge|frozen=True"
+      }
+    ]
+  },
+  "林さん｜担当してるゲームの開発": {
+    "found": true,
+    "match_count": 1,
+    "status": "merge",
+    "frozen": true,
+    "matches": [
+      {
+        "recording": "2025年12月N2听力",
+        "left_position": 254,
+        "right_position": 255,
+        "gap_seconds": 0.7229999999999563,
+        "merge_score": 0,
+        "veto_conditions": [],
+        "manual_annotation_status": "merge|frozen=True"
+      }
+    ]
+  },
+  "担当してるゲームの開発｜スケジュール通り進んでいますか": {
+    "found": true,
+    "match_count": 1,
+    "status": "merge",
+    "frozen": false,
+    "matches": [
+      {
+        "recording": "2025年12月N2听力",
+        "left_position": 255,
+        "right_position": 256,
+        "gap_seconds": 0.8279999999999745,
+        "merge_score": 0,
+        "veto_conditions": [],
+        "manual_annotation_status": "merge|frozen=False"
+      }
+    ]
+  },
+  "小野さん小野さんの卒業論文の締め切り｜来週って言ってたよねなんとかなりそう": {
+    "found": true,
+    "match_count": 1,
+    "status": "conditional_merge",
+    "frozen": true,
+    "matches": [
+      {
+        "recording": "2025年12月N2听力",
+        "left_position": 264,
+        "right_position": 265,
+        "gap_seconds": 0.6639999999999873,
+        "merge_score": 0,
+        "veto_conditions": [],
+        "manual_annotation_status": "conditional_merge|frozen=True"
+      }
+    ]
+  }
+}

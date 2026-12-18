@@ -1,0 +1,4005 @@
+{
+  "schema": "round30b-independent-holdout-v1",
+  "scope": "Label-blind Observer replay + actual original/candidate and adjacent cue measurements",
+  "frozen_rule_sha256": "69e9abf476154bd9a673a0d215a148b8bd7ced3398999a3078aa3881bae16b7a",
+  "code_sha256": {
+    "observer": "c13b08231a9d3307b4a6bdf2c5397bbaa155be6e903144d55e2417e6e83bf05f",
+    "pcm_reader": "6207df7b72dc648a85acd2a2d84d41bd4ce88e2ffce6b9e0025b7a8f2378bc1a",
+    "aligner": "b26d33bcd12c1eeccd1738eb87526656d8e2a4fc462cdc8bf489989257a7bba8",
+    "feature_module": "52fb8ecd21f7be11dd252c61ee7722249177818460c7c30616ecf05949063792"
+  },
+  "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+  "official_sha256": "2242e6e28a622a39dc3b7356dd2b74595c55165cd8afa9c70c7d863cea681054",
+  "source_path": "input/source/2019年07月N2听力.mp3",
+  "official_path": "output/jlpt-n2/2019年07月N2听力.json",
+  "report_path": "/Users/vicky/code/language/jp-learning-platform/reports/round30b_holdout/run-eaj_hfl6/acoustic-shadow-report.json",
+  "report_sha256": "5f8cbfe0efe4bb917e2ceeb1d95bf4d230a5ffdad53636173c87203ad140ef00",
+  "projection": {
+    "segment_count": 351,
+    "sentence_count": 422,
+    "word_count": 8354,
+    "subtitle_count": 457,
+    "subtitles_with_source_ranges": 457,
+    "projection_scope": "Observer-relevant fields only; no learning-word or pipeline-cache reconstruction"
+  },
+  "model_load_count": 1,
+  "pcm_decode_count": 1,
+  "total_subtitles": 457,
+  "raw_target_match_count": 19,
+  "pair_measurement_counts": {
+    "MEASURED": 19
+  },
+  "hypothesis_counts": {
+    "ABSTAIN": 19
+  },
+  "all_results_automatic_action": "ABSTAIN",
+  "records": [
+    {
+      "identity": {
+        "index": 4,
+        "text": "天気がいいから散歩しましょう。",
+        "source_sentence_index": 3,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          360976,
+          400176
+        ],
+        "candidate_range_samples": [
+          361056,
+          398816
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "ccad99381b981f90831106c02a3ffa8f4c1d0e263d5ae622f7cd5d38cc118a89",
+        "candidate_wav_sha256": "db98e17359f593f563d17bfeec2f843fd145c229f8e80bd8c469d6691f3f49bd",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 397296,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 3,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 5,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            360976,
+            400176
+          ],
+          "pcm_sha256": "d42b840f703413821f9812d599e7f1f24a0606c788bc69599bb871d5a4424fd5",
+          "observer_wav_sha256": "702ecd4f1a209813d2c7956f8e7e5459787758ac58d1b62e569da64fccb653c9",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              593,
+              1222,
+              28,
+              23,
+              23,
+              27,
+              87,
+              1029,
+              1201,
+              39,
+              76,
+              39,
+              85,
+              24,
+              4
+            ],
+            "greedy_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う",
+              "|"
+            ],
+            "target_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う"
+            ],
+            "aliases": [
+              "天気がいいから散歩しましょう"
+            ],
+            "clean": "天気がいいから散歩しましょう"
+          },
+          "scores": {
+            "logp_blank": -252.33433532714844,
+            "logp_target": -11.816652297973633,
+            "logp_double_target": -358.2265625
+          },
+          "expected_crop_frames_from_geometry": 122,
+          "target_logp_per_expected_frame": -0.09685780572109536,
+          "target_minus_blank_per_expected_frame": 1.9714564182719245,
+          "target_minus_double_per_expected_frame": 2.8394254934592325,
+          "head_rms_80": 0.0001892979814441596,
+          "tail_rms_80": 9.851482845618354e-05
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            361056,
+            398816
+          ],
+          "pcm_sha256": "ccad99381b981f90831106c02a3ffa8f4c1d0e263d5ae622f7cd5d38cc118a89",
+          "observer_wav_sha256": "db98e17359f593f563d17bfeec2f843fd145c229f8e80bd8c469d6691f3f49bd",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              593,
+              1222,
+              28,
+              23,
+              23,
+              27,
+              87,
+              1029,
+              1201,
+              39,
+              76,
+              39,
+              85,
+              24,
+              4
+            ],
+            "greedy_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う",
+              "|"
+            ],
+            "target_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う"
+            ],
+            "aliases": [
+              "天気がいいから散歩しましょう"
+            ],
+            "clean": "天気がいいから散歩しましょう"
+          },
+          "scores": {
+            "logp_blank": -239.33047485351562,
+            "logp_target": -9.645543098449707,
+            "logp_double_target": -354.8697204589844
+          },
+          "expected_crop_frames_from_geometry": 117,
+          "target_logp_per_expected_frame": -0.08244053930298895,
+          "target_minus_blank_per_expected_frame": 1.9631190748296232,
+          "target_minus_double_per_expected_frame": 2.9506339945344844,
+          "head_rms_80": 0.0003235742423704915,
+          "tail_rms_80": 0.0027262659131402785
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            3120,
+            44880
+          ],
+          "rms": 0.27257141078681857
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 6,
+        "text": "天気がいいから散歩しましょう",
+        "source_sentence_index": 5,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          470912,
+          511072
+        ],
+        "candidate_range_samples": [
+          470832,
+          510672
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "40652897fa7929a3de7a3be72ac42bcfd048f4395fd74be7d7cc7f6fd42a90f8",
+        "candidate_wav_sha256": "5540466a7c915cffdf45a7ea7d4b908d61480a58be0072cfa51eb1a7f117db78",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 508352,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 5,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 7,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            470912,
+            511072
+          ],
+          "pcm_sha256": "48ed75ca8021e94699a4da26456d272a26d983a9c7f3247b197434438beb6d8d",
+          "observer_wav_sha256": "0b22b9747fd7671529ab6b27a425908f0ae17ae1431f09f0d8cd6696721657fb",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              593,
+              1222,
+              28,
+              1774,
+              23,
+              27,
+              87,
+              1029,
+              1201,
+              39,
+              76,
+              39,
+              85,
+              24,
+              4
+            ],
+            "greedy_tokens": [
+              "天",
+              "気",
+              "が",
+              "良",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う",
+              "|"
+            ],
+            "target_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う"
+            ],
+            "aliases": [
+              "天気がいいから散歩しましょう"
+            ],
+            "clean": "天気が良いから散歩しましょう"
+          },
+          "scores": {
+            "logp_blank": -242.1450958251953,
+            "logp_target": -12.363506317138672,
+            "logp_double_target": -343.5128479003906
+          },
+          "expected_crop_frames_from_geometry": 125,
+          "target_logp_per_expected_frame": -0.09890805053710937,
+          "target_minus_blank_per_expected_frame": 1.838252716064453,
+          "target_minus_double_per_expected_frame": 2.6491947326660155,
+          "head_rms_80": 0.00024396273034421815,
+          "tail_rms_80": 0.0011598643107063927
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            470832,
+            510672
+          ],
+          "pcm_sha256": "40652897fa7929a3de7a3be72ac42bcfd048f4395fd74be7d7cc7f6fd42a90f8",
+          "observer_wav_sha256": "5540466a7c915cffdf45a7ea7d4b908d61480a58be0072cfa51eb1a7f117db78",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              593,
+              1222,
+              28,
+              23,
+              23,
+              27,
+              87,
+              1029,
+              1201,
+              39,
+              76,
+              39,
+              85,
+              24,
+              4
+            ],
+            "greedy_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う",
+              "|"
+            ],
+            "target_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う"
+            ],
+            "aliases": [
+              "天気がいいから散歩しましょう"
+            ],
+            "clean": "天気がいいから散歩しましょう"
+          },
+          "scores": {
+            "logp_blank": -234.18804931640625,
+            "logp_target": -9.948911666870117,
+            "logp_double_target": -341.9739074707031
+          },
+          "expected_crop_frames_from_geometry": 124,
+          "target_logp_per_expected_frame": -0.08023315860379127,
+          "target_minus_blank_per_expected_frame": 1.8083801423349688,
+          "target_minus_double_per_expected_frame": 2.677620933901879,
+          "head_rms_80": 9.892905326304988e-05,
+          "tail_rms_80": 0.0020149284663300527
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            2560,
+            45360
+          ],
+          "rms": 0.24930119828324773
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": true,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 7,
+        "text": "天気がいいから散歩しましょう",
+        "source_sentence_index": 6,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          527408,
+          570560
+        ],
+        "candidate_range_samples": [
+          527224,
+          568344
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "450d2eeaf7136ba5c97b71367b5102e84efecd80f2c8ad65bef910309ddc3153",
+        "candidate_wav_sha256": "56c2b9dca780a47391216baa72fc262afb3ecb8a81716a57a821bc9c76ddcf6b",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 566344,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 6,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 8,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            527408,
+            570560
+          ],
+          "pcm_sha256": "c4a6270a628c644c562b632e196d4541086e449b05901221ce5cce7dd9b7350e",
+          "observer_wav_sha256": "16e0db59f1981c6e5460f1ca28a3cddd48105fd632e7de1d3726feed06e4b0d0",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              593,
+              1222,
+              28,
+              23,
+              23,
+              27,
+              87,
+              1029,
+              1201,
+              39,
+              76,
+              39,
+              85,
+              24,
+              4
+            ],
+            "greedy_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う",
+              "|"
+            ],
+            "target_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う"
+            ],
+            "aliases": [
+              "天気がいいから散歩しましょう"
+            ],
+            "clean": "天気がいいから散歩しましょう"
+          },
+          "scores": {
+            "logp_blank": -257.1588134765625,
+            "logp_target": -12.44421100616455,
+            "logp_double_target": -380.8161315917969
+          },
+          "expected_crop_frames_from_geometry": 134,
+          "target_logp_per_expected_frame": -0.09286724631466083,
+          "target_minus_blank_per_expected_frame": 1.826228376644761,
+          "target_minus_double_per_expected_frame": 2.7490441834748682,
+          "head_rms_80": 0.0016121886827128093,
+          "tail_rms_80": 4.5968659696264634e-05
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            527224,
+            568344
+          ],
+          "pcm_sha256": "450d2eeaf7136ba5c97b71367b5102e84efecd80f2c8ad65bef910309ddc3153",
+          "observer_wav_sha256": "56c2b9dca780a47391216baa72fc262afb3ecb8a81716a57a821bc9c76ddcf6b",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              593,
+              1222,
+              28,
+              23,
+              23,
+              27,
+              87,
+              1029,
+              1201,
+              39,
+              76,
+              39,
+              85,
+              24,
+              4
+            ],
+            "greedy_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う",
+              "|"
+            ],
+            "target_tokens": [
+              "天",
+              "気",
+              "が",
+              "い",
+              "い",
+              "か",
+              "ら",
+              "散",
+              "歩",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う"
+            ],
+            "aliases": [
+              "天気がいいから散歩しましょう"
+            ],
+            "clean": "天気がいいから散歩しましょう"
+          },
+          "scores": {
+            "logp_blank": -234.50369262695312,
+            "logp_target": -10.932698249816895,
+            "logp_double_target": -375.37799072265625
+          },
+          "expected_crop_frames_from_geometry": 128,
+          "target_logp_per_expected_frame": -0.08541170507669449,
+          "target_minus_blank_per_expected_frame": 1.7466483935713768,
+          "target_minus_double_per_expected_frame": 2.8472288474440575,
+          "head_rms_80": 0.00016743365196995218,
+          "tail_rms_80": 0.005888700137908656
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            960,
+            46856
+          ],
+          "rms": 0.20327026904225276
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 15,
+        "text": "いつでもいいです",
+        "source_sentence_index": 14,
+        "start_char": 0,
+        "end_char": 8
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          1199504,
+          1219184
+        ],
+        "candidate_range_samples": [
+          1199184,
+          1217264
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "ee864c7f17da31d59453600d06d6db477cf6fe9ddd6dd95f84240f105d53b364",
+        "candidate_wav_sha256": "77c3e87b27a14158733925fd16e062e5af7ccfb6321c1933bfb7e192322f4ed7",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 1215264,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 14,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 16,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            1199504,
+            1219184
+          ],
+          "pcm_sha256": "0d58dadbbf21342215df2480fc458deb5838cef8247dc566b9a1c23a23ab7b1d",
+          "observer_wav_sha256": "40078ccc944347f8bee9b8932de9e94385acee648b149587bdc333229bc8a778",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              23,
+              51,
+              54,
+              80,
+              23,
+              23,
+              54,
+              41,
+              4
+            ],
+            "greedy_tokens": [
+              "い",
+              "つ",
+              "で",
+              "も",
+              "い",
+              "い",
+              "で",
+              "す",
+              "|"
+            ],
+            "target_tokens": [
+              "い",
+              "つ",
+              "で",
+              "も",
+              "い",
+              "い",
+              "で",
+              "す"
+            ],
+            "aliases": [
+              "いつでもいいです"
+            ],
+            "clean": "いつでもいいです"
+          },
+          "scores": {
+            "logp_blank": -103.37495422363281,
+            "logp_target": -11.073533058166504,
+            "logp_double_target": -163.12498474121094
+          },
+          "expected_crop_frames_from_geometry": 61,
+          "target_logp_per_expected_frame": -0.1815333288224017,
+          "target_minus_blank_per_expected_frame": 1.5131380518928903,
+          "target_minus_double_per_expected_frame": 2.492646748902368,
+          "head_rms_80": 0.02221007487139576,
+          "tail_rms_80": 0.0005290729654460312
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            1199184,
+            1217264
+          ],
+          "pcm_sha256": "ee864c7f17da31d59453600d06d6db477cf6fe9ddd6dd95f84240f105d53b364",
+          "observer_wav_sha256": "77c3e87b27a14158733925fd16e062e5af7ccfb6321c1933bfb7e192322f4ed7",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              23,
+              51,
+              54,
+              80,
+              23,
+              23,
+              54,
+              41,
+              4
+            ],
+            "greedy_tokens": [
+              "い",
+              "つ",
+              "で",
+              "も",
+              "い",
+              "い",
+              "で",
+              "す",
+              "|"
+            ],
+            "target_tokens": [
+              "い",
+              "つ",
+              "で",
+              "も",
+              "い",
+              "い",
+              "で",
+              "す"
+            ],
+            "aliases": [
+              "いつでもいいです"
+            ],
+            "clean": "いつでもいいです"
+          },
+          "scores": {
+            "logp_blank": -105.50357055664062,
+            "logp_target": -9.906944274902344,
+            "logp_double_target": -161.8822479248047
+          },
+          "expected_crop_frames_from_geometry": 56,
+          "target_logp_per_expected_frame": -0.1769097191946847,
+          "target_minus_blank_per_expected_frame": 1.7070826121738978,
+          "target_minus_double_per_expected_frame": 2.7138447080339705,
+          "head_rms_80": 0.00013863298147688086,
+          "tail_rms_80": 0.0054290611049126105
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            6400,
+            28960
+          ],
+          "rms": 0.21587758116258052
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 20,
+        "text": "一番",
+        "source_sentence_index": 19,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          1892176,
+          1922720
+        ],
+        "candidate_range_samples": [
+          1891696,
+          1901296
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "7d0de582ccc01f21d9fc4292100c5f13de86c4d0edd4f4ea46c156bebbb97d54",
+        "candidate_wav_sha256": "dbf61603346cdeb5178b15908375ddb463f8558fdbe03c9b62de6c6c58646f67",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 1896736,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 19,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 21,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            1892176,
+            1922720
+          ],
+          "pcm_sha256": "e69e918dd1ac0bd8624edc0d5da879c756f8aff9de2f65ff9f2ac076f57421db",
+          "observer_wav_sha256": "b632e22f209cd510a47cfbed971912b627518664ee2d808b96168441a3ce4286",
+          "ctc_status": "OK",
+          "relation": "EXTRA_TEXT_HINT",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              26,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "お",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番お"
+          },
+          "scores": {
+            "logp_blank": -33.053672790527344,
+            "logp_target": -11.017731666564941,
+            "logp_double_target": -31.428546905517578
+          },
+          "expected_crop_frames_from_geometry": 95,
+          "target_logp_per_expected_frame": -0.11597612280594675,
+          "target_minus_blank_per_expected_frame": 0.23195727498907792,
+          "target_minus_double_per_expected_frame": 0.21485068672581722,
+          "head_rms_80": 0.16128112449038998,
+          "tail_rms_80": 0.5852900501752438
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            1891696,
+            1901296
+          ],
+          "pcm_sha256": "7d0de582ccc01f21d9fc4292100c5f13de86c4d0edd4f4ea46c156bebbb97d54",
+          "observer_wav_sha256": "dbf61603346cdeb5178b15908375ddb463f8558fdbe03c9b62de6c6c58646f67",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番"
+          },
+          "scores": {
+            "logp_blank": -33.74202346801758,
+            "logp_target": -7.4991350173950195,
+            "logp_double_target": -49.42568588256836
+          },
+          "expected_crop_frames_from_geometry": 29,
+          "target_logp_per_expected_frame": -0.2585908626687938,
+          "target_minus_blank_per_expected_frame": 0.904927187952502,
+          "target_minus_double_per_expected_frame": 1.4457431332818393,
+          "head_rms_80": 5.7728401325479224e-05,
+          "tail_rms_80": 0.00027585076272766164
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            6240,
+            39824
+          ],
+          "rms": 0.2507562655416985
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": true,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": true,
+        "candidate_target_logp_per_frame_higher": false
+      }
+    },
+    {
+      "identity": {
+        "index": 80,
+        "text": "女の学生は明日の朝",
+        "source_sentence_index": 76,
+        "start_char": 0,
+        "end_char": 9
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          7355120,
+          7394320
+        ],
+        "candidate_range_samples": [
+          7354720,
+          7393920
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "55656e90d6f50e9bcf20d8572e565ccba2c52f0435b802fd754fa3888bebefbe",
+        "candidate_wav_sha256": "afe5c2af624c577d20084b4282222e0560a1e863c58e4561425ab7fb464dd81c",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 7392080,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [
+          {
+            "index": 79,
+            "range_samples": [
+              7250256,
+              7355120
+            ]
+          }
+        ],
+        "neighbor_evidence": [
+          {
+            "index": 79,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 81,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": false,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            7355120,
+            7394320
+          ],
+          "pcm_sha256": "10bd34aa5021eeb5e01c32ebb53f38506cf22789d568ae1f5a991c2e8831a25c",
+          "observer_wav_sha256": "66f4ed6ea1ff7601de20efb84982fbf521e5f0190cd52e627ae526af2220e37b",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              607,
+              61,
+              646,
+              1430,
+              62,
+              1064,
+              1054,
+              61,
+              1105,
+              4
+            ],
+            "greedy_tokens": [
+              "女",
+              "の",
+              "学",
+              "生",
+              "は",
+              "明",
+              "日",
+              "の",
+              "朝",
+              "|"
+            ],
+            "target_tokens": [
+              "女",
+              "の",
+              "学",
+              "生",
+              "は",
+              "明",
+              "日",
+              "の",
+              "朝"
+            ],
+            "aliases": [
+              "女の学生は明日の朝"
+            ],
+            "clean": "女の学生は明日の朝"
+          },
+          "scores": {
+            "logp_blank": -132.97486877441406,
+            "logp_target": -12.089447021484375,
+            "logp_double_target": -192.31259155273438
+          },
+          "expected_crop_frames_from_geometry": 122,
+          "target_logp_per_expected_frame": -0.0990938280449539,
+          "target_minus_blank_per_expected_frame": 0.9908641127289318,
+          "target_minus_double_per_expected_frame": 1.4772388896004098,
+          "head_rms_80": 0.16971118529177306,
+          "tail_rms_80": 0.000249861094409985
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            7354720,
+            7393920
+          ],
+          "pcm_sha256": "55656e90d6f50e9bcf20d8572e565ccba2c52f0435b802fd754fa3888bebefbe",
+          "observer_wav_sha256": "afe5c2af624c577d20084b4282222e0560a1e863c58e4561425ab7fb464dd81c",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              607,
+              61,
+              646,
+              1430,
+              62,
+              1064,
+              1054,
+              61,
+              1105,
+              4
+            ],
+            "greedy_tokens": [
+              "女",
+              "の",
+              "学",
+              "生",
+              "は",
+              "明",
+              "日",
+              "の",
+              "朝",
+              "|"
+            ],
+            "target_tokens": [
+              "女",
+              "の",
+              "学",
+              "生",
+              "は",
+              "明",
+              "日",
+              "の",
+              "朝"
+            ],
+            "aliases": [
+              "女の学生は明日の朝"
+            ],
+            "clean": "女の学生は明日の朝"
+          },
+          "scores": {
+            "logp_blank": -137.4051971435547,
+            "logp_target": -11.427363395690918,
+            "logp_double_target": -191.19151306152344
+          },
+          "expected_crop_frames_from_geometry": 122,
+          "target_logp_per_expected_frame": -0.09366691307943376,
+          "target_minus_blank_per_expected_frame": 1.032605194654621,
+          "target_minus_double_per_expected_frame": 1.4734766366051846,
+          "head_rms_80": 0.000543842101835803,
+          "tail_rms_80": 0.000914264837276034
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            2720,
+            44880
+          ],
+          "rms": 0.3075133284581933
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 81,
+        "text": "まず何をしなければなりませんか？",
+        "source_sentence_index": 77,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          7403888,
+          7446368
+        ],
+        "candidate_range_samples": [
+          7403848,
+          7444488
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "e472c5bde2630db38b7cb3f80d72a4287234d2d3967b9b05f13a6e302002239e",
+        "candidate_wav_sha256": "3c8bc465d2d41d0956f77fa26d2498ba10ab42fab7244328478bf861291a7810",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 7441848,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 80,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 82,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            7403888,
+            7446368
+          ],
+          "pcm_sha256": "17f9329cb4fe9ed3fc4032913424c34e4d6e997b4102c4872ebd485a33073867",
+          "observer_wav_sha256": "6fd2f4fc70a2858cc00625ef4d2b960c45f87970985df475937c91f88f764f17",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              76,
+              42,
+              252,
+              93,
+              39,
+              57,
+              33,
+              90,
+              63,
+              57,
+              88,
+              76,
+              43,
+              94,
+              27,
+              4
+            ],
+            "greedy_tokens": [
+              "ま",
+              "ず",
+              "何",
+              "を",
+              "し",
+              "な",
+              "け",
+              "れ",
+              "ば",
+              "な",
+              "り",
+              "ま",
+              "せ",
+              "ん",
+              "か",
+              "|"
+            ],
+            "target_tokens": [
+              "ま",
+              "ず",
+              "何",
+              "を",
+              "し",
+              "な",
+              "け",
+              "れ",
+              "ば",
+              "な",
+              "り",
+              "ま",
+              "せ",
+              "ん",
+              "か"
+            ],
+            "aliases": [
+              "まず何をしなければなりませんか"
+            ],
+            "clean": "まず何をしなければなりませんか"
+          },
+          "scores": {
+            "logp_blank": -281.9628601074219,
+            "logp_target": -13.283492088317871,
+            "logp_double_target": -389.2030944824219
+          },
+          "expected_crop_frames_from_geometry": 132,
+          "target_logp_per_expected_frame": -0.10063251582058994,
+          "target_minus_blank_per_expected_frame": 2.035449757720485,
+          "target_minus_double_per_expected_frame": 2.847875775712909,
+          "head_rms_80": 0.00123530542693628,
+          "tail_rms_80": 0.0
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            7403848,
+            7444488
+          ],
+          "pcm_sha256": "e472c5bde2630db38b7cb3f80d72a4287234d2d3967b9b05f13a6e302002239e",
+          "observer_wav_sha256": "3c8bc465d2d41d0956f77fa26d2498ba10ab42fab7244328478bf861291a7810",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              76,
+              42,
+              252,
+              93,
+              39,
+              57,
+              33,
+              90,
+              63,
+              57,
+              88,
+              76,
+              43,
+              94,
+              27,
+              4
+            ],
+            "greedy_tokens": [
+              "ま",
+              "ず",
+              "何",
+              "を",
+              "し",
+              "な",
+              "け",
+              "れ",
+              "ば",
+              "な",
+              "り",
+              "ま",
+              "せ",
+              "ん",
+              "か",
+              "|"
+            ],
+            "target_tokens": [
+              "ま",
+              "ず",
+              "何",
+              "を",
+              "し",
+              "な",
+              "け",
+              "れ",
+              "ば",
+              "な",
+              "り",
+              "ま",
+              "せ",
+              "ん",
+              "か"
+            ],
+            "aliases": [
+              "まず何をしなければなりませんか"
+            ],
+            "clean": "まず何をしなければなりませんか"
+          },
+          "scores": {
+            "logp_blank": -275.66900634765625,
+            "logp_target": -12.451912879943848,
+            "logp_double_target": -369.89801025390625
+          },
+          "expected_crop_frames_from_geometry": 126,
+          "target_logp_per_expected_frame": -0.09882470539637975,
+          "target_minus_blank_per_expected_frame": 2.089024551331051,
+          "target_minus_double_per_expected_frame": 2.8368737886822415,
+          "head_rms_80": 0.0009219713421540828,
+          "tail_rms_80": 0.002098074708669279
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            1440,
+            46520
+          ],
+          "rms": 0.2827717159575344
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 86,
+        "text": "すみません",
+        "source_sentence_index": 82,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          7662432,
+          7677904
+        ],
+        "candidate_range_samples": [
+          7660992,
+          7672672
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "a22033e1d2a289c2b27bcc693e0629b3c50413f4b16d11a8d69bc0d0620cefeb",
+        "candidate_wav_sha256": "80566e92b114fffc334cf5c8abbfa15bf1739eba6aa265087fafdf45c5474379",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 7670512,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 85,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 87,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            7662432,
+            7677904
+          ],
+          "pcm_sha256": "797a0b05b9012c5e48f5c8e0800395f33054a97d92303d0697c3d6c2e7dd2690",
+          "observer_wav_sha256": "adf91709e8c695324bd3c9410619d9303dfcd43d3ed9a029dc1304f8e0850b46",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              41,
+              77,
+              76,
+              43,
+              94,
+              4
+            ],
+            "greedy_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん",
+              "|"
+            ],
+            "target_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん"
+            ],
+            "aliases": [
+              "すみません"
+            ],
+            "clean": "すみません"
+          },
+          "scores": {
+            "logp_blank": -98.330322265625,
+            "logp_target": -11.784738540649414,
+            "logp_double_target": -103.27234649658203
+          },
+          "expected_crop_frames_from_geometry": 48,
+          "target_logp_per_expected_frame": -0.24551538626352945,
+          "target_minus_blank_per_expected_frame": 1.8030329942703247,
+          "target_minus_double_per_expected_frame": 1.905991832415263,
+          "head_rms_80": 0.19895557398913366,
+          "tail_rms_80": 0.44634550039025805
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            7660992,
+            7672672
+          ],
+          "pcm_sha256": "a22033e1d2a289c2b27bcc693e0629b3c50413f4b16d11a8d69bc0d0620cefeb",
+          "observer_wav_sha256": "80566e92b114fffc334cf5c8abbfa15bf1739eba6aa265087fafdf45c5474379",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              41,
+              77,
+              76,
+              43,
+              94,
+              4
+            ],
+            "greedy_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん",
+              "|"
+            ],
+            "target_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん"
+            ],
+            "aliases": [
+              "すみません"
+            ],
+            "clean": "すみません"
+          },
+          "scores": {
+            "logp_blank": -82.48236083984375,
+            "logp_target": -8.728949546813965,
+            "logp_double_target": -107.34854125976562
+          },
+          "expected_crop_frames_from_geometry": 36,
+          "target_logp_per_expected_frame": -0.24247082074483237,
+          "target_minus_blank_per_expected_frame": 2.0487058692508273,
+          "target_minus_double_per_expected_frame": 2.739433103137546,
+          "head_rms_80": 8.671601403483249e-05,
+          "tail_rms_80": 0.0020567980212463075
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            5280,
+            24752
+          ],
+          "rms": 0.2972221435711379
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": true,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 98,
+        "text": "はい出かける前にできます",
+        "source_sentence_index": 94,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          8255104,
+          8286304
+        ],
+        "candidate_range_samples": [
+          8253823,
+          8285663
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "ff96d8d73876dfaa40506793ce650858c391a7485626e92dd78557cb764849f3",
+        "candidate_wav_sha256": "a80cfde7e90c7b27fc164426265bb9bc9231c180d40098469157417e413cb6f2",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 8283983,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 97,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 99,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            8255104,
+            8286304
+          ],
+          "pcm_sha256": "122e6a0928089a00bfedf849bfa5b948f94dc42bd6d0f94c6f2e5ddb41786cef",
+          "observer_wav_sha256": "78038930ec10300242064207cc06ba4a533ecb291a2193ce80ddd0326c3ce6d8",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              62,
+              23,
+              349,
+              27,
+              33,
+              89,
+              370,
+              58,
+              54,
+              29,
+              76,
+              41,
+              4,
+              4
+            ],
+            "greedy_tokens": [
+              "は",
+              "い",
+              "出",
+              "か",
+              "け",
+              "る",
+              "前",
+              "に",
+              "で",
+              "き",
+              "ま",
+              "す",
+              "|",
+              "|"
+            ],
+            "target_tokens": [
+              "は",
+              "い",
+              "出",
+              "か",
+              "け",
+              "る",
+              "前",
+              "に",
+              "で",
+              "き",
+              "ま",
+              "す"
+            ],
+            "aliases": [
+              "はい出かける前にできます"
+            ],
+            "clean": "はい出かける前にできます"
+          },
+          "scores": {
+            "logp_blank": -179.9638214111328,
+            "logp_target": -15.894980430603027,
+            "logp_double_target": -273.91912841796875
+          },
+          "expected_crop_frames_from_geometry": 97,
+          "target_logp_per_expected_frame": -0.16386577763508275,
+          "target_minus_blank_per_expected_frame": 1.69143135031474,
+          "target_minus_double_per_expected_frame": 2.6600427627563477,
+          "head_rms_80": 0.20937994898421605,
+          "tail_rms_80": 0.0008000571805336234
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            8253823,
+            8285663
+          ],
+          "pcm_sha256": "ff96d8d73876dfaa40506793ce650858c391a7485626e92dd78557cb764849f3",
+          "observer_wav_sha256": "a80cfde7e90c7b27fc164426265bb9bc9231c180d40098469157417e413cb6f2",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              62,
+              23,
+              349,
+              27,
+              33,
+              89,
+              370,
+              58,
+              54,
+              29,
+              76,
+              41,
+              4
+            ],
+            "greedy_tokens": [
+              "は",
+              "い",
+              "出",
+              "か",
+              "け",
+              "る",
+              "前",
+              "に",
+              "で",
+              "き",
+              "ま",
+              "す",
+              "|"
+            ],
+            "target_tokens": [
+              "は",
+              "い",
+              "出",
+              "か",
+              "け",
+              "る",
+              "前",
+              "に",
+              "で",
+              "き",
+              "ま",
+              "す"
+            ],
+            "aliases": [
+              "はい出かける前にできます"
+            ],
+            "clean": "はい出かける前にできます"
+          },
+          "scores": {
+            "logp_blank": -188.16932678222656,
+            "logp_target": -12.896247863769531,
+            "logp_double_target": -276.977783203125
+          },
+          "expected_crop_frames_from_geometry": 99,
+          "target_logp_per_expected_frame": -0.13026512993706596,
+          "target_minus_blank_per_expected_frame": 1.770435140590475,
+          "target_minus_double_per_expected_frame": 2.6674902559530858,
+          "head_rms_80": 8.970607644559996e-05,
+          "tail_rms_80": 0.0030081140668528528
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            5440,
+            40481
+          ],
+          "rms": 0.28111170844305844
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 103,
+        "text": "女の学生は明日の朝",
+        "source_sentence_index": 99,
+        "start_char": 0,
+        "end_char": 9
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          8529968,
+          8570128
+        ],
+        "candidate_range_samples": [
+          8529568,
+          8569728
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "278b9339867cf71974251de36059487878f6cde09d3551ff427c195568fc7896",
+        "candidate_wav_sha256": "dfbe03b700772a39ee28d6b5dc168ccb8bb42c306359aa1362dea0412aa62112",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 8567088,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 102,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 104,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": false,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            8529968,
+            8570128
+          ],
+          "pcm_sha256": "5dca52d50fedbf915c4ba89aa747f96b83bfa2f6984283499bf9cf55a61106e2",
+          "observer_wav_sha256": "60d14b14726523a86d9937c95eb8e2f3ad2e89c53006e5c869ce91e14ec46e59",
+          "ctc_status": "OK",
+          "relation": "EXTRA_TEXT_HINT",
+          "text_relation": {
+            "greedy_ids": [
+              607,
+              61,
+              646,
+              1430,
+              62,
+              1064,
+              1054,
+              61,
+              1105,
+              28,
+              4
+            ],
+            "greedy_tokens": [
+              "女",
+              "の",
+              "学",
+              "生",
+              "は",
+              "明",
+              "日",
+              "の",
+              "朝",
+              "が",
+              "|"
+            ],
+            "target_tokens": [
+              "女",
+              "の",
+              "学",
+              "生",
+              "は",
+              "明",
+              "日",
+              "の",
+              "朝"
+            ],
+            "aliases": [
+              "女の学生は明日の朝"
+            ],
+            "clean": "女の学生は明日の朝が"
+          },
+          "scores": {
+            "logp_blank": -140.3773956298828,
+            "logp_target": -14.561826705932617,
+            "logp_double_target": -183.9762420654297
+          },
+          "expected_crop_frames_from_geometry": 125,
+          "target_logp_per_expected_frame": -0.11649461364746094,
+          "target_minus_blank_per_expected_frame": 1.0065245513916015,
+          "target_minus_double_per_expected_frame": 1.3553153228759767,
+          "head_rms_80": 0.01833985843318024,
+          "tail_rms_80": 0.0019072891985299047
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            8529568,
+            8569728
+          ],
+          "pcm_sha256": "278b9339867cf71974251de36059487878f6cde09d3551ff427c195568fc7896",
+          "observer_wav_sha256": "dfbe03b700772a39ee28d6b5dc168ccb8bb42c306359aa1362dea0412aa62112",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              607,
+              61,
+              646,
+              1430,
+              62,
+              1064,
+              1054,
+              61,
+              1105,
+              4
+            ],
+            "greedy_tokens": [
+              "女",
+              "の",
+              "学",
+              "生",
+              "は",
+              "明",
+              "日",
+              "の",
+              "朝",
+              "|"
+            ],
+            "target_tokens": [
+              "女",
+              "の",
+              "学",
+              "生",
+              "は",
+              "明",
+              "日",
+              "の",
+              "朝"
+            ],
+            "aliases": [
+              "女の学生は明日の朝"
+            ],
+            "clean": "女の学生は明日の朝"
+          },
+          "scores": {
+            "logp_blank": -135.03729248046875,
+            "logp_target": -12.107481956481934,
+            "logp_double_target": -181.8983917236328
+          },
+          "expected_crop_frames_from_geometry": 125,
+          "target_logp_per_expected_frame": -0.09685985565185547,
+          "target_minus_blank_per_expected_frame": 0.9834384841918945,
+          "target_minus_double_per_expected_frame": 1.358327278137207,
+          "head_rms_80": 9.057070431926682e-05,
+          "tail_rms_80": 0.0035268623801869253
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            2240,
+            45360
+          ],
+          "rms": 0.3182661035028418
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": true,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 104,
+        "text": "まず何をしなければなりませんか？",
+        "source_sentence_index": 100,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          8579280,
+          8619504
+        ],
+        "candidate_range_samples": [
+          8578912,
+          8617632
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "90a2d12fad18426a30e27dbcf1221e388dfbf31383fa0cac09e41be0929e93f2",
+        "candidate_wav_sha256": "9ea31238f88d8f4493080ef210854cb72b23cfcc7b6ba63d14374773b1042df5",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 8614832,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 103,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 105,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            8579280,
+            8619504
+          ],
+          "pcm_sha256": "14e107da25bbaee5d6a94888aa31973aa7e22ddd609d803e8d8ddf5b663b648b",
+          "observer_wav_sha256": "38f0308047922cae4f4e2a46dc1f018c2fae77b204fdde89ade3aeb7122a9ed1",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              76,
+              42,
+              252,
+              93,
+              39,
+              57,
+              33,
+              90,
+              63,
+              57,
+              88,
+              76,
+              43,
+              94,
+              27,
+              4,
+              4
+            ],
+            "greedy_tokens": [
+              "ま",
+              "ず",
+              "何",
+              "を",
+              "し",
+              "な",
+              "け",
+              "れ",
+              "ば",
+              "な",
+              "り",
+              "ま",
+              "せ",
+              "ん",
+              "か",
+              "|",
+              "|"
+            ],
+            "target_tokens": [
+              "ま",
+              "ず",
+              "何",
+              "を",
+              "し",
+              "な",
+              "け",
+              "れ",
+              "ば",
+              "な",
+              "り",
+              "ま",
+              "せ",
+              "ん",
+              "か"
+            ],
+            "aliases": [
+              "まず何をしなければなりませんか"
+            ],
+            "clean": "まず何をしなければなりませんか"
+          },
+          "scores": {
+            "logp_blank": -271.883544921875,
+            "logp_target": -16.20768165588379,
+            "logp_double_target": -405.0360412597656
+          },
+          "expected_crop_frames_from_geometry": 125,
+          "target_logp_per_expected_frame": -0.12966145324707032,
+          "target_minus_blank_per_expected_frame": 2.04540690612793,
+          "target_minus_double_per_expected_frame": 3.1106268768310548,
+          "head_rms_80": 0.10247369393992381,
+          "tail_rms_80": 0.0
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            8578912,
+            8617632
+          ],
+          "pcm_sha256": "90a2d12fad18426a30e27dbcf1221e388dfbf31383fa0cac09e41be0929e93f2",
+          "observer_wav_sha256": "9ea31238f88d8f4493080ef210854cb72b23cfcc7b6ba63d14374773b1042df5",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              76,
+              42,
+              252,
+              93,
+              39,
+              57,
+              33,
+              90,
+              63,
+              57,
+              88,
+              76,
+              43,
+              94,
+              27,
+              4
+            ],
+            "greedy_tokens": [
+              "ま",
+              "ず",
+              "何",
+              "を",
+              "し",
+              "な",
+              "け",
+              "れ",
+              "ば",
+              "な",
+              "り",
+              "ま",
+              "せ",
+              "ん",
+              "か",
+              "|"
+            ],
+            "target_tokens": [
+              "ま",
+              "ず",
+              "何",
+              "を",
+              "し",
+              "な",
+              "け",
+              "れ",
+              "ば",
+              "な",
+              "り",
+              "ま",
+              "せ",
+              "ん",
+              "か"
+            ],
+            "aliases": [
+              "まず何をしなければなりませんか"
+            ],
+            "clean": "まず何をしなければなりませんか"
+          },
+          "scores": {
+            "logp_blank": -257.34552001953125,
+            "logp_target": -12.443097114562988,
+            "logp_double_target": -397.886474609375
+          },
+          "expected_crop_frames_from_geometry": 120,
+          "target_logp_per_expected_frame": -0.10369247595469157,
+          "target_minus_blank_per_expected_frame": 2.0408535242080688,
+          "target_minus_double_per_expected_frame": 3.2120281457901,
+          "head_rms_80": 0.00032344506311547975,
+          "tail_rms_80": 0.0019567344007484
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            2240,
+            45392
+          ],
+          "rms": 0.25953406322951944
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 108,
+        "text": "読む時間があります",
+        "source_sentence_index": 104,
+        "start_char": 0,
+        "end_char": 9
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          9138656,
+          9163360
+        ],
+        "candidate_range_samples": [
+          9138176,
+          9161376
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "9ffe6b950880262f6ded6c91dcaa9f05b96ccacfa97eb1791dba665cb80d7a65",
+        "candidate_wav_sha256": "6ae3365f743305736e4150b0bb7e748bae50a8798bc90da90bad86c964fc1d64",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 9160176,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 107,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 109,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            9138656,
+            9163360
+          ],
+          "pcm_sha256": "b14ec7a0fa38bae5e11cd37df20855c53d2b3396a88978db03b38145fc4b5584",
+          "observer_wav_sha256": "84ce9d09de97e8c68092cb456ec3f1b00d2cb0e1e044c17e1096d8eb5e1c03dc",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              1922,
+              78,
+              1074,
+              2158,
+              28,
+              22,
+              88,
+              76,
+              41,
+              4,
+              4
+            ],
+            "greedy_tokens": [
+              "読",
+              "む",
+              "時",
+              "間",
+              "が",
+              "あ",
+              "り",
+              "ま",
+              "す",
+              "|",
+              "|"
+            ],
+            "target_tokens": [
+              "読",
+              "む",
+              "時",
+              "間",
+              "が",
+              "あ",
+              "り",
+              "ま",
+              "す"
+            ],
+            "aliases": [
+              "読む時間があります"
+            ],
+            "clean": "読む時間があります"
+          },
+          "scores": {
+            "logp_blank": -145.5584716796875,
+            "logp_target": -14.186452865600586,
+            "logp_double_target": -274.53656005859375
+          },
+          "expected_crop_frames_from_geometry": 76,
+          "target_logp_per_expected_frame": -0.18666385349474454,
+          "target_minus_blank_per_expected_frame": 1.7285791949221962,
+          "target_minus_double_per_expected_frame": 3.4256593051709627,
+          "head_rms_80": 0.10043708319098643,
+          "tail_rms_80": 0.00018222990505796974
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            9138176,
+            9161376
+          ],
+          "pcm_sha256": "9ffe6b950880262f6ded6c91dcaa9f05b96ccacfa97eb1791dba665cb80d7a65",
+          "observer_wav_sha256": "6ae3365f743305736e4150b0bb7e748bae50a8798bc90da90bad86c964fc1d64",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              1922,
+              78,
+              1074,
+              2158,
+              28,
+              22,
+              88,
+              76,
+              41,
+              4
+            ],
+            "greedy_tokens": [
+              "読",
+              "む",
+              "時",
+              "間",
+              "が",
+              "あ",
+              "り",
+              "ま",
+              "す",
+              "|"
+            ],
+            "target_tokens": [
+              "読",
+              "む",
+              "時",
+              "間",
+              "が",
+              "あ",
+              "り",
+              "ま",
+              "す"
+            ],
+            "aliases": [
+              "読む時間があります"
+            ],
+            "clean": "読む時間があります"
+          },
+          "scores": {
+            "logp_blank": -139.46067810058594,
+            "logp_target": -10.397744178771973,
+            "logp_double_target": -264.58905029296875
+          },
+          "expected_crop_frames_from_geometry": 72,
+          "target_logp_per_expected_frame": -0.14441311359405518,
+          "target_minus_blank_per_expected_frame": 1.7925407489140828,
+          "target_minus_double_per_expected_frame": 3.530434807141622,
+          "head_rms_80": 0.00023083734467103128,
+          "tail_rms_80": 0.004172344815894373
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            6240,
+            33984
+          ],
+          "rms": 0.23041043209848378
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 111,
+        "text": "一番",
+        "source_sentence_index": 107,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          9581600,
+          9598960
+        ],
+        "candidate_range_samples": [
+          9581280,
+          9590880
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "adbb81f1720273e96db3edeb634ba28fb7caa090beca70e06cae4642a1c9a05f",
+        "candidate_wav_sha256": "a18a9596e535259506b484c4f00699b1559dc1fc861a52abbb57425e64ef7ffe",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 9586480,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 110,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 112,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            9581600,
+            9598960
+          ],
+          "pcm_sha256": "dd4c68512e5d574aa71cd90f7e736ac5e60b792e8a64520450a79146146726eb",
+          "observer_wav_sha256": "8518aac846152ea58872465a7f95d4aac7695b969baa1dd67acdf0304928156f",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番"
+          },
+          "scores": {
+            "logp_blank": -34.634437561035156,
+            "logp_target": -9.658309936523438,
+            "logp_double_target": -47.97715759277344
+          },
+          "expected_crop_frames_from_geometry": 54,
+          "target_logp_per_expected_frame": -0.1788575914171007,
+          "target_minus_blank_per_expected_frame": 0.4625208819354022,
+          "target_minus_double_per_expected_frame": 0.7096082899305556,
+          "head_rms_80": 0.033378657544234566,
+          "tail_rms_80": 0.0
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            9581280,
+            9590880
+          ],
+          "pcm_sha256": "adbb81f1720273e96db3edeb634ba28fb7caa090beca70e06cae4642a1c9a05f",
+          "observer_wav_sha256": "a18a9596e535259506b484c4f00699b1559dc1fc861a52abbb57425e64ef7ffe",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番"
+          },
+          "scores": {
+            "logp_blank": -34.39902877807617,
+            "logp_target": -8.021583557128906,
+            "logp_double_target": -48.6281852722168
+          },
+          "expected_crop_frames_from_geometry": 29,
+          "target_logp_per_expected_frame": -0.2766063295561692,
+          "target_minus_blank_per_expected_frame": 0.9095670765843885,
+          "target_minus_double_per_expected_frame": 1.4002276453478584,
+          "head_rms_80": 4.3810512726599034e-05,
+          "tail_rms_80": 0.00019057863554497635
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            6400,
+            26640
+          ],
+          "rms": 0.24318066599186206
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": false
+      }
+    },
+    {
+      "identity": {
+        "index": 157,
+        "text": "大丈夫でしょうか？",
+        "source_sentence_index": 148,
+        "start_char": 0,
+        "end_char": 8
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          14117936,
+          14137552
+        ],
+        "candidate_range_samples": [
+          14117936,
+          14131856
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "7e100dbd948abcc2f078255f0f93324d5a10eca89f53565a70b4a36a9e79adcf",
+        "candidate_wav_sha256": "c92fa7ec0e66fa19ad168a18010530f22ee45a43c56fd09a2f9248bd3bf3c3c1",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 14128896,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 156,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 158,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            14117936,
+            14137552
+          ],
+          "pcm_sha256": "a5df577a3c52a556bd79e92c1e07bbcbe9d89c6e231764c59b032db4d8ed550c",
+          "observer_wav_sha256": "6be9c6e54198b7e8438405f25225153bfbadde279c17cc66c15f6c5ab7f12229",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              592,
+              179,
+              595,
+              54,
+              39,
+              85,
+              24,
+              27,
+              4
+            ],
+            "greedy_tokens": [
+              "大",
+              "丈",
+              "夫",
+              "で",
+              "し",
+              "ょ",
+              "う",
+              "か",
+              "|"
+            ],
+            "target_tokens": [
+              "大",
+              "丈",
+              "夫",
+              "で",
+              "し",
+              "ょ",
+              "う",
+              "か"
+            ],
+            "aliases": [
+              "大丈夫でしょうか"
+            ],
+            "clean": "大丈夫でしょうか"
+          },
+          "scores": {
+            "logp_blank": -138.16050720214844,
+            "logp_target": -13.636768341064453,
+            "logp_double_target": -190.5843505859375
+          },
+          "expected_crop_frames_from_geometry": 61,
+          "target_logp_per_expected_frame": -0.22355357936171236,
+          "target_minus_blank_per_expected_frame": 2.0413727682144915,
+          "target_minus_double_per_expected_frame": 2.9007800368011973,
+          "head_rms_80": 3.1365874742581906e-05,
+          "tail_rms_80": 0.14472161760094665
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            14117936,
+            14131856
+          ],
+          "pcm_sha256": "7e100dbd948abcc2f078255f0f93324d5a10eca89f53565a70b4a36a9e79adcf",
+          "observer_wav_sha256": "c92fa7ec0e66fa19ad168a18010530f22ee45a43c56fd09a2f9248bd3bf3c3c1",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              592,
+              179,
+              595,
+              54,
+              39,
+              85,
+              24,
+              27,
+              4
+            ],
+            "greedy_tokens": [
+              "大",
+              "丈",
+              "夫",
+              "で",
+              "し",
+              "ょ",
+              "う",
+              "か",
+              "|"
+            ],
+            "target_tokens": [
+              "大",
+              "丈",
+              "夫",
+              "で",
+              "し",
+              "ょ",
+              "う",
+              "か"
+            ],
+            "aliases": [
+              "大丈夫でしょうか"
+            ],
+            "clean": "大丈夫でしょうか"
+          },
+          "scores": {
+            "logp_blank": -126.31988525390625,
+            "logp_target": -13.255000114440918,
+            "logp_double_target": -200.19790649414062
+          },
+          "expected_crop_frames_from_geometry": 43,
+          "target_logp_per_expected_frame": -0.3082558166149051,
+          "target_minus_blank_per_expected_frame": 2.629415933475938,
+          "target_minus_double_per_expected_frame": 4.347509450690691,
+          "head_rms_80": 3.1365874742581906e-05,
+          "tail_rms_80": 0.0023109746889593934
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            6720,
+            28896
+          ],
+          "rms": 0.27599822482825626
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": true,
+        "candidate_target_logp_per_frame_higher": false
+      }
+    },
+    {
+      "identity": {
+        "index": 189,
+        "text": "そうですね",
+        "source_sentence_index": 175,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          17926240,
+          17938240
+        ],
+        "candidate_range_samples": [
+          17921600,
+          17937920
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "ec223e9132b35eee8f3eac5891d4afc188929153afcf905a91de0015c61a3071",
+        "candidate_wav_sha256": "b073dfc305a60388ffc9e1f5a6cbdabddb537c77e2681c7654c96394717ebac9",
+        "original_missing_anchor_points": 2,
+        "original_incomplete_anchor_supports": 2,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 17932720,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 188,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 190,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            17926240,
+            17938240
+          ],
+          "pcm_sha256": "a3e3708122b6dd11d0b737f72bf547f8a10bf683dc0c9fa248ec62f511907dcd",
+          "observer_wav_sha256": "f6c3bb1cf0c3238d4d4eddea2d201a3b6632370ed9c3bfec20b260dec0e076c4",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              54,
+              41,
+              60,
+              4
+            ],
+            "greedy_tokens": [
+              "で",
+              "す",
+              "ね",
+              "|"
+            ],
+            "target_tokens": [
+              "そ",
+              "う",
+              "で",
+              "す",
+              "ね"
+            ],
+            "aliases": [
+              "そうですね"
+            ],
+            "clean": "ですね"
+          },
+          "scores": {
+            "logp_blank": -37.904361724853516,
+            "logp_target": -22.383625030517578,
+            "logp_double_target": -91.61262512207031
+          },
+          "expected_crop_frames_from_geometry": 37,
+          "target_logp_per_expected_frame": -0.6049628386626372,
+          "target_minus_blank_per_expected_frame": 0.4194793701171875,
+          "target_minus_double_per_expected_frame": 1.8710540565284524,
+          "head_rms_80": 0.4671291435494023,
+          "tail_rms_80": 0.0033942107375861097
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            17921600,
+            17937920
+          ],
+          "pcm_sha256": "ec223e9132b35eee8f3eac5891d4afc188929153afcf905a91de0015c61a3071",
+          "observer_wav_sha256": "b073dfc305a60388ffc9e1f5a6cbdabddb537c77e2681c7654c96394717ebac9",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              45,
+              24,
+              54,
+              41,
+              60,
+              4
+            ],
+            "greedy_tokens": [
+              "そ",
+              "う",
+              "で",
+              "す",
+              "ね",
+              "|"
+            ],
+            "target_tokens": [
+              "そ",
+              "う",
+              "で",
+              "す",
+              "ね"
+            ],
+            "aliases": [
+              "そうですね"
+            ],
+            "clean": "そうですね"
+          },
+          "scores": {
+            "logp_blank": -62.31386184692383,
+            "logp_target": -9.81522274017334,
+            "logp_double_target": -79.57978820800781
+          },
+          "expected_crop_frames_from_geometry": 50,
+          "target_logp_per_expected_frame": -0.1963044548034668,
+          "target_minus_blank_per_expected_frame": 1.0499727821350098,
+          "target_minus_double_per_expected_frame": 1.3952913093566894,
+          "head_rms_80": 0.002925511252748515,
+          "tail_rms_80": 0.005563001366935934
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            2080,
+            21280
+          ],
+          "rms": 0.20783564882561
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": true,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 206,
+        "text": "一番",
+        "source_sentence_index": 191,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          20257616,
+          20284528
+        ],
+        "candidate_range_samples": [
+          20257136,
+          20266576
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "ff5c9ebf2830a06876a412a41b568ccecd5daa9ede89efe540753a79ccbef617",
+        "candidate_wav_sha256": "6942deffe67f4dba679ce980e53f4a759f3d9bccf1ab727940feb2c9c6ad4578",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 20262176,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 205,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 207,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            20257616,
+            20284528
+          ],
+          "pcm_sha256": "6816b1e9a9c84c222a8ef21811703f5e995e0ddcb6423b65565d8159befbe3e1",
+          "observer_wav_sha256": "1915191b2a68bfe7d07e4e4e7b3fbb9ac83e1204e8558eabdaef0e624888877b",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番"
+          },
+          "scores": {
+            "logp_blank": -30.88460922241211,
+            "logp_target": -8.070213317871094,
+            "logp_double_target": -43.64878463745117
+          },
+          "expected_crop_frames_from_geometry": 83,
+          "target_logp_per_expected_frame": -0.09723148575748305,
+          "target_minus_blank_per_expected_frame": 0.2748722398137472,
+          "target_minus_double_per_expected_frame": 0.4286574857780732,
+          "head_rms_80": 0.18015306763714758,
+          "tail_rms_80": 0.43060934032210063
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            20257136,
+            20266576
+          ],
+          "pcm_sha256": "ff5c9ebf2830a06876a412a41b568ccecd5daa9ede89efe540753a79ccbef617",
+          "observer_wav_sha256": "6942deffe67f4dba679ce980e53f4a759f3d9bccf1ab727940feb2c9c6ad4578",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番"
+          },
+          "scores": {
+            "logp_blank": -32.03179168701172,
+            "logp_target": -7.35824728012085,
+            "logp_double_target": -48.48161697387695
+          },
+          "expected_crop_frames_from_geometry": 29,
+          "target_logp_per_expected_frame": -0.25373266483175344,
+          "target_minus_blank_per_expected_frame": 0.8508118760996851,
+          "target_minus_double_per_expected_frame": 1.418047230819176,
+          "head_rms_80": 5.946306028342668e-05,
+          "tail_rms_80": 0.0010970820808153293
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            6240,
+            36192
+          ],
+          "rms": 0.23263534437427452
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": true,
+        "candidate_target_logp_per_frame_higher": false
+      }
+    },
+    {
+      "identity": {
+        "index": 233,
+        "text": "その意味では安い買い物だったと思うよ",
+        "source_sentence_index": 215,
+        "start_char": 0,
+        "end_char": 18
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          22511888,
+          22551504
+        ],
+        "candidate_range_samples": [
+          22511376,
+          22549616
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "ee7939e9f5288648a758a481292342b763a57d59a31d657a7522ab1124f94145",
+        "candidate_wav_sha256": "b73c9fb4650f3bc3729eb67057d5e5a886a5798c4244a2fc9c8ce1f3eff6c006",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 22547136,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 232,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 234,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            22511888,
+            22551504
+          ],
+          "pcm_sha256": "4c9a2e8f55677f42dd405f494aa443ef4cbadab289196478d3ebc0db1e592385",
+          "observer_wav_sha256": "8c87e39f339322e5c0395f8b6f98f828f0652249a1225ad4cfb4463edbcae6f0",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              45,
+              61,
+              879,
+              482,
+              54,
+              62,
+              651,
+              23,
+              1967,
+              23,
+              1388,
+              48,
+              50,
+              47,
+              55,
+              848,
+              24,
+              86,
+              4
+            ],
+            "greedy_tokens": [
+              "そ",
+              "の",
+              "意",
+              "味",
+              "で",
+              "は",
+              "安",
+              "い",
+              "買",
+              "い",
+              "物",
+              "だ",
+              "っ",
+              "た",
+              "と",
+              "思",
+              "う",
+              "よ",
+              "|"
+            ],
+            "target_tokens": [
+              "そ",
+              "の",
+              "意",
+              "味",
+              "で",
+              "は",
+              "安",
+              "い",
+              "買",
+              "い",
+              "物",
+              "だ",
+              "っ",
+              "た",
+              "と",
+              "思",
+              "う",
+              "よ"
+            ],
+            "aliases": [
+              "その意味では安い買い物だったと思うよ"
+            ],
+            "clean": "その意味では安い買い物だったと思うよ"
+          },
+          "scores": {
+            "logp_blank": -248.75949096679688,
+            "logp_target": -12.969958305358887,
+            "logp_double_target": -476.4368896484375
+          },
+          "expected_crop_frames_from_geometry": 123,
+          "target_logp_per_expected_frame": -0.10544681549072266,
+          "target_minus_blank_per_expected_frame": 1.916988070418195,
+          "target_minus_double_per_expected_frame": 3.76802383205755,
+          "head_rms_80": 0.031392861284396084,
+          "tail_rms_80": 0.0
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            22511376,
+            22549616
+          ],
+          "pcm_sha256": "ee7939e9f5288648a758a481292342b763a57d59a31d657a7522ab1124f94145",
+          "observer_wav_sha256": "b73c9fb4650f3bc3729eb67057d5e5a886a5798c4244a2fc9c8ce1f3eff6c006",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              45,
+              61,
+              879,
+              482,
+              54,
+              62,
+              651,
+              23,
+              1967,
+              23,
+              1388,
+              48,
+              50,
+              47,
+              55,
+              848,
+              24,
+              86,
+              4
+            ],
+            "greedy_tokens": [
+              "そ",
+              "の",
+              "意",
+              "味",
+              "で",
+              "は",
+              "安",
+              "い",
+              "買",
+              "い",
+              "物",
+              "だ",
+              "っ",
+              "た",
+              "と",
+              "思",
+              "う",
+              "よ",
+              "|"
+            ],
+            "target_tokens": [
+              "そ",
+              "の",
+              "意",
+              "味",
+              "で",
+              "は",
+              "安",
+              "い",
+              "買",
+              "い",
+              "物",
+              "だ",
+              "っ",
+              "た",
+              "と",
+              "思",
+              "う",
+              "よ"
+            ],
+            "aliases": [
+              "その意味では安い買い物だったと思うよ"
+            ],
+            "clean": "その意味では安い買い物だったと思うよ"
+          },
+          "scores": {
+            "logp_blank": -241.17428588867188,
+            "logp_target": -12.013092041015625,
+            "logp_double_target": -488.7989807128906
+          },
+          "expected_crop_frames_from_geometry": 119,
+          "target_logp_per_expected_frame": -0.10095035328584559,
+          "target_minus_blank_per_expected_frame": 1.9257243180475314,
+          "target_minus_double_per_expected_frame": 4.0066041064863445,
+          "head_rms_80": 0.0037295575179838183,
+          "tail_rms_80": 0.0022553965711662573
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            2400,
+            45088
+          ],
+          "rms": 0.2513124916663856
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 313,
+        "text": "5番",
+        "source_sentence_index": 286,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          31190864,
+          31201264
+        ],
+        "candidate_range_samples": [
+          31189744,
+          31198704
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "84c758c8e8a27079b4d80a0dbe9b8592673a2537c802a0d0ff2cdba0eddaf33e",
+        "candidate_wav_sha256": "34634eabdb3951c4a15d97802563be9efbd29ec1740a43a013c6c4a6c15d5a0c",
+        "original_missing_anchor_points": 0,
+        "original_incomplete_anchor_supports": 0,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 31194144,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 312,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 314,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            31190864,
+            31201264
+          ],
+          "pcm_sha256": "608734f77624f806d9524da770fa970b95b0f3b03a1702cbbf6ef2363d62d530",
+          "observer_wav_sha256": "182d3f8a01b22f4d2066912e54ecd15347cdaf00d0e6ed48763da37a4a079d35",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              410,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "午",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "5",
+              "番"
+            ],
+            "aliases": [
+              "5番"
+            ],
+            "clean": "午番"
+          },
+          "scores": {
+            "logp_blank": -34.22636795043945,
+            "logp_target": -11.387092590332031,
+            "logp_double_target": -62.91864776611328
+          },
+          "expected_crop_frames_from_geometry": 32,
+          "target_logp_per_expected_frame": -0.355846643447876,
+          "target_minus_blank_per_expected_frame": 0.7137273550033569,
+          "target_minus_double_per_expected_frame": 1.610361099243164,
+          "head_rms_80": 0.16719999525816207,
+          "tail_rms_80": 0.0
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            31189744,
+            31198704
+          ],
+          "pcm_sha256": "84c758c8e8a27079b4d80a0dbe9b8592673a2537c802a0d0ff2cdba0eddaf33e",
+          "observer_wav_sha256": "34634eabdb3951c4a15d97802563be9efbd29ec1740a43a013c6c4a6c15d5a0c",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              11,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "5",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "5",
+              "番"
+            ],
+            "aliases": [
+              "5番"
+            ],
+            "clean": "5番"
+          },
+          "scores": {
+            "logp_blank": -41.92014694213867,
+            "logp_target": -8.25282096862793,
+            "logp_double_target": -64.87882232666016
+          },
+          "expected_crop_frames_from_geometry": 27,
+          "target_logp_per_expected_frame": -0.3056600358751085,
+          "target_minus_blank_per_expected_frame": 1.2469379990189164,
+          "target_minus_double_per_expected_frame": 2.0972593095567493,
+          "head_rms_80": 0.0005936026767952311,
+          "tail_rms_80": 0.0006214220806826599
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            5600,
+            19680
+          ],
+          "rms": 0.2620027600265071
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": true,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": false,
+        "candidate_target_logp_per_frame_higher": true
+      }
+    },
+    {
+      "identity": {
+        "index": 365,
+        "text": "すみません",
+        "source_sentence_index": 336,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "source_sha256": "6fcc49106c12010909d347c8d75c7f6d00360790e9d86d6b22d7a462c6f8d488",
+      "candidate_id": "candidate_000",
+      "automatic_action": "ABSTAIN",
+      "hypothesis_status": "ABSTAIN",
+      "structural": {
+        "original_range_samples": [
+          36053616,
+          36075440
+        ],
+        "candidate_range_samples": [
+          36052496,
+          36065776
+        ],
+        "candidate_id": "candidate_000",
+        "candidate_pcm_sha256": "37ef6ab03657912d1e1a0bee4f877a6955163014bc3cead651c25918f9af2158",
+        "candidate_wav_sha256": "6a149259574331be5a331d4515f1a0f1644615439527755872b438c399b2e476",
+        "original_missing_anchor_points": 1,
+        "original_incomplete_anchor_supports": 1,
+        "candidate_incomplete_anchor_supports": 0,
+        "last_support_end_sample": 36063296,
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 364,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 366,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ],
+        "tail_extension_hypothesis_checks": {
+          "last_anchor_support_extends_past_original_end": false,
+          "candidate_preserves_original_and_extends_end": false,
+          "candidate_contains_all_anchor_supports": true,
+          "all_generator_risks_false": true,
+          "no_other_subtitle_overlap": true,
+          "no_known_neighbor_anchor_intersection": true
+        },
+        "tail_extension_hypothesis_met": false,
+        "automatic_action": "ABSTAIN"
+      },
+      "pair": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            36053616,
+            36075440
+          ],
+          "pcm_sha256": "ea43d2860e146ffbc450a22832906d499e12cf9b4bd3a50441b1d255eec62107",
+          "observer_wav_sha256": "1246a158ec13f0bbc44111a9f5095abeca12b387ddd70083d30b121a04aecff1",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              41,
+              77,
+              76,
+              43,
+              94,
+              4
+            ],
+            "greedy_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん",
+              "|"
+            ],
+            "target_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん"
+            ],
+            "aliases": [
+              "すみません"
+            ],
+            "clean": "すみません"
+          },
+          "scores": {
+            "logp_blank": -109.76338958740234,
+            "logp_target": -9.714821815490723,
+            "logp_double_target": -105.40441131591797
+          },
+          "expected_crop_frames_from_geometry": 67,
+          "target_logp_per_expected_frame": -0.14499734052971228,
+          "target_minus_blank_per_expected_frame": 1.4932622055509197,
+          "target_minus_double_per_expected_frame": 1.4282028283645858,
+          "head_rms_80": 0.0589257542041766,
+          "tail_rms_80": 0.7896964746754679
+        },
+        "frozen_candidate": {
+          "range_samples": [
+            36052496,
+            36065776
+          ],
+          "pcm_sha256": "37ef6ab03657912d1e1a0bee4f877a6955163014bc3cead651c25918f9af2158",
+          "observer_wav_sha256": "6a149259574331be5a331d4515f1a0f1644615439527755872b438c399b2e476",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              41,
+              77,
+              76,
+              43,
+              94,
+              4
+            ],
+            "greedy_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん",
+              "|"
+            ],
+            "target_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん"
+            ],
+            "aliases": [
+              "すみません"
+            ],
+            "clean": "すみません"
+          },
+          "scores": {
+            "logp_blank": -86.05193328857422,
+            "logp_target": -7.958800792694092,
+            "logp_double_target": -104.50798797607422
+          },
+          "expected_crop_frames_from_geometry": 41,
+          "target_logp_per_expected_frame": -0.19411709250473394,
+          "target_minus_blank_per_expected_frame": 1.9047105486800031,
+          "target_minus_double_per_expected_frame": 2.354858223984881,
+          "head_rms_80": 8.102860519918296e-05,
+          "tail_rms_80": 0.0015291392915164164
+        },
+        "candidate_relation_matches_frozen": true,
+        "shared_boundary_reference": {
+          "range_local": [
+            5600,
+            31104
+          ],
+          "rms": 0.2650643652878393
+        },
+        "both_boundary_measurements_complete": true,
+        "both_ctc_scores_valid": true,
+        "candidate_score_deltas_vs_frozen": {
+          "logp_blank": 0.0,
+          "logp_target": 0.0,
+          "logp_double_target": 0.0
+        },
+        "note": "Crop scores are diagnostic, length/context dependent; normalized values are not calibrated probabilities. The pair rank decision is ignored."
+      },
+      "joint_checks": {
+        "round30a_structural_hypothesis": false,
+        "paired_measurement_valid": true,
+        "original_not_target_match": false,
+        "candidate_target_match": true,
+        "candidate_tail_rms_lower": true,
+        "candidate_target_logp_per_frame_higher": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,4756 @@
+{
+  "schema": "round30e-independent-energy-evidence-v1",
+  "protocol_sha256": "35788b33a299b06fbd32a02f63d8a5c45e7a6928bd487c89714407e86ca3f87c",
+  "protocol": {
+    "version": "round30e-relative-energy-holdout-v1",
+    "development_evidence_sha256": "c4521d048b2fe53b87b64acfaab891dc8830d4241ff99e910b3c3e28b5fcce17",
+    "metric": "RMS(exact removed tail [new_end,old_end))/RMS(retained original-start clip [old_start,new_end))",
+    "development_nonimprovement_max": 0.014209201215712864,
+    "development_improvement_min": 0.017367285218748117,
+    "bins": "LOW <= former bound; HIGH >= latter bound; otherwise GAP. These are research bins, not decision thresholds.",
+    "population": "Every raw REVIEW_ONLY TARGET_MATCH OK recommendation with earlier end; no manual labels used; preserve original start",
+    "protection": "Measure actual tail-only CTC, nominal anchor coverage, existing overlap and removed audio not covered by next subtitle. None proves acoustic completeness. No auto apply.",
+    "stress": "At most one explicitly synthetic nonproduction cut per natural pair at its last CTC anchor start if earlier than natural cut and still after original start; optional separate review. Never infer human label from construction.",
+    "automatic_action": "ABSTAIN"
+  },
+  "script_sha256": "f4ac272fdf8bc0a40a945cbae549e90fefcc39dd89d22295d232b1b4f4f70c36",
+  "code_sha256": {
+    "observer": "c13b08231a9d3307b4a6bdf2c5397bbaa155be6e903144d55e2417e6e83bf05f",
+    "pcm_reader": "6207df7b72dc648a85acd2a2d84d41bd4ce88e2ffce6b9e0025b7a8f2378bc1a",
+    "aligner": "b26d33bcd12c1eeccd1738eb87526656d8e2a4fc462cdc8bf489989257a7bba8",
+    "feature_module": "52fb8ecd21f7be11dd252c61ee7722249177818460c7c30616ecf05949063792"
+  },
+  "frozen_provenance": {
+    "acoustic_core": {
+      "path": "round26-local-acoustic-realigner/acoustic_core.py",
+      "sha256": "f230bd89e1ac3611f2059547482e2a7a4d2663a1863cfc0ba84103883c3624d5"
+    },
+    "ctc_core": {
+      "path": "round26-local-acoustic-realigner/ctc_core.py",
+      "sha256": "3c07d279f31c085bef78a14956facd9d5007bf8dc508700dd73a227a4d9805bf"
+    },
+    "shadow_ranker": {
+      "path": "round28-candidate-competition/round28g_shadow_ranker.py",
+      "sha256": "4b83491bacbcec695ea5acaef1e787f9003005bdfa8d615cf436152de9ba4e03"
+    },
+    "ctc_candidate_competition": {
+      "path": "round27a-fix-acoustic-candidate-benchmark/ctc_candidate_competition.py",
+      "sha256": "8cec359e4c195c3cf2d056b48c87351ad603a494fe40f73ad16a009aade8dc83"
+    }
+  },
+  "source_sha256": "04bfde8b8635b2e19a4af3f090f286fe4ae045981c70c1b5632f84141ff63458",
+  "source_path": "input/source/2022年07月N2听力.mp3",
+  "official_path": "output/jlpt-n2/2022年07月N2听力.json",
+  "official_sha256": "a61394dc4bf6abaeb8bb4ac6bc6280c5c581eb11890293b2ce949bc4076cebcb",
+  "raw_report_path": "/Users/vicky/code/language/jp-learning-platform/reports/round30e_relative_energy/run-85cn5ead/acoustic-shadow-report.json",
+  "raw_report_sha256": "c0e7cdb1f97da3d455177167f1567994a8f93ff081b1d1425b76fc4821bac358",
+  "pcm_file": {
+    "path": "/Users/vicky/code/language/jp-learning-platform/reports/round30e_relative_energy/run-85cn5ead/normalized-audio/04bfde8b8635-3mupehg2/pcm-s16le-mono-16000-v1.wav",
+    "sha256": "8380eff725ecc82f41c8d975568a77da9a054c613565e428d094b19c68aa3aed",
+    "sample_rate": 16000,
+    "channels": 1,
+    "sample_width_bytes": 2,
+    "total_samples": 43418880,
+    "duration_seconds": 2713.68
+  },
+  "projection": {
+    "segment_count": 311,
+    "sentence_count": 391,
+    "word_count": 8177,
+    "subtitle_count": 430,
+    "subtitles_with_source_ranges": 430,
+    "projection_scope": "Observer-relevant fields only; no learning-word or pipeline-cache reconstruction"
+  },
+  "automatic_action": "ABSTAIN",
+  "official_unchanged": true,
+  "model_load_count": 1,
+  "local_pcm_reader_decode_count": 1,
+  "selection_count": 12,
+  "measured_count": 12,
+  "energy_bin_counts": {
+    "LOW": 10,
+    "HIGH": 2
+  },
+  "natural_records": [
+    {
+      "review_id": "item-001",
+      "cohort": "natural",
+      "identity": {
+        "index": 14,
+        "text": "では、練習しましょう",
+        "source_sentence_index": 13,
+        "start_char": 0,
+        "end_char": 9
+      },
+      "following_identity": {
+        "index": 15,
+        "text": "例授業で先生が話しています",
+        "source_sentence_index": 14,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "original_range_samples": [
+        1410848,
+        1438672
+      ],
+      "raw_selected_range_samples": [
+        1409728,
+        1436928
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "fe9a150f699e51115f0ad1545217530192cff2dde8047ed14bc79fbee81616c3",
+      "raw_candidate_wav_sha256": "d5f36fc2883607dd78657373cebc12cda7b03f322611d876ad0478d558eb885e",
+      "tail_only_range_samples": [
+        1410848,
+        1436928
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            1410848,
+            1436928
+          ],
+          "rms": 0.11888094364973316,
+          "absolute_peak": 0.483184814453125,
+          "duration_ms": 1630.0,
+          "pcm_sha256": "98aaaea6f5f450568295025657c7ceb3cda7c6509f9e0d388ea64526db8ab761"
+        },
+        "removed": {
+          "range_samples": [
+            1436928,
+            1438672
+          ],
+          "rms": 0.00036507687557611946,
+          "absolute_peak": 0.00225830078125,
+          "duration_ms": 109.0,
+          "pcm_sha256": "787090a007a5849df9bc5281d35b932332d6c7c64a68389c44e70423aab84c0c"
+        },
+        "relative_rms": 0.0030709453034943076,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 1744,
+        "next_original_range_samples": [
+          1541824,
+          1607104
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-001-original.wav",
+          "sample_range": [
+            1410848,
+            1438672
+          ],
+          "wav_sha256": "864532de2dcafa7211a91088d865711ce4f6cad831caf6e092106f5a9aaa41d5",
+          "pcm_sha256": "9993b3590667922a1989916f55a6ad3237145dbcbdc5bce76a30efc3ec7dab65"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-001-tail_only.wav",
+          "sample_range": [
+            1410848,
+            1436928
+          ],
+          "wav_sha256": "5ece7bc85539d9e28979bed801144e31d411538f41471a9fbbd936b27429374e",
+          "pcm_sha256": "98aaaea6f5f450568295025657c7ceb3cda7c6509f9e0d388ea64526db8ab761"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-001-removed_tail.wav",
+          "sample_range": [
+            1436928,
+            1438672
+          ],
+          "wav_sha256": "6c5d7acd4b3da95b6aad519d3025ba4b555a8a1abde2a9df88b9cf09a5c68f83",
+          "pcm_sha256": "787090a007a5849df9bc5281d35b932332d6c7c64a68389c44e70423aab84c0c"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-001-context.wav",
+          "sample_range": [
+            1402848,
+            1446672
+          ],
+          "wav_sha256": "2306667a0f220ff17d9efc51786858aa3bad1ee7cc2925a6fe87a013cde5b44b",
+          "pcm_sha256": "fabab40d57e6f0af4fb3c38f337b16e258c8a85ca794d941f6407d73be274b08"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-001-following_original.wav",
+          "sample_range": [
+            1541824,
+            1607104
+          ],
+          "wav_sha256": "b5aef02d232625811e9f7506c024d24a363d9e6c6bb14498ad2c29430b87125e",
+          "pcm_sha256": "f9f14b83db913f11c06bd2e2a16126d2242ba33cca38f8e5fe27bfc611d8ca6b"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 9,
+        "outside_original": 1,
+        "outside_tail_only": 1,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            1410848,
+            1438672
+          ],
+          "pcm_sha256": "9993b3590667922a1989916f55a6ad3237145dbcbdc5bce76a30efc3ec7dab65",
+          "observer_wav_sha256": "864532de2dcafa7211a91088d865711ce4f6cad831caf6e092106f5a9aaa41d5",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              54,
+              62,
+              1666,
+              1697,
+              39,
+              76,
+              39,
+              85,
+              24,
+              4
+            ],
+            "greedy_tokens": [
+              "で",
+              "は",
+              "練",
+              "習",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う",
+              "|"
+            ],
+            "target_tokens": [
+              "で",
+              "は",
+              "練",
+              "習",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う"
+            ],
+            "aliases": [
+              "では練習しましょう"
+            ],
+            "clean": "では練習しましょう"
+          },
+          "scores": {
+            "logp_blank": -173.8540496826172,
+            "logp_target": -11.55496597290039,
+            "logp_double_target": -204.11016845703125
+          },
+          "expected_crop_frames_from_geometry": 86,
+          "target_logp_per_expected_frame": -0.13436006945233012,
+          "target_minus_blank_per_expected_frame": 1.8871986477874045,
+          "target_minus_double_per_expected_frame": 2.239013982373615,
+          "head_rms_80": 0.2290860450725891,
+          "tail_rms_80": 0.0
+        },
+        "tail_only": {
+          "range_samples": [
+            1410848,
+            1436928
+          ],
+          "pcm_sha256": "98aaaea6f5f450568295025657c7ceb3cda7c6509f9e0d388ea64526db8ab761",
+          "observer_wav_sha256": "5ece7bc85539d9e28979bed801144e31d411538f41471a9fbbd936b27429374e",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              54,
+              62,
+              1666,
+              1697,
+              39,
+              76,
+              39,
+              85,
+              24,
+              4
+            ],
+            "greedy_tokens": [
+              "で",
+              "は",
+              "練",
+              "習",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う",
+              "|"
+            ],
+            "target_tokens": [
+              "で",
+              "は",
+              "練",
+              "習",
+              "し",
+              "ま",
+              "し",
+              "ょ",
+              "う"
+            ],
+            "aliases": [
+              "では練習しましょう"
+            ],
+            "clean": "では練習しましょう"
+          },
+          "scores": {
+            "logp_blank": -160.2902374267578,
+            "logp_target": -10.287023544311523,
+            "logp_double_target": -206.91900634765625
+          },
+          "expected_crop_frames_from_geometry": 81,
+          "target_logp_per_expected_frame": -0.12700029067051263,
+          "target_minus_blank_per_expected_frame": 1.8518915294129172,
+          "target_minus_double_per_expected_frame": 2.4275553432511696,
+          "head_rms_80": 0.2290860450725891,
+          "tail_rms_80": 0.0019386396370109941
+        },
+        "tail_only_target_match": true
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 13,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 15,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-002",
+      "cohort": "natural",
+      "identity": {
+        "index": 19,
+        "text": "メールでもいいですか？",
+        "source_sentence_index": 18,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "following_identity": {
+        "index": 20,
+        "text": "はいいいですよ",
+        "source_sentence_index": 19,
+        "start_char": 0,
+        "end_char": 7
+      },
+      "original_range_samples": [
+        1846896,
+        1871904
+      ],
+      "raw_selected_range_samples": [
+        1846416,
+        1866096
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "59da4b69d6e56589816ffbf2878f2e3a18740bb8e4a4b02b4bfc48eb8b045e03",
+      "raw_candidate_wav_sha256": "faba1559bbffc829eea190310d1ee0a2a5646d885567679eff642de596f4e57c",
+      "tail_only_range_samples": [
+        1846896,
+        1866096
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            1846896,
+            1866096
+          ],
+          "rms": 0.11292335559250256,
+          "absolute_peak": 0.450531005859375,
+          "duration_ms": 1200.0,
+          "pcm_sha256": "332150f27602fc2f794d698cb1ab084dedc3dc48916da20a9a4aecbf0f35f369"
+        },
+        "removed": {
+          "range_samples": [
+            1866096,
+            1871904
+          ],
+          "rms": 0.001291659295451824,
+          "absolute_peak": 0.024871826171875,
+          "duration_ms": 363.0,
+          "pcm_sha256": "8baee394fd24aa5c1413226bf547b4681c8bd6e5fcd488a95e469a46c6c243ad"
+        },
+        "relative_rms": 0.011438371527967438,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 5808,
+        "next_original_range_samples": [
+          1871904,
+          1898192
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-002-original.wav",
+          "sample_range": [
+            1846896,
+            1871904
+          ],
+          "wav_sha256": "5bdff895a9c42fcfc8c1224ce5d1be483b5844c75fbb8963c0ab52350327ffc6",
+          "pcm_sha256": "8873fff3d83cff7ea3bd6f5ec4a3f3d8c596eb4efa1c9d1cd37719094afc6dea"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-002-tail_only.wav",
+          "sample_range": [
+            1846896,
+            1866096
+          ],
+          "wav_sha256": "01adec43d7889ac420f835ada1535471acd67f9b87d882aa56a325411f031862",
+          "pcm_sha256": "332150f27602fc2f794d698cb1ab084dedc3dc48916da20a9a4aecbf0f35f369"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-002-removed_tail.wav",
+          "sample_range": [
+            1866096,
+            1871904
+          ],
+          "wav_sha256": "6f559c826de5881ba3f8451ad64096eb2cd40cc690428ef6c2f0d8f96633f479",
+          "pcm_sha256": "8baee394fd24aa5c1413226bf547b4681c8bd6e5fcd488a95e469a46c6c243ad"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-002-context.wav",
+          "sample_range": [
+            1838896,
+            1879904
+          ],
+          "wav_sha256": "162013d311564ac9e1fd045ba412f8ec9eb73d85a2496e9705426762204b298c",
+          "pcm_sha256": "823d508a261d50216221b5ed8f1004734cc00df60e8e99c059e15a8320b68a16"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-002-following_original.wav",
+          "sample_range": [
+            1871904,
+            1898192
+          ],
+          "wav_sha256": "702dc415612c345bca90f2f8cccd97ff27b04084a2c20733f19e0c3fbe7afd05",
+          "pcm_sha256": "492f3dcbec0e3fd1d6ec41af29dee6219a5923f34163eff47f5fa4ce950331c9"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 10,
+        "outside_original": 1,
+        "outside_tail_only": 1,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            1846896,
+            1871904
+          ],
+          "pcm_sha256": "8873fff3d83cff7ea3bd6f5ec4a3f3d8c596eb4efa1c9d1cd37719094afc6dea",
+          "observer_wav_sha256": "5bdff895a9c42fcfc8c1224ce5d1be483b5844c75fbb8963c0ab52350327ffc6",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              156,
+              174,
+              166,
+              54,
+              80,
+              23,
+              23,
+              54,
+              41,
+              27,
+              4,
+              4
+            ],
+            "greedy_tokens": [
+              "メ",
+              "ー",
+              "ル",
+              "で",
+              "も",
+              "い",
+              "い",
+              "で",
+              "す",
+              "か",
+              "|",
+              "|"
+            ],
+            "target_tokens": [
+              "メ",
+              "ー",
+              "ル",
+              "で",
+              "も",
+              "い",
+              "い",
+              "で",
+              "す",
+              "か"
+            ],
+            "aliases": [
+              "メールでもいいですか"
+            ],
+            "clean": "メールでもいいですか"
+          },
+          "scores": {
+            "logp_blank": -183.5562286376953,
+            "logp_target": -13.57936954498291,
+            "logp_double_target": -224.2927703857422
+          },
+          "expected_crop_frames_from_geometry": 77,
+          "target_logp_per_expected_frame": -0.1763554486361417,
+          "target_minus_blank_per_expected_frame": 2.2074916765287327,
+          "target_minus_double_per_expected_frame": 2.736537673256614,
+          "head_rms_80": 0.0851466602153264,
+          "tail_rms_80": 0.5465396913211232
+        },
+        "tail_only": {
+          "range_samples": [
+            1846896,
+            1866096
+          ],
+          "pcm_sha256": "332150f27602fc2f794d698cb1ab084dedc3dc48916da20a9a4aecbf0f35f369",
+          "observer_wav_sha256": "01adec43d7889ac420f835ada1535471acd67f9b87d882aa56a325411f031862",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              156,
+              174,
+              166,
+              54,
+              80,
+              23,
+              23,
+              54,
+              41,
+              27,
+              4
+            ],
+            "greedy_tokens": [
+              "メ",
+              "ー",
+              "ル",
+              "で",
+              "も",
+              "い",
+              "い",
+              "で",
+              "す",
+              "か",
+              "|"
+            ],
+            "target_tokens": [
+              "メ",
+              "ー",
+              "ル",
+              "で",
+              "も",
+              "い",
+              "い",
+              "で",
+              "す",
+              "か"
+            ],
+            "aliases": [
+              "メールでもいいですか"
+            ],
+            "clean": "メールでもいいですか"
+          },
+          "scores": {
+            "logp_blank": -156.8336944580078,
+            "logp_target": -9.971957206726074,
+            "logp_double_target": -266.1614685058594
+          },
+          "expected_crop_frames_from_geometry": 59,
+          "target_logp_per_expected_frame": -0.1690162238428148,
+          "target_minus_blank_per_expected_frame": 2.48918198730986,
+          "target_minus_double_per_expected_frame": 4.342195106764971,
+          "head_rms_80": 0.0851466602153264,
+          "tail_rms_80": 0.0002922023063028703
+        },
+        "tail_only_target_match": true
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 18,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 20,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-003",
+      "cohort": "natural",
+      "identity": {
+        "index": 34,
+        "text": "一番",
+        "source_sentence_index": 33,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 35,
+        "text": "日本語の授業で先生が学生に話しています",
+        "source_sentence_index": 34,
+        "start_char": 0,
+        "end_char": 19
+      },
+      "original_range_samples": [
+        3044048,
+        3054448
+      ],
+      "raw_selected_range_samples": [
+        3043568,
+        3053168
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "9975cb2a839d6fc5144d2aaa9ba467493565a416be611f28d4a85fcb64947b16",
+      "raw_candidate_wav_sha256": "95ab5cbcff1b6af05258f98ee5dd42e8bdc7dc3181840059697f26d403de761a",
+      "tail_only_range_samples": [
+        3044048,
+        3053168
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            3044048,
+            3053168
+          ],
+          "rms": 0.1496456131664691,
+          "absolute_peak": 0.822052001953125,
+          "duration_ms": 570.0,
+          "pcm_sha256": "148d1d4a7beaa48a85597da6ec534fd757acf1fa3ed26baa627c5e57e21a0d27"
+        },
+        "removed": {
+          "range_samples": [
+            3053168,
+            3054448
+          ],
+          "rms": 0.00022728361988753057,
+          "absolute_peak": 0.00140380859375,
+          "duration_ms": 80.0,
+          "pcm_sha256": "d8cac5c37e486216e2b27d027ed6bd590466b9fbb414390ee8a4d706d430c944"
+        },
+        "relative_rms": 0.0015188124468085492,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 1280,
+        "next_original_range_samples": [
+          3079056,
+          3156032
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-003-original.wav",
+          "sample_range": [
+            3044048,
+            3054448
+          ],
+          "wav_sha256": "c02eb6760cf63e8514d627d08ee32f7e4549bcf9ddc4d3efe3263e51652404f0",
+          "pcm_sha256": "cd29704f608564fa7cb9e3e736044022c36b5c1b5614bfae1d4d1cbfc5d6e5d8"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-003-tail_only.wav",
+          "sample_range": [
+            3044048,
+            3053168
+          ],
+          "wav_sha256": "c7f332503cfa4750da45aaabc0df03fc0bf216ce6b6e6a67e2231eb165035149",
+          "pcm_sha256": "148d1d4a7beaa48a85597da6ec534fd757acf1fa3ed26baa627c5e57e21a0d27"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-003-removed_tail.wav",
+          "sample_range": [
+            3053168,
+            3054448
+          ],
+          "wav_sha256": "22e7ec97f6859be9ee617d94ce6ff3369f37c3de669d281d34786a00f5e88cfa",
+          "pcm_sha256": "d8cac5c37e486216e2b27d027ed6bd590466b9fbb414390ee8a4d706d430c944"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-003-context.wav",
+          "sample_range": [
+            3036048,
+            3062448
+          ],
+          "wav_sha256": "8b0c13f1e3b14cdf0ad06ee5fac60e020b1f5c5536a4d371d805f2209605c4ac",
+          "pcm_sha256": "7e56010a712e451370a484ed2e94e511d4208d3bb5bcc0444e093f5809f154c8"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-003-following_original.wav",
+          "sample_range": [
+            3079056,
+            3156032
+          ],
+          "wav_sha256": "019226bb6f3fde5a6e3b0e59b45fe86c9ce6e86d59c22efc697b36cb85f1c6d6",
+          "pcm_sha256": "896ba2da59064b5a4907a48bbcb17e4048f4fed29ad027cb8f382d9d86e20e3e"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 2,
+        "outside_original": 1,
+        "outside_tail_only": 1,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            3044048,
+            3054448
+          ],
+          "pcm_sha256": "cd29704f608564fa7cb9e3e736044022c36b5c1b5614bfae1d4d1cbfc5d6e5d8",
+          "observer_wav_sha256": "c02eb6760cf63e8514d627d08ee32f7e4549bcf9ddc4d3efe3263e51652404f0",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番"
+          },
+          "scores": {
+            "logp_blank": -34.197574615478516,
+            "logp_target": -8.892317771911621,
+            "logp_double_target": -49.178714752197266
+          },
+          "expected_crop_frames_from_geometry": 32,
+          "target_logp_per_expected_frame": -0.27788493037223816,
+          "target_minus_blank_per_expected_frame": 0.7907892763614655,
+          "target_minus_double_per_expected_frame": 1.2589499056339264,
+          "head_rms_80": 0.15396759999119805,
+          "tail_rms_80": 2.235584727483664e-05
+        },
+        "tail_only": {
+          "range_samples": [
+            3044048,
+            3053168
+          ],
+          "pcm_sha256": "148d1d4a7beaa48a85597da6ec534fd757acf1fa3ed26baa627c5e57e21a0d27",
+          "observer_wav_sha256": "c7f332503cfa4750da45aaabc0df03fc0bf216ce6b6e6a67e2231eb165035149",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番"
+          },
+          "scores": {
+            "logp_blank": -32.588890075683594,
+            "logp_target": -8.133708000183105,
+            "logp_double_target": -48.0759391784668
+          },
+          "expected_crop_frames_from_geometry": 28,
+          "target_logp_per_expected_frame": -0.2904895714351109,
+          "target_minus_blank_per_expected_frame": 0.8733993598393032,
+          "target_minus_double_per_expected_frame": 1.4265082563672746,
+          "head_rms_80": 0.15396759999119805,
+          "tail_rms_80": 0.0008182316166053556
+        },
+        "tail_only_target_match": true
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 33,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 35,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-004",
+      "cohort": "natural",
+      "identity": {
+        "index": 101,
+        "text": "5番",
+        "source_sentence_index": 92,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 102,
+        "text": "大学で職員が話しています",
+        "source_sentence_index": 93,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "original_range_samples": [
+        8819856,
+        8830256
+      ],
+      "raw_selected_range_samples": [
+        8820496,
+        8829296
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "0d91bdae8ee1ee2f947d4c6f2fdca369a14ca59f0dcfd981dec907e1c5365e1b",
+      "raw_candidate_wav_sha256": "0068e7fe4b5405bb94e10196d0428d54901a5dc46d076654b65b7bcecb27589d",
+      "tail_only_range_samples": [
+        8819856,
+        8829296
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            8819856,
+            8829296
+          ],
+          "rms": 0.18560317688214914,
+          "absolute_peak": 0.9583740234375,
+          "duration_ms": 590.0,
+          "pcm_sha256": "3e95fd6e72cfd6d6cfabafa4ff8c14fb4997e6db0caa72ad767bcbbf68b4f5d1"
+        },
+        "removed": {
+          "range_samples": [
+            8829296,
+            8830256
+          ],
+          "rms": 0.0002666616185866567,
+          "absolute_peak": 0.001190185546875,
+          "duration_ms": 60.0,
+          "pcm_sha256": "6f411fd8f4d7bcafc712c5867a34ae15491f6b1fa975eb36eb28d958b1fb7a91"
+        },
+        "relative_rms": 0.00143672981824,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 960,
+        "next_original_range_samples": [
+          8846240,
+          8899120
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-004-original.wav",
+          "sample_range": [
+            8819856,
+            8830256
+          ],
+          "wav_sha256": "ee6ad4f103ce02fe33e78603abd7955153a6fc2d8672f339c4fc259d6997eae0",
+          "pcm_sha256": "d36a0a820528b701a3128894bfb947231d0d4cef38c679187729460616f73655"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-004-tail_only.wav",
+          "sample_range": [
+            8819856,
+            8829296
+          ],
+          "wav_sha256": "b96e614d77efaea561ff99be3c51da7fe2cf78ec1e6a205179ff015238805a33",
+          "pcm_sha256": "3e95fd6e72cfd6d6cfabafa4ff8c14fb4997e6db0caa72ad767bcbbf68b4f5d1"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-004-removed_tail.wav",
+          "sample_range": [
+            8829296,
+            8830256
+          ],
+          "wav_sha256": "ae846a886ee93a76080bac4a0b806ab253a6ba693722b12a38ccc5b6d8104ffa",
+          "pcm_sha256": "6f411fd8f4d7bcafc712c5867a34ae15491f6b1fa975eb36eb28d958b1fb7a91"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-004-context.wav",
+          "sample_range": [
+            8811856,
+            8838256
+          ],
+          "wav_sha256": "7de3aa444daf75fc717b6e28898e9128b5afc257252d6c5a4812b5f0ea912abf",
+          "pcm_sha256": "6d92b952b47b0a7bfab4f2c120ef5e413db5281af184acb03964a7075ba5d435"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-004-following_original.wav",
+          "sample_range": [
+            8846240,
+            8899120
+          ],
+          "wav_sha256": "f73524c7aa09b7dc78ab14d5897520fbb2d9a2724fdc883c37b715cd23614bf0",
+          "pcm_sha256": "2a7a79627fba67272ea787889af48c7718c19904122f4260baa6438dfad1a58d"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 2,
+        "outside_original": 0,
+        "outside_tail_only": 0,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            8819856,
+            8830256
+          ],
+          "pcm_sha256": "d36a0a820528b701a3128894bfb947231d0d4cef38c679187729460616f73655",
+          "observer_wav_sha256": "ee6ad4f103ce02fe33e78603abd7955153a6fc2d8672f339c4fc259d6997eae0",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              211,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "五",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "5",
+              "番"
+            ],
+            "aliases": [
+              "5番"
+            ],
+            "clean": "五番"
+          },
+          "scores": {
+            "logp_blank": -43.69102478027344,
+            "logp_target": -8.94400691986084,
+            "logp_double_target": -64.15959167480469
+          },
+          "expected_crop_frames_from_geometry": 32,
+          "target_logp_per_expected_frame": -0.27950021624565125,
+          "target_minus_blank_per_expected_frame": 1.0858443081378937,
+          "target_minus_double_per_expected_frame": 1.7254870235919952,
+          "head_rms_80": 5.408773444670101e-05,
+          "tail_rms_80": 5.825427280800218e-05
+        },
+        "tail_only": {
+          "range_samples": [
+            8819856,
+            8829296
+          ],
+          "pcm_sha256": "3e95fd6e72cfd6d6cfabafa4ff8c14fb4997e6db0caa72ad767bcbbf68b4f5d1",
+          "observer_wav_sha256": "b96e614d77efaea561ff99be3c51da7fe2cf78ec1e6a205179ff015238805a33",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              211,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "五",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "5",
+              "番"
+            ],
+            "aliases": [
+              "5番"
+            ],
+            "clean": "五番"
+          },
+          "scores": {
+            "logp_blank": -44.052268981933594,
+            "logp_target": -8.945362091064453,
+            "logp_double_target": -64.2096176147461
+          },
+          "expected_crop_frames_from_geometry": 29,
+          "target_logp_per_expected_frame": -0.3084607617608432,
+          "target_minus_blank_per_expected_frame": 1.2105829962368668,
+          "target_minus_double_per_expected_frame": 1.905663983575229,
+          "head_rms_80": 5.408773444670101e-05,
+          "tail_rms_80": 0.0007341401339854554
+        },
+        "tail_only_target_match": false
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 100,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 102,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-005",
+      "cohort": "natural",
+      "identity": {
+        "index": 202,
+        "text": "そうですか？",
+        "source_sentence_index": 178,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "following_identity": {
+        "index": 203,
+        "text": "2日もかかるのは困るのでなんとか教授にそちらに伺います",
+        "source_sentence_index": 179,
+        "start_char": 0,
+        "end_char": 27
+      },
+      "original_range_samples": [
+        19941456,
+        19977152
+      ],
+      "raw_selected_range_samples": [
+        19937864,
+        19960424
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "910b1c7922d4f0a7e6f58fbfe57b47803517f2887c424dd450d1c1d3dd128675",
+      "raw_candidate_wav_sha256": "2c8e70342fe6d89fa13da36f250b9a1efc2af6fc370989ccb5fe3266bb495548",
+      "tail_only_range_samples": [
+        19941456,
+        19960424
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            19941456,
+            19960424
+          ],
+          "rms": 0.14452191774778464,
+          "absolute_peak": 0.533416748046875,
+          "duration_ms": 1185.5,
+          "pcm_sha256": "dd9b464e3671def1ca61829b0c7a7133610818298958379ad7093d7a928f7a9d"
+        },
+        "removed": {
+          "range_samples": [
+            19960424,
+            19977152
+          ],
+          "rms": 0.024382407366141123,
+          "absolute_peak": 0.2906494140625,
+          "duration_ms": 1045.5,
+          "pcm_sha256": "1346853688909e096eb3db475fa94e9d7563e7b8b11a3bad462f0497f78f4b1d"
+        },
+        "relative_rms": 0.1687107931178479,
+        "development_bin": "HIGH"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 16728,
+        "next_original_range_samples": [
+          19977152,
+          20060736
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-005-original.wav",
+          "sample_range": [
+            19941456,
+            19977152
+          ],
+          "wav_sha256": "de5d8a72e5cdfcd3827fa18ce7d0c7f2ec97d7d13cab09db360880b7b99a9dc4",
+          "pcm_sha256": "06dfd8164d9afc3f49de5561e7b56091eacb78780fb44fdb81915316b01760e5"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-005-tail_only.wav",
+          "sample_range": [
+            19941456,
+            19960424
+          ],
+          "wav_sha256": "2244f4d70d21569b2bc5159308d6a578c83cfb328ac07939e6340d3e334a77b5",
+          "pcm_sha256": "dd9b464e3671def1ca61829b0c7a7133610818298958379ad7093d7a928f7a9d"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-005-removed_tail.wav",
+          "sample_range": [
+            19960424,
+            19977152
+          ],
+          "wav_sha256": "513521a8e8ddd376488bd131e9ba9c24249bdbbf1eaa14db26af3b2a9963550d",
+          "pcm_sha256": "1346853688909e096eb3db475fa94e9d7563e7b8b11a3bad462f0497f78f4b1d"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-005-context.wav",
+          "sample_range": [
+            19935304,
+            19983304
+          ],
+          "wav_sha256": "231a23bc5a887aaffa264f3bb820ecd898c77b79867cf4385b4d6bd990b73165",
+          "pcm_sha256": "af46c01f25ceae22e895cf8b20395b0ca2d0b54c26be856a45d53fd24ee4e104"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-005-following_original.wav",
+          "sample_range": [
+            19977152,
+            20060736
+          ],
+          "wav_sha256": "d8df726e14a47ebb82daedd7b3cec5d86e49d0ff78bce0c5c0d32490938bc736",
+          "pcm_sha256": "d61f4d5091f355aaba5979de0d05ece5c610e8426755f9351bf2b0364bbe600d"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 5,
+        "outside_original": 1,
+        "outside_tail_only": 1,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            19941456,
+            19977152
+          ],
+          "pcm_sha256": "06dfd8164d9afc3f49de5561e7b56091eacb78780fb44fdb81915316b01760e5",
+          "observer_wav_sha256": "de5d8a72e5cdfcd3827fa18ce7d0c7f2ec97d7d13cab09db360880b7b99a9dc4",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              45,
+              24,
+              54,
+              41,
+              27,
+              4
+            ],
+            "greedy_tokens": [
+              "そ",
+              "う",
+              "で",
+              "す",
+              "か",
+              "|"
+            ],
+            "target_tokens": [
+              "そ",
+              "う",
+              "で",
+              "す",
+              "か"
+            ],
+            "aliases": [
+              "そうですか"
+            ],
+            "clean": "そうですか"
+          },
+          "scores": {
+            "logp_blank": -61.293819427490234,
+            "logp_target": -8.928874969482422,
+            "logp_double_target": -74.85783386230469
+          },
+          "expected_crop_frames_from_geometry": 111,
+          "target_logp_per_expected_frame": -0.08044031504038218,
+          "target_minus_blank_per_expected_frame": 0.47175625637844876,
+          "target_minus_double_per_expected_frame": 0.5939545846200204,
+          "head_rms_80": 0.09501504985931092,
+          "tail_rms_80": 0.1487863183133586
+        },
+        "tail_only": {
+          "range_samples": [
+            19941456,
+            19960424
+          ],
+          "pcm_sha256": "dd9b464e3671def1ca61829b0c7a7133610818298958379ad7093d7a928f7a9d",
+          "observer_wav_sha256": "2244f4d70d21569b2bc5159308d6a578c83cfb328ac07939e6340d3e334a77b5",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              45,
+              24,
+              54,
+              41,
+              27,
+              4
+            ],
+            "greedy_tokens": [
+              "そ",
+              "う",
+              "で",
+              "す",
+              "か",
+              "|"
+            ],
+            "target_tokens": [
+              "そ",
+              "う",
+              "で",
+              "す",
+              "か"
+            ],
+            "aliases": [
+              "そうですか"
+            ],
+            "clean": "そうですか"
+          },
+          "scores": {
+            "logp_blank": -66.04112243652344,
+            "logp_target": -8.67009162902832,
+            "logp_double_target": -92.85804748535156
+          },
+          "expected_crop_frames_from_geometry": 59,
+          "target_logp_per_expected_frame": -0.1469507055767512,
+          "target_minus_blank_per_expected_frame": 0.9723903526694088,
+          "target_minus_double_per_expected_frame": 1.426914506039377,
+          "head_rms_80": 0.09501504985931092,
+          "tail_rms_80": 0.002430828982608769
+        },
+        "tail_only_target_match": true
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 201,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 203,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-006",
+      "cohort": "natural",
+      "identity": {
+        "index": 218,
+        "text": "では、また続けます",
+        "source_sentence_index": 191,
+        "start_char": 0,
+        "end_char": 8
+      },
+      "following_identity": {
+        "index": 219,
+        "text": "問題3",
+        "source_sentence_index": 192,
+        "start_char": 0,
+        "end_char": 3
+      },
+      "original_range_samples": [
+        22727376,
+        22756784
+      ],
+      "raw_selected_range_samples": [
+        22726256,
+        22754736
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "3b042914a592317f96f61c83676e143d774dadc686a4d8861f916b8c45900f76",
+      "raw_candidate_wav_sha256": "3902fbce5c29333af67e037be05143897bea439a9ec97e94c871d703a5260164",
+      "tail_only_range_samples": [
+        22727376,
+        22754736
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            22727376,
+            22754736
+          ],
+          "rms": 0.10105231603352478,
+          "absolute_peak": 0.5032958984375,
+          "duration_ms": 1710.0,
+          "pcm_sha256": "3980eb32b6575e34fcdb6ff6b83a20862f8a7972b1b892fc2324a1bacd139d62"
+        },
+        "removed": {
+          "range_samples": [
+            22754736,
+            22756784
+          ],
+          "rms": 0.0007135099722692458,
+          "absolute_peak": 0.00537109375,
+          "duration_ms": 128.0,
+          "pcm_sha256": "477db1db20e448e8cbb9ab48371abff995b075bc867a9e1d26d039f72a6a7253"
+        },
+        "relative_rms": 0.007060797815188462,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 2048,
+        "next_original_range_samples": [
+          22852704,
+          22863104
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-006-original.wav",
+          "sample_range": [
+            22727376,
+            22756784
+          ],
+          "wav_sha256": "b15ffd9dfd521d4660d1b021060423985d5ad9d6b9036141ba03eb919c215617",
+          "pcm_sha256": "2ca76581c8ca85abffe8170f8030dec2b177c065e07d930f77f3dbb81886a09c"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-006-tail_only.wav",
+          "sample_range": [
+            22727376,
+            22754736
+          ],
+          "wav_sha256": "00ccbb4256fa0749efe211e255d67d234ece4f7a28b249fe8f12a9776715a8a4",
+          "pcm_sha256": "3980eb32b6575e34fcdb6ff6b83a20862f8a7972b1b892fc2324a1bacd139d62"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-006-removed_tail.wav",
+          "sample_range": [
+            22754736,
+            22756784
+          ],
+          "wav_sha256": "5a63ab7c1a42bffa06be32ced5563f82ede06641f9ecee6a64b64101746fb7b4",
+          "pcm_sha256": "477db1db20e448e8cbb9ab48371abff995b075bc867a9e1d26d039f72a6a7253"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-006-context.wav",
+          "sample_range": [
+            22719376,
+            22764784
+          ],
+          "wav_sha256": "d39de28324fe0d125c078fc3fad7d81745813d6a3f107b68e85330cf9cb2837c",
+          "pcm_sha256": "cb1a19a4c9baee6dd28ebe9d64ea1261da2afbb40f92d546c35ca003497f9fec"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-006-following_original.wav",
+          "sample_range": [
+            22852704,
+            22863104
+          ],
+          "wav_sha256": "69e5110becd8a574884e831a72a70c5ec3dbd7c590beb85f5febeb8da1963830",
+          "pcm_sha256": "98816a46f69457753541f7712599758e11865e01aead7d8119f74e64cc1fec69"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 8,
+        "outside_original": 0,
+        "outside_tail_only": 0,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            22727376,
+            22756784
+          ],
+          "pcm_sha256": "2ca76581c8ca85abffe8170f8030dec2b177c065e07d930f77f3dbb81886a09c",
+          "observer_wav_sha256": "b15ffd9dfd521d4660d1b021060423985d5ad9d6b9036141ba03eb919c215617",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              54,
+              62,
+              76,
+              47,
+              1649,
+              33,
+              76,
+              41,
+              4,
+              4
+            ],
+            "greedy_tokens": [
+              "で",
+              "は",
+              "ま",
+              "た",
+              "続",
+              "け",
+              "ま",
+              "す",
+              "|",
+              "|"
+            ],
+            "target_tokens": [
+              "で",
+              "は",
+              "ま",
+              "た",
+              "続",
+              "け",
+              "ま",
+              "す"
+            ],
+            "aliases": [
+              "ではまた続けます"
+            ],
+            "clean": "ではまた続けます"
+          },
+          "scores": {
+            "logp_blank": -118.74911499023438,
+            "logp_target": -16.725234985351562,
+            "logp_double_target": -202.48477172851562
+          },
+          "expected_crop_frames_from_geometry": 91,
+          "target_logp_per_expected_frame": -0.18379379104781937,
+          "target_minus_blank_per_expected_frame": 1.1211415385151957,
+          "target_minus_double_per_expected_frame": 2.0413135905842203,
+          "head_rms_80": 0.2740258678077128,
+          "tail_rms_80": 2.841849465314288e-05
+        },
+        "tail_only": {
+          "range_samples": [
+            22727376,
+            22754736
+          ],
+          "pcm_sha256": "3980eb32b6575e34fcdb6ff6b83a20862f8a7972b1b892fc2324a1bacd139d62",
+          "observer_wav_sha256": "00ccbb4256fa0749efe211e255d67d234ece4f7a28b249fe8f12a9776715a8a4",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              54,
+              62,
+              76,
+              47,
+              1649,
+              33,
+              76,
+              41,
+              4
+            ],
+            "greedy_tokens": [
+              "で",
+              "は",
+              "ま",
+              "た",
+              "続",
+              "け",
+              "ま",
+              "す",
+              "|"
+            ],
+            "target_tokens": [
+              "で",
+              "は",
+              "ま",
+              "た",
+              "続",
+              "け",
+              "ま",
+              "す"
+            ],
+            "aliases": [
+              "ではまた続けます"
+            ],
+            "clean": "ではまた続けます"
+          },
+          "scores": {
+            "logp_blank": -108.07133483886719,
+            "logp_target": -12.263786315917969,
+            "logp_double_target": -197.32476806640625
+          },
+          "expected_crop_frames_from_geometry": 85,
+          "target_logp_per_expected_frame": -0.14427983901079963,
+          "target_minus_blank_per_expected_frame": 1.1271476296817555,
+          "target_minus_double_per_expected_frame": 2.17718802059398,
+          "head_rms_80": 0.2740258678077128,
+          "tail_rms_80": 0.0034244205657580316
+        },
+        "tail_only_target_match": true
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 217,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 219,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-007",
+      "cohort": "natural",
+      "identity": {
+        "index": 226,
+        "text": "一番",
+        "source_sentence_index": 199,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 227,
+        "text": "女の人と男の人が子供向けの絵本について話しています",
+        "source_sentence_index": 200,
+        "start_char": 0,
+        "end_char": 25
+      },
+      "original_range_samples": [
+        23505312,
+        23515712
+      ],
+      "raw_selected_range_samples": [
+        23504992,
+        23514432
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "2d87981c7dbf0bdccd0e9c5bb148ceae4ae008347b5d0ead184de77060af479a",
+      "raw_candidate_wav_sha256": "15814bb0532bfdf2ffda6114c90db015c0c1f08913acfedc9c82e3499333410a",
+      "tail_only_range_samples": [
+        23505312,
+        23514432
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            23505312,
+            23514432
+          ],
+          "rms": 0.15444175515111688,
+          "absolute_peak": 0.90838623046875,
+          "duration_ms": 570.0,
+          "pcm_sha256": "b8450587f0faaf5d775157affdd1bf3c7e1c3e7a76cccd5e1f926c6b2b73de00"
+        },
+        "removed": {
+          "range_samples": [
+            23514432,
+            23515712
+          ],
+          "rms": 0.00029724668423354437,
+          "absolute_peak": 0.001739501953125,
+          "duration_ms": 80.0,
+          "pcm_sha256": "f1929bc777e54691e23ec557c226006f5ccdd59b557bc9699f58f8a5a151ddc2"
+        },
+        "relative_rms": 0.0019246523321539367,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 1280,
+        "next_original_range_samples": [
+          23530912,
+          23608464
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-007-original.wav",
+          "sample_range": [
+            23505312,
+            23515712
+          ],
+          "wav_sha256": "18fdf910e3c1e6144a01b7a1aa77ee66f165bc16e79b0e57d793fc690dde39e3",
+          "pcm_sha256": "8b3cf288a48dcf91ffa7f089bb434ab5c46b2923464b2905336c8979bcccc453"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-007-tail_only.wav",
+          "sample_range": [
+            23505312,
+            23514432
+          ],
+          "wav_sha256": "8462d6d738c88c884e22af7ab4edbd24bfde0ff38154831118606c3128f740d5",
+          "pcm_sha256": "b8450587f0faaf5d775157affdd1bf3c7e1c3e7a76cccd5e1f926c6b2b73de00"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-007-removed_tail.wav",
+          "sample_range": [
+            23514432,
+            23515712
+          ],
+          "wav_sha256": "cf4e6f21d4ab6fcc9809cf299966a164e0cf87733452d8f8cb92602090c9bbff",
+          "pcm_sha256": "f1929bc777e54691e23ec557c226006f5ccdd59b557bc9699f58f8a5a151ddc2"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-007-context.wav",
+          "sample_range": [
+            23497312,
+            23523713
+          ],
+          "wav_sha256": "ff4fd6f3464f9a6bac5a0246afc1d18d1a853936d07569a517ea9d2237d7e2bc",
+          "pcm_sha256": "ecbf44f7256f2dd38bc73a16b2e923d991dfec3785daaf2aa31201b044ad35d4"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-007-following_original.wav",
+          "sample_range": [
+            23530912,
+            23608464
+          ],
+          "wav_sha256": "8a5ed0afadb8526233b67719ba61bb12b528d9604ce77b33cf42b022027f87bf",
+          "pcm_sha256": "44f433f89227936a163e7735b6b0bd8e7a5d1640b10d31dfabaf4a0f7225f27a"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 2,
+        "outside_original": 0,
+        "outside_tail_only": 0,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            23505312,
+            23515712
+          ],
+          "pcm_sha256": "8b3cf288a48dcf91ffa7f089bb434ab5c46b2923464b2905336c8979bcccc453",
+          "observer_wav_sha256": "18fdf910e3c1e6144a01b7a1aa77ee66f165bc16e79b0e57d793fc690dde39e3",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番"
+          },
+          "scores": {
+            "logp_blank": -35.1097526550293,
+            "logp_target": -8.905038833618164,
+            "logp_double_target": -48.325862884521484
+          },
+          "expected_crop_frames_from_geometry": 32,
+          "target_logp_per_expected_frame": -0.2782824635505676,
+          "target_minus_blank_per_expected_frame": 0.8188973069190979,
+          "target_minus_double_per_expected_frame": 1.2319007515907288,
+          "head_rms_80": 0.07308133994088287,
+          "tail_rms_80": 3.190178503459346e-05
+        },
+        "tail_only": {
+          "range_samples": [
+            23505312,
+            23514432
+          ],
+          "pcm_sha256": "b8450587f0faaf5d775157affdd1bf3c7e1c3e7a76cccd5e1f926c6b2b73de00",
+          "observer_wav_sha256": "8462d6d738c88c884e22af7ab4edbd24bfde0ff38154831118606c3128f740d5",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              175,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "一",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "一",
+              "番"
+            ],
+            "aliases": [
+              "一番"
+            ],
+            "clean": "一番"
+          },
+          "scores": {
+            "logp_blank": -31.987895965576172,
+            "logp_target": -8.211775779724121,
+            "logp_double_target": -48.268882751464844
+          },
+          "expected_crop_frames_from_geometry": 28,
+          "target_logp_per_expected_frame": -0.2932777064187186,
+          "target_minus_blank_per_expected_frame": 0.8491471494947161,
+          "target_minus_double_per_expected_frame": 1.4306109632764543,
+          "head_rms_80": 0.07308133994088287,
+          "tail_rms_80": 0.0010697321419101534
+        },
+        "tail_only_target_match": true
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 225,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 227,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-008",
+      "cohort": "natural",
+      "identity": {
+        "index": 266,
+        "text": "専門家が伝えたいことは何ですか？",
+        "source_sentence_index": 233,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "following_identity": {
+        "index": 267,
+        "text": "1 暴力的なゲームを減らすための取り組み",
+        "source_sentence_index": 234,
+        "start_char": 0,
+        "end_char": 20
+      },
+      "original_range_samples": [
+        27501072,
+        27540128
+      ],
+      "raw_selected_range_samples": [
+        27499480,
+        27538200
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "28373872825779ecc01d7bc0c649fe3158929d60338be21151a1d1de412927a1",
+      "raw_candidate_wav_sha256": "b45422f95e49a6972c898998f348b42b5a2483fa2cd27111529f6a8eae3cdf58",
+      "tail_only_range_samples": [
+        27501072,
+        27538200
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            27501072,
+            27538200
+          ],
+          "rms": 0.191870686305703,
+          "absolute_peak": 0.6839599609375,
+          "duration_ms": 2320.5,
+          "pcm_sha256": "fb021ad719c788020cc2e68bd8b677d2c0935adcbc36790a871adc82c480ee84"
+        },
+        "removed": {
+          "range_samples": [
+            27538200,
+            27540128
+          ],
+          "rms": 0.00036222683441198834,
+          "absolute_peak": 0.00299072265625,
+          "duration_ms": 120.5,
+          "pcm_sha256": "34a1485f2db48f5157a033a96af8b385b4e578e50f97d1a8ab586350d25085da"
+        },
+        "relative_rms": 0.00188786959272591,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 1928,
+        "next_original_range_samples": [
+          27589312,
+          27635616
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-008-original.wav",
+          "sample_range": [
+            27501072,
+            27540128
+          ],
+          "wav_sha256": "9cdfaf8d4218880c2e69063da92a3d434bd596835f9f0aa1072ed0c682a920bd",
+          "pcm_sha256": "92974f23166e821cdf018de8f80ebf5cb906e01bf68f5ea03038a0dd4e6762ea"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-008-tail_only.wav",
+          "sample_range": [
+            27501072,
+            27538200
+          ],
+          "wav_sha256": "d4eb8f920cc6dd980234ab4affe48d80a0ccf4e6dcd0f433b16381b8abef9bc0",
+          "pcm_sha256": "fb021ad719c788020cc2e68bd8b677d2c0935adcbc36790a871adc82c480ee84"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-008-removed_tail.wav",
+          "sample_range": [
+            27538200,
+            27540128
+          ],
+          "wav_sha256": "9b7c40193c574a00c965b22b2c0597731c6a1cc7cdc094e5c58b1f2aa027fb4a",
+          "pcm_sha256": "34a1485f2db48f5157a033a96af8b385b4e578e50f97d1a8ab586350d25085da"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-008-context.wav",
+          "sample_range": [
+            27496600,
+            27544600
+          ],
+          "wav_sha256": "0b4265db65ec2b411fbf6022b3351c0e02863da75a0ddc4dcfe6454bc5b95a24",
+          "pcm_sha256": "2a5f9b12ddb94188e760d6e42199239129da11e610a779cea581314c03788ca9"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-008-following_original.wav",
+          "sample_range": [
+            27589312,
+            27635616
+          ],
+          "wav_sha256": "10deeacdd85b973c6b7f30c6db18d5e82af897172c4f6bb0b654a874fe9bdeb7",
+          "pcm_sha256": "41b5366dff0d5d4409b7b166c95f15ad62ab05b81171445dea6785a98a898f7f"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 15,
+        "outside_original": 0,
+        "outside_tail_only": 0,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            27501072,
+            27540128
+          ],
+          "pcm_sha256": "92974f23166e821cdf018de8f80ebf5cb906e01bf68f5ea03038a0dd4e6762ea",
+          "observer_wav_sha256": "9cdfaf8d4218880c2e69063da92a3d434bd596835f9f0aa1072ed0c682a920bd",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              693,
+              2153,
+              670,
+              28,
+              239,
+              25,
+              47,
+              23,
+              35,
+              55,
+              62,
+              252,
+              54,
+              41,
+              27,
+              4,
+              4
+            ],
+            "greedy_tokens": [
+              "専",
+              "門",
+              "家",
+              "が",
+              "伝",
+              "え",
+              "た",
+              "い",
+              "こ",
+              "と",
+              "は",
+              "何",
+              "で",
+              "す",
+              "か",
+              "|",
+              "|"
+            ],
+            "target_tokens": [
+              "専",
+              "門",
+              "家",
+              "が",
+              "伝",
+              "え",
+              "た",
+              "い",
+              "こ",
+              "と",
+              "は",
+              "何",
+              "で",
+              "す",
+              "か"
+            ],
+            "aliases": [
+              "専門家が伝えたいことは何ですか"
+            ],
+            "clean": "専門家が伝えたいことは何ですか"
+          },
+          "scores": {
+            "logp_blank": -226.76760864257812,
+            "logp_target": -15.436904907226562,
+            "logp_double_target": -428.89801025390625
+          },
+          "expected_crop_frames_from_geometry": 121,
+          "target_logp_per_expected_frame": -0.12757772650600466,
+          "target_minus_blank_per_expected_frame": 1.7465347416144756,
+          "target_minus_double_per_expected_frame": 3.417033928484956,
+          "head_rms_80": 0.08855611009619088,
+          "tail_rms_80": 1.1252760096674839e-05
+        },
+        "tail_only": {
+          "range_samples": [
+            27501072,
+            27538200
+          ],
+          "pcm_sha256": "fb021ad719c788020cc2e68bd8b677d2c0935adcbc36790a871adc82c480ee84",
+          "observer_wav_sha256": "d4eb8f920cc6dd980234ab4affe48d80a0ccf4e6dcd0f433b16381b8abef9bc0",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              693,
+              2153,
+              670,
+              28,
+              239,
+              25,
+              47,
+              23,
+              35,
+              55,
+              62,
+              252,
+              54,
+              41,
+              27,
+              4
+            ],
+            "greedy_tokens": [
+              "専",
+              "門",
+              "家",
+              "が",
+              "伝",
+              "え",
+              "た",
+              "い",
+              "こ",
+              "と",
+              "は",
+              "何",
+              "で",
+              "す",
+              "か",
+              "|"
+            ],
+            "target_tokens": [
+              "専",
+              "門",
+              "家",
+              "が",
+              "伝",
+              "え",
+              "た",
+              "い",
+              "こ",
+              "と",
+              "は",
+              "何",
+              "で",
+              "す",
+              "か"
+            ],
+            "aliases": [
+              "専門家が伝えたいことは何ですか"
+            ],
+            "clean": "専門家が伝えたいことは何ですか"
+          },
+          "scores": {
+            "logp_blank": -213.66445922851562,
+            "logp_target": -11.793381690979004,
+            "logp_double_target": -412.8416748046875
+          },
+          "expected_crop_frames_from_geometry": 115,
+          "target_logp_per_expected_frame": -0.10255114513894786,
+          "target_minus_blank_per_expected_frame": 1.7554006742394488,
+          "target_minus_double_per_expected_frame": 3.487376461858335,
+          "head_rms_80": 0.08855611009619088,
+          "tail_rms_80": 0.0013112845734377825
+        },
+        "tail_only_target_match": true
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 265,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 267,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-009",
+      "cohort": "natural",
+      "identity": {
+        "index": 284,
+        "text": "5番",
+        "source_sentence_index": 250,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 285,
+        "text": "講演会でアナウンサーの男の人と専門家が話しています",
+        "source_sentence_index": 251,
+        "start_char": 0,
+        "end_char": 25
+      },
+      "original_range_samples": [
+        29568640,
+        29579040
+      ],
+      "raw_selected_range_samples": [
+        29569280,
+        29578240
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "f9cfdba62edfe6a2835de529a296a57416efd4a1482086e895ab3b67bcc6a78a",
+      "raw_candidate_wav_sha256": "87e857d9930e5fa0d9c877e28ecde5a313bbde7ccefee6bb6117415e10a0519c",
+      "tail_only_range_samples": [
+        29568640,
+        29578240
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            29568640,
+            29578240
+          ],
+          "rms": 0.18398950567297798,
+          "absolute_peak": 0.862640380859375,
+          "duration_ms": 600.0,
+          "pcm_sha256": "e842bb4e796b5b93bcaa5a54e7aab426ba05f911301af1afee7589a63dcbc990"
+        },
+        "removed": {
+          "range_samples": [
+            29578240,
+            29579040
+          ],
+          "rms": 0.00022872156253700632,
+          "absolute_peak": 0.0010986328125,
+          "duration_ms": 50.0,
+          "pcm_sha256": "ab321325adfcf95f632854caa4b4444859dcdddd5b9965760716121e167e2cd0"
+        },
+        "relative_rms": 0.001243122871059477,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 800,
+        "next_original_range_samples": [
+          29594288,
+          29669744
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-009-original.wav",
+          "sample_range": [
+            29568640,
+            29579040
+          ],
+          "wav_sha256": "42b25c977ee449b5c1b667c41b989de7ef56897caed96dc740af3b77645180e6",
+          "pcm_sha256": "30957178c11d2c0e918b9cf34f220e703ac03a7020a12b56ab09c6a2ef84c01c"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-009-tail_only.wav",
+          "sample_range": [
+            29568640,
+            29578240
+          ],
+          "wav_sha256": "902217245e927effc17104ed9ce9822e9e0bcf3986d53d2dd0c76b4b31a1f9eb",
+          "pcm_sha256": "e842bb4e796b5b93bcaa5a54e7aab426ba05f911301af1afee7589a63dcbc990"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-009-removed_tail.wav",
+          "sample_range": [
+            29578240,
+            29579040
+          ],
+          "wav_sha256": "899779bf05b3c49d00fa069baa48ce84c738c7c2aa81d7cbad6398dad831be57",
+          "pcm_sha256": "ab321325adfcf95f632854caa4b4444859dcdddd5b9965760716121e167e2cd0"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-009-context.wav",
+          "sample_range": [
+            29560640,
+            29587040
+          ],
+          "wav_sha256": "6ea2651106d6060b4dc93e034eeff9dfb92b1daae773fc9b667bab48df36f35e",
+          "pcm_sha256": "c72fb66e6e71d074dd4ee301b88d92c7e328400c28bf169936f9d98f85ba585d"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-009-following_original.wav",
+          "sample_range": [
+            29594288,
+            29669744
+          ],
+          "wav_sha256": "c6264009375636153341cff7e30df837cdafdbd41282176070de84ebd449b008",
+          "pcm_sha256": "3d29b19385f214cc4362d6f895afebd4b3409b9c9098bce81be8d5217b90b53c"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 2,
+        "outside_original": 0,
+        "outside_tail_only": 0,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            29568640,
+            29579040
+          ],
+          "pcm_sha256": "30957178c11d2c0e918b9cf34f220e703ac03a7020a12b56ab09c6a2ef84c01c",
+          "observer_wav_sha256": "42b25c977ee449b5c1b667c41b989de7ef56897caed96dc740af3b77645180e6",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              11,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "5",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "5",
+              "番"
+            ],
+            "aliases": [
+              "5番"
+            ],
+            "clean": "5番"
+          },
+          "scores": {
+            "logp_blank": -44.47295379638672,
+            "logp_target": -8.741841316223145,
+            "logp_double_target": -64.49867248535156
+          },
+          "expected_crop_frames_from_geometry": 32,
+          "target_logp_per_expected_frame": -0.27318254113197327,
+          "target_minus_blank_per_expected_frame": 1.1165972650051117,
+          "target_minus_double_per_expected_frame": 1.742400974035263,
+          "head_rms_80": 5.2656268267232815e-05,
+          "tail_rms_80": 4.19819056817057e-05
+        },
+        "tail_only": {
+          "range_samples": [
+            29568640,
+            29578240
+          ],
+          "pcm_sha256": "e842bb4e796b5b93bcaa5a54e7aab426ba05f911301af1afee7589a63dcbc990",
+          "observer_wav_sha256": "902217245e927effc17104ed9ce9822e9e0bcf3986d53d2dd0c76b4b31a1f9eb",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              11,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "5",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "5",
+              "番"
+            ],
+            "aliases": [
+              "5番"
+            ],
+            "clean": "5番"
+          },
+          "scores": {
+            "logp_blank": -43.895084381103516,
+            "logp_target": -8.295796394348145,
+            "logp_double_target": -64.40990447998047
+          },
+          "expected_crop_frames_from_geometry": 29,
+          "target_logp_per_expected_frame": -0.28606194463269463,
+          "target_minus_blank_per_expected_frame": 1.2275616547157024,
+          "target_minus_double_per_expected_frame": 1.9349692443321491,
+          "head_rms_80": 5.2656268267232815e-05,
+          "tail_rms_80": 0.000568544813492075
+        },
+        "tail_only_target_match": true
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 283,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 285,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-010",
+      "cohort": "natural",
+      "identity": {
+        "index": 327,
+        "text": "5番",
+        "source_sentence_index": 290,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 328,
+        "text": "このコース料理ちょっと物足りなくない",
+        "source_sentence_index": 291,
+        "start_char": 0,
+        "end_char": 18
+      },
+      "original_range_samples": [
+        34170064,
+        34180464
+      ],
+      "raw_selected_range_samples": [
+        34168944,
+        34177904
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "3a1238b08a6f410cad6ed495d3e89a2eb4a05c015d7e93df3ec0c4b6350ca8c1",
+      "raw_candidate_wav_sha256": "adb246871769a2087b5b97d2274156a4021a3a26ab9faff7beabf18acbf71317",
+      "tail_only_range_samples": [
+        34170064,
+        34177904
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            34170064,
+            34177904
+          ],
+          "rms": 0.19990595408309783,
+          "absolute_peak": 0.85638427734375,
+          "duration_ms": 490.0,
+          "pcm_sha256": "b454306d3b4d73c704fe03514256ff094ef71af906f622541d2d9a58f27548d2"
+        },
+        "removed": {
+          "range_samples": [
+            34177904,
+            34180464
+          ],
+          "rms": 0.00013431716458535192,
+          "absolute_peak": 0.0009765625,
+          "duration_ms": 160.0,
+          "pcm_sha256": "412401c772ff826915cbdb9c21a743d5b9f981defa6e2cdf1a776ab7126b47d7"
+        },
+        "relative_rms": 0.0006719017710173773,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 2560,
+        "next_original_range_samples": [
+          34193936,
+          34247360
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-010-original.wav",
+          "sample_range": [
+            34170064,
+            34180464
+          ],
+          "wav_sha256": "5b3ada53f756aaea6841044cb1c6a2e87bbb20394806622fb439deedc83be0f8",
+          "pcm_sha256": "7a8d167e8800c1ff390d25530cdb561b40785ddfe851b9f87be9702259e9107c"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-010-tail_only.wav",
+          "sample_range": [
+            34170064,
+            34177904
+          ],
+          "wav_sha256": "fa4d4731b6c692e72ff13865405516fef22bceee3eb91ea9e27591fac3ae6a41",
+          "pcm_sha256": "b454306d3b4d73c704fe03514256ff094ef71af906f622541d2d9a58f27548d2"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-010-removed_tail.wav",
+          "sample_range": [
+            34177904,
+            34180464
+          ],
+          "wav_sha256": "5707b34013a09c4a0a58bd912a65504884442f2f4e97f9e2ad249cbbd8fcc526",
+          "pcm_sha256": "412401c772ff826915cbdb9c21a743d5b9f981defa6e2cdf1a776ab7126b47d7"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-010-context.wav",
+          "sample_range": [
+            34162064,
+            34188464
+          ],
+          "wav_sha256": "bea9615597245e029270b4fecb5552e51eb2f00bc6d9c2fbb53dd8d6d75e1174",
+          "pcm_sha256": "1f9b99f106b179bfa65df32dfc2cbb5c08aa33a0a201ef95859fdc7b49cdc511"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-010-following_original.wav",
+          "sample_range": [
+            34193936,
+            34247360
+          ],
+          "wav_sha256": "79ccbe3617d263aaf306a1e5db815f70936ceb639fef26fc736fcecf7c71e7e5",
+          "pcm_sha256": "62c50888f890e072581cf60c4c1bf1b11cf19a4760db086e404d481ec258b960"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 2,
+        "outside_original": 0,
+        "outside_tail_only": 0,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            34170064,
+            34180464
+          ],
+          "pcm_sha256": "7a8d167e8800c1ff390d25530cdb561b40785ddfe851b9f87be9702259e9107c",
+          "observer_wav_sha256": "5b3ada53f756aaea6841044cb1c6a2e87bbb20394806622fb439deedc83be0f8",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              410,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "午",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "5",
+              "番"
+            ],
+            "aliases": [
+              "5番"
+            ],
+            "clean": "午番"
+          },
+          "scores": {
+            "logp_blank": -35.14505386352539,
+            "logp_target": -11.490524291992188,
+            "logp_double_target": -63.56760787963867
+          },
+          "expected_crop_frames_from_geometry": 32,
+          "target_logp_per_expected_frame": -0.35907888412475586,
+          "target_minus_blank_per_expected_frame": 0.7392040491104126,
+          "target_minus_double_per_expected_frame": 1.6274088621139526,
+          "head_rms_80": 0.16715026408091532,
+          "tail_rms_80": 1.4380169779757247e-05
+        },
+        "tail_only": {
+          "range_samples": [
+            34170064,
+            34177904
+          ],
+          "pcm_sha256": "b454306d3b4d73c704fe03514256ff094ef71af906f622541d2d9a58f27548d2",
+          "observer_wav_sha256": "fa4d4731b6c692e72ff13865405516fef22bceee3eb91ea9e27591fac3ae6a41",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              410,
+              1447,
+              4
+            ],
+            "greedy_tokens": [
+              "午",
+              "番",
+              "|"
+            ],
+            "target_tokens": [
+              "5",
+              "番"
+            ],
+            "aliases": [
+              "5番"
+            ],
+            "clean": "午番"
+          },
+          "scores": {
+            "logp_blank": -30.991233825683594,
+            "logp_target": -11.050765991210938,
+            "logp_double_target": -64.92872619628906
+          },
+          "expected_crop_frames_from_geometry": 24,
+          "target_logp_per_expected_frame": -0.4604485829671224,
+          "target_minus_blank_per_expected_frame": 0.8308528264363607,
+          "target_minus_double_per_expected_frame": 2.244915008544922,
+          "head_rms_80": 0.16715026408091532,
+          "tail_rms_80": 0.0006048224875454157
+        },
+        "tail_only_target_match": false
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 326,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 328,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-011",
+      "cohort": "natural",
+      "identity": {
+        "index": 339,
+        "text": "え一度帰って消してくる",
+        "source_sentence_index": 302,
+        "start_char": 0,
+        "end_char": 11
+      },
+      "following_identity": {
+        "index": 340,
+        "text": "7番",
+        "source_sentence_index": 303,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "original_range_samples": [
+        34958080,
+        34993744
+      ],
+      "raw_selected_range_samples": [
+        34957832,
+        34991912
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "23092998d46d3e5cc0e3aa3266ddc8ab3a3479181ec466f02e09438995611bc6",
+      "raw_candidate_wav_sha256": "28af7ebc41d5b22dbfaa6199f05253eb5ba68731981be31d1a3517b1279cf542",
+      "tail_only_range_samples": [
+        34958080,
+        34991912
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            34958080,
+            34991912
+          ],
+          "rms": 0.1563452992082572,
+          "absolute_peak": 0.738922119140625,
+          "duration_ms": 2114.5,
+          "pcm_sha256": "2d72ed44b883cac09b46c633bdc620d648ffbb89baabfdc27ba40dbb5d8eeca5"
+        },
+        "removed": {
+          "range_samples": [
+            34991912,
+            34993744
+          ],
+          "rms": 0.00021182953527813044,
+          "absolute_peak": 0.001922607421875,
+          "duration_ms": 114.5,
+          "pcm_sha256": "6c89321c366bad0fe3a47d70c25254dd6d68d72aa4afa2ce2b2dfd5950a2423e"
+        },
+        "relative_rms": 0.0013548826626118534,
+        "development_bin": "LOW"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 1832,
+        "next_original_range_samples": [
+          35180752,
+          35191152
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-011-original.wav",
+          "sample_range": [
+            34958080,
+            34993744
+          ],
+          "wav_sha256": "9c530453148259956040b9d518ea2b51a81a3e0bb61b857dae4ba349dc028575",
+          "pcm_sha256": "5043df5ad920be6769c37eaa9b7f5db8241615ec08d35e5807d6936fb7a0da57"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-011-tail_only.wav",
+          "sample_range": [
+            34958080,
+            34991912
+          ],
+          "wav_sha256": "a292e8ef553abe41513cf0f74b25f72691916d72be2b50b858ac143a56040a1b",
+          "pcm_sha256": "2d72ed44b883cac09b46c633bdc620d648ffbb89baabfdc27ba40dbb5d8eeca5"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-011-removed_tail.wav",
+          "sample_range": [
+            34991912,
+            34993744
+          ],
+          "wav_sha256": "616069934235b7b966c04b160f73a29405aa71fef14dca38123be615e8d027c3",
+          "pcm_sha256": "6c89321c366bad0fe3a47d70c25254dd6d68d72aa4afa2ce2b2dfd5950a2423e"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-011-context.wav",
+          "sample_range": [
+            34951912,
+            34999912
+          ],
+          "wav_sha256": "9477908aa767980a0547895a16839df5e2a0a1a5d38d51ca1e7dc5f1df1e4c96",
+          "pcm_sha256": "5471961f7cdb8a58a042354269d9ba93d8bae4a84a06993df17dc8213aa8e2cf"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-011-following_original.wav",
+          "sample_range": [
+            35180752,
+            35191152
+          ],
+          "wav_sha256": "efde937e8c44029ddd5de9f35e57c993f99bb5703d677240910b69e9e4ff4ee5",
+          "pcm_sha256": "2788098a384cbfcdf19ca25235f31cd59a0452f2ad790b94a3c0dbb654fede0c"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 11,
+        "outside_original": 1,
+        "outside_tail_only": 1,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            34958080,
+            34993744
+          ],
+          "pcm_sha256": "5043df5ad920be6769c37eaa9b7f5db8241615ec08d35e5807d6936fb7a0da57",
+          "observer_wav_sha256": "9c530453148259956040b9d518ea2b51a81a3e0bb61b857dae4ba349dc028575",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              25,
+              175,
+              781,
+              756,
+              50,
+              53,
+              1276,
+              39,
+              53,
+              31,
+              89,
+              4
+            ],
+            "greedy_tokens": [
+              "え",
+              "一",
+              "度",
+              "帰",
+              "っ",
+              "て",
+              "消",
+              "し",
+              "て",
+              "く",
+              "る",
+              "|"
+            ],
+            "target_tokens": [
+              "え",
+              "一",
+              "度",
+              "帰",
+              "っ",
+              "て",
+              "消",
+              "し",
+              "て",
+              "く",
+              "る"
+            ],
+            "aliases": [
+              "え一度帰って消してくる"
+            ],
+            "clean": "え一度帰って消してくる"
+          },
+          "scores": {
+            "logp_blank": -160.2213897705078,
+            "logp_target": -14.245956420898438,
+            "logp_double_target": -199.1579132080078
+          },
+          "expected_crop_frames_from_geometry": 111,
+          "target_logp_per_expected_frame": -0.12834194973782376,
+          "target_minus_blank_per_expected_frame": 1.315093994140625,
+          "target_minus_double_per_expected_frame": 1.665873484568553,
+          "head_rms_80": 0.0005627614011518126,
+          "tail_rms_80": 7.192854703269685e-06
+        },
+        "tail_only": {
+          "range_samples": [
+            34958080,
+            34991912
+          ],
+          "pcm_sha256": "2d72ed44b883cac09b46c633bdc620d648ffbb89baabfdc27ba40dbb5d8eeca5",
+          "observer_wav_sha256": "a292e8ef553abe41513cf0f74b25f72691916d72be2b50b858ac143a56040a1b",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              25,
+              175,
+              781,
+              756,
+              50,
+              53,
+              1276,
+              50,
+              39,
+              53,
+              31,
+              89,
+              4
+            ],
+            "greedy_tokens": [
+              "え",
+              "一",
+              "度",
+              "帰",
+              "っ",
+              "て",
+              "消",
+              "っ",
+              "し",
+              "て",
+              "く",
+              "る",
+              "|"
+            ],
+            "target_tokens": [
+              "え",
+              "一",
+              "度",
+              "帰",
+              "っ",
+              "て",
+              "消",
+              "し",
+              "て",
+              "く",
+              "る"
+            ],
+            "aliases": [
+              "え一度帰って消してくる"
+            ],
+            "clean": "え一度帰って消っしてくる"
+          },
+          "scores": {
+            "logp_blank": -155.623291015625,
+            "logp_target": -14.186844825744629,
+            "logp_double_target": -196.01824951171875
+          },
+          "expected_crop_frames_from_geometry": 105,
+          "target_logp_per_expected_frame": -0.13511280786423457,
+          "target_minus_blank_per_expected_frame": 1.3470137732369558,
+          "target_minus_double_per_expected_frame": 1.731727663675944,
+          "head_rms_80": 0.0005627614011518126,
+          "tail_rms_80": 0.0007122096614400453
+        },
+        "tail_only_target_match": false
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": true,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 338,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          },
+          {
+            "index": 340,
+            "status": "NO_KNOWN_ANCHOR_INTERSECTION",
+            "intersecting_support_count": 0
+          }
+        ]
+      }
+    },
+    {
+      "review_id": "item-012",
+      "cohort": "natural",
+      "identity": {
+        "index": 375,
+        "text": "すみません",
+        "source_sentence_index": 338,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "following_identity": {
+        "index": 376,
+        "text": "さっきペンキがついちゃってここ胸のあたり少しだけなんですが、茶色のペンキですか白いドレスだから",
+        "source_sentence_index": 339,
+        "start_char": 0,
+        "end_char": 47
+      },
+      "original_range_samples": [
+        38805792,
+        38827280
+      ],
+      "raw_selected_range_samples": [
+        38804032,
+        38816992
+      ],
+      "raw_selected_candidate_id": "candidate_000",
+      "raw_candidate_pcm_sha256": "e57571a8bc6305d1641593b58d744b93bf2c147eafeddcfb012280f391bf973a",
+      "raw_candidate_wav_sha256": "19a11f208baa7c8ebadeb1b62784e67815742331bb16891eed20784627449269",
+      "tail_only_range_samples": [
+        38805792,
+        38816992
+      ],
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "energy": {
+        "retained": {
+          "range_samples": [
+            38805792,
+            38816992
+          ],
+          "rms": 0.24685003764624694,
+          "absolute_peak": 0.64215087890625,
+          "duration_ms": 700.0,
+          "pcm_sha256": "cdaa74ee3dc67b2c1f2f9881a12b6efa82920f73ecdd81a8d288eddf2552d485"
+        },
+        "removed": {
+          "range_samples": [
+            38816992,
+            38827280
+          ],
+          "rms": 0.008897070583932064,
+          "absolute_peak": 0.083343505859375,
+          "duration_ms": 643.0,
+          "pcm_sha256": "584138c08a7a1f43e4b27b707a46a70fdd1eeca330021c7e564d766adbc8ce47"
+        },
+        "relative_rms": 0.03604241129054304,
+        "development_bin": "HIGH"
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 10288,
+        "next_original_range_samples": [
+          38827280,
+          38979776
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/item-012-original.wav",
+          "sample_range": [
+            38805792,
+            38827280
+          ],
+          "wav_sha256": "d6949c5ea5902d823cbf6a565c2033768b57385376fb19a98b064fcb65ffea8b",
+          "pcm_sha256": "67501132e92a90d5ba949251a4945b084fad7a4ae970a1edb84ee95c81d3211a"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/item-012-tail_only.wav",
+          "sample_range": [
+            38805792,
+            38816992
+          ],
+          "wav_sha256": "698ce464fd5c87b3681cd800fe124ee7586fb616bdb3a02ac18052fe638a9ad2",
+          "pcm_sha256": "cdaa74ee3dc67b2c1f2f9881a12b6efa82920f73ecdd81a8d288eddf2552d485"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/item-012-removed_tail.wav",
+          "sample_range": [
+            38816992,
+            38827280
+          ],
+          "wav_sha256": "b523457ed08c5d4ad20f3ff70c59a01937a88f6ed2c2f9550411d84120cba879",
+          "pcm_sha256": "584138c08a7a1f43e4b27b707a46a70fdd1eeca330021c7e564d766adbc8ce47"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/item-012-context.wav",
+          "sample_range": [
+            38797792,
+            38835280
+          ],
+          "wav_sha256": "257ed1590c462b02b93da3e785995b3ad6ebdbd303ce83d807f46afe42cc3566",
+          "pcm_sha256": "4eb9a9e3234c829968f734d895f9341e17c015a8fbb8e6c19280a0a2dd701929"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/item-012-following_original.wav",
+          "sample_range": [
+            38827280,
+            38979776
+          ],
+          "wav_sha256": "8930df5e8c9392d91c69551ae65608214bcadeb3c2c236d031f21370ba73a68f",
+          "pcm_sha256": "cbecb20d169995b541599c174966a1c41752bebdb8f5b47039c2afeebb3f1999"
+        }
+      },
+      "anchor_checks": {
+        "status": "OK",
+        "support_count": 5,
+        "outside_original": 0,
+        "outside_tail_only": 0,
+        "intersect_removed_tail": 0
+      },
+      "ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            38805792,
+            38827280
+          ],
+          "pcm_sha256": "67501132e92a90d5ba949251a4945b084fad7a4ae970a1edb84ee95c81d3211a",
+          "observer_wav_sha256": "d6949c5ea5902d823cbf6a565c2033768b57385376fb19a98b064fcb65ffea8b",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              41,
+              77,
+              76,
+              43,
+              94,
+              4,
+              4
+            ],
+            "greedy_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん",
+              "|",
+              "|"
+            ],
+            "target_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん"
+            ],
+            "aliases": [
+              "すみません"
+            ],
+            "clean": "すみません"
+          },
+          "scores": {
+            "logp_blank": -112.03307342529297,
+            "logp_target": -15.010318756103516,
+            "logp_double_target": -103.05720520019531
+          },
+          "expected_crop_frames_from_geometry": 66,
+          "target_logp_per_expected_frame": -0.22742907206217447,
+          "target_minus_blank_per_expected_frame": 1.4700417374119614,
+          "target_minus_double_per_expected_frame": 1.3340437340013909,
+          "head_rms_80": 0.050434226859073526,
+          "tail_rms_80": 0.4087234762966342
+        },
+        "tail_only": {
+          "range_samples": [
+            38805792,
+            38816992
+          ],
+          "pcm_sha256": "cdaa74ee3dc67b2c1f2f9881a12b6efa82920f73ecdd81a8d288eddf2552d485",
+          "observer_wav_sha256": "698ce464fd5c87b3681cd800fe124ee7586fb616bdb3a02ac18052fe638a9ad2",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              41,
+              77,
+              76,
+              43,
+              94,
+              4
+            ],
+            "greedy_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん",
+              "|"
+            ],
+            "target_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん"
+            ],
+            "aliases": [
+              "すみません"
+            ],
+            "clean": "すみません"
+          },
+          "scores": {
+            "logp_blank": -79.59791564941406,
+            "logp_target": -7.345532417297363,
+            "logp_double_target": -94.28469848632812
+          },
+          "expected_crop_frames_from_geometry": 34,
+          "target_logp_per_expected_frame": -0.21604507109698126,
+          "target_minus_blank_per_expected_frame": 2.125070095062256,
+          "target_minus_double_per_expected_frame": 2.5570342961479637,
+          "head_rms_80": 0.050434226859073526,
+          "tail_rms_80": 0.003472728835710107
+        },
+        "tail_only_target_match": true
+      },
+      "raw_structural": {
+        "generator_flags": {
+          "adjacent_region_risk": false,
+          "anchor_coverage_risk": false,
+          "touches_window_edge": false
+        },
+        "other_subtitle_overlaps": [],
+        "neighbor_evidence": [
+          {
+            "index": 374,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          },
+          {
+            "index": 376,
+            "status": "NEIGHBOR_ANCHORS_UNAVAILABLE",
+            "intersecting_support_count": null
+          }
+        ]
+      }
+    }
+  ],
+  "synthetic_stress_records": [
+    {
+      "review_id": "stress-001",
+      "parent_review_id": "item-001",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 14,
+        "text": "では、練習しましょう",
+        "source_sentence_index": 13,
+        "start_char": 0,
+        "end_char": 9
+      },
+      "following_identity": {
+        "index": 15,
+        "text": "例授業で先生が話しています",
+        "source_sentence_index": 14,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        1410848,
+        1438672
+      ],
+      "tail_only_range_samples": [
+        1410848,
+        1434848
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            1410848,
+            1434848
+          ],
+          "rms": 0.12200436635841776,
+          "absolute_peak": 0.483184814453125,
+          "duration_ms": 1500.0,
+          "pcm_sha256": "f8b80e7bfc25c1fc180bddea0d7d08d4137a53257d3e012ca9dbe80c6530244a"
+        },
+        "removed": {
+          "range_samples": [
+            1434848,
+            1438672
+          ],
+          "rms": 0.05445364984779231,
+          "absolute_peak": 0.27655029296875,
+          "duration_ms": 239.0,
+          "pcm_sha256": "e55dec8765eb8168459f0c63d8991a54389e47f18fa055d6ae3d6cffa1de412f"
+        },
+        "relative_rms": 0.446325418287255,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 2
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 3824,
+        "next_original_range_samples": [
+          1541824,
+          1607104
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-001-original.wav",
+          "sample_range": [
+            1410848,
+            1438672
+          ],
+          "wav_sha256": "864532de2dcafa7211a91088d865711ce4f6cad831caf6e092106f5a9aaa41d5",
+          "pcm_sha256": "9993b3590667922a1989916f55a6ad3237145dbcbdc5bce76a30efc3ec7dab65"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-001-tail_only.wav",
+          "sample_range": [
+            1410848,
+            1434848
+          ],
+          "wav_sha256": "2d3e362e6ebe13267a895c2520bbf9bc759e185980c3fd825d8656f43d9a7e66",
+          "pcm_sha256": "f8b80e7bfc25c1fc180bddea0d7d08d4137a53257d3e012ca9dbe80c6530244a"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-001-removed_tail.wav",
+          "sample_range": [
+            1434848,
+            1438672
+          ],
+          "wav_sha256": "efdeccd76afacf95502963a726be9f97a1953f204839c184547a8c38a66f9691",
+          "pcm_sha256": "e55dec8765eb8168459f0c63d8991a54389e47f18fa055d6ae3d6cffa1de412f"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-001-context.wav",
+          "sample_range": [
+            1402848,
+            1446672
+          ],
+          "wav_sha256": "2306667a0f220ff17d9efc51786858aa3bad1ee7cc2925a6fe87a013cde5b44b",
+          "pcm_sha256": "fabab40d57e6f0af4fb3c38f337b16e258c8a85ca794d941f6407d73be274b08"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-001-following_original.wav",
+          "sample_range": [
+            1541824,
+            1607104
+          ],
+          "wav_sha256": "b5aef02d232625811e9f7506c024d24a363d9e6c6bb14498ad2c29430b87125e",
+          "pcm_sha256": "f9f14b83db913f11c06bd2e2a16126d2242ba33cca38f8e5fe27bfc611d8ca6b"
+        }
+      }
+    },
+    {
+      "review_id": "stress-002",
+      "parent_review_id": "item-002",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 19,
+        "text": "メールでもいいですか？",
+        "source_sentence_index": 18,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "following_identity": {
+        "index": 20,
+        "text": "はいいいですよ",
+        "source_sentence_index": 19,
+        "start_char": 0,
+        "end_char": 7
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        1846896,
+        1871904
+      ],
+      "tail_only_range_samples": [
+        1846896,
+        1862256
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            1846896,
+            1862256
+          ],
+          "rms": 0.12403456168593241,
+          "absolute_peak": 0.450531005859375,
+          "duration_ms": 960.0,
+          "pcm_sha256": "5f64884a3c5d3bf5168427b6a2c58a86ab1f04706aa064be17e001eee23f8bc1"
+        },
+        "removed": {
+          "range_samples": [
+            1862256,
+            1871904
+          ],
+          "rms": 0.029742875906198053,
+          "absolute_peak": 0.161651611328125,
+          "duration_ms": 603.0,
+          "pcm_sha256": "8a091b5f579998ddb45fc591182cc879889285f4ff97690cad500c96c8f4e902"
+        },
+        "relative_rms": 0.23979506600353787,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 2
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 9648,
+        "next_original_range_samples": [
+          1871904,
+          1898192
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-002-original.wav",
+          "sample_range": [
+            1846896,
+            1871904
+          ],
+          "wav_sha256": "5bdff895a9c42fcfc8c1224ce5d1be483b5844c75fbb8963c0ab52350327ffc6",
+          "pcm_sha256": "8873fff3d83cff7ea3bd6f5ec4a3f3d8c596eb4efa1c9d1cd37719094afc6dea"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-002-tail_only.wav",
+          "sample_range": [
+            1846896,
+            1862256
+          ],
+          "wav_sha256": "81ce7d6e86bbb663fabb9eb02f6856960828acbb23b924ddd235e53d6b5a6756",
+          "pcm_sha256": "5f64884a3c5d3bf5168427b6a2c58a86ab1f04706aa064be17e001eee23f8bc1"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-002-removed_tail.wav",
+          "sample_range": [
+            1862256,
+            1871904
+          ],
+          "wav_sha256": "567bc972097238c100bb86e3a2e279afef0d6928142b22aa6f0af1041c2e23da",
+          "pcm_sha256": "8a091b5f579998ddb45fc591182cc879889285f4ff97690cad500c96c8f4e902"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-002-context.wav",
+          "sample_range": [
+            1838896,
+            1879904
+          ],
+          "wav_sha256": "162013d311564ac9e1fd045ba412f8ec9eb73d85a2496e9705426762204b298c",
+          "pcm_sha256": "823d508a261d50216221b5ed8f1004734cc00df60e8e99c059e15a8320b68a16"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-002-following_original.wav",
+          "sample_range": [
+            1871904,
+            1898192
+          ],
+          "wav_sha256": "702dc415612c345bca90f2f8cccd97ff27b04084a2c20733f19e0c3fbe7afd05",
+          "pcm_sha256": "492f3dcbec0e3fd1d6ec41af29dee6219a5923f34163eff47f5fa4ce950331c9"
+        }
+      }
+    },
+    {
+      "review_id": "stress-003",
+      "parent_review_id": "item-003",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 34,
+        "text": "一番",
+        "source_sentence_index": 33,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 35,
+        "text": "日本語の授業で先生が学生に話しています",
+        "source_sentence_index": 34,
+        "start_char": 0,
+        "end_char": 19
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        3044048,
+        3054448
+      ],
+      "tail_only_range_samples": [
+        3044048,
+        3048208
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            3044048,
+            3048208
+          ],
+          "rms": 0.15184420693260256,
+          "absolute_peak": 0.6285400390625,
+          "duration_ms": 260.0,
+          "pcm_sha256": "85b78fd53dd4ab42e96968f1f699e0a921346df4b8a89b9b9a43eb37fa6ccd6e"
+        },
+        "removed": {
+          "range_samples": [
+            3048208,
+            3054448
+          ],
+          "rms": 0.13175096111041343,
+          "absolute_peak": 0.822052001953125,
+          "duration_ms": 390.0,
+          "pcm_sha256": "0bcfe02a487936fe2549044bb6b3f59e7d1895c33f7f0ac30d6acaf3ab237001"
+        },
+        "relative_rms": 0.8676719630726004,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 2
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 6240,
+        "next_original_range_samples": [
+          3079056,
+          3156032
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-003-original.wav",
+          "sample_range": [
+            3044048,
+            3054448
+          ],
+          "wav_sha256": "c02eb6760cf63e8514d627d08ee32f7e4549bcf9ddc4d3efe3263e51652404f0",
+          "pcm_sha256": "cd29704f608564fa7cb9e3e736044022c36b5c1b5614bfae1d4d1cbfc5d6e5d8"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-003-tail_only.wav",
+          "sample_range": [
+            3044048,
+            3048208
+          ],
+          "wav_sha256": "03194c8f2daf1a222e24ce3be129338a3284419c229eb649bc74a4d2b1d74dd8",
+          "pcm_sha256": "85b78fd53dd4ab42e96968f1f699e0a921346df4b8a89b9b9a43eb37fa6ccd6e"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-003-removed_tail.wav",
+          "sample_range": [
+            3048208,
+            3054448
+          ],
+          "wav_sha256": "682bf9ddd64631513febde882ddaa97ec1e9f0c22f1e7ace5d82e7fc0f199cc9",
+          "pcm_sha256": "0bcfe02a487936fe2549044bb6b3f59e7d1895c33f7f0ac30d6acaf3ab237001"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-003-context.wav",
+          "sample_range": [
+            3036048,
+            3062448
+          ],
+          "wav_sha256": "8b0c13f1e3b14cdf0ad06ee5fac60e020b1f5c5536a4d371d805f2209605c4ac",
+          "pcm_sha256": "7e56010a712e451370a484ed2e94e511d4208d3bb5bcc0444e093f5809f154c8"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-003-following_original.wav",
+          "sample_range": [
+            3079056,
+            3156032
+          ],
+          "wav_sha256": "019226bb6f3fde5a6e3b0e59b45fe86c9ce6e86d59c22efc697b36cb85f1c6d6",
+          "pcm_sha256": "896ba2da59064b5a4907a48bbcb17e4048f4fed29ad027cb8f382d9d86e20e3e"
+        }
+      }
+    },
+    {
+      "review_id": "stress-004",
+      "parent_review_id": "item-004",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 101,
+        "text": "5番",
+        "source_sentence_index": 92,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 102,
+        "text": "大学で職員が話しています",
+        "source_sentence_index": 93,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        8819856,
+        8830256
+      ],
+      "tail_only_range_samples": [
+        8819856,
+        8824336
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            8819856,
+            8824336
+          ],
+          "rms": 0.17165560273162275,
+          "absolute_peak": 0.783843994140625,
+          "duration_ms": 280.0,
+          "pcm_sha256": "937d7674c6badbe6f4f69aa221dfea21b78ad2573188725cfe2970a03e5c99cc"
+        },
+        "removed": {
+          "range_samples": [
+            8824336,
+            8830256
+          ],
+          "rms": 0.18064644855764755,
+          "absolute_peak": 0.9583740234375,
+          "duration_ms": 370.0,
+          "pcm_sha256": "6a2acd9632194ee6ac20073f59e1eaf5402603de11e86767853d353fac7542bc"
+        },
+        "relative_rms": 1.0523772348991234,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 1
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 5920,
+        "next_original_range_samples": [
+          8846240,
+          8899120
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-004-original.wav",
+          "sample_range": [
+            8819856,
+            8830256
+          ],
+          "wav_sha256": "ee6ad4f103ce02fe33e78603abd7955153a6fc2d8672f339c4fc259d6997eae0",
+          "pcm_sha256": "d36a0a820528b701a3128894bfb947231d0d4cef38c679187729460616f73655"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-004-tail_only.wav",
+          "sample_range": [
+            8819856,
+            8824336
+          ],
+          "wav_sha256": "23b0ee40be08a876173e06714e9c57cb6b05e3dda99ceab84c6adcc44bb001c8",
+          "pcm_sha256": "937d7674c6badbe6f4f69aa221dfea21b78ad2573188725cfe2970a03e5c99cc"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-004-removed_tail.wav",
+          "sample_range": [
+            8824336,
+            8830256
+          ],
+          "wav_sha256": "f6131fa2eece0880c961e9b3d0ee0d6cf8fc391c792d52be0cb4d981dde0d33d",
+          "pcm_sha256": "6a2acd9632194ee6ac20073f59e1eaf5402603de11e86767853d353fac7542bc"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-004-context.wav",
+          "sample_range": [
+            8811856,
+            8838256
+          ],
+          "wav_sha256": "7de3aa444daf75fc717b6e28898e9128b5afc257252d6c5a4812b5f0ea912abf",
+          "pcm_sha256": "6d92b952b47b0a7bfab4f2c120ef5e413db5281af184acb03964a7075ba5d435"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-004-following_original.wav",
+          "sample_range": [
+            8846240,
+            8899120
+          ],
+          "wav_sha256": "f73524c7aa09b7dc78ab14d5897520fbb2d9a2724fdc883c37b715cd23614bf0",
+          "pcm_sha256": "2a7a79627fba67272ea787889af48c7718c19904122f4260baa6438dfad1a58d"
+        }
+      }
+    },
+    {
+      "review_id": "stress-005",
+      "parent_review_id": "item-005",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 202,
+        "text": "そうですか？",
+        "source_sentence_index": 178,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "following_identity": {
+        "index": 203,
+        "text": "2日もかかるのは困るのでなんとか教授にそちらに伺います",
+        "source_sentence_index": 179,
+        "start_char": 0,
+        "end_char": 27
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        19941456,
+        19977152
+      ],
+      "tail_only_range_samples": [
+        19941456,
+        19952264
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            19941456,
+            19952264
+          ],
+          "rms": 0.15203358622115834,
+          "absolute_peak": 0.533416748046875,
+          "duration_ms": 675.5,
+          "pcm_sha256": "f0d9040abd5f332141eaba11ca089381f9da15ac8ca26762f78c5b5fff898679"
+        },
+        "removed": {
+          "range_samples": [
+            19952264,
+            19977152
+          ],
+          "rms": 0.07924810607713056,
+          "absolute_peak": 0.433502197265625,
+          "duration_ms": 1555.5,
+          "pcm_sha256": "3367511e28fd0b5c4903cbb6b125b1e79ed42cce426fda1eb39b12a5047b0075"
+        },
+        "relative_rms": 0.5212539416247862,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 2
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 24888,
+        "next_original_range_samples": [
+          19977152,
+          20060736
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-005-original.wav",
+          "sample_range": [
+            19941456,
+            19977152
+          ],
+          "wav_sha256": "de5d8a72e5cdfcd3827fa18ce7d0c7f2ec97d7d13cab09db360880b7b99a9dc4",
+          "pcm_sha256": "06dfd8164d9afc3f49de5561e7b56091eacb78780fb44fdb81915316b01760e5"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-005-tail_only.wav",
+          "sample_range": [
+            19941456,
+            19952264
+          ],
+          "wav_sha256": "32d2f1b1164b102bf41e79f412f9850deb988137b26dd7704577ef6e94b93ba8",
+          "pcm_sha256": "f0d9040abd5f332141eaba11ca089381f9da15ac8ca26762f78c5b5fff898679"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-005-removed_tail.wav",
+          "sample_range": [
+            19952264,
+            19977152
+          ],
+          "wav_sha256": "95a6cce5e2f0300761f0e6f0698bd08372af7af07cdae106ff25f099e5aadc5a",
+          "pcm_sha256": "3367511e28fd0b5c4903cbb6b125b1e79ed42cce426fda1eb39b12a5047b0075"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-005-context.wav",
+          "sample_range": [
+            19935304,
+            19983304
+          ],
+          "wav_sha256": "231a23bc5a887aaffa264f3bb820ecd898c77b79867cf4385b4d6bd990b73165",
+          "pcm_sha256": "af46c01f25ceae22e895cf8b20395b0ca2d0b54c26be856a45d53fd24ee4e104"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-005-following_original.wav",
+          "sample_range": [
+            19977152,
+            20060736
+          ],
+          "wav_sha256": "d8df726e14a47ebb82daedd7b3cec5d86e49d0ff78bce0c5c0d32490938bc736",
+          "pcm_sha256": "d61f4d5091f355aaba5979de0d05ece5c610e8426755f9351bf2b0364bbe600d"
+        }
+      }
+    },
+    {
+      "review_id": "stress-006",
+      "parent_review_id": "item-006",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 218,
+        "text": "では、また続けます",
+        "source_sentence_index": 191,
+        "start_char": 0,
+        "end_char": 8
+      },
+      "following_identity": {
+        "index": 219,
+        "text": "問題3",
+        "source_sentence_index": 192,
+        "start_char": 0,
+        "end_char": 3
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        22727376,
+        22756784
+      ],
+      "tail_only_range_samples": [
+        22727376,
+        22752016
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            22727376,
+            22752016
+          ],
+          "rms": 0.10624269589355585,
+          "absolute_peak": 0.5032958984375,
+          "duration_ms": 1540.0,
+          "pcm_sha256": "fe3d41b13402d2ba3f921899538ec00d1c7d279024cfcae7219cda33be217cae"
+        },
+        "removed": {
+          "range_samples": [
+            22752016,
+            22756784
+          ],
+          "rms": 0.016290647205423187,
+          "absolute_peak": 0.113555908203125,
+          "duration_ms": 298.0,
+          "pcm_sha256": "ae442fd4d35e9d95e22f257f4f71aee276e3b6bf3ebb2475c4198eaabb72d55e"
+        },
+        "relative_rms": 0.15333427929713608,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 1
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 4768,
+        "next_original_range_samples": [
+          22852704,
+          22863104
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-006-original.wav",
+          "sample_range": [
+            22727376,
+            22756784
+          ],
+          "wav_sha256": "b15ffd9dfd521d4660d1b021060423985d5ad9d6b9036141ba03eb919c215617",
+          "pcm_sha256": "2ca76581c8ca85abffe8170f8030dec2b177c065e07d930f77f3dbb81886a09c"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-006-tail_only.wav",
+          "sample_range": [
+            22727376,
+            22752016
+          ],
+          "wav_sha256": "c23c0b40613e3f8ffdbc0626bbb9d7d235e77a95db3fbb9dde1ccad3971f998e",
+          "pcm_sha256": "fe3d41b13402d2ba3f921899538ec00d1c7d279024cfcae7219cda33be217cae"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-006-removed_tail.wav",
+          "sample_range": [
+            22752016,
+            22756784
+          ],
+          "wav_sha256": "6d9340f62bb9f5e3152a765874e1d4c51c48624019a7423557a3a36683681098",
+          "pcm_sha256": "ae442fd4d35e9d95e22f257f4f71aee276e3b6bf3ebb2475c4198eaabb72d55e"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-006-context.wav",
+          "sample_range": [
+            22719376,
+            22764784
+          ],
+          "wav_sha256": "d39de28324fe0d125c078fc3fad7d81745813d6a3f107b68e85330cf9cb2837c",
+          "pcm_sha256": "cb1a19a4c9baee6dd28ebe9d64ea1261da2afbb40f92d546c35ca003497f9fec"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-006-following_original.wav",
+          "sample_range": [
+            22852704,
+            22863104
+          ],
+          "wav_sha256": "69e5110becd8a574884e831a72a70c5ec3dbd7c590beb85f5febeb8da1963830",
+          "pcm_sha256": "98816a46f69457753541f7712599758e11865e01aead7d8119f74e64cc1fec69"
+        }
+      }
+    },
+    {
+      "review_id": "stress-007",
+      "parent_review_id": "item-007",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 226,
+        "text": "一番",
+        "source_sentence_index": 199,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 227,
+        "text": "女の人と男の人が子供向けの絵本について話しています",
+        "source_sentence_index": 200,
+        "start_char": 0,
+        "end_char": 25
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        23505312,
+        23515712
+      ],
+      "tail_only_range_samples": [
+        23505312,
+        23509792
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            23505312,
+            23509792
+          ],
+          "rms": 0.15025330818030228,
+          "absolute_peak": 0.61297607421875,
+          "duration_ms": 280.0,
+          "pcm_sha256": "8438e584371dfd3720e5d73980179119eb9e8ef86d29816e19c36d6198e31269"
+        },
+        "removed": {
+          "range_samples": [
+            23509792,
+            23515712
+          ],
+          "rms": 0.14021698420047418,
+          "absolute_peak": 0.90838623046875,
+          "duration_ms": 370.0,
+          "pcm_sha256": "aa3af4d52ebd614ed2629f29ddb7722ea8f96e5ea25200bf75b2abf292e68e35"
+        },
+        "relative_rms": 0.9332039733342535,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 1
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 5920,
+        "next_original_range_samples": [
+          23530912,
+          23608464
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-007-original.wav",
+          "sample_range": [
+            23505312,
+            23515712
+          ],
+          "wav_sha256": "18fdf910e3c1e6144a01b7a1aa77ee66f165bc16e79b0e57d793fc690dde39e3",
+          "pcm_sha256": "8b3cf288a48dcf91ffa7f089bb434ab5c46b2923464b2905336c8979bcccc453"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-007-tail_only.wav",
+          "sample_range": [
+            23505312,
+            23509792
+          ],
+          "wav_sha256": "621723c65cef635d8ea3bd0604e51d4843f66bc42182410509b38fc375f49083",
+          "pcm_sha256": "8438e584371dfd3720e5d73980179119eb9e8ef86d29816e19c36d6198e31269"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-007-removed_tail.wav",
+          "sample_range": [
+            23509792,
+            23515712
+          ],
+          "wav_sha256": "55958e9d7e9a8913816aa923b9c2580ba01b17ed6bb80194b168e5aff6376597",
+          "pcm_sha256": "aa3af4d52ebd614ed2629f29ddb7722ea8f96e5ea25200bf75b2abf292e68e35"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-007-context.wav",
+          "sample_range": [
+            23497312,
+            23523713
+          ],
+          "wav_sha256": "ff4fd6f3464f9a6bac5a0246afc1d18d1a853936d07569a517ea9d2237d7e2bc",
+          "pcm_sha256": "ecbf44f7256f2dd38bc73a16b2e923d991dfec3785daaf2aa31201b044ad35d4"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-007-following_original.wav",
+          "sample_range": [
+            23530912,
+            23608464
+          ],
+          "wav_sha256": "8a5ed0afadb8526233b67719ba61bb12b528d9604ce77b33cf42b022027f87bf",
+          "pcm_sha256": "44f433f89227936a163e7735b6b0bd8e7a5d1640b10d31dfabaf4a0f7225f27a"
+        }
+      }
+    },
+    {
+      "review_id": "stress-008",
+      "parent_review_id": "item-008",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 266,
+        "text": "専門家が伝えたいことは何ですか？",
+        "source_sentence_index": 233,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "following_identity": {
+        "index": 267,
+        "text": "1 暴力的なゲームを減らすための取り組み",
+        "source_sentence_index": 234,
+        "start_char": 0,
+        "end_char": 20
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        27501072,
+        27540128
+      ],
+      "tail_only_range_samples": [
+        27501072,
+        27535640
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            27501072,
+            27535640
+          ],
+          "rms": 0.19586686696706876,
+          "absolute_peak": 0.6839599609375,
+          "duration_ms": 2160.5,
+          "pcm_sha256": "ccb9f4002a6f5cab4f0b6598c4f7b91c4ceca01d8f40f46199138214d19bbfdb"
+        },
+        "removed": {
+          "range_samples": [
+            27535640,
+            27540128
+          ],
+          "rms": 0.09520940433502513,
+          "absolute_peak": 0.486480712890625,
+          "duration_ms": 280.5,
+          "pcm_sha256": "27e9eaee4c3ba3ceadffafdb399c4c4b8f0e6dc2a6df182e23391974b16ac925"
+        },
+        "relative_rms": 0.4860924453906375,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 1
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 4488,
+        "next_original_range_samples": [
+          27589312,
+          27635616
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-008-original.wav",
+          "sample_range": [
+            27501072,
+            27540128
+          ],
+          "wav_sha256": "9cdfaf8d4218880c2e69063da92a3d434bd596835f9f0aa1072ed0c682a920bd",
+          "pcm_sha256": "92974f23166e821cdf018de8f80ebf5cb906e01bf68f5ea03038a0dd4e6762ea"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-008-tail_only.wav",
+          "sample_range": [
+            27501072,
+            27535640
+          ],
+          "wav_sha256": "b54530208b5f95a791c7b1b21373b4e9eb98218064d3ef6878c0fa7fd9764d71",
+          "pcm_sha256": "ccb9f4002a6f5cab4f0b6598c4f7b91c4ceca01d8f40f46199138214d19bbfdb"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-008-removed_tail.wav",
+          "sample_range": [
+            27535640,
+            27540128
+          ],
+          "wav_sha256": "5fb29a98e1cc68e9ce0e01352395efe384d8c3cfc31688a7d262ccef74554e82",
+          "pcm_sha256": "27e9eaee4c3ba3ceadffafdb399c4c4b8f0e6dc2a6df182e23391974b16ac925"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-008-context.wav",
+          "sample_range": [
+            27496600,
+            27544600
+          ],
+          "wav_sha256": "0b4265db65ec2b411fbf6022b3351c0e02863da75a0ddc4dcfe6454bc5b95a24",
+          "pcm_sha256": "2a5f9b12ddb94188e760d6e42199239129da11e610a779cea581314c03788ca9"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-008-following_original.wav",
+          "sample_range": [
+            27589312,
+            27635616
+          ],
+          "wav_sha256": "10deeacdd85b973c6b7f30c6db18d5e82af897172c4f6bb0b654a874fe9bdeb7",
+          "pcm_sha256": "41b5366dff0d5d4409b7b166c95f15ad62ab05b81171445dea6785a98a898f7f"
+        }
+      }
+    },
+    {
+      "review_id": "stress-009",
+      "parent_review_id": "item-009",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 284,
+        "text": "5番",
+        "source_sentence_index": 250,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 285,
+        "text": "講演会でアナウンサーの男の人と専門家が話しています",
+        "source_sentence_index": 251,
+        "start_char": 0,
+        "end_char": 25
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        29568640,
+        29579040
+      ],
+      "tail_only_range_samples": [
+        29568640,
+        29573120
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            29568640,
+            29573120
+          ],
+          "rms": 0.17756568271161802,
+          "absolute_peak": 0.795867919921875,
+          "duration_ms": 280.0,
+          "pcm_sha256": "a4ffa62e705dc8ac936e74135e0a40d7ff97415a23b4bbf7b301c9b695820dfa"
+        },
+        "removed": {
+          "range_samples": [
+            29573120,
+            29579040
+          ],
+          "rms": 0.17616795935968588,
+          "absolute_peak": 0.862640380859375,
+          "duration_ms": 370.0,
+          "pcm_sha256": "73aafb34e7a33db7239c6bcf3998fb49d1cc65bd1b8eb3bae7909831dbc4349b"
+        },
+        "relative_rms": 0.9921284150710463,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 1
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 5920,
+        "next_original_range_samples": [
+          29594288,
+          29669744
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-009-original.wav",
+          "sample_range": [
+            29568640,
+            29579040
+          ],
+          "wav_sha256": "42b25c977ee449b5c1b667c41b989de7ef56897caed96dc740af3b77645180e6",
+          "pcm_sha256": "30957178c11d2c0e918b9cf34f220e703ac03a7020a12b56ab09c6a2ef84c01c"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-009-tail_only.wav",
+          "sample_range": [
+            29568640,
+            29573120
+          ],
+          "wav_sha256": "8552aa473c4fe186de4eed5210d3cc8ec84f2b505c00ad86cbe411bd88254892",
+          "pcm_sha256": "a4ffa62e705dc8ac936e74135e0a40d7ff97415a23b4bbf7b301c9b695820dfa"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-009-removed_tail.wav",
+          "sample_range": [
+            29573120,
+            29579040
+          ],
+          "wav_sha256": "d1121ac37a18a3ff42c0725be44c383420cdf93c445cddff447277bbf95cf0f8",
+          "pcm_sha256": "73aafb34e7a33db7239c6bcf3998fb49d1cc65bd1b8eb3bae7909831dbc4349b"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-009-context.wav",
+          "sample_range": [
+            29560640,
+            29587040
+          ],
+          "wav_sha256": "6ea2651106d6060b4dc93e034eeff9dfb92b1daae773fc9b667bab48df36f35e",
+          "pcm_sha256": "c72fb66e6e71d074dd4ee301b88d92c7e328400c28bf169936f9d98f85ba585d"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-009-following_original.wav",
+          "sample_range": [
+            29594288,
+            29669744
+          ],
+          "wav_sha256": "c6264009375636153341cff7e30df837cdafdbd41282176070de84ebd449b008",
+          "pcm_sha256": "3d29b19385f214cc4362d6f895afebd4b3409b9c9098bce81be8d5217b90b53c"
+        }
+      }
+    },
+    {
+      "review_id": "stress-010",
+      "parent_review_id": "item-010",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 327,
+        "text": "5番",
+        "source_sentence_index": 290,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 328,
+        "text": "このコース料理ちょっと物足りなくない",
+        "source_sentence_index": 291,
+        "start_char": 0,
+        "end_char": 18
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        34170064,
+        34180464
+      ],
+      "tail_only_range_samples": [
+        34170064,
+        34172624
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            34170064,
+            34172624
+          ],
+          "rms": 0.23056475061333565,
+          "absolute_peak": 0.78448486328125,
+          "duration_ms": 160.0,
+          "pcm_sha256": "b7dfa0c64124a58d5270aad6d3ad8eb2d3bebf84aa235ce50f7cb73b36c62da3"
+        },
+        "removed": {
+          "range_samples": [
+            34172624,
+            34180464
+          ],
+          "rms": 0.15034625033277751,
+          "absolute_peak": 0.85638427734375,
+          "duration_ms": 490.0,
+          "pcm_sha256": "e33056bcf3ea780da81b8c06b54cb135ee3c4f2d6aed778c6a8e82ae9f61816e"
+        },
+        "relative_rms": 0.6520782120113101,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 1
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 7840,
+        "next_original_range_samples": [
+          34193936,
+          34247360
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-010-original.wav",
+          "sample_range": [
+            34170064,
+            34180464
+          ],
+          "wav_sha256": "5b3ada53f756aaea6841044cb1c6a2e87bbb20394806622fb439deedc83be0f8",
+          "pcm_sha256": "7a8d167e8800c1ff390d25530cdb561b40785ddfe851b9f87be9702259e9107c"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-010-tail_only.wav",
+          "sample_range": [
+            34170064,
+            34172624
+          ],
+          "wav_sha256": "6ee2f2225546a785a634de9cdfcab37c502990dd4059eca326bca1d257e8da84",
+          "pcm_sha256": "b7dfa0c64124a58d5270aad6d3ad8eb2d3bebf84aa235ce50f7cb73b36c62da3"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-010-removed_tail.wav",
+          "sample_range": [
+            34172624,
+            34180464
+          ],
+          "wav_sha256": "bdd19f9ba551c9a725bf05c86a6af4a52b8f93459700fa0c2cf5e1c924f3d925",
+          "pcm_sha256": "e33056bcf3ea780da81b8c06b54cb135ee3c4f2d6aed778c6a8e82ae9f61816e"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-010-context.wav",
+          "sample_range": [
+            34162064,
+            34188464
+          ],
+          "wav_sha256": "bea9615597245e029270b4fecb5552e51eb2f00bc6d9c2fbb53dd8d6d75e1174",
+          "pcm_sha256": "1f9b99f106b179bfa65df32dfc2cbb5c08aa33a0a201ef95859fdc7b49cdc511"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-010-following_original.wav",
+          "sample_range": [
+            34193936,
+            34247360
+          ],
+          "wav_sha256": "79ccbe3617d263aaf306a1e5db815f70936ceb639fef26fc736fcecf7c71e7e5",
+          "pcm_sha256": "62c50888f890e072581cf60c4c1bf1b11cf19a4760db086e404d481ec258b960"
+        }
+      }
+    },
+    {
+      "review_id": "stress-011",
+      "parent_review_id": "item-011",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 339,
+        "text": "え一度帰って消してくる",
+        "source_sentence_index": 302,
+        "start_char": 0,
+        "end_char": 11
+      },
+      "following_identity": {
+        "index": 340,
+        "text": "7番",
+        "source_sentence_index": 303,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        34958080,
+        34993744
+      ],
+      "tail_only_range_samples": [
+        34958080,
+        34988072
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            34958080,
+            34988072
+          ],
+          "rms": 0.15452762649658947,
+          "absolute_peak": 0.738922119140625,
+          "duration_ms": 1874.5,
+          "pcm_sha256": "d999fc133d21aff53a6a48d0ca2182e526cbed73666c67d782c840d8c3a26786"
+        },
+        "removed": {
+          "range_samples": [
+            34988072,
+            34993744
+          ],
+          "rms": 0.13977358821749408,
+          "absolute_peak": 0.54791259765625,
+          "duration_ms": 354.5,
+          "pcm_sha256": "640930cdda1d26a2ffea24759bc0e61f56997d45962bc2669c15f852ae632584"
+        },
+        "relative_rms": 0.9045216793035968,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 2
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 5672,
+        "next_original_range_samples": [
+          35180752,
+          35191152
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-011-original.wav",
+          "sample_range": [
+            34958080,
+            34993744
+          ],
+          "wav_sha256": "9c530453148259956040b9d518ea2b51a81a3e0bb61b857dae4ba349dc028575",
+          "pcm_sha256": "5043df5ad920be6769c37eaa9b7f5db8241615ec08d35e5807d6936fb7a0da57"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-011-tail_only.wav",
+          "sample_range": [
+            34958080,
+            34988072
+          ],
+          "wav_sha256": "89395961d731ae3cce598ac9399e434a21476c1618f58af6cdc37b553ca24f2b",
+          "pcm_sha256": "d999fc133d21aff53a6a48d0ca2182e526cbed73666c67d782c840d8c3a26786"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-011-removed_tail.wav",
+          "sample_range": [
+            34988072,
+            34993744
+          ],
+          "wav_sha256": "4fd579bc9a8a295363ac095647e6c695fafff3090ab6acb1e2ee98d6b66053df",
+          "pcm_sha256": "640930cdda1d26a2ffea24759bc0e61f56997d45962bc2669c15f852ae632584"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-011-context.wav",
+          "sample_range": [
+            34951912,
+            34999912
+          ],
+          "wav_sha256": "9477908aa767980a0547895a16839df5e2a0a1a5d38d51ca1e7dc5f1df1e4c96",
+          "pcm_sha256": "5471961f7cdb8a58a042354269d9ba93d8bae4a84a06993df17dc8213aa8e2cf"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-011-following_original.wav",
+          "sample_range": [
+            35180752,
+            35191152
+          ],
+          "wav_sha256": "efde937e8c44029ddd5de9f35e57c993f99bb5703d677240910b69e9e4ff4ee5",
+          "pcm_sha256": "2788098a384cbfcdf19ca25235f31cd59a0452f2ad790b94a3c0dbb654fede0c"
+        }
+      }
+    },
+    {
+      "review_id": "stress-012",
+      "parent_review_id": "item-012",
+      "cohort": "synthetic_anchor_cut_stress",
+      "identity": {
+        "index": 375,
+        "text": "すみません",
+        "source_sentence_index": 338,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "following_identity": {
+        "index": 376,
+        "text": "さっきペンキがついちゃってここ胸のあたり少しだけなんですが、茶色のペンキですか白いドレスだから",
+        "source_sentence_index": 339,
+        "start_char": 0,
+        "end_char": 47
+      },
+      "automatic_action": "ABSTAIN",
+      "status": "MEASURED",
+      "original_range_samples": [
+        38805792,
+        38827280
+      ],
+      "tail_only_range_samples": [
+        38805792,
+        38814112
+      ],
+      "energy": {
+        "retained": {
+          "range_samples": [
+            38805792,
+            38814112
+          ],
+          "rms": 0.25108492201109994,
+          "absolute_peak": 0.64215087890625,
+          "duration_ms": 520.0,
+          "pcm_sha256": "7e88e9935ef76a87aafd26731682340110a9d5ddfd3626e6c21b0f0272633d5c"
+        },
+        "removed": {
+          "range_samples": [
+            38814112,
+            38827280
+          ],
+          "rms": 0.10980301303368731,
+          "absolute_peak": 0.621856689453125,
+          "duration_ms": 823.0,
+          "pcm_sha256": "64b4f821084b9dbffe8727f401b5bcd988d18ec9c8725cfa324dbc95d474cbf8"
+        },
+        "relative_rms": 0.43731424473522607,
+        "development_bin": "HIGH"
+      },
+      "anchor_checks": {
+        "outside_tail_only": 1
+      },
+      "timeline": {
+        "head_preserved": true,
+        "tail_only_subset": true,
+        "old_overlaps_other_count": 0,
+        "new_overlaps_other_count": 0,
+        "new_overlap_created": false,
+        "removed_tail_covered_by_any_other_original_samples": 0,
+        "removed_tail_uncovered_by_any_other_original_samples": 13168,
+        "next_original_range_samples": [
+          38827280,
+          38979776
+        ],
+        "removed_tail_overlap_next_original_samples": 0,
+        "following_audio_may_be_uncovered": true,
+        "note": "Uncovered time need not be speech; if removed audio is following speech, next-cue completeness requires independent verification."
+      },
+      "clips": {
+        "original": {
+          "role": "original",
+          "file": "audio/stress-012-original.wav",
+          "sample_range": [
+            38805792,
+            38827280
+          ],
+          "wav_sha256": "d6949c5ea5902d823cbf6a565c2033768b57385376fb19a98b064fcb65ffea8b",
+          "pcm_sha256": "67501132e92a90d5ba949251a4945b084fad7a4ae970a1edb84ee95c81d3211a"
+        },
+        "tail_only": {
+          "role": "tail_only",
+          "file": "audio/stress-012-tail_only.wav",
+          "sample_range": [
+            38805792,
+            38814112
+          ],
+          "wav_sha256": "22f82fb6822158afed958d7c7f58a83b3f93d233b3359b3046729c95412b82bf",
+          "pcm_sha256": "7e88e9935ef76a87aafd26731682340110a9d5ddfd3626e6c21b0f0272633d5c"
+        },
+        "removed_tail": {
+          "role": "removed_tail",
+          "file": "audio/stress-012-removed_tail.wav",
+          "sample_range": [
+            38814112,
+            38827280
+          ],
+          "wav_sha256": "c78b392218f01697df4476f7559f50c00b45b8bc347b07de7ec80562247d3227",
+          "pcm_sha256": "64b4f821084b9dbffe8727f401b5bcd988d18ec9c8725cfa324dbc95d474cbf8"
+        },
+        "context": {
+          "role": "context",
+          "file": "audio/stress-012-context.wav",
+          "sample_range": [
+            38797792,
+            38835280
+          ],
+          "wav_sha256": "257ed1590c462b02b93da3e785995b3ad6ebdbd303ce83d807f46afe42cc3566",
+          "pcm_sha256": "4eb9a9e3234c829968f734d895f9341e17c015a8fbb8e6c19280a0a2dd701929"
+        },
+        "following_original": {
+          "role": "following_original",
+          "file": "audio/stress-012-following_original.wav",
+          "sample_range": [
+            38827280,
+            38979776
+          ],
+          "wav_sha256": "8930df5e8c9392d91c69551ae65608214bcadeb3c2c236d031f21370ba73a68f",
+          "pcm_sha256": "cbecb20d169995b541599c174966a1c41752bebdb8f5b47039c2afeebb3f1999"
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Independent from Round30A-D, not guaranteed unseen in every historical research round.",
+    "Research bins chosen from labeled development cohort, not production decision rules.",
+    "No ownership proof from high energy or CTC token peaks. Neighbor clip review still needed for speech that may become uncovered.",
+    "Stress controls are deliberately generated counterfactuals, never prevalence estimates or preassigned human outcomes."
+  ]
+}

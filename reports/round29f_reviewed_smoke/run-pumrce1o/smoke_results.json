@@ -1,0 +1,204 @@
+{
+  "scope": "public Observer smoke only; not full production runner/cache acceptance",
+  "review_path": "/Users/vicky/code/language/jp-learning-platform/data/reviewed_subtitle_timing/2025-07-hai-handoff-review.json",
+  "source_path": "/Users/vicky/code/language/jp-learning-platform/input/source/2025年07月N2听力.mp3",
+  "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+  "normalized_wav_path": "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-pumrce1o/normalized_audio.wav",
+  "normalized_wav_sha256": "7929fba65f4363ae672fd7f5620659ecb7a8c33f2f083e1b9726dd437fd14329",
+  "external_ffmpeg_decodes": 1,
+  "expected_cues": 2,
+  "record_count": 2,
+  "status_counts": {
+    "ANALYZED": 2
+  },
+  "real_analysis_complete_count": 2,
+  "observer_decode_count": 1,
+  "observer_model_load_count": 1,
+  "elapsed_seconds": 12.356988084000477,
+  "per_cue": [
+    {
+      "index": 1,
+      "evaluation_role": "REVIEWED_TARGET",
+      "reference_scope": "Only the supplied human confirmation; do not transfer labels to new candidates.",
+      "baseline_confirmation": "完整，尾部没有串音",
+      "original_range_seconds": [
+        533.63,
+        534.254
+      ],
+      "status": "ANALYZED",
+      "trigger_reason": "FINAL_SUBTITLE_WRITTEN",
+      "generator_reason": null,
+      "anchor_count": 2,
+      "generated_candidate_count": 5,
+      "real_ctc_score_count": 5,
+      "real_analysis_complete": true,
+      "ranking_status": "REVIEW_ONLY",
+      "ranking_reason": null,
+      "blocker_message": null,
+      "review_candidate": "candidate_000",
+      "recommended_candidate": {
+        "candidate_id": "candidate_000",
+        "start_sample": 8535840,
+        "end_sample_exclusive": 8540000,
+        "pcm_sha256": "a553e457e163b55992121bb0f451714c3dc2062097ec33d04004216d9b18aece",
+        "wav_sha256": "137af3bafb1073afa129cb95812c842ff1e400a86eecba0da98b2b4c3e1793b1",
+        "ctc_status": "OK",
+        "ctc_candidate_scores": {
+          "logp_blank": -6.445835113525391,
+          "logp_target": -2.878401756286621,
+          "logp_double_target": -31.744098663330078
+        },
+        "relation": "UNKNOWN",
+        "text_relation": {
+          "greedy_ids": [
+            238,
+            23,
+            4
+          ],
+          "greedy_tokens": [
+            "会",
+            "い",
+            "|"
+          ],
+          "target_tokens": [
+            "は",
+            "い"
+          ],
+          "aliases": [
+            "はい"
+          ],
+          "clean": "会い"
+        },
+        "head_rms_80": 0.0009316650287350388,
+        "tail_rms_80": 0.00016754150370545918
+      },
+      "posthoc_timing_comparison": {
+        "recommended_range_seconds": [
+          533.49,
+          533.75
+        ],
+        "reviewed_range_seconds": [
+          533.45,
+          534.15
+        ],
+        "start_delta_ms": 39.99999999996362,
+        "end_delta_ms": -399.99999999997726,
+        "reviewed_clip_sha256": "fe515090ed419985fbe037368ff0314a247c0bf0be3ee2873710de7b6ff1cbc9",
+        "human_label_for_recommendation": "UNVERIFIED_REQUIRES_LISTENING"
+      },
+      "automatic_action": "ABSTAIN",
+      "error": null
+    },
+    {
+      "index": 2,
+      "evaluation_role": "UNCHANGED_BASELINE_CONTROL",
+      "reference_scope": "Only the supplied baseline confirmation; new candidates require listening.",
+      "baseline_confirmation": "完整，没有带入下一句",
+      "original_range_seconds": [
+        534.254,
+        536.75
+      ],
+      "status": "ANALYZED",
+      "trigger_reason": "FINAL_SUBTITLE_WRITTEN",
+      "generator_reason": null,
+      "anchor_count": 19,
+      "generated_candidate_count": 3,
+      "real_ctc_score_count": 3,
+      "real_analysis_complete": true,
+      "ranking_status": "REVIEW_ONLY",
+      "ranking_reason": null,
+      "blocker_message": null,
+      "review_candidate": "candidate_000",
+      "recommended_candidate": {
+        "candidate_id": "candidate_000",
+        "start_sample": 8547392,
+        "end_sample_exclusive": 8589472,
+        "pcm_sha256": "325b4cde5b79ab71387f0fa5bcf317775c25e79c8d60e660a11bbf3129789972",
+        "wav_sha256": "b7261c4e51f762ad063cf6c00485dceb526e08ed359285e90b1bc5c5eea1c459",
+        "ctc_status": "OK",
+        "ctc_candidate_scores": {
+          "logp_blank": -251.1685028076172,
+          "logp_target": -41.85516357421875,
+          "logp_double_target": -412.2444763183594
+        },
+        "relation": "UNKNOWN",
+        "text_relation": {
+          "greedy_ids": [
+            40,
+            81,
+            316,
+            367,
+            61,
+            55,
+            35,
+            91,
+            48,
+            33,
+            1926,
+            983,
+            39,
+            53,
+            31,
+            90,
+            89,
+            4
+          ],
+          "greedy_tokens": [
+            "じ",
+            "ゃ",
+            "先",
+            "刻",
+            "の",
+            "と",
+            "こ",
+            "ろ",
+            "だ",
+            "け",
+            "調",
+            "接",
+            "し",
+            "て",
+            "く",
+            "れ",
+            "る",
+            "|"
+          ],
+          "target_tokens": [
+            "じ",
+            "ゃ",
+            "あ",
+            "さ",
+            "っ",
+            "き",
+            "の",
+            "と",
+            "こ",
+            "ろ",
+            "だ",
+            "け",
+            "調",
+            "整",
+            "し",
+            "て",
+            "く",
+            "れ",
+            "る"
+          ],
+          "aliases": [
+            "じゃあさっきのところだけ調整してくれる"
+          ],
+          "clean": "じゃ先刻のところだけ調接してくれる"
+        },
+        "head_rms_80": 9.210404724012437e-05,
+        "tail_rms_80": 0.0007386778332559293
+      },
+      "posthoc_timing_comparison": null,
+      "automatic_action": "ABSTAIN",
+      "error": null
+    }
+  ],
+  "observer_report_path": "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-pumrce1o/acoustic-shadow-report.json",
+  "failures": [],
+  "smoke_passed": true,
+  "human_safety_acceptance": "NOT_EVALUATED"
+}

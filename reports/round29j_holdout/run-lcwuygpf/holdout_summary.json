@@ -1,0 +1,85 @@
+{
+  "record_count": 368,
+  "status_counts": {
+    "ANALYZED": 104,
+    "BLOCKED": 264
+  },
+  "trigger_reason_counts": {
+    "FINAL_SUBTITLE_WRITTEN": 104,
+    "LOCAL_WINDOW_BLOCKED": 264
+  },
+  "ranking_status_counts": {
+    "MISSING_BOUNDARY_EVIDENCE": 46,
+    "NOT_PERFORMED": 264,
+    "REVIEW_ONLY": 49,
+    "NO_CANDIDATES": 8,
+    "NO_ELIGIBLE": 1
+  },
+  "generated_candidates": 378,
+  "real_ctc_score_count": 378,
+  "real_analysis_complete_count": 96,
+  "target_match_recommendation_count": 4,
+  "other_recommendation_count": 45,
+  "target_match_recommendations": [
+    {
+      "subtitle_index": 50,
+      "text": "確認してみて",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_001",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "af6ff8cffe239299b12dd95e3e2f58c12265fe7fa3f96f60712e7b68fbadb209"
+    },
+    {
+      "subtitle_index": 167,
+      "text": "今年度から始める取り組みです",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "537c78a8376ab29bdac60b3b7dad71f9ff536b02a2765ff7f0717b4793310e61"
+    },
+    {
+      "subtitle_index": 191,
+      "text": "一番",
+      "risk_status": "NONE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "af0199f9e20b9e1518741c5fd143af3085b1027498c5440f2f862cea600af6ea"
+    },
+    {
+      "subtitle_index": 206,
+      "text": "テレビで医者が話しています",
+      "risk_status": "NONE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "905821b4c79ddc7eaeb4d1334b0df05d10870d59a33e02338cfe0e8daded35cb"
+    }
+  ],
+  "failures": [],
+  "schema": "round29i-holdout-observer-v1",
+  "scope": "Different recording, existing official JSON, public Observer only; not a fresh pipeline run or proof of automatic repair safety",
+  "official_path": "output/jlpt-n2/2023年07月N2听力.json",
+  "official_sha256": "5dcc19dbf49f0d29965e8eb2ed684a9690a0b347fc2bf085c8f23be19576496d",
+  "official_json_and_srt_unchanged": true,
+  "source_path": "input/source/2023年07月N2听力.mp3",
+  "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+  "source_unchanged": true,
+  "shadow_report_path": "/Users/vicky/code/language/jp-learning-platform/reports/round29j_holdout/run-lcwuygpf/acoustic-shadow-report.json",
+  "shadow_report_sha256": "eb2eb155f48129b1988552d04c1523bbd168eec79ad45f0bbaff245b1c93617a",
+  "source_code_sha256": {
+    "observer": "7bc8ebae7f0c6c70dd0974b6c808c31ae6bdf145efffc343be2c42c9caf97310",
+    "pcm_reader": "6207df7b72dc648a85acd2a2d84d41bd4ce88e2ffce6b9e0025b7a8f2378bc1a",
+    "feature_module": "52fb8ecd21f7be11dd252c61ee7722249177818460c7c30616ecf05949063792",
+    "aligner_adapter": "b26d33bcd12c1eeccd1738eb87526656d8e2a4fc462cdc8bf489989257a7bba8"
+  },
+  "input_projection": {
+    "segment_count": 270,
+    "sentence_count": 336,
+    "word_count": 7292,
+    "subtitle_count": 368,
+    "subtitles_with_source_ranges": 368,
+    "projection_scope": "Observer-relevant fields only; no learning-word or pipeline-cache reconstruction"
+  },
+  "observer_elapsed_seconds": 82.04565529200045,
+  "human_review": "PENDING",
+  "engineering_pass": true
+}

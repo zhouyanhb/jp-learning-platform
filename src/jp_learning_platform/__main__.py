@@ -292,6 +292,32 @@ def build_parser() -> ArgumentParser:
         help="Preserve cross-ASR boundaries when local speaker models agree on a handoff.",
     )
     transcribe_parser.add_argument(
+        "--acoustic-shadow-mode", action="store_true",
+        help=(
+            "Write a read-only acoustic Shadow Report after subtitles are "
+            "written. Never changes subtitle output, cache keys, or stage "
+            "fingerprints (off by default)."
+        ),
+    )
+    transcribe_parser.add_argument(
+        "--acoustic-shadow-report-dir", type=Path, default=None,
+        help=(
+            "Directory for the acoustic Shadow Report. Defaults to "
+            "<output-dir>/acoustic-shadow."
+        ),
+    )
+    transcribe_parser.add_argument(
+        "--no-acoustic-shadow-previews", action="store_true",
+        help="Skip writing listenable WAV previews for observed windows and candidates.",
+    )
+    transcribe_parser.add_argument(
+        "--experimental-acoustic-boundary-extension", action="store_true",
+        help=(
+            "Enable experimental one-sided boundary extension using frozen "
+            "Round31B/31C/32A algorithms. Default OFF; off = zero behavior change."
+        ),
+    )
+    transcribe_parser.add_argument(
         "--sentence-boundary-reference", type=Path,
         help="UTF-8 speaker-labelled reference for a single input file, used only for sentence boundaries.",
     )
@@ -463,6 +489,14 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
         audio_normalizer=FFmpegAudioNormalizer(),
         cache_namespace=(
             f"jp-learning-platform-{__version__}-sentence-provenance-v25"
+        ),
+        acoustic_shadow_mode=args.acoustic_shadow_mode,
+        acoustic_shadow_report_directory=(
+            args.acoustic_shadow_report_dir
+        ),
+        acoustic_shadow_audio_previews=not args.no_acoustic_shadow_previews,
+        experimental_acoustic_boundary_extension=(
+            args.experimental_acoustic_boundary_extension
         ),
     )
 

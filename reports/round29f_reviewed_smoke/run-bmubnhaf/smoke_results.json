@@ -1,0 +1,59 @@
+{
+  "scope": "public Observer smoke only; not full production runner/cache acceptance",
+  "review_path": "/Users/vicky/code/language/jp-learning-platform/data/reviewed_subtitle_timing/2025-07-printing-boundary-review.json",
+  "source_path": "/Users/vicky/code/language/jp-learning-platform/input/source/2025年07月N2听力.mp3",
+  "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+  "normalized_wav_path": "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/normalized_audio.wav",
+  "normalized_wav_sha256": "7929fba65f4363ae672fd7f5620659ecb7a8c33f2f083e1b9726dd437fd14329",
+  "external_ffmpeg_decodes": 1,
+  "expected_cues": 2,
+  "record_count": 2,
+  "status_counts": {
+    "BLOCKED": 1,
+    "ANALYZED": 1
+  },
+  "real_analysis_complete_count": 1,
+  "observer_decode_count": 1,
+  "observer_model_load_count": 1,
+  "elapsed_seconds": 13.300084624999727,
+  "per_cue": [
+    {
+      "index": 1,
+      "status": "BLOCKED",
+      "trigger_reason": "LOCAL_WINDOW_BLOCKED",
+      "generator_reason": null,
+      "anchor_count": 0,
+      "generated_candidate_count": 0,
+      "real_ctc_score_count": 0,
+      "real_analysis_complete": false,
+      "ranking_status": "NOT_PERFORMED",
+      "ranking_reason": null,
+      "review_candidate": null,
+      "recommended_candidate": null,
+      "posthoc_timing_comparison": null,
+      "automatic_action": "ABSTAIN",
+      "error": null
+    },
+    {
+      "index": 2,
+      "status": "ANALYZED",
+      "trigger_reason": "FINAL_SUBTITLE_WRITTEN",
+      "generator_reason": null,
+      "anchor_count": 9,
+      "generated_candidate_count": 9,
+      "real_ctc_score_count": 9,
+      "real_analysis_complete": true,
+      "ranking_status": "MISSING_BOUNDARY_EVIDENCE",
+      "ranking_reason": null,
+      "review_candidate": null,
+      "recommended_candidate": null,
+      "posthoc_timing_comparison": null,
+      "automatic_action": "ABSTAIN",
+      "error": null
+    }
+  ],
+  "observer_report_path": "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/acoustic-shadow-report.json",
+  "failures": [],
+  "smoke_passed": true,
+  "human_safety_acceptance": "NOT_EVALUATED"
+}

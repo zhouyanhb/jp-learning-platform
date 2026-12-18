@@ -1,0 +1,245 @@
+/Users/vicky/.pyenv/versions/3.12.0/lib/python3.12/site-packages/transformers/configuration_utils.py:335: UserWarning: Passing `gradient_checkpointing` to a config initialization is deprecated and will be removed in v5 Transformers. Using `model.gradient_checkpointing_enable()` instead, or if you are using the `Trainer` API, pass `gradient_checkpointing=True` in your `TrainingArguments`.
+  warnings.warn(
+================================================================================
+ROUND 4: CTC PATH TRACING DIAGNOSTIC
+================================================================================
+
+[ENVIRONMENT]
+Python: 3.12.0 (main, May 14 2026, 08:19:07) [Clang 21.0.0 (clang-2100.1.1.101)]
+Python executable: /Users/vicky/.pyenv/versions/3.12.0/bin/python3
+WhisperX version: 3.8.6
+
+Loading alignment model...
+Model loaded.
+
+
+================================================================================
+SEARCHING FOR POSITIVE CONTROL SAMPLE
+================================================================================
+
+Found 0 candidate samples
+No suitable positive control found!
+
+================================================================================
+EXPERIMENT A (Real speech, kanji 二)
+================================================================================
+Text: '二'
+Absolute time: 1740.500s - 1741.040s
+Duration: 0.540s
+================================================================================
+
+[STEP 1] Running CTC model forward pass...
+  Emission shape: (26, 2341)
+  Number of frames: 26
+  Number of tokens: 2341
+
+[STEP 2] Target token IDs:
+  blank: 0
+  2: 8
+  に: 58
+  二: 208
+  ２: 2332
+
+[STEP 3] Emission matrix analysis:
+
+  Frame 0 [0.000s - 0.020s]:
+    blank: -0.000001
+    2: -27.068098
+    に: -20.709223
+    二: -21.388517
+    ２: -24.607115
+    Top-3: [(0, '-0.0000'), (218, '-14.8004'), (5, '-15.2852')]
+
+  Frame 1 [0.020s - 0.040s]:
+    blank: -0.000000
+    2: -29.098316
+    に: -21.453403
+    二: -24.035225
+    ２: -25.918877
+    Top-3: [(0, '-0.0000'), (5, '-15.5237'), (2330, '-17.0305')]
+
+  Frame 2 [0.040s - 0.060s]:
+    blank: -0.000000
+    2: -30.473955
+    に: -22.172873
+    二: -25.640491
+    ２: -26.916891
+    Top-3: [(0, '-0.0000'), (5, '-16.2914'), (2330, '-17.8301')]
+
+  Frame 13 [0.260s - 0.280s]:
+    blank: -0.000001
+    2: -27.107254
+    に: -21.217772
+    二: -24.721165
+    ２: -26.212915
+    Top-3: [(0, '-0.0000'), (2330, '-14.8777'), (97, '-15.1021')]
+
+  Frame 23 [0.460s - 0.480s]:
+    blank: 0.000000
+    2: -32.002159
+    に: -22.976006
+    二: -26.768560
+    ２: -28.243570
+    Top-3: [(0, '0.0000'), (5, '-17.8859'), (2330, '-19.2777')]
+
+  Frame 24 [0.480s - 0.500s]:
+    blank: 0.000000
+    2: -30.738914
+    に: -21.539080
+    二: -24.427580
+    ２: -26.606024
+    Top-3: [(0, '0.0000'), (5, '-17.9740'), (218, '-19.6610')]
+
+  Frame 25 [0.500s - 0.520s]:
+    blank: -8.058258
+    2: -31.027523
+    に: -24.826971
+    二: -24.823286
+    ２: -28.431385
+    Top-3: [(4, '-0.0003'), (0, '-8.0583'), (19, '-18.7958')]
+
+[STEP 4] Building tokens for alignment...
+  Tokens: [208]
+  Extended emission shape: torch.Size([26, 2341])
+
+[STEP 5] Running trellis and backtrack...
+  Trellis shape: torch.Size([27, 2])
+  Backtrack success: 1 steps
+
+[STEP 6] Merging repeats...
+  Character segments: 1
+    Segment 0: start=8, end=9, score=0.9252820611000061
+
+[STEP 7] Calculating timestamps...
+  Duration: 0.540s
+  Waveform samples: 1
+  Trellis frames: 27
+  Ratio: 0.020769
+
+[STEP 8] Final character timestamps:
+  Char '二': [1740.666, 1740.687] duration=0.021s (20.8ms) score=0.925282
+
+[SAVED] Emission data saved to: emission_data_A_Real_speech_kanji_二.csv
+
+================================================================================
+EXPERIMENT B (Silent window, kanji 二)
+================================================================================
+Text: '二'
+Absolute time: 1741.040s - 1741.440s
+Duration: 0.400s
+================================================================================
+
+[STEP 1] Running CTC model forward pass...
+  Emission shape: (19, 2341)
+  Number of frames: 19
+  Number of tokens: 2341
+
+[STEP 2] Target token IDs:
+  blank: 0
+  2: 8
+  に: 58
+  二: 208
+  ２: 2332
+
+[STEP 3] Emission matrix analysis:
+
+  Frame 0 [0.000s - 0.020s]:
+    blank: 0.000000
+    2: -27.102737
+    に: -21.861473
+    二: -23.279545
+    ２: -29.736423
+    Top-3: [(0, '0.0000'), (24, '-17.6148'), (198, '-18.6718')]
+
+  Frame 1 [0.020s - 0.040s]:
+    blank: 0.000000
+    2: -28.286625
+    に: -22.276554
+    二: -23.991241
+    ２: -30.644911
+    Top-3: [(0, '0.0000'), (24, '-18.4857'), (61, '-19.3683')]
+
+  Frame 2 [0.040s - 0.060s]:
+    blank: 0.000000
+    2: -29.049337
+    に: -22.702868
+    二: -24.623308
+    ２: -31.259876
+    Top-3: [(0, '0.0000'), (24, '-19.2199'), (61, '-19.7912')]
+
+  Frame 9 [0.180s - 0.200s]:
+    blank: 0.000000
+    2: -31.418190
+    に: -23.707197
+    二: -26.523399
+    ２: -32.939835
+    Top-3: [(0, '0.0000'), (24, '-20.4003'), (61, '-20.9714')]
+
+  Frame 16 [0.320s - 0.340s]:
+    blank: 0.000000
+    2: -31.848118
+    に: -23.161854
+    二: -26.224947
+    ２: -32.648159
+    Top-3: [(0, '0.0000'), (24, '-20.3463'), (41, '-20.8293')]
+
+  Frame 17 [0.340s - 0.360s]:
+    blank: 0.000000
+    2: -31.695004
+    に: -23.014915
+    二: -25.825071
+    ２: -32.478474
+    Top-3: [(0, '0.0000'), (24, '-20.3228'), (61, '-20.8908')]
+
+  Frame 18 [0.360s - 0.380s]:
+    blank: -4.897178
+    2: -30.528000
+    に: -23.705730
+    二: -23.175188
+    ２: -29.831226
+    Top-3: [(4, '-0.0075'), (0, '-4.8972'), (19, '-18.0015')]
+
+[STEP 4] Building tokens for alignment...
+  Tokens: [208]
+  Extended emission shape: torch.Size([19, 2341])
+
+[STEP 5] Running trellis and backtrack...
+  Trellis shape: torch.Size([20, 2])
+  Backtrack success: 1 steps
+
+[STEP 6] Merging repeats...
+  Character segments: 1
+    Segment 0: start=18, end=19, score=8.612786872586042e-11
+
+[STEP 7] Calculating timestamps...
+  Duration: 0.400s
+  Waveform samples: 1
+  Trellis frames: 20
+  Ratio: 0.021053
+
+[STEP 8] Final character timestamps:
+  Char '二': [1741.419, 1741.440] duration=0.021s (21.1ms) score=0.000000
+
+[SAVED] Emission data saved to: emission_data_B_Silent_window_kanji_二.csv
+
+================================================================================
+SUMMARY
+================================================================================
+
+A (Real speech, kanji 二):
+  Text: '二'
+  Backtrack success: True
+  Character segments: 1
+  Total aligned duration: 0.021s (20.8ms)
+  Average score: 0.925282
+
+B (Silent window, kanji 二):
+  Text: '二'
+  Backtrack success: True
+  Character segments: 1
+  Total aligned duration: 0.021s (21.1ms)
+  Average score: 0.000000
+
+================================================================================
+DIAGNOSTIC COMPLETE
+================================================================================

@@ -1,0 +1,621 @@
+{
+  "round": "9b",
+  "purpose": "Trace full sentence CTC alignment to understand digit duration inflation",
+  "method": "Run whisperx.align() on complete sentence, analyze merge_repeats for target character",
+  "samples": [
+    {
+      "sample_id": "sample_026",
+      "source_audio": {
+        "path": "input/source/2016年07月N2听力.mp3",
+        "sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff"
+      },
+      "position": 201,
+      "target_char": "2",
+      "sentence_text": "2 用事が終わったらまた来れば",
+      "sentence_window": {
+        "start": 1768.71,
+        "end": 1771.5,
+        "duration": 2.7899999999999636
+      },
+      "word_window_production": {
+        "start": 1768.71,
+        "end": 1768.77
+      },
+      "alignment_analysis": {
+        "segment_text": "2 用事が終わったらまた来れば",
+        "words": [
+          {
+            "word": "2",
+            "start": 0.0,
+            "end": 1.164,
+            "duration": 1.164,
+            "score": 0.983
+          },
+          {
+            "word": "用",
+            "start": 1.164,
+            "end": 1.385,
+            "duration": 0.22100000000000009,
+            "score": 0.946
+          },
+          {
+            "word": "事",
+            "start": 1.385,
+            "end": 1.465,
+            "duration": 0.08000000000000007,
+            "score": 0.88
+          },
+          {
+            "word": "が",
+            "start": 1.465,
+            "end": 1.606,
+            "duration": 0.14100000000000001,
+            "score": 0.863
+          },
+          {
+            "word": "終",
+            "start": 1.606,
+            "end": 1.646,
+            "duration": 0.039999999999999813,
+            "score": 1.0
+          },
+          {
+            "word": "わ",
+            "start": 1.646,
+            "end": 1.806,
+            "duration": 0.16000000000000014,
+            "score": 0.999
+          },
+          {
+            "word": "っ",
+            "start": 1.806,
+            "end": 1.847,
+            "duration": 0.040999999999999925,
+            "score": 0.929
+          },
+          {
+            "word": "た",
+            "start": 1.847,
+            "end": 1.947,
+            "duration": 0.10000000000000009,
+            "score": 0.856
+          },
+          {
+            "word": "ら",
+            "start": 1.947,
+            "end": 2.188,
+            "duration": 0.2410000000000001,
+            "score": 1.0
+          },
+          {
+            "word": "ま",
+            "start": 2.188,
+            "end": 2.308,
+            "duration": 0.11999999999999966,
+            "score": 1.0
+          },
+          {
+            "word": "た",
+            "start": 2.308,
+            "end": 2.429,
+            "duration": 0.121,
+            "score": 0.999
+          },
+          {
+            "word": "来",
+            "start": 2.429,
+            "end": 2.529,
+            "duration": 0.10000000000000009,
+            "score": 0.608
+          },
+          {
+            "word": "れ",
+            "start": 2.529,
+            "end": 2.67,
+            "duration": 0.14100000000000001,
+            "score": 1.0
+          },
+          {
+            "word": "ば",
+            "start": 2.67,
+            "end": 2.69,
+            "duration": 0.020000000000000018,
+            "score": 1.0
+          }
+        ],
+        "chars": [
+          {
+            "char": "2",
+            "start": 0.0,
+            "end": 1.164,
+            "duration": 1.164,
+            "score": 0.983
+          },
+          {
+            "char": " ",
+            "start": null,
+            "end": null,
+            "duration": null,
+            "score": null
+          },
+          {
+            "char": "用",
+            "start": 1.164,
+            "end": 1.385,
+            "duration": 0.22100000000000009,
+            "score": 0.946
+          },
+          {
+            "char": "事",
+            "start": 1.385,
+            "end": 1.465,
+            "duration": 0.08000000000000007,
+            "score": 0.88
+          },
+          {
+            "char": "が",
+            "start": 1.465,
+            "end": 1.606,
+            "duration": 0.14100000000000001,
+            "score": 0.863
+          },
+          {
+            "char": "終",
+            "start": 1.606,
+            "end": 1.646,
+            "duration": 0.039999999999999813,
+            "score": 1.0
+          },
+          {
+            "char": "わ",
+            "start": 1.646,
+            "end": 1.806,
+            "duration": 0.16000000000000014,
+            "score": 0.999
+          },
+          {
+            "char": "っ",
+            "start": 1.806,
+            "end": 1.847,
+            "duration": 0.040999999999999925,
+            "score": 0.929
+          },
+          {
+            "char": "た",
+            "start": 1.847,
+            "end": 1.947,
+            "duration": 0.10000000000000009,
+            "score": 0.856
+          },
+          {
+            "char": "ら",
+            "start": 1.947,
+            "end": 2.188,
+            "duration": 0.2410000000000001,
+            "score": 1.0
+          },
+          {
+            "char": "ま",
+            "start": 2.188,
+            "end": 2.308,
+            "duration": 0.11999999999999966,
+            "score": 1.0
+          },
+          {
+            "char": "た",
+            "start": 2.308,
+            "end": 2.429,
+            "duration": 0.121,
+            "score": 0.999
+          },
+          {
+            "char": "来",
+            "start": 2.429,
+            "end": 2.529,
+            "duration": 0.10000000000000009,
+            "score": 0.608
+          },
+          {
+            "char": "れ",
+            "start": 2.529,
+            "end": 2.67,
+            "duration": 0.14100000000000001,
+            "score": 1.0
+          },
+          {
+            "char": "ば",
+            "start": 2.67,
+            "end": 2.69,
+            "duration": 0.020000000000000018,
+            "score": 1.0
+          }
+        ],
+        "target_word": {
+          "word": "2",
+          "start": 0.0,
+          "end": 1.164,
+          "duration": 1.164,
+          "score": 0.983
+        },
+        "target_char": {
+          "char": "2",
+          "start": 0.0,
+          "end": 1.164,
+          "duration": 1.164,
+          "score": 0.983
+        }
+      },
+      "backtrack_analysis": null
+    },
+    {
+      "sample_id": "sample_030",
+      "source_audio": {
+        "path": "input/source/2015年12月N2听力.mp3",
+        "sha256": "628f95d3de17a5e271c47babd525d9d41f626427fc3bb10e60ced070e992fe3d"
+      },
+      "position": 332,
+      "target_char": "1",
+      "sentence_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+      "sentence_window": {
+        "start": 1909.44,
+        "end": 1918.33,
+        "duration": 8.889999999999873
+      },
+      "word_window_production": {
+        "start": 1909.44,
+        "end": 1909.52
+      },
+      "alignment_analysis": {
+        "segment_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+        "words": [
+          {
+            "word": "1",
+            "start": 0.0,
+            "end": 1.181,
+            "duration": 1.181,
+            "score": 0.983
+          },
+          {
+            "word": "ヨ",
+            "start": 1.181,
+            "end": 1.321,
+            "duration": 0.1399999999999999,
+            "score": 0.859
+          },
+          {
+            "word": "ー",
+            "start": 1.321,
+            "end": 1.442,
+            "duration": 0.121,
+            "score": 0.833
+          },
+          {
+            "word": "グ",
+            "start": 1.442,
+            "end": 1.542,
+            "duration": 0.10000000000000009,
+            "score": 0.802
+          },
+          {
+            "word": "ル",
+            "start": 1.542,
+            "end": 1.682,
+            "duration": 0.1399999999999999,
+            "score": 0.893
+          },
+          {
+            "word": "ト",
+            "start": 1.682,
+            "end": 1.822,
+            "duration": 0.14000000000000012,
+            "score": 0.857
+          },
+          {
+            "word": "の",
+            "start": 1.822,
+            "end": 2.122,
+            "duration": 0.2999999999999998,
+            "score": 0.937
+          },
+          {
+            "word": "味",
+            "start": 2.122,
+            "end": 2.243,
+            "duration": 0.121,
+            "score": 0.921
+          },
+          {
+            "word": "の",
+            "start": 2.243,
+            "end": 2.403,
+            "duration": 0.16000000000000014,
+            "score": 1.0
+          },
+          {
+            "word": "評",
+            "start": 2.403,
+            "end": 2.683,
+            "duration": 0.2799999999999998,
+            "score": 0.859
+          },
+          {
+            "word": "判",
+            "start": 2.683,
+            "end": 6.007,
+            "duration": 3.324,
+            "score": 0.994
+          },
+          {
+            "word": "2",
+            "start": 6.007,
+            "end": 7.208,
+            "duration": 1.2010000000000005,
+            "score": 0.983
+          },
+          {
+            "word": "ヨ",
+            "start": 7.208,
+            "end": 7.348,
+            "duration": 0.13999999999999968,
+            "score": 0.864
+          },
+          {
+            "word": "ー",
+            "start": 7.348,
+            "end": 7.488,
+            "duration": 0.14000000000000057,
+            "score": 0.857
+          },
+          {
+            "word": "グ",
+            "start": 7.488,
+            "end": 7.569,
+            "duration": 0.08099999999999952,
+            "score": 0.752
+          },
+          {
+            "word": "ル",
+            "start": 7.569,
+            "end": 7.729,
+            "duration": 0.16000000000000014,
+            "score": 0.875
+          },
+          {
+            "word": "ト",
+            "start": 7.729,
+            "end": 7.849,
+            "duration": 0.1200000000000001,
+            "score": 0.834
+          },
+          {
+            "word": "の",
+            "start": 7.849,
+            "end": 8.009,
+            "duration": 0.16000000000000014,
+            "score": 1.0
+          },
+          {
+            "word": "蓋",
+            "start": 8.009,
+            "end": 8.289,
+            "duration": 0.27999999999999936,
+            "score": 0.994
+          },
+          {
+            "word": "の",
+            "start": 8.289,
+            "end": 8.47,
+            "duration": 0.18100000000000094,
+            "score": 1.0
+          },
+          {
+            "word": "改",
+            "start": 8.47,
+            "end": 8.73,
+            "duration": 0.2599999999999998,
+            "score": 0.923
+          },
+          {
+            "word": "良",
+            "start": 8.73,
+            "end": 8.75,
+            "duration": 0.019999999999999574,
+            "score": 0.0
+          }
+        ],
+        "chars": [
+          {
+            "char": "1",
+            "start": 0.0,
+            "end": 1.181,
+            "duration": 1.181,
+            "score": 0.983
+          },
+          {
+            "char": " ",
+            "start": null,
+            "end": null,
+            "duration": null,
+            "score": null
+          },
+          {
+            "char": "ヨ",
+            "start": 1.181,
+            "end": 1.321,
+            "duration": 0.1399999999999999,
+            "score": 0.859
+          },
+          {
+            "char": "ー",
+            "start": 1.321,
+            "end": 1.442,
+            "duration": 0.121,
+            "score": 0.833
+          },
+          {
+            "char": "グ",
+            "start": 1.442,
+            "end": 1.542,
+            "duration": 0.10000000000000009,
+            "score": 0.802
+          },
+          {
+            "char": "ル",
+            "start": 1.542,
+            "end": 1.682,
+            "duration": 0.1399999999999999,
+            "score": 0.893
+          },
+          {
+            "char": "ト",
+            "start": 1.682,
+            "end": 1.822,
+            "duration": 0.14000000000000012,
+            "score": 0.857
+          },
+          {
+            "char": "の",
+            "start": 1.822,
+            "end": 2.122,
+            "duration": 0.2999999999999998,
+            "score": 0.937
+          },
+          {
+            "char": "味",
+            "start": 2.122,
+            "end": 2.243,
+            "duration": 0.121,
+            "score": 0.921
+          },
+          {
+            "char": "の",
+            "start": 2.243,
+            "end": 2.403,
+            "duration": 0.16000000000000014,
+            "score": 1.0
+          },
+          {
+            "char": "評",
+            "start": 2.403,
+            "end": 2.683,
+            "duration": 0.2799999999999998,
+            "score": 0.859
+          },
+          {
+            "char": "判",
+            "start": 2.683,
+            "end": 6.007,
+            "duration": 3.324,
+            "score": 0.994
+          },
+          {
+            "char": " ",
+            "start": null,
+            "end": null,
+            "duration": null,
+            "score": null
+          },
+          {
+            "char": "2",
+            "start": 6.007,
+            "end": 7.208,
+            "duration": 1.2010000000000005,
+            "score": 0.983
+          },
+          {
+            "char": " ",
+            "start": null,
+            "end": null,
+            "duration": null,
+            "score": null
+          },
+          {
+            "char": "ヨ",
+            "start": 7.208,
+            "end": 7.348,
+            "duration": 0.13999999999999968,
+            "score": 0.864
+          },
+          {
+            "char": "ー",
+            "start": 7.348,
+            "end": 7.488,
+            "duration": 0.14000000000000057,
+            "score": 0.857
+          },
+          {
+            "char": "グ",
+            "start": 7.488,
+            "end": 7.569,
+            "duration": 0.08099999999999952,
+            "score": 0.752
+          },
+          {
+            "char": "ル",
+            "start": 7.569,
+            "end": 7.729,
+            "duration": 0.16000000000000014,
+            "score": 0.875
+          },
+          {
+            "char": "ト",
+            "start": 7.729,
+            "end": 7.849,
+            "duration": 0.1200000000000001,
+            "score": 0.834
+          },
+          {
+            "char": "の",
+            "start": 7.849,
+            "end": 8.009,
+            "duration": 0.16000000000000014,
+            "score": 1.0
+          },
+          {
+            "char": "蓋",
+            "start": 8.009,
+            "end": 8.289,
+            "duration": 0.27999999999999936,
+            "score": 0.994
+          },
+          {
+            "char": "の",
+            "start": 8.289,
+            "end": 8.47,
+            "duration": 0.18100000000000094,
+            "score": 1.0
+          },
+          {
+            "char": "改",
+            "start": 8.47,
+            "end": 8.73,
+            "duration": 0.2599999999999998,
+            "score": 0.923
+          },
+          {
+            "char": "良",
+            "start": 8.73,
+            "end": 8.75,
+            "duration": 0.019999999999999574,
+            "score": 0.0
+          }
+        ],
+        "target_word": {
+          "word": "1",
+          "start": 0.0,
+          "end": 1.181,
+          "duration": 1.181,
+          "score": 0.983
+        },
+        "target_char": {
+          "char": "1",
+          "start": 0.0,
+          "end": 1.181,
+          "duration": 1.181,
+          "score": 0.983
+        }
+      },
+      "backtrack_analysis": null
+    }
+  ]
+}

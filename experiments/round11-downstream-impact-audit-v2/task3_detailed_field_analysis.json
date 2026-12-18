@@ -1,0 +1,1001 @@
+{
+  "task": "Detailed field analysis for final export data",
+  "description": "Check original Word time ranges, learning_words time ranges, Subtitle playback ranges",
+  "samples": {
+    "sample_026": {
+      "folder": "2012年07月N2听力",
+      "original_word_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "懲",
+          "start_seconds": 4.522,
+          "end_seconds": 4.822
+        },
+        {
+          "segment_position": 0,
+          "text": "戒",
+          "start_seconds": 4.822,
+          "end_seconds": 5.123
+        },
+        {
+          "segment_position": 0,
+          "text": "試",
+          "start_seconds": 5.123,
+          "end_seconds": 5.243
+        },
+        {
+          "segment_position": 0,
+          "text": "ま",
+          "start_seconds": 10.213,
+          "end_seconds": 10.393
+        },
+        {
+          "segment_position": 0,
+          "text": "だ",
+          "start_seconds": 10.393,
+          "end_seconds": 11.155
+        },
+        {
+          "segment_position": 0,
+          "text": "問",
+          "start_seconds": 11.155,
+          "end_seconds": 11.435
+        },
+        {
+          "segment_position": 1,
+          "text": "音",
+          "start_seconds": 15.603,
+          "end_seconds": 15.944
+        },
+        {
+          "segment_position": 1,
+          "text": "が",
+          "start_seconds": 15.944,
+          "end_seconds": 16.105
+        },
+        {
+          "segment_position": 1,
+          "text": "よ",
+          "start_seconds": 16.105,
+          "end_seconds": 16.266
+        },
+        {
+          "segment_position": 2,
+          "text": "天",
+          "start_seconds": 22.561,
+          "end_seconds": 22.863
+        },
+        {
+          "segment_position": 2,
+          "text": "気",
+          "start_seconds": 22.863,
+          "end_seconds": 22.984
+        },
+        {
+          "segment_position": 2,
+          "text": "が",
+          "start_seconds": 22.984,
+          "end_seconds": 23.166
+        }
+      ],
+      "learning_words_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "懲戒",
+          "start_seconds": 4.522,
+          "end_seconds": 5.123
+        },
+        {
+          "segment_position": 0,
+          "text": "試験",
+          "start_seconds": 5.123,
+          "end_seconds": 5.544
+        },
+        {
+          "segment_position": 0,
+          "text": "を",
+          "start_seconds": 5.544,
+          "end_seconds": 5.864
+        },
+        {
+          "segment_position": 0,
+          "text": "まだ",
+          "start_seconds": 10.213,
+          "end_seconds": 11.155
+        },
+        {
+          "segment_position": 0,
+          "text": "問題",
+          "start_seconds": 11.155,
+          "end_seconds": 11.736
+        },
+        {
+          "segment_position": 0,
+          "text": "用紙",
+          "start_seconds": 11.736,
+          "end_seconds": 12.177
+        },
+        {
+          "segment_position": 1,
+          "text": "音",
+          "start_seconds": 15.603,
+          "end_seconds": 15.944
+        },
+        {
+          "segment_position": 1,
+          "text": "が",
+          "start_seconds": 15.944,
+          "end_seconds": 16.105
+        },
+        {
+          "segment_position": 1,
+          "text": "よく",
+          "start_seconds": 16.105,
+          "end_seconds": 16.487
+        },
+        {
+          "segment_position": 2,
+          "text": "天気",
+          "start_seconds": 22.561,
+          "end_seconds": 22.984
+        },
+        {
+          "segment_position": 2,
+          "text": "が",
+          "start_seconds": 22.984,
+          "end_seconds": 23.166
+        },
+        {
+          "segment_position": 2,
+          "text": "いい",
+          "start_seconds": 23.166,
+          "end_seconds": 23.388
+        }
+      ],
+      "subtitle_playback_ranges": [
+        {
+          "index": 1,
+          "start_seconds": 4.522,
+          "end_seconds": 10.213,
+          "duration_seconds": 5.690999999999999
+        },
+        {
+          "index": 2,
+          "start_seconds": 10.213,
+          "end_seconds": 13.72,
+          "duration_seconds": 3.5070000000000014
+        },
+        {
+          "index": 3,
+          "start_seconds": 15.603,
+          "end_seconds": 19.64,
+          "duration_seconds": 4.037000000000001
+        },
+        {
+          "index": 4,
+          "start_seconds": 22.561,
+          "end_seconds": 25.001,
+          "duration_seconds": 2.4400000000000013
+        },
+        {
+          "index": 5,
+          "start_seconds": 26.003,
+          "end_seconds": 28.443,
+          "duration_seconds": 2.4400000000000013
+        }
+      ],
+      "source_sentence_index_present": true,
+      "char_offset_present": true,
+      "learning_word_indexes_present": true,
+      "clickable_learning_word_indexes_present": true
+    },
+    "sample_030": {
+      "folder": "2015年12月N2听力",
+      "original_word_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "こ",
+          "start_seconds": 4.08,
+          "end_seconds": 4.201
+        },
+        {
+          "segment_position": 0,
+          "text": "れ",
+          "start_seconds": 4.201,
+          "end_seconds": 4.361
+        },
+        {
+          "segment_position": 0,
+          "text": "か",
+          "start_seconds": 4.361,
+          "end_seconds": 4.481
+        },
+        {
+          "segment_position": 0,
+          "text": "音",
+          "start_seconds": 7.505,
+          "end_seconds": 7.806
+        },
+        {
+          "segment_position": 0,
+          "text": "が",
+          "start_seconds": 7.806,
+          "end_seconds": 7.986
+        },
+        {
+          "segment_position": 0,
+          "text": "よ",
+          "start_seconds": 7.986,
+          "end_seconds": 8.126
+        },
+        {
+          "segment_position": 1,
+          "text": "天",
+          "start_seconds": 14.012,
+          "end_seconds": 14.294
+        },
+        {
+          "segment_position": 1,
+          "text": "気",
+          "start_seconds": 14.294,
+          "end_seconds": 14.415
+        },
+        {
+          "segment_position": 1,
+          "text": "が",
+          "start_seconds": 14.415,
+          "end_seconds": 14.596
+        },
+        {
+          "segment_position": 2,
+          "text": "2",
+          "start_seconds": 33.22,
+          "end_seconds": 33.32
+        },
+        {
+          "segment_position": 2,
+          "text": "0",
+          "start_seconds": 33.32,
+          "end_seconds": 33.621
+        },
+        {
+          "segment_position": 2,
+          "text": "1",
+          "start_seconds": 33.621,
+          "end_seconds": 33.841
+        },
+        {
+          "segment_position": 2,
+          "text": "N",
+          "start_seconds": 40.229,
+          "end_seconds": 40.37
+        },
+        {
+          "segment_position": 2,
+          "text": "2",
+          "start_seconds": 40.37,
+          "end_seconds": 40.39
+        }
+      ],
+      "learning_words_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "これ",
+          "start_seconds": 4.08,
+          "end_seconds": 4.361
+        },
+        {
+          "segment_position": 0,
+          "text": "から",
+          "start_seconds": 4.361,
+          "end_seconds": 5.002
+        },
+        {
+          "segment_position": 0,
+          "text": "音",
+          "start_seconds": 5.002,
+          "end_seconds": 5.302
+        },
+        {
+          "segment_position": 0,
+          "text": "音",
+          "start_seconds": 7.505,
+          "end_seconds": 7.806
+        },
+        {
+          "segment_position": 0,
+          "text": "が",
+          "start_seconds": 7.806,
+          "end_seconds": 7.986
+        },
+        {
+          "segment_position": 0,
+          "text": "よく",
+          "start_seconds": 7.986,
+          "end_seconds": 8.326
+        },
+        {
+          "segment_position": 1,
+          "text": "天気",
+          "start_seconds": 14.012,
+          "end_seconds": 14.415
+        },
+        {
+          "segment_position": 1,
+          "text": "が",
+          "start_seconds": 14.415,
+          "end_seconds": 14.596
+        },
+        {
+          "segment_position": 1,
+          "text": "いい",
+          "start_seconds": 14.596,
+          "end_seconds": 14.818
+        },
+        {
+          "segment_position": 2,
+          "text": "2015年",
+          "start_seconds": 33.22,
+          "end_seconds": 34.922
+        },
+        {
+          "segment_position": 2,
+          "text": "第2回",
+          "start_seconds": 34.922,
+          "end_seconds": 36.424
+        },
+        {
+          "segment_position": 2,
+          "text": "日本語",
+          "start_seconds": 36.424,
+          "end_seconds": 36.985
+        },
+        {
+          "segment_position": 2,
+          "text": "N2",
+          "start_seconds": 40.229,
+          "end_seconds": 40.39
+        }
+      ],
+      "subtitle_playback_ranges": [
+        {
+          "index": 1,
+          "start_seconds": 4.08,
+          "end_seconds": 7.505,
+          "duration_seconds": 3.425
+        },
+        {
+          "index": 2,
+          "start_seconds": 7.505,
+          "end_seconds": 11.1,
+          "duration_seconds": 3.5949999999999998
+        },
+        {
+          "index": 3,
+          "start_seconds": 14.012,
+          "end_seconds": 16.17,
+          "duration_seconds": 2.1580000000000013
+        },
+        {
+          "index": 4,
+          "start_seconds": 33.22,
+          "end_seconds": 40.229,
+          "duration_seconds": 7.009
+        },
+        {
+          "index": 5,
+          "start_seconds": 40.229,
+          "end_seconds": 40.879,
+          "duration_seconds": 0.6499999999999986
+        }
+      ],
+      "source_sentence_index_present": true,
+      "char_offset_present": true,
+      "learning_word_indexes_present": true,
+      "clickable_learning_word_indexes_present": true
+    },
+    "sample_031": {
+      "folder": "2012年12月N2听力",
+      "original_word_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "懲",
+          "start_seconds": 4.29,
+          "end_seconds": 4.55
+        },
+        {
+          "segment_position": 0,
+          "text": "戒",
+          "start_seconds": 4.55,
+          "end_seconds": 4.811
+        },
+        {
+          "segment_position": 0,
+          "text": "試",
+          "start_seconds": 4.811,
+          "end_seconds": 4.931
+        },
+        {
+          "segment_position": 0,
+          "text": "ま",
+          "start_seconds": 9.254,
+          "end_seconds": 9.414
+        },
+        {
+          "segment_position": 0,
+          "text": "だ",
+          "start_seconds": 9.414,
+          "end_seconds": 10.015
+        },
+        {
+          "segment_position": 0,
+          "text": "問",
+          "start_seconds": 10.015,
+          "end_seconds": 10.235
+        },
+        {
+          "segment_position": 1,
+          "text": "天",
+          "start_seconds": 19.96,
+          "end_seconds": 20.243
+        },
+        {
+          "segment_position": 1,
+          "text": "気",
+          "start_seconds": 20.243,
+          "end_seconds": 20.384
+        },
+        {
+          "segment_position": 1,
+          "text": "が",
+          "start_seconds": 20.384,
+          "end_seconds": 20.546
+        },
+        {
+          "segment_position": 2,
+          "text": "天",
+          "start_seconds": 23.262,
+          "end_seconds": 23.565
+        },
+        {
+          "segment_position": 2,
+          "text": "気",
+          "start_seconds": 23.565,
+          "end_seconds": 23.686
+        },
+        {
+          "segment_position": 2,
+          "text": "が",
+          "start_seconds": 23.686,
+          "end_seconds": 23.847
+        }
+      ],
+      "learning_words_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "懲戒",
+          "start_seconds": 4.29,
+          "end_seconds": 4.811
+        },
+        {
+          "segment_position": 0,
+          "text": "試験",
+          "start_seconds": 4.811,
+          "end_seconds": 5.171
+        },
+        {
+          "segment_position": 0,
+          "text": "を",
+          "start_seconds": 5.171,
+          "end_seconds": 5.491
+        },
+        {
+          "segment_position": 0,
+          "text": "まだ",
+          "start_seconds": 9.254,
+          "end_seconds": 10.015
+        },
+        {
+          "segment_position": 0,
+          "text": "問題",
+          "start_seconds": 10.015,
+          "end_seconds": 10.475
+        },
+        {
+          "segment_position": 0,
+          "text": "用紙",
+          "start_seconds": 10.475,
+          "end_seconds": 10.855
+        },
+        {
+          "segment_position": 1,
+          "text": "天気",
+          "start_seconds": 19.96,
+          "end_seconds": 20.384
+        },
+        {
+          "segment_position": 1,
+          "text": "が",
+          "start_seconds": 20.384,
+          "end_seconds": 20.546
+        },
+        {
+          "segment_position": 1,
+          "text": "いい",
+          "start_seconds": 20.546,
+          "end_seconds": 20.768
+        },
+        {
+          "segment_position": 2,
+          "text": "天気",
+          "start_seconds": 23.262,
+          "end_seconds": 23.686
+        },
+        {
+          "segment_position": 2,
+          "text": "が",
+          "start_seconds": 23.686,
+          "end_seconds": 23.847
+        },
+        {
+          "segment_position": 2,
+          "text": "いい",
+          "start_seconds": 23.847,
+          "end_seconds": 24.049
+        }
+      ],
+      "subtitle_playback_ranges": [
+        {
+          "index": 1,
+          "start_seconds": 4.29,
+          "end_seconds": 9.254,
+          "duration_seconds": 4.9639999999999995
+        },
+        {
+          "index": 2,
+          "start_seconds": 9.254,
+          "end_seconds": 13.517,
+          "duration_seconds": 4.263
+        },
+        {
+          "index": 3,
+          "start_seconds": 13.517,
+          "end_seconds": 17.01,
+          "duration_seconds": 3.493000000000002
+        },
+        {
+          "index": 4,
+          "start_seconds": 19.96,
+          "end_seconds": 22.3,
+          "duration_seconds": 2.34
+        },
+        {
+          "index": 5,
+          "start_seconds": 23.262,
+          "end_seconds": 25.36,
+          "duration_seconds": 2.097999999999999
+        }
+      ],
+      "source_sentence_index_present": true,
+      "char_offset_present": true,
+      "learning_word_indexes_present": true,
+      "clickable_learning_word_indexes_present": true
+    },
+    "sample_032": {
+      "folder": "2013年07月N2听力",
+      "original_word_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "1",
+          "start_seconds": 3.841,
+          "end_seconds": 4.121
+        },
+        {
+          "segment_position": 0,
+          "text": "番",
+          "start_seconds": 4.121,
+          "end_seconds": 5.464
+        },
+        {
+          "segment_position": 0,
+          "text": "会",
+          "start_seconds": 5.464,
+          "end_seconds": 5.744
+        },
+        {
+          "segment_position": 0,
+          "text": "社",
+          "start_seconds": 5.744,
+          "end_seconds": 5.905
+        },
+        {
+          "segment_position": 0,
+          "text": "で",
+          "start_seconds": 5.905,
+          "end_seconds": 6.546
+        },
+        {
+          "segment_position": 1,
+          "text": "午",
+          "start_seconds": 17.831,
+          "end_seconds": 17.971
+        },
+        {
+          "segment_position": 1,
+          "text": "後",
+          "start_seconds": 17.971,
+          "end_seconds": 18.092
+        },
+        {
+          "segment_position": 1,
+          "text": "か",
+          "start_seconds": 18.092,
+          "end_seconds": 18.212
+        },
+        {
+          "segment_position": 1,
+          "text": "持",
+          "start_seconds": 21.023,
+          "end_seconds": 21.183
+        },
+        {
+          "segment_position": 1,
+          "text": "っ",
+          "start_seconds": 21.183,
+          "end_seconds": 21.223
+        },
+        {
+          "segment_position": 1,
+          "text": "て",
+          "start_seconds": 21.223,
+          "end_seconds": 21.284
+        },
+        {
+          "segment_position": 2,
+          "text": "は",
+          "start_seconds": 23.51,
+          "end_seconds": 23.611
+        },
+        {
+          "segment_position": 2,
+          "text": "い",
+          "start_seconds": 23.611,
+          "end_seconds": 23.631
+        },
+        {
+          "segment_position": 2,
+          "text": "。",
+          "start_seconds": 23.631,
+          "end_seconds": 24.274
+        },
+        {
+          "segment_position": 2,
+          "text": "提",
+          "start_seconds": 24.274,
+          "end_seconds": 24.496
+        },
+        {
+          "segment_position": 2,
+          "text": "案",
+          "start_seconds": 24.496,
+          "end_seconds": 24.717
+        },
+        {
+          "segment_position": 2,
+          "text": "書",
+          "start_seconds": 24.717,
+          "end_seconds": 24.878
+        }
+      ],
+      "learning_words_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "1番",
+          "start_seconds": 3.841,
+          "end_seconds": 5.464
+        },
+        {
+          "segment_position": 0,
+          "text": "会社",
+          "start_seconds": 5.464,
+          "end_seconds": 5.905
+        },
+        {
+          "segment_position": 0,
+          "text": "で",
+          "start_seconds": 5.905,
+          "end_seconds": 6.546
+        },
+        {
+          "segment_position": 0,
+          "text": "女",
+          "start_seconds": 6.546,
+          "end_seconds": 6.867
+        },
+        {
+          "segment_position": 1,
+          "text": "午後",
+          "start_seconds": 17.831,
+          "end_seconds": 18.092
+        },
+        {
+          "segment_position": 1,
+          "text": "から",
+          "start_seconds": 18.092,
+          "end_seconds": 18.734
+        },
+        {
+          "segment_position": 1,
+          "text": "朝日",
+          "start_seconds": 18.734,
+          "end_seconds": 18.955
+        },
+        {
+          "segment_position": 1,
+          "text": "持って",
+          "start_seconds": 21.023,
+          "end_seconds": 21.284
+        },
+        {
+          "segment_position": 1,
+          "text": "いく",
+          "start_seconds": 21.284,
+          "end_seconds": 21.505
+        },
+        {
+          "segment_position": 1,
+          "text": "もの",
+          "start_seconds": 21.505,
+          "end_seconds": 22.107
+        },
+        {
+          "segment_position": 2,
+          "text": "はい",
+          "start_seconds": 23.51,
+          "end_seconds": 23.631
+        },
+        {
+          "segment_position": 2,
+          "text": "提案書",
+          "start_seconds": 24.274,
+          "end_seconds": 24.878
+        },
+        {
+          "segment_position": 2,
+          "text": "と",
+          "start_seconds": 24.878,
+          "end_seconds": 25.139
+        },
+        {
+          "segment_position": 2,
+          "text": "カタログ",
+          "start_seconds": 25.139,
+          "end_seconds": 25.602
+        }
+      ],
+      "subtitle_playback_ranges": [
+        {
+          "index": 1,
+          "start_seconds": 3.841,
+          "end_seconds": 4.521,
+          "duration_seconds": 0.6799999999999997
+        },
+        {
+          "index": 2,
+          "start_seconds": 5.464,
+          "end_seconds": 9.639,
+          "duration_seconds": 4.174999999999999
+        },
+        {
+          "index": 3,
+          "start_seconds": 9.639,
+          "end_seconds": 13.88,
+          "duration_seconds": 4.241000000000001
+        },
+        {
+          "index": 4,
+          "start_seconds": 17.831,
+          "end_seconds": 21.023,
+          "duration_seconds": 3.192
+        },
+        {
+          "index": 5,
+          "start_seconds": 21.023,
+          "end_seconds": 23.003,
+          "duration_seconds": 1.9800000000000004
+        }
+      ],
+      "source_sentence_index_present": true,
+      "char_offset_present": true,
+      "learning_word_indexes_present": true,
+      "clickable_learning_word_indexes_present": true
+    },
+    "sample_038": {
+      "folder": "2012年12月N2听力",
+      "original_word_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "懲",
+          "start_seconds": 4.29,
+          "end_seconds": 4.55
+        },
+        {
+          "segment_position": 0,
+          "text": "戒",
+          "start_seconds": 4.55,
+          "end_seconds": 4.811
+        },
+        {
+          "segment_position": 0,
+          "text": "試",
+          "start_seconds": 4.811,
+          "end_seconds": 4.931
+        },
+        {
+          "segment_position": 0,
+          "text": "ま",
+          "start_seconds": 9.254,
+          "end_seconds": 9.414
+        },
+        {
+          "segment_position": 0,
+          "text": "だ",
+          "start_seconds": 9.414,
+          "end_seconds": 10.015
+        },
+        {
+          "segment_position": 0,
+          "text": "問",
+          "start_seconds": 10.015,
+          "end_seconds": 10.235
+        },
+        {
+          "segment_position": 1,
+          "text": "天",
+          "start_seconds": 19.96,
+          "end_seconds": 20.243
+        },
+        {
+          "segment_position": 1,
+          "text": "気",
+          "start_seconds": 20.243,
+          "end_seconds": 20.384
+        },
+        {
+          "segment_position": 1,
+          "text": "が",
+          "start_seconds": 20.384,
+          "end_seconds": 20.546
+        },
+        {
+          "segment_position": 2,
+          "text": "天",
+          "start_seconds": 23.262,
+          "end_seconds": 23.565
+        },
+        {
+          "segment_position": 2,
+          "text": "気",
+          "start_seconds": 23.565,
+          "end_seconds": 23.686
+        },
+        {
+          "segment_position": 2,
+          "text": "が",
+          "start_seconds": 23.686,
+          "end_seconds": 23.847
+        }
+      ],
+      "learning_words_time_ranges": [
+        {
+          "segment_position": 0,
+          "text": "懲戒",
+          "start_seconds": 4.29,
+          "end_seconds": 4.811
+        },
+        {
+          "segment_position": 0,
+          "text": "試験",
+          "start_seconds": 4.811,
+          "end_seconds": 5.171
+        },
+        {
+          "segment_position": 0,
+          "text": "を",
+          "start_seconds": 5.171,
+          "end_seconds": 5.491
+        },
+        {
+          "segment_position": 0,
+          "text": "まだ",
+          "start_seconds": 9.254,
+          "end_seconds": 10.015
+        },
+        {
+          "segment_position": 0,
+          "text": "問題",
+          "start_seconds": 10.015,
+          "end_seconds": 10.475
+        },
+        {
+          "segment_position": 0,
+          "text": "用紙",
+          "start_seconds": 10.475,
+          "end_seconds": 10.855
+        },
+        {
+          "segment_position": 1,
+          "text": "天気",
+          "start_seconds": 19.96,
+          "end_seconds": 20.384
+        },
+        {
+          "segment_position": 1,
+          "text": "が",
+          "start_seconds": 20.384,
+          "end_seconds": 20.546
+        },
+        {
+          "segment_position": 1,
+          "text": "いい",
+          "start_seconds": 20.546,
+          "end_seconds": 20.768
+        },
+        {
+          "segment_position": 2,
+          "text": "天気",
+          "start_seconds": 23.262,
+          "end_seconds": 23.686
+        },
+        {
+          "segment_position": 2,
+          "text": "が",
+          "start_seconds": 23.686,
+          "end_seconds": 23.847
+        },
+        {
+          "segment_position": 2,
+          "text": "いい",
+          "start_seconds": 23.847,
+          "end_seconds": 24.049
+        }
+      ],
+      "subtitle_playback_ranges": [
+        {
+          "index": 1,
+          "start_seconds": 4.29,
+          "end_seconds": 9.254,
+          "duration_seconds": 4.9639999999999995
+        },
+        {
+          "index": 2,
+          "start_seconds": 9.254,
+          "end_seconds": 13.517,
+          "duration_seconds": 4.263
+        },
+        {
+          "index": 3,
+          "start_seconds": 13.517,
+          "end_seconds": 17.01,
+          "duration_seconds": 3.493000000000002
+        },
+        {
+          "index": 4,
+          "start_seconds": 19.96,
+          "end_seconds": 22.3,
+          "duration_seconds": 2.34
+        },
+        {
+          "index": 5,
+          "start_seconds": 23.262,
+          "end_seconds": 25.36,
+          "duration_seconds": 2.097999999999999
+        }
+      ],
+      "source_sentence_index_present": true,
+      "char_offset_present": true,
+      "learning_word_indexes_present": true,
+      "clickable_learning_word_indexes_present": true
+    }
+  }
+}

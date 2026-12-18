@@ -1,0 +1,12 @@
+{
+  "version": "round30e-relative-energy-holdout-v1",
+  "development_evidence_sha256": "c4521d048b2fe53b87b64acfaab891dc8830d4241ff99e910b3c3e28b5fcce17",
+  "metric": "RMS(exact removed tail [new_end,old_end))/RMS(retained original-start clip [old_start,new_end))",
+  "development_nonimprovement_max": 0.014209201215712864,
+  "development_improvement_min": 0.017367285218748117,
+  "bins": "LOW <= former bound; HIGH >= latter bound; otherwise GAP. These are research bins, not decision thresholds.",
+  "population": "Every raw REVIEW_ONLY TARGET_MATCH OK recommendation with earlier end; no manual labels used; preserve original start",
+  "protection": "Measure actual tail-only CTC, nominal anchor coverage, existing overlap and removed audio not covered by next subtitle. None proves acoustic completeness. No auto apply.",
+  "stress": "At most one explicitly synthetic nonproduction cut per natural pair at its last CTC anchor start if earlier than natural cut and still after original start; optional separate review. Never infer human label from construction.",
+  "automatic_action": "ABSTAIN"
+}

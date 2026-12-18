@@ -1,0 +1,410 @@
+{
+  "task": "Final export data playback time ranges",
+  "samples": {
+    "sample_026": {
+      "folder": "2012年07月N2听力",
+      "historical_11_write": {
+        "status": "found",
+        "output_path": "output/jlpt-n2/2012年07月N2听力.json",
+        "note": "11_write.json contains metadata, actual output in separate file"
+      },
+      "current_output": {
+        "status": "found",
+        "top_level_keys": [
+          "schema_version",
+          "source_path",
+          "output_path",
+          "run_id",
+          "char_offset_unit",
+          "segments",
+          "subtitles"
+        ],
+        "total_segments": 376,
+        "total_subtitles": 476,
+        "sample_subtitles": [
+          {
+            "index": 1,
+            "start_seconds": 4.522,
+            "end_seconds": 10.213,
+            "source_sentence_index": 0,
+            "start_char": 0,
+            "end_char": 20,
+            "learning_word_indexes_count": 10,
+            "clickable_learning_word_indexes_count": 10
+          },
+          {
+            "index": 2,
+            "start_seconds": 10.213,
+            "end_seconds": 13.72,
+            "source_sentence_index": 1,
+            "start_char": 0,
+            "end_char": 17,
+            "learning_word_indexes_count": 6,
+            "clickable_learning_word_indexes_count": 6
+          },
+          {
+            "index": 3,
+            "start_seconds": 15.603,
+            "end_seconds": 19.64,
+            "source_sentence_index": 2,
+            "start_char": 0,
+            "end_char": 22,
+            "learning_word_indexes_count": 10,
+            "clickable_learning_word_indexes_count": 10
+          }
+        ],
+        "field_availability": {
+          "segment_keys": [
+            "position",
+            "text",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "sentences"
+          ],
+          "has_learning_words": false,
+          "has_source_sentence_index": false,
+          "has_char_offset": false,
+          "sentence_keys": [
+            "index",
+            "text",
+            "is_question",
+            "asr_boundary_word_indexes",
+            "anomaly_kinds",
+            "excluded_from_language_evaluation",
+            "learning_words_suppressed",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "words",
+            "learning_words"
+          ]
+        }
+      }
+    },
+    "sample_030": {
+      "folder": "2015年12月N2听力",
+      "historical_11_write": {
+        "status": "found",
+        "output_path": "output/jlpt-n2/2015年12月N2听力.json",
+        "note": "11_write.json contains metadata, actual output in separate file"
+      },
+      "current_output": {
+        "status": "found",
+        "top_level_keys": [
+          "schema_version",
+          "source_path",
+          "output_path",
+          "run_id",
+          "char_offset_unit",
+          "segments",
+          "subtitles"
+        ],
+        "total_segments": 467,
+        "total_subtitles": 540,
+        "sample_subtitles": [
+          {
+            "index": 1,
+            "start_seconds": 4.08,
+            "end_seconds": 7.505,
+            "source_sentence_index": 0,
+            "start_char": 0,
+            "end_char": 14,
+            "learning_word_indexes_count": 6,
+            "clickable_learning_word_indexes_count": 6
+          },
+          {
+            "index": 2,
+            "start_seconds": 7.505,
+            "end_seconds": 11.1,
+            "source_sentence_index": 1,
+            "start_char": 0,
+            "end_char": 23,
+            "learning_word_indexes_count": 10,
+            "clickable_learning_word_indexes_count": 10
+          },
+          {
+            "index": 3,
+            "start_seconds": 14.012,
+            "end_seconds": 16.17,
+            "source_sentence_index": 2,
+            "start_char": 0,
+            "end_char": 15,
+            "learning_word_indexes_count": 5,
+            "clickable_learning_word_indexes_count": 5
+          }
+        ],
+        "field_availability": {
+          "segment_keys": [
+            "position",
+            "text",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "sentences"
+          ],
+          "has_learning_words": false,
+          "has_source_sentence_index": false,
+          "has_char_offset": false,
+          "sentence_keys": [
+            "index",
+            "text",
+            "is_question",
+            "asr_boundary_word_indexes",
+            "anomaly_kinds",
+            "excluded_from_language_evaluation",
+            "learning_words_suppressed",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "words",
+            "learning_words"
+          ]
+        }
+      }
+    },
+    "sample_031": {
+      "folder": "2012年12月N2听力",
+      "historical_11_write": {
+        "status": "found",
+        "output_path": "output/jlpt-n2/2012年12月N2听力.json",
+        "note": "11_write.json contains metadata, actual output in separate file"
+      },
+      "current_output": {
+        "status": "found",
+        "top_level_keys": [
+          "schema_version",
+          "source_path",
+          "output_path",
+          "run_id",
+          "char_offset_unit",
+          "segments",
+          "subtitles"
+        ],
+        "total_segments": 417,
+        "total_subtitles": 513,
+        "sample_subtitles": [
+          {
+            "index": 1,
+            "start_seconds": 4.29,
+            "end_seconds": 9.254,
+            "source_sentence_index": 0,
+            "start_char": 0,
+            "end_char": 20,
+            "learning_word_indexes_count": 10,
+            "clickable_learning_word_indexes_count": 10
+          },
+          {
+            "index": 2,
+            "start_seconds": 9.254,
+            "end_seconds": 13.517,
+            "source_sentence_index": 1,
+            "start_char": 0,
+            "end_char": 17,
+            "learning_word_indexes_count": 6,
+            "clickable_learning_word_indexes_count": 6
+          },
+          {
+            "index": 3,
+            "start_seconds": 13.517,
+            "end_seconds": 17.01,
+            "source_sentence_index": 2,
+            "start_char": 0,
+            "end_char": 22,
+            "learning_word_indexes_count": 10,
+            "clickable_learning_word_indexes_count": 10
+          }
+        ],
+        "field_availability": {
+          "segment_keys": [
+            "position",
+            "text",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "sentences"
+          ],
+          "has_learning_words": false,
+          "has_source_sentence_index": false,
+          "has_char_offset": false,
+          "sentence_keys": [
+            "index",
+            "text",
+            "is_question",
+            "asr_boundary_word_indexes",
+            "anomaly_kinds",
+            "excluded_from_language_evaluation",
+            "learning_words_suppressed",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "words",
+            "learning_words"
+          ]
+        }
+      }
+    },
+    "sample_032": {
+      "folder": "2013年07月N2听力",
+      "historical_11_write": {
+        "status": "found",
+        "output_path": "output/jlpt-n2/2013年07月N2听力.json",
+        "note": "11_write.json contains metadata, actual output in separate file"
+      },
+      "current_output": {
+        "status": "found",
+        "top_level_keys": [
+          "schema_version",
+          "source_path",
+          "output_path",
+          "run_id",
+          "char_offset_unit",
+          "segments",
+          "subtitles"
+        ],
+        "total_segments": 327,
+        "total_subtitles": 385,
+        "sample_subtitles": [
+          {
+            "index": 1,
+            "start_seconds": 3.841,
+            "end_seconds": 4.521,
+            "source_sentence_index": 0,
+            "start_char": 0,
+            "end_char": 2,
+            "learning_word_indexes_count": 1,
+            "clickable_learning_word_indexes_count": 1
+          },
+          {
+            "index": 2,
+            "start_seconds": 5.464,
+            "end_seconds": 9.639,
+            "source_sentence_index": 1,
+            "start_char": 0,
+            "end_char": 18,
+            "learning_word_indexes_count": 12,
+            "clickable_learning_word_indexes_count": 12
+          },
+          {
+            "index": 3,
+            "start_seconds": 9.639,
+            "end_seconds": 13.88,
+            "source_sentence_index": 2,
+            "start_char": 0,
+            "end_char": 21,
+            "learning_word_indexes_count": 11,
+            "clickable_learning_word_indexes_count": 11
+          }
+        ],
+        "field_availability": {
+          "segment_keys": [
+            "position",
+            "text",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "sentences"
+          ],
+          "has_learning_words": false,
+          "has_source_sentence_index": false,
+          "has_char_offset": false,
+          "sentence_keys": [
+            "index",
+            "text",
+            "is_question",
+            "asr_boundary_word_indexes",
+            "anomaly_kinds",
+            "excluded_from_language_evaluation",
+            "learning_words_suppressed",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "words",
+            "learning_words"
+          ]
+        }
+      }
+    },
+    "sample_038": {
+      "folder": "2012年12月N2听力",
+      "historical_11_write": {
+        "status": "found",
+        "output_path": "output/jlpt-n2/2012年12月N2听力.json",
+        "note": "11_write.json contains metadata, actual output in separate file"
+      },
+      "current_output": {
+        "status": "found",
+        "top_level_keys": [
+          "schema_version",
+          "source_path",
+          "output_path",
+          "run_id",
+          "char_offset_unit",
+          "segments",
+          "subtitles"
+        ],
+        "total_segments": 417,
+        "total_subtitles": 513,
+        "sample_subtitles": [
+          {
+            "index": 1,
+            "start_seconds": 4.29,
+            "end_seconds": 9.254,
+            "source_sentence_index": 0,
+            "start_char": 0,
+            "end_char": 20,
+            "learning_word_indexes_count": 10,
+            "clickable_learning_word_indexes_count": 10
+          },
+          {
+            "index": 2,
+            "start_seconds": 9.254,
+            "end_seconds": 13.517,
+            "source_sentence_index": 1,
+            "start_char": 0,
+            "end_char": 17,
+            "learning_word_indexes_count": 6,
+            "clickable_learning_word_indexes_count": 6
+          },
+          {
+            "index": 3,
+            "start_seconds": 13.517,
+            "end_seconds": 17.01,
+            "source_sentence_index": 2,
+            "start_char": 0,
+            "end_char": 22,
+            "learning_word_indexes_count": 10,
+            "clickable_learning_word_indexes_count": 10
+          }
+        ],
+        "field_availability": {
+          "segment_keys": [
+            "position",
+            "text",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "sentences"
+          ],
+          "has_learning_words": false,
+          "has_source_sentence_index": false,
+          "has_char_offset": false,
+          "sentence_keys": [
+            "index",
+            "text",
+            "is_question",
+            "asr_boundary_word_indexes",
+            "anomaly_kinds",
+            "excluded_from_language_evaluation",
+            "learning_words_suppressed",
+            "start_seconds",
+            "end_seconds",
+            "duration_seconds",
+            "words",
+            "learning_words"
+          ]
+        }
+      }
+    }
+  }
+}

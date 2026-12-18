@@ -1,0 +1,283 @@
+[
+  {
+    "stable_id": "2016年07月N2听力_nov13_unknown_280_281",
+    "recording": "2016年07月N2听力",
+    "left_position": 280,
+    "right_position": 281,
+    "type": "numeric",
+    "reason": "与026相似的数字重复模式",
+    "left_segment": {
+      "text": "2",
+      "time_range": {
+        "start": 2349.245,
+        "end": 2349.266
+      },
+      "sentence_text": "2",
+      "sentence_words": [
+        "2"
+      ],
+      "sentence_time_range": {
+        "start": 2349.245,
+        "end": 2349.266
+      }
+    },
+    "right_segment": {
+      "text": "2 店のインテリアを変える",
+      "time_range": {
+        "start": 2349.33,
+        "end": 2352.11
+      },
+      "sentence_text": "2 店のインテリアを変える",
+      "sentence_words": [
+        "2",
+        "店",
+        "の",
+        "イ",
+        "ン",
+        "テ",
+        "リ",
+        "ア",
+        "を",
+        "変",
+        "え",
+        "る"
+      ],
+      "sentence_time_range": {
+        "start": 2349.33,
+        "end": 2352.11
+      }
+    },
+    "alignment_gap_seconds": 0.06399999999985084,
+    "cleaned_by_04a": false,
+    "decision_info": null,
+    "audio_file": "audio/2016年07月N2听力.mp3",
+    "left_time": {
+      "end_seconds": 2349.266,
+      "start_seconds": 2349.245
+    },
+    "right_time": {
+      "end_seconds": 2352.11,
+      "start_seconds": 2349.33
+    }
+  },
+  {
+    "stable_id": "2019年12月N2听力_nov13_unknown_278_279",
+    "recording": "2019年12月N2听力",
+    "left_position": 278,
+    "right_position": 279,
+    "type": "numeric",
+    "reason": "数字重复，左侧为独立数字",
+    "left_segment": {
+      "text": "1",
+      "time_range": {
+        "start": 1733.851,
+        "end": 1733.872
+      },
+      "sentence_text": "1",
+      "sentence_words": [
+        "1"
+      ],
+      "sentence_time_range": {
+        "start": 1733.851,
+        "end": 1733.872
+      }
+    },
+    "right_segment": {
+      "text": "1 留学の後もずっと?すごいね",
+      "time_range": {
+        "start": 1734.04,
+        "end": 1737.539
+      },
+      "sentence_text": "1 留学の後もずっと?すごいね",
+      "sentence_words": [
+        "1",
+        "留",
+        "学",
+        "の",
+        "後",
+        "も",
+        "ず",
+        "っ",
+        "と",
+        "?",
+        "す",
+        "ご",
+        "い",
+        "ね"
+      ],
+      "sentence_time_range": {
+        "start": 1734.04,
+        "end": 1737.539
+      }
+    },
+    "alignment_gap_seconds": 0.16799999999989268,
+    "cleaned_by_04a": false,
+    "decision_info": null,
+    "audio_file": "audio/2019年12月N2听力.mp3",
+    "left_time": {
+      "end_seconds": 1733.872,
+      "start_seconds": 1733.851
+    },
+    "right_time": {
+      "end_seconds": 1737.539,
+      "start_seconds": 1734.04
+    }
+  },
+  {
+    "stable_id": "2016年07月N2听力_nov13_unknown_36_37",
+    "recording": "2016年07月N2听力",
+    "left_position": 36,
+    "right_position": 37,
+    "type": "text",
+    "reason": "日语文字重复，\"ございます\"跨Segment",
+    "left_segment": {
+      "text": "ありがとうございます",
+      "time_range": {
+        "start": 247.47,
+        "end": 247.83
+      },
+      "sentence_text": "ありがとうございます",
+      "sentence_words": [
+        "あ",
+        "り",
+        "が",
+        "と",
+        "う",
+        "ご",
+        "ざ",
+        "い",
+        "ま",
+        "す"
+      ],
+      "sentence_time_range": {
+        "start": 247.47,
+        "end": 247.83
+      }
+    },
+    "right_segment": {
+      "text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+      "time_range": {
+        "start": 247.89,
+        "end": 259.91
+      },
+      "sentence_text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+      "sentence_words": [
+        "ご",
+        "ざ",
+        "い",
+        "ま",
+        "す",
+        "早",
+        "速",
+        "や",
+        "っ",
+        "て",
+        "み",
+        "ま",
+        "す",
+        "女",
+        "の",
+        "先",
+        "生",
+        "は",
+        "こ",
+        "の",
+        "後",
+        "ま",
+        "ず",
+        "何",
+        "を",
+        "し",
+        "ま",
+        "す",
+        "か"
+      ],
+      "sentence_time_range": {
+        "start": 247.89,
+        "end": 259.91
+      }
+    },
+    "alignment_gap_seconds": 0.05999999999997385,
+    "cleaned_by_04a": true,
+    "decision_info": {
+      "deleted_text": "ございます",
+      "reason": "exact_boundary_words_with_contiguous_timing",
+      "evidence": [
+        "exact_boundary_words",
+        "contiguous_timing"
+      ]
+    },
+    "audio_file": "audio/2016年07月N2听力.mp3",
+    "left_time": {
+      "end_seconds": 247.83,
+      "start_seconds": 247.47
+    },
+    "right_time": {
+      "end_seconds": 259.91,
+      "start_seconds": 247.89
+    }
+  },
+  {
+    "stable_id": "2010年12月N2听力_nov13_unknown_452_453",
+    "recording": "2010年12月N2听力",
+    "left_position": 452,
+    "right_position": 453,
+    "type": "text",
+    "reason": "日语文字重复，\"そうだね\"跨Segment",
+    "left_segment": {
+      "text": "ちょっと人が多そうだね",
+      "time_range": {
+        "start": 2599.371,
+        "end": 2600.928
+      },
+      "sentence_text": "ちょっと人が多そうだね",
+      "sentence_words": [
+        "ち",
+        "ょ",
+        "っ",
+        "と",
+        "人",
+        "が",
+        "多",
+        "そ",
+        "う",
+        "だ",
+        "ね"
+      ],
+      "sentence_time_range": {
+        "start": 2599.371,
+        "end": 2600.928
+      }
+    },
+    "right_segment": {
+      "text": "そうだね",
+      "time_range": {
+        "start": 2601.436,
+        "end": 2602.087
+      },
+      "sentence_text": "そうだね",
+      "sentence_words": [
+        "そ",
+        "う",
+        "だ",
+        "ね"
+      ],
+      "sentence_time_range": {
+        "start": 2601.436,
+        "end": 2602.087
+      }
+    },
+    "alignment_gap_seconds": 0.5080000000002656,
+    "cleaned_by_04a": false,
+    "decision_info": null,
+    "audio_file": "audio/2010年12月N2听力.mp3",
+    "left_time": {
+      "end_seconds": 2600.928,
+      "start_seconds": 2599.371
+    },
+    "right_time": {
+      "end_seconds": 2602.087,
+      "start_seconds": 2601.436
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "version": "round30h-local-phone-ownership-v1",
+  "population": "All PAIR_PREPARED Round30F/G pairs, no human-label selection.",
+  "window": "Exact whole-pair original PCM, no padding, same samples for CTC and MFA; preserve original PCM16 bytes.",
+  "ctc": "Frozen character CTC Viterbi and independent greedy collapse on one joint context. Peak-frame convolution support is not a phone interval. Without exact joint greedy association, forced anchors remain diagnostic.",
+  "mfa": "Local pretrained Japanese MFA acoustic/dictionary/G2P; Sudachi split A on each true source-cue text separately; no pretrained retokenization; map only exact returned word sequence; unknown/nonlexical or cross-word phones remain unassigned. No speech probability inferred.",
+  "scope": "All measurements descriptive; no thresholds or selection changes. Both alignments condition on transcript, not independent proof of ownership.",
+  "automatic_action": "ABSTAIN"
+}

@@ -1,0 +1,2038 @@
+{
+  "schema_version": "acoustic-shadow-mode-v1",
+  "mode": "read-only-shadow",
+  "generated_at": "2026-12-16T13:37:53.386717+00:00",
+  "run_id": "run-bmubnhaf",
+  "execution_path": "reviewed_smoke_not_runner",
+  "official_output_path": "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/normalized_audio.wav",
+  "frozen_sources": {
+    "acoustic_core": {
+      "path": "round26-local-acoustic-realigner/acoustic_core.py",
+      "sha256": "f230bd89e1ac3611f2059547482e2a7a4d2663a1863cfc0ba84103883c3624d5"
+    },
+    "ctc_core": {
+      "path": "round26-local-acoustic-realigner/ctc_core.py",
+      "sha256": "3c07d279f31c085bef78a14956facd9d5007bf8dc508700dd73a227a4d9805bf"
+    },
+    "shadow_ranker": {
+      "path": "round28-candidate-competition/round28g_shadow_ranker.py",
+      "sha256": "4b83491bacbcec695ea5acaef1e787f9003005bdfa8d615cf436152de9ba4e03"
+    }
+  },
+  "coordinate_contract": {
+    "unit": "integer sample index",
+    "frame": "the audio file named in pcm_file, as resolved during the run",
+    "note": "Raw video time, normalized audio time, and local window time are never mixed. Times are converted to samples exactly once."
+  },
+  "anchor_source": "CTC_VITERBI",
+  "ctc_blocker": null,
+  "interpretation_rules": [
+    "RISK is a flag for review, not a confirmed truncation.",
+    "UNKNOWN means evidence is missing; it does not mean the boundary is safe.",
+    "Rank 1 is a review ordering, not a proof of completeness.",
+    "automatic_action is always ABSTAIN in shadow mode."
+  ],
+  "model_load": {
+    "reason": "reviewed-smoke explicit model load",
+    "load_count": 1
+  },
+  "decode_count": 1,
+  "report_errors": [],
+  "subtitles": [
+    {
+      "identity": {
+        "index": 1,
+        "text": "資料の印刷、後回しになっていました。",
+        "source_sentence_index": 0,
+        "start_char": 0,
+        "end_char": 18
+      },
+      "status": "BLOCKED",
+      "trigger_reason": "LOCAL_WINDOW_BLOCKED",
+      "anchor_source": "UNAVAILABLE",
+      "candidate_ranges": [],
+      "generation_basis": {
+        "generator": "NOT_INVOKED"
+      },
+      "ranking": {
+        "ranking_status": "NOT_PERFORMED",
+        "action": "ABSTAIN"
+      },
+      "risk_status": "UNKNOWN",
+      "automatic_action": "ABSTAIN",
+      "message": "Frozen window builder refused the range: Original target hull exceeds maximum allowed window",
+      "pcm_file": null,
+      "subtitle_time_range": {
+        "start_seconds": 295.342,
+        "end_seconds": 298.59,
+        "duration_seconds": 3.2479999999999905
+      }
+    },
+    {
+      "identity": {
+        "index": 2,
+        "text": "すぐ取り掛かります。",
+        "source_sentence_index": 1,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "status": "ANALYZED",
+      "trigger_reason": "FINAL_SUBTITLE_WRITTEN",
+      "anchor_source": "CTC_VITERBI",
+      "candidate_ranges": [],
+      "generation_basis": {
+        "detector": {
+          "window_ms": 20.0,
+          "step_ms": 10.0,
+          "thresholds": [
+            0.01,
+            0.03,
+            0.05
+          ],
+          "note": "Frozen Round 26B defaults; measurement scales, not decision thresholds."
+        },
+        "generator": "AcousticSpanCandidateGenerator",
+        "generator_reason": null,
+        "anchor_samples": [
+          {
+            "target_index": 0,
+            "token": "す",
+            "token_id": 41,
+            "frame": 24,
+            "probability": 0.9999829533624089,
+            "global_sample": 4777120
+          },
+          {
+            "target_index": 1,
+            "token": "ぐ",
+            "token_id": 32,
+            "frame": 31,
+            "probability": 0.9978596581654301,
+            "global_sample": 4779360
+          },
+          {
+            "target_index": 2,
+            "token": "取",
+            "token_id": 440,
+            "frame": 37,
+            "probability": 0.9994765876980807,
+            "global_sample": 4781280
+          },
+          {
+            "target_index": 3,
+            "token": "り",
+            "token_id": 88,
+            "frame": 42,
+            "probability": 0.14458844562131842,
+            "global_sample": 4782880
+          },
+          {
+            "target_index": 4,
+            "token": "掛",
+            "token_id": 979,
+            "frame": 47,
+            "probability": 4.203236063620971e-06,
+            "global_sample": 4784480
+          },
+          {
+            "target_index": 5,
+            "token": "か",
+            "token_id": 27,
+            "frame": 52,
+            "probability": 0.9999965429424904,
+            "global_sample": 4786080
+          },
+          {
+            "target_index": 6,
+            "token": "り",
+            "token_id": 88,
+            "frame": 57,
+            "probability": 0.9999977350285647,
+            "global_sample": 4787680
+          },
+          {
+            "target_index": 7,
+            "token": "ま",
+            "token_id": 76,
+            "frame": 62,
+            "probability": 0.9999985694905718,
+            "global_sample": 4789280
+          },
+          {
+            "target_index": 8,
+            "token": "す",
+            "token_id": 41,
+            "frame": 68,
+            "probability": 0.9999967813595916,
+            "global_sample": 4791200
+          }
+        ],
+        "anchor_source": "CTC_VITERBI",
+        "region_count": 18,
+        "candidate_count": 9
+      },
+      "ranking": {
+        "ranking_status": "MISSING_BOUNDARY_EVIDENCE",
+        "review_candidate": null,
+        "action": "ABSTAIN",
+        "emission_shape": [
+          121,
+          2341
+        ],
+        "candidates": [
+          {
+            "candidate_id": "candidate_000",
+            "start_sample": 4776160,
+            "end_sample_exclusive": 4792960,
+            "pcm_sha256": "7477107a64f8d6db2741964a192c3a65e90a180f46cb6e830d57edba296f935d",
+            "wav_sha256": "10aa8eb0e57647f8aa3180f6331a89b3acb05235a16ad16ecdebd654a316cb3a",
+            "ctc_status": "OK",
+            "ctc_candidate_scores": {
+              "logp_blank": -117.62590026855469,
+              "logp_target": -24.889339447021484,
+              "logp_double_target": -263.1630554199219
+            },
+            "relation": "UNKNOWN",
+            "text_relation": {
+              "greedy_ids": [
+                41,
+                32,
+                440,
+                88,
+                27,
+                27,
+                88,
+                76,
+                41,
+                4
+              ],
+              "greedy_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "か",
+                "か",
+                "り",
+                "ま",
+                "す",
+                "|"
+              ],
+              "target_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "掛",
+                "か",
+                "り",
+                "ま",
+                "す"
+              ],
+              "aliases": [
+                "すぐ取り掛かります"
+              ],
+              "clean": "すぐ取りかかります"
+            },
+            "head_rms_80": 0.0019876321317582606,
+            "tail_rms_80": 0.0007856781356848527
+          },
+          {
+            "candidate_id": "candidate_001",
+            "start_sample": 4776160,
+            "end_sample_exclusive": 4805280,
+            "pcm_sha256": "2475247c1ab03e375d06378f9d4194ddb6af695a976de0559211e3cb9f6d02f2",
+            "wav_sha256": "cafe3a917056c47b5bafbb47857c35055db0e894971a692260e92102d2da549b",
+            "ctc_status": "OK",
+            "ctc_candidate_scores": {
+              "logp_blank": -141.54037475585938,
+              "logp_target": -47.60505294799805,
+              "logp_double_target": -184.1754150390625
+            },
+            "relation": "UNKNOWN",
+            "text_relation": {
+              "greedy_ids": [
+                41,
+                32,
+                440,
+                1885,
+                27,
+                27,
+                88,
+                76,
+                41,
+                150,
+                174,
+                155,
+                4
+              ],
+              "greedy_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "言",
+                "か",
+                "か",
+                "り",
+                "ま",
+                "す",
+                "ホ",
+                "ー",
+                "ム",
+                "|"
+              ],
+              "target_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "掛",
+                "か",
+                "り",
+                "ま",
+                "す"
+              ],
+              "aliases": [
+                "すぐ取り掛かります"
+              ],
+              "clean": "すぐ取言かかりますホーム"
+            },
+            "head_rms_80": 0.0019876321317582606,
+            "tail_rms_80": 0.3015637922874086
+          },
+          {
+            "candidate_id": "candidate_002",
+            "start_sample": 4776160,
+            "end_sample_exclusive": 4808528,
+            "pcm_sha256": "50e25ac2da9b90514d7d01523b97937d33072aabd042bc87ea5e81258525a675",
+            "wav_sha256": "9d6ab60b4419f45cd54645cb70e1f328c5fe4435142de9c3037b9efc5c7a8092",
+            "ctc_status": "OK",
+            "ctc_candidate_scores": {
+              "logp_blank": -147.6934814453125,
+              "logp_target": -51.47212219238281,
+              "logp_double_target": -171.61248779296875
+            },
+            "relation": "UNKNOWN",
+            "text_relation": {
+              "greedy_ids": [
+                41,
+                32,
+                440,
+                1885,
+                27,
+                27,
+                88,
+                76,
+                41,
+                150,
+                174,
+                155,
+                779,
+                4
+              ],
+              "greedy_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "言",
+                "か",
+                "か",
+                "り",
+                "ま",
+                "す",
+                "ホ",
+                "ー",
+                "ム",
+                "店",
+                "|"
+              ],
+              "target_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "掛",
+                "か",
+                "り",
+                "ま",
+                "す"
+              ],
+              "aliases": [
+                "すぐ取り掛かります"
+              ],
+              "clean": "すぐ取言かかりますホーム店"
+            },
+            "head_rms_80": null,
+            "tail_rms_80": null
+          },
+          {
+            "candidate_id": "candidate_003",
+            "start_sample": 4776480,
+            "end_sample_exclusive": 4792480,
+            "pcm_sha256": "d614f002462642b4481b9b0ea5ef2b5087fd85f76165518f9e090527c0fb26a7",
+            "wav_sha256": "c7b0cb1cdac2971afcd6e8a2ca696458f417e7b8c25359ac289ee9aeda8dc3da",
+            "ctc_status": "OK",
+            "ctc_candidate_scores": {
+              "logp_blank": -116.07843017578125,
+              "logp_target": -25.443191528320312,
+              "logp_double_target": -259.6034240722656
+            },
+            "relation": "UNKNOWN",
+            "text_relation": {
+              "greedy_ids": [
+                41,
+                32,
+                440,
+                23,
+                27,
+                27,
+                88,
+                76,
+                41,
+                4
+              ],
+              "greedy_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "い",
+                "か",
+                "か",
+                "り",
+                "ま",
+                "す",
+                "|"
+              ],
+              "target_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "掛",
+                "か",
+                "り",
+                "ま",
+                "す"
+              ],
+              "aliases": [
+                "すぐ取り掛かります"
+              ],
+              "clean": "すぐ取いかかります"
+            },
+            "head_rms_80": 0.006843669771178652,
+            "tail_rms_80": 0.011297894712353072
+          },
+          {
+            "candidate_id": "candidate_004",
+            "start_sample": 4776480,
+            "end_sample_exclusive": 4805280,
+            "pcm_sha256": "7fad5c18ba3370097a08f71336f58e673f18dc97551566e05c73d064ca108cab",
+            "wav_sha256": "5c91107d2be16e3ce8a616c27d7363efdad7ec9f69673d98828bad1f2221d199",
+            "ctc_status": "OK",
+            "ctc_candidate_scores": {
+              "logp_blank": -139.7515411376953,
+              "logp_target": -47.275238037109375,
+              "logp_double_target": -183.30931091308594
+            },
+            "relation": "UNKNOWN",
+            "text_relation": {
+              "greedy_ids": [
+                41,
+                32,
+                440,
+                1885,
+                27,
+                27,
+                88,
+                76,
+                41,
+                150,
+                174,
+                155,
+                4
+              ],
+              "greedy_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "言",
+                "か",
+                "か",
+                "り",
+                "ま",
+                "す",
+                "ホ",
+                "ー",
+                "ム",
+                "|"
+              ],
+              "target_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "掛",
+                "か",
+                "り",
+                "ま",
+                "す"
+              ],
+              "aliases": [
+                "すぐ取り掛かります"
+              ],
+              "clean": "すぐ取言かかりますホーム"
+            },
+            "head_rms_80": 0.006843669771178652,
+            "tail_rms_80": 0.3015637922874086
+          },
+          {
+            "candidate_id": "candidate_005",
+            "start_sample": 4776480,
+            "end_sample_exclusive": 4808528,
+            "pcm_sha256": "33189486f8e04631a7c5658f400b5a98d9dacc16624d7d4887725e0743fff9dc",
+            "wav_sha256": "2430b164487a4380d42e91b65afdaad70ce096b32be47ffa1b6d579a72339b4f",
+            "ctc_status": "OK",
+            "ctc_candidate_scores": {
+              "logp_blank": -145.28228759765625,
+              "logp_target": -50.92599868774414,
+              "logp_double_target": -170.859375
+            },
+            "relation": "UNKNOWN",
+            "text_relation": {
+              "greedy_ids": [
+                41,
+                32,
+                440,
+                1885,
+                27,
+                27,
+                88,
+                76,
+                41,
+                150,
+                174,
+                155,
+                2022,
+                4
+              ],
+              "greedy_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "言",
+                "か",
+                "か",
+                "り",
+                "ま",
+                "す",
+                "ホ",
+                "ー",
+                "ム",
+                "転",
+                "|"
+              ],
+              "target_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "掛",
+                "か",
+                "り",
+                "ま",
+                "す"
+              ],
+              "aliases": [
+                "すぐ取り掛かります"
+              ],
+              "clean": "すぐ取言かかりますホーム転"
+            },
+            "head_rms_80": null,
+            "tail_rms_80": null
+          },
+          {
+            "candidate_id": "candidate_006",
+            "start_sample": 4777120,
+            "end_sample_exclusive": 4792000,
+            "pcm_sha256": "1471f3a7f92b1af488410214c0f3bfc5cc1d7906ea5e4935524923e4f23b77fc",
+            "wav_sha256": "918636687808951004c79b44af3ee6086a7714e4be3b04a78b715fefd2be81b1",
+            "ctc_status": "OK",
+            "ctc_candidate_scores": {
+              "logp_blank": -105.15496063232422,
+              "logp_target": -25.21628189086914,
+              "logp_double_target": -259.2336120605469
+            },
+            "relation": "UNKNOWN",
+            "text_relation": {
+              "greedy_ids": [
+                41,
+                32,
+                440,
+                1885,
+                27,
+                27,
+                88,
+                76,
+                41,
+                4
+              ],
+              "greedy_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "言",
+                "か",
+                "か",
+                "り",
+                "ま",
+                "す",
+                "|"
+              ],
+              "target_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "掛",
+                "か",
+                "り",
+                "ま",
+                "す"
+              ],
+              "aliases": [
+                "すぐ取り掛かります"
+              ],
+              "clean": "すぐ取言かかります"
+            },
+            "head_rms_80": 0.029854795257882594,
+            "tail_rms_80": 0.026937412684585528
+          },
+          {
+            "candidate_id": "candidate_007",
+            "start_sample": 4777120,
+            "end_sample_exclusive": 4805280,
+            "pcm_sha256": "710630dc22e6931c19f4f1c78fee07ad2eb810078a66bf0c6dafb3df2122552c",
+            "wav_sha256": "30706b988005aba48e48ec3fe121d0bcbe64d798b1df12718a1efd1c4fb52ac9",
+            "ctc_status": "OK",
+            "ctc_candidate_scores": {
+              "logp_blank": -136.71160888671875,
+              "logp_target": -45.67742156982422,
+              "logp_double_target": -181.87486267089844
+            },
+            "relation": "UNKNOWN",
+            "text_relation": {
+              "greedy_ids": [
+                41,
+                32,
+                440,
+                1885,
+                27,
+                27,
+                88,
+                76,
+                41,
+                150,
+                174,
+                155,
+                4
+              ],
+              "greedy_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "言",
+                "か",
+                "か",
+                "り",
+                "ま",
+                "す",
+                "ホ",
+                "ー",
+                "ム",
+                "|"
+              ],
+              "target_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "掛",
+                "か",
+                "り",
+                "ま",
+                "す"
+              ],
+              "aliases": [
+                "すぐ取り掛かります"
+              ],
+              "clean": "すぐ取言かかりますホーム"
+            },
+            "head_rms_80": 0.029854795257882594,
+            "tail_rms_80": 0.3015637922874086
+          },
+          {
+            "candidate_id": "candidate_008",
+            "start_sample": 4777120,
+            "end_sample_exclusive": 4808528,
+            "pcm_sha256": "26a11bceea9a04f57601b4198f728a3586a0b2ca440b759e8c36632f7075a4dc",
+            "wav_sha256": "cd66b8abcae43f15e18498d4713ad425e94e07a6515d54daebf9ab570b213658",
+            "ctc_status": "OK",
+            "ctc_candidate_scores": {
+              "logp_blank": -141.81924438476562,
+              "logp_target": -48.67115783691406,
+              "logp_double_target": -168.3467559814453
+            },
+            "relation": "UNKNOWN",
+            "text_relation": {
+              "greedy_ids": [
+                41,
+                32,
+                440,
+                1885,
+                27,
+                27,
+                88,
+                76,
+                41,
+                150,
+                174,
+                155,
+                2022,
+                4
+              ],
+              "greedy_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "言",
+                "か",
+                "か",
+                "り",
+                "ま",
+                "す",
+                "ホ",
+                "ー",
+                "ム",
+                "転",
+                "|"
+              ],
+              "target_tokens": [
+                "す",
+                "ぐ",
+                "取",
+                "り",
+                "掛",
+                "か",
+                "り",
+                "ま",
+                "す"
+              ],
+              "aliases": [
+                "すぐ取り掛かります"
+              ],
+              "clean": "すぐ取言かかりますホーム転"
+            },
+            "head_rms_80": null,
+            "tail_rms_80": null
+          }
+        ],
+        "features": [
+          {
+            "candidate_id": "candidate_000",
+            "start_sample": 4776160,
+            "end_sample_exclusive": 4792960,
+            "duration_ms": 1050,
+            "pcm_sha256": "7477107a64f8d6db2741964a192c3a65e90a180f46cb6e830d57edba296f935d",
+            "wav_sha256": "10aa8eb0e57647f8aa3180f6331a89b3acb05235a16ad16ecdebd654a316cb3a",
+            "boundary_measurement_complete": true,
+            "head_span_inside_window": [
+              5440,
+              6720
+            ],
+            "tail_span_inside_window": [
+              23520,
+              24800
+            ]
+          },
+          {
+            "candidate_id": "candidate_001",
+            "start_sample": 4776160,
+            "end_sample_exclusive": 4805280,
+            "duration_ms": 1820,
+            "pcm_sha256": "2475247c1ab03e375d06378f9d4194ddb6af695a976de0559211e3cb9f6d02f2",
+            "wav_sha256": "cafe3a917056c47b5bafbb47857c35055db0e894971a692260e92102d2da549b",
+            "boundary_measurement_complete": true,
+            "head_span_inside_window": [
+              5440,
+              6720
+            ],
+            "tail_span_inside_window": [
+              35840,
+              37120
+            ]
+          },
+          {
+            "candidate_id": "candidate_002",
+            "start_sample": 4776160,
+            "end_sample_exclusive": 4808528,
+            "duration_ms": 2023,
+            "pcm_sha256": "50e25ac2da9b90514d7d01523b97937d33072aabd042bc87ea5e81258525a675",
+            "wav_sha256": "9d6ab60b4419f45cd54645cb70e1f328c5fe4435142de9c3037b9efc5c7a8092",
+            "boundary_measurement_complete": false,
+            "head_span_inside_window": [
+              5440,
+              6720
+            ],
+            "tail_span_inside_window": [
+              39088,
+              40368
+            ]
+          },
+          {
+            "candidate_id": "candidate_003",
+            "start_sample": 4776480,
+            "end_sample_exclusive": 4792480,
+            "duration_ms": 1000,
+            "pcm_sha256": "d614f002462642b4481b9b0ea5ef2b5087fd85f76165518f9e090527c0fb26a7",
+            "wav_sha256": "c7b0cb1cdac2971afcd6e8a2ca696458f417e7b8c25359ac289ee9aeda8dc3da",
+            "boundary_measurement_complete": true,
+            "head_span_inside_window": [
+              5760,
+              7040
+            ],
+            "tail_span_inside_window": [
+              23040,
+              24320
+            ]
+          },
+          {
+            "candidate_id": "candidate_004",
+            "start_sample": 4776480,
+            "end_sample_exclusive": 4805280,
+            "duration_ms": 1800,
+            "pcm_sha256": "7fad5c18ba3370097a08f71336f58e673f18dc97551566e05c73d064ca108cab",
+            "wav_sha256": "5c91107d2be16e3ce8a616c27d7363efdad7ec9f69673d98828bad1f2221d199",
+            "boundary_measurement_complete": true,
+            "head_span_inside_window": [
+              5760,
+              7040
+            ],
+            "tail_span_inside_window": [
+              35840,
+              37120
+            ]
+          },
+          {
+            "candidate_id": "candidate_005",
+            "start_sample": 4776480,
+            "end_sample_exclusive": 4808528,
+            "duration_ms": 2003,
+            "pcm_sha256": "33189486f8e04631a7c5658f400b5a98d9dacc16624d7d4887725e0743fff9dc",
+            "wav_sha256": "2430b164487a4380d42e91b65afdaad70ce096b32be47ffa1b6d579a72339b4f",
+            "boundary_measurement_complete": false,
+            "head_span_inside_window": [
+              5760,
+              7040
+            ],
+            "tail_span_inside_window": [
+              39088,
+              40368
+            ]
+          },
+          {
+            "candidate_id": "candidate_006",
+            "start_sample": 4777120,
+            "end_sample_exclusive": 4792000,
+            "duration_ms": 930,
+            "pcm_sha256": "1471f3a7f92b1af488410214c0f3bfc5cc1d7906ea5e4935524923e4f23b77fc",
+            "wav_sha256": "918636687808951004c79b44af3ee6086a7714e4be3b04a78b715fefd2be81b1",
+            "boundary_measurement_complete": true,
+            "head_span_inside_window": [
+              6400,
+              7680
+            ],
+            "tail_span_inside_window": [
+              22560,
+              23840
+            ]
+          },
+          {
+            "candidate_id": "candidate_007",
+            "start_sample": 4777120,
+            "end_sample_exclusive": 4805280,
+            "duration_ms": 1760,
+            "pcm_sha256": "710630dc22e6931c19f4f1c78fee07ad2eb810078a66bf0c6dafb3df2122552c",
+            "wav_sha256": "30706b988005aba48e48ec3fe121d0bcbe64d798b1df12718a1efd1c4fb52ac9",
+            "boundary_measurement_complete": true,
+            "head_span_inside_window": [
+              6400,
+              7680
+            ],
+            "tail_span_inside_window": [
+              35840,
+              37120
+            ]
+          },
+          {
+            "candidate_id": "candidate_008",
+            "start_sample": 4777120,
+            "end_sample_exclusive": 4808528,
+            "duration_ms": 1963,
+            "pcm_sha256": "26a11bceea9a04f57601b4198f728a3586a0b2ca440b759e8c36632f7075a4dc",
+            "wav_sha256": "cd66b8abcae43f15e18498d4713ad425e94e07a6515d54daebf9ab570b213658",
+            "boundary_measurement_complete": false,
+            "head_span_inside_window": [
+              6400,
+              7680
+            ],
+            "tail_span_inside_window": [
+              39088,
+              40368
+            ]
+          }
+        ],
+        "target_tokens": [
+          "す",
+          "ぐ",
+          "取",
+          "り",
+          "掛",
+          "か",
+          "り",
+          "ま",
+          "す"
+        ],
+        "target_unmapped": [],
+        "geometry": {
+          "width": 400,
+          "hop": 320
+        },
+        "tight_reference": {
+          "range_local": [
+            5440,
+            39088
+          ],
+          "rms": 0.13310499397607375
+        },
+        "ranker_provenance": {
+          "acoustic_core": {
+            "path": "round26-local-acoustic-realigner/acoustic_core.py",
+            "sha256": "f230bd89e1ac3611f2059547482e2a7a4d2663a1863cfc0ba84103883c3624d5"
+          },
+          "ctc_core": {
+            "path": "round26-local-acoustic-realigner/ctc_core.py",
+            "sha256": "3c07d279f31c085bef78a14956facd9d5007bf8dc508700dd73a227a4d9805bf"
+          },
+          "shadow_ranker": {
+            "path": "round28-candidate-competition/round28g_shadow_ranker.py",
+            "sha256": "4b83491bacbcec695ea5acaef1e787f9003005bdfa8d615cf436152de9ba4e03"
+          },
+          "ctc_candidate_competition": {
+            "path": "round27a-fix-acoustic-candidate-benchmark/ctc_candidate_competition.py",
+            "sha256": "8cec359e4c195c3cf2d056b48c87351ad603a494fe40f73ad16a009aade8dc83"
+          }
+        },
+        "note": "Shadow measurement only. The frozen ranker always returns ABSTAIN."
+      },
+      "risk_status": "UNKNOWN",
+      "automatic_action": "ABSTAIN",
+      "source_sentence": {
+        "index": 1,
+        "text": "すぐ取り掛かります。",
+        "time_range": {
+          "start_seconds": 298.59,
+          "end_seconds": 300.033,
+          "duration_seconds": 1.4430000000000405
+        },
+        "char_range": [
+          0,
+          10
+        ],
+        "target_text": "すぐ取り掛かります。",
+        "word_count": 0
+      },
+      "subtitle_time_range": {
+        "start_seconds": 298.59,
+        "end_seconds": 300.033,
+        "duration_seconds": 1.4430000000000405
+      },
+      "window": {
+        "start_sample": 4769440,
+        "end_sample_exclusive": 4808528,
+        "duration_samples": 39088
+      },
+      "pcm_file": {
+        "path": "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/normalized_audio.wav",
+        "sha256": "7929fba65f4363ae672fd7f5620659ecb7a8c33f2f083e1b9726dd437fd14329",
+        "sample_rate": 16000,
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "total_samples": 43528533,
+        "duration_seconds": 2720.5333125
+      },
+      "window_sha256": "ef0f9a763cb3516eabcce6b93226c9b2688d521039639ee4c8d119bc01d90850",
+      "regions": {
+        "0.01": [
+          {
+            "start_sample": 6720,
+            "end_sample_exclusive": 11520,
+            "duration_samples": 4800,
+            "peak_rms": 0.08933401832332533,
+            "mean_rms": 0.041676895722546826,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 12000,
+            "end_sample_exclusive": 14880,
+            "duration_samples": 2880,
+            "peak_rms": 0.08960566613906962,
+            "mean_rms": 0.05751360668879056,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 15040,
+            "end_sample_exclusive": 16480,
+            "duration_samples": 1440,
+            "peak_rms": 0.0779482977767796,
+            "mean_rms": 0.04364994828196612,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 16640,
+            "end_sample_exclusive": 23520,
+            "duration_samples": 6880,
+            "peak_rms": 0.11495828132705334,
+            "mean_rms": 0.05255281017881813,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 30560,
+            "end_sample_exclusive": 35840,
+            "duration_samples": 5280,
+            "peak_rms": 0.13310499397607375,
+            "mean_rms": 0.0804302303668966,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 36480,
+            "end_sample_exclusive": 39088,
+            "duration_samples": 2608,
+            "peak_rms": 0.09256433879298079,
+            "mean_rms": 0.07247218491880178,
+            "threshold": 0.01,
+            "touches_window_edge": true
+          }
+        ],
+        "0.03": [
+          {
+            "start_sample": 7040,
+            "end_sample_exclusive": 11360,
+            "duration_samples": 4320,
+            "peak_rms": 0.08933401832332533,
+            "mean_rms": 0.046180059097519495,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 12000,
+            "end_sample_exclusive": 14880,
+            "duration_samples": 2880,
+            "peak_rms": 0.08960566613906962,
+            "mean_rms": 0.05751360668879056,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 15040,
+            "end_sample_exclusive": 16480,
+            "duration_samples": 1440,
+            "peak_rms": 0.0779482977767796,
+            "mean_rms": 0.04364994828196612,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 16640,
+            "end_sample_exclusive": 23040,
+            "duration_samples": 6400,
+            "peak_rms": 0.11495828132705334,
+            "mean_rms": 0.056379894921183296,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 30880,
+            "end_sample_exclusive": 35840,
+            "duration_samples": 4960,
+            "peak_rms": 0.13310499397607375,
+            "mean_rms": 0.08561258498889411,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 36480,
+            "end_sample_exclusive": 39088,
+            "duration_samples": 2608,
+            "peak_rms": 0.09256433879298079,
+            "mean_rms": 0.07247218491880178,
+            "threshold": 0.03,
+            "touches_window_edge": true
+          }
+        ],
+        "0.05": [
+          {
+            "start_sample": 7680,
+            "end_sample_exclusive": 11360,
+            "duration_samples": 3680,
+            "peak_rms": 0.08933401832332533,
+            "mean_rms": 0.05352080356655622,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 12000,
+            "end_sample_exclusive": 14880,
+            "duration_samples": 2880,
+            "peak_rms": 0.08960566613906962,
+            "mean_rms": 0.05751360668879056,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 15040,
+            "end_sample_exclusive": 16320,
+            "duration_samples": 1280,
+            "peak_rms": 0.0779482977767796,
+            "mean_rms": 0.049177811485342324,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 16800,
+            "end_sample_exclusive": 22560,
+            "duration_samples": 5760,
+            "peak_rms": 0.11495828132705334,
+            "mean_rms": 0.06221302052276691,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 31040,
+            "end_sample_exclusive": 35840,
+            "duration_samples": 4800,
+            "peak_rms": 0.13310499397607375,
+            "mean_rms": 0.08841175031918654,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 36480,
+            "end_sample_exclusive": 39088,
+            "duration_samples": 2608,
+            "peak_rms": 0.09256433879298079,
+            "mean_rms": 0.07247218491880178,
+            "threshold": 0.05,
+            "touches_window_edge": true
+          }
+        ]
+      },
+      "candidates": [
+        {
+          "start_sample": 4776160,
+          "end_sample_exclusive": 4792960,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "included_regions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "base_region_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "source_thresholds": [
+              0.01
+            ],
+            "sources": [
+              {
+                "threshold": 0.01,
+                "generation_method": "base",
+                "base_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "included_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "region_ranges_local": [
+                  [
+                    6720,
+                    11520
+                  ],
+                  [
+                    12000,
+                    14880
+                  ],
+                  [
+                    15040,
+                    16480
+                  ],
+                  [
+                    16640,
+                    23520
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "wav_sha256": "10aa8eb0e57647f8aa3180f6331a89b3acb05235a16ad16ecdebd654a316cb3a"
+        },
+        {
+          "start_sample": 4776160,
+          "end_sample_exclusive": 4805280,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "included_regions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "base_region_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extends_before": 0,
+          "extends_after": 1,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": true,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "source_thresholds": [
+              0.01
+            ],
+            "sources": [
+              {
+                "threshold": 0.01,
+                "generation_method": "extend_after_1",
+                "base_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "included_regions": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "region_ranges_local": [
+                  [
+                    6720,
+                    11520
+                  ],
+                  [
+                    12000,
+                    14880
+                  ],
+                  [
+                    15040,
+                    16480
+                  ],
+                  [
+                    16640,
+                    23520
+                  ],
+                  [
+                    30560,
+                    35840
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 1,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "wav_sha256": "cafe3a917056c47b5bafbb47857c35055db0e894971a692260e92102d2da549b"
+        },
+        {
+          "start_sample": 4776160,
+          "end_sample_exclusive": 4808528,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.01,
+          "included_regions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "base_region_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extends_before": 0,
+          "extends_after": 2,
+          "touches_window_edge": true,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": true,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "source_thresholds": [
+              0.01
+            ],
+            "sources": [
+              {
+                "threshold": 0.01,
+                "generation_method": "extend_after_2",
+                "base_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "included_regions": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "region_ranges_local": [
+                  [
+                    6720,
+                    11520
+                  ],
+                  [
+                    12000,
+                    14880
+                  ],
+                  [
+                    15040,
+                    16480
+                  ],
+                  [
+                    16640,
+                    23520
+                  ],
+                  [
+                    30560,
+                    35840
+                  ],
+                  [
+                    36480,
+                    39088
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 2,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "wav_sha256": "9d6ab60b4419f45cd54645cb70e1f328c5fe4435142de9c3037b9efc5c7a8092"
+        },
+        {
+          "start_sample": 4776480,
+          "end_sample_exclusive": 4792480,
+          "generation_method": "base",
+          "source_threshold": 0.03,
+          "included_regions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "base_region_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "source_thresholds": [
+              0.03
+            ],
+            "sources": [
+              {
+                "threshold": 0.03,
+                "generation_method": "base",
+                "base_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "included_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "region_ranges_local": [
+                  [
+                    7040,
+                    11360
+                  ],
+                  [
+                    12000,
+                    14880
+                  ],
+                  [
+                    15040,
+                    16480
+                  ],
+                  [
+                    16640,
+                    23040
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "wav_sha256": "c7b0cb1cdac2971afcd6e8a2ca696458f417e7b8c25359ac289ee9aeda8dc3da"
+        },
+        {
+          "start_sample": 4776480,
+          "end_sample_exclusive": 4805280,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.03,
+          "included_regions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "base_region_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extends_before": 0,
+          "extends_after": 1,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": true,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "source_thresholds": [
+              0.03
+            ],
+            "sources": [
+              {
+                "threshold": 0.03,
+                "generation_method": "extend_after_1",
+                "base_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "included_regions": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "region_ranges_local": [
+                  [
+                    7040,
+                    11360
+                  ],
+                  [
+                    12000,
+                    14880
+                  ],
+                  [
+                    15040,
+                    16480
+                  ],
+                  [
+                    16640,
+                    23040
+                  ],
+                  [
+                    30880,
+                    35840
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 1,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "wav_sha256": "5c91107d2be16e3ce8a616c27d7363efdad7ec9f69673d98828bad1f2221d199"
+        },
+        {
+          "start_sample": 4776480,
+          "end_sample_exclusive": 4808528,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.03,
+          "included_regions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "base_region_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extends_before": 0,
+          "extends_after": 2,
+          "touches_window_edge": true,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": true,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "source_thresholds": [
+              0.03
+            ],
+            "sources": [
+              {
+                "threshold": 0.03,
+                "generation_method": "extend_after_2",
+                "base_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "included_regions": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "region_ranges_local": [
+                  [
+                    7040,
+                    11360
+                  ],
+                  [
+                    12000,
+                    14880
+                  ],
+                  [
+                    15040,
+                    16480
+                  ],
+                  [
+                    16640,
+                    23040
+                  ],
+                  [
+                    30880,
+                    35840
+                  ],
+                  [
+                    36480,
+                    39088
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 2,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "wav_sha256": "2430b164487a4380d42e91b65afdaad70ce096b32be47ffa1b6d579a72339b4f"
+        },
+        {
+          "start_sample": 4777120,
+          "end_sample_exclusive": 4792000,
+          "generation_method": "base",
+          "source_threshold": 0.05,
+          "included_regions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "base_region_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "source_thresholds": [
+              0.05
+            ],
+            "sources": [
+              {
+                "threshold": 0.05,
+                "generation_method": "base",
+                "base_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "included_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "region_ranges_local": [
+                  [
+                    7680,
+                    11360
+                  ],
+                  [
+                    12000,
+                    14880
+                  ],
+                  [
+                    15040,
+                    16320
+                  ],
+                  [
+                    16800,
+                    22560
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "wav_sha256": "918636687808951004c79b44af3ee6086a7714e4be3b04a78b715fefd2be81b1"
+        },
+        {
+          "start_sample": 4777120,
+          "end_sample_exclusive": 4805280,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.05,
+          "included_regions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "base_region_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extends_before": 0,
+          "extends_after": 1,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": true,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "source_thresholds": [
+              0.05
+            ],
+            "sources": [
+              {
+                "threshold": 0.05,
+                "generation_method": "extend_after_1",
+                "base_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "included_regions": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "region_ranges_local": [
+                  [
+                    7680,
+                    11360
+                  ],
+                  [
+                    12000,
+                    14880
+                  ],
+                  [
+                    15040,
+                    16320
+                  ],
+                  [
+                    16800,
+                    22560
+                  ],
+                  [
+                    31040,
+                    35840
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 1,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "wav_sha256": "30706b988005aba48e48ec3fe121d0bcbe64d798b1df12718a1efd1c4fb52ac9"
+        },
+        {
+          "start_sample": 4777120,
+          "end_sample_exclusive": 4808528,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.05,
+          "included_regions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "base_region_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "extends_before": 0,
+          "extends_after": 2,
+          "touches_window_edge": true,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": true,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "source_thresholds": [
+              0.05
+            ],
+            "sources": [
+              {
+                "threshold": 0.05,
+                "generation_method": "extend_after_2",
+                "base_regions": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "included_regions": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "region_ranges_local": [
+                  [
+                    7680,
+                    11360
+                  ],
+                  [
+                    12000,
+                    14880
+                  ],
+                  [
+                    15040,
+                    16320
+                  ],
+                  [
+                    16800,
+                    22560
+                  ],
+                  [
+                    31040,
+                    35840
+                  ],
+                  [
+                    36480,
+                    39088
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 2,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "wav_sha256": "cd66b8abcae43f15e18498d4713ad425e94e07a6515d54daebf9ab570b213658"
+        }
+      ],
+      "candidate_count": 9,
+      "features": [
+        {
+          "candidate_id": "candidate_000",
+          "start_sample": 4776160,
+          "end_sample_exclusive": 4792960,
+          "duration_ms": 1050,
+          "pcm_sha256": "7477107a64f8d6db2741964a192c3a65e90a180f46cb6e830d57edba296f935d",
+          "wav_sha256": "10aa8eb0e57647f8aa3180f6331a89b3acb05235a16ad16ecdebd654a316cb3a",
+          "boundary_measurement_complete": true,
+          "head_span_inside_window": [
+            5440,
+            6720
+          ],
+          "tail_span_inside_window": [
+            23520,
+            24800
+          ]
+        },
+        {
+          "candidate_id": "candidate_001",
+          "start_sample": 4776160,
+          "end_sample_exclusive": 4805280,
+          "duration_ms": 1820,
+          "pcm_sha256": "2475247c1ab03e375d06378f9d4194ddb6af695a976de0559211e3cb9f6d02f2",
+          "wav_sha256": "cafe3a917056c47b5bafbb47857c35055db0e894971a692260e92102d2da549b",
+          "boundary_measurement_complete": true,
+          "head_span_inside_window": [
+            5440,
+            6720
+          ],
+          "tail_span_inside_window": [
+            35840,
+            37120
+          ]
+        },
+        {
+          "candidate_id": "candidate_002",
+          "start_sample": 4776160,
+          "end_sample_exclusive": 4808528,
+          "duration_ms": 2023,
+          "pcm_sha256": "50e25ac2da9b90514d7d01523b97937d33072aabd042bc87ea5e81258525a675",
+          "wav_sha256": "9d6ab60b4419f45cd54645cb70e1f328c5fe4435142de9c3037b9efc5c7a8092",
+          "boundary_measurement_complete": false,
+          "head_span_inside_window": [
+            5440,
+            6720
+          ],
+          "tail_span_inside_window": [
+            39088,
+            40368
+          ]
+        },
+        {
+          "candidate_id": "candidate_003",
+          "start_sample": 4776480,
+          "end_sample_exclusive": 4792480,
+          "duration_ms": 1000,
+          "pcm_sha256": "d614f002462642b4481b9b0ea5ef2b5087fd85f76165518f9e090527c0fb26a7",
+          "wav_sha256": "c7b0cb1cdac2971afcd6e8a2ca696458f417e7b8c25359ac289ee9aeda8dc3da",
+          "boundary_measurement_complete": true,
+          "head_span_inside_window": [
+            5760,
+            7040
+          ],
+          "tail_span_inside_window": [
+            23040,
+            24320
+          ]
+        },
+        {
+          "candidate_id": "candidate_004",
+          "start_sample": 4776480,
+          "end_sample_exclusive": 4805280,
+          "duration_ms": 1800,
+          "pcm_sha256": "7fad5c18ba3370097a08f71336f58e673f18dc97551566e05c73d064ca108cab",
+          "wav_sha256": "5c91107d2be16e3ce8a616c27d7363efdad7ec9f69673d98828bad1f2221d199",
+          "boundary_measurement_complete": true,
+          "head_span_inside_window": [
+            5760,
+            7040
+          ],
+          "tail_span_inside_window": [
+            35840,
+            37120
+          ]
+        },
+        {
+          "candidate_id": "candidate_005",
+          "start_sample": 4776480,
+          "end_sample_exclusive": 4808528,
+          "duration_ms": 2003,
+          "pcm_sha256": "33189486f8e04631a7c5658f400b5a98d9dacc16624d7d4887725e0743fff9dc",
+          "wav_sha256": "2430b164487a4380d42e91b65afdaad70ce096b32be47ffa1b6d579a72339b4f",
+          "boundary_measurement_complete": false,
+          "head_span_inside_window": [
+            5760,
+            7040
+          ],
+          "tail_span_inside_window": [
+            39088,
+            40368
+          ]
+        },
+        {
+          "candidate_id": "candidate_006",
+          "start_sample": 4777120,
+          "end_sample_exclusive": 4792000,
+          "duration_ms": 930,
+          "pcm_sha256": "1471f3a7f92b1af488410214c0f3bfc5cc1d7906ea5e4935524923e4f23b77fc",
+          "wav_sha256": "918636687808951004c79b44af3ee6086a7714e4be3b04a78b715fefd2be81b1",
+          "boundary_measurement_complete": true,
+          "head_span_inside_window": [
+            6400,
+            7680
+          ],
+          "tail_span_inside_window": [
+            22560,
+            23840
+          ]
+        },
+        {
+          "candidate_id": "candidate_007",
+          "start_sample": 4777120,
+          "end_sample_exclusive": 4805280,
+          "duration_ms": 1760,
+          "pcm_sha256": "710630dc22e6931c19f4f1c78fee07ad2eb810078a66bf0c6dafb3df2122552c",
+          "wav_sha256": "30706b988005aba48e48ec3fe121d0bcbe64d798b1df12718a1efd1c4fb52ac9",
+          "boundary_measurement_complete": true,
+          "head_span_inside_window": [
+            6400,
+            7680
+          ],
+          "tail_span_inside_window": [
+            35840,
+            37120
+          ]
+        },
+        {
+          "candidate_id": "candidate_008",
+          "start_sample": 4777120,
+          "end_sample_exclusive": 4808528,
+          "duration_ms": 1963,
+          "pcm_sha256": "26a11bceea9a04f57601b4198f728a3586a0b2ca440b759e8c36632f7075a4dc",
+          "wav_sha256": "cd66b8abcae43f15e18498d4713ad425e94e07a6515d54daebf9ab570b213658",
+          "boundary_measurement_complete": false,
+          "head_span_inside_window": [
+            6400,
+            7680
+          ],
+          "tail_span_inside_window": [
+            39088,
+            40368
+          ]
+        }
+      ],
+      "audio_previews": [
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-window.wav",
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-candidate-000.wav",
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-candidate-001.wav",
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-candidate-002.wav",
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-candidate-003.wav",
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-candidate-004.wav",
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-candidate-005.wav",
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-candidate-006.wav",
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-candidate-007.wav",
+        "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-bmubnhaf/audio-previews/subtitle-00002-candidate-008.wav"
+      ],
+      "caveat": "Acoustic-only evidence. CTC anchors were extracted and used for candidate generation. "
+    }
+  ],
+  "elapsed_seconds": 1.8549252080010774
+}

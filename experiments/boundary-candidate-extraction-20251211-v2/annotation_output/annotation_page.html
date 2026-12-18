@@ -1,0 +1,1789 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>裸名词话题边界标注</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 1200px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+        .sample { background: white; margin: 20px 0; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .sample-header { font-size: 18px; font-weight: bold; margin-bottom: 10px; color: #333; }
+        .text-content { margin: 15px 0; padding: 15px; background: #f9f9f9; border-left: 4px solid #4CAF50; }
+        .left-text { color: #2196F3; margin-bottom: 8px; }
+        .right-text { color: #FF9800; }
+        .audio-controls { margin: 15px 0; }
+        audio { width: 100%; max-width: 600px; }
+        .annotation-section { margin-top: 20px; padding: 15px; background: #e3f2fd; border-radius: 4px; }
+        .annotation-label { font-weight: bold; margin-bottom: 10px; }
+        .radio-group { margin: 10px 0; }
+        .radio-group label { margin-right: 20px; cursor: pointer; }
+        .notes-field { width: 100%; min-height: 80px; margin-top: 10px; padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+        .sample-category { display: inline-block; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; margin-left: 10px; }
+        .category-normal { background: #4CAF50; color: white; }
+        .category-numeric { background: #2196F3; color: white; }
+        .category-control { background: #FF9800; color: white; }
+        .category-known { background: #9C27B0; color: white; }
+        .metadata { font-size: 12px; color: #666; margin-top: 10px; }
+        button { background: #4CAF50; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #45a049; }
+        .export-section { position: fixed; top: 20px; right: 20px; }
+        .context-info { font-size: 11px; color: #888; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <h1>裸名词话题边界标注 - 第一轮人工听音</h1>
+    <p>请仔细听每个样本，判断边界处是否应该切分。所有控制候选均为待确认样本，不预设为应切开。</p>
+    <div class="export-section">
+        <button onclick="exportAnnotations()">导出标注结果</button>
+    </div>
+
+<h2>普通盲听样本 (25个样本)</h2>
+
+    <div class="sample" data-sample-id="1" data-category="normal">
+        <div class="sample-header">
+            样本 #001 - 2015年12月N2听力 [209→210]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: と言いますのは皆さんの姿を見て地域の人々の意識も変わり</div>
+            <div class="right-text">右句: ゴミの量が劇的に減少しましてこの町での役目は果たしたと考えています</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_001.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1184.47s - 1197.53s |
+                边界间隔: 0.604s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1185.47s-1190.37s | 右句时间: 1190.97s-1196.53s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_1_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_1_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_1_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_1_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="2" data-category="normal">
+        <div class="sample-header">
+            样本 #002 - 2017年12月N2听力 [28→29]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 倉庫の番号開くのボタンの順で押してそうすればすぐドアが開くから暗証番号開く倉庫の番号</div>
+            <div class="right-text">右句: その後に開くだよ</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_002.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 166.88s - 181.72s |
+                边界间隔: 0.943s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 167.88s-178.52s | 右句时间: 179.46s-180.72s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_2_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_2_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_2_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_2_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="3" data-category="normal">
+        <div class="sample-header">
+            样本 #003 - 2021年12月N2听力 [64→65]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 写真載せて買いたい人と直接やり取りするやつ</div>
+            <div class="right-text">右句: お店まで持って行く必要がないから楽でいいかなって思ったんだけど</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_003.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 416.58s - 426.62s |
+                边界间隔: 0.861s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 417.58s-420.64s | 右句时间: 421.50s-425.62s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_3_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_3_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_3_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_3_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="4" data-category="normal">
+        <div class="sample-header">
+            样本 #004 - 2014年07月N2听力 [217→218]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: また色が異なる同じ味の飴を食べてもらったところ</div>
+            <div class="right-text">右句: 半数以上の人が味が異なると答えたそうです</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_004.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1389.68s - 1400.16s |
+                边界间隔: 0.743s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1390.68s-1394.84s | 右句时间: 1395.58s-1399.16s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_4_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_4_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_4_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_4_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="5" data-category="normal">
+        <div class="sample-header">
+            样本 #005 - 2023年12月N2听力 [47→48]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 締め切り明日だから提出任せるね了解</div>
+            <div class="right-text">右句: 動画作成もすぐに取り掛かんなきゃ 応募する以上は絶対出たいからね</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_005.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 430.34s - 440.50s |
+                边界间隔: 0.802s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 431.34s-434.30s | 右句时间: 435.10s-439.50s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_5_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_5_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_5_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_5_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="6" data-category="normal">
+        <div class="sample-header">
+            样本 #006 - 2017年07月N2听力 [66→67]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 簡単に言うと会場の予約食べ物の準備</div>
+            <div class="right-text">右句: プログラムの内容を決めることだよ</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_006.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 428.28s - 437.02s |
+                边界间隔: 0.782s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 429.28s-433.36s | 右句时间: 434.14s-436.02s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_6_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_6_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_6_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_6_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="7" data-category="normal">
+        <div class="sample-header">
+            样本 #007 - 2022年12月N2听力 [237→238]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: あれアンさん</div>
+            <div class="right-text">右句: アンさんに会うの大学を卒業して以来だよね</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_007.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1965.07s - 1971.81s |
+                边界间隔: 0.943s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1966.07s-1967.05s | 右句时间: 1967.99s-1970.81s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_7_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_7_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_7_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_7_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="8" data-category="normal">
+        <div class="sample-header">
+            样本 #008 - 2022年12月N2听力 [77→78]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 中山さん新製品の選択機につけるマニュアルの案見ましたよちょっといいですかはい課長</div>
+            <div class="right-text">右句: 今回のマニュアルは詳細な取扱説明書と簡単な簡易説明書 これは印刷物でもう一つはインターネットの使い方の動画</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_008.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 492.78s - 514.91s |
+                边界间隔: 0.860s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 493.78s-501.47s | 右句时间: 502.33s-513.91s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_8_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_8_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_8_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_8_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="9" data-category="normal">
+        <div class="sample-header">
+            样本 #009 - 2023年07月N2听力 [114→115]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 体操動画の公開</div>
+            <div class="right-text">右句: 運動用品の支給</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_009.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1004.25s - 1009.59s |
+                边界间隔: 0.944s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1005.25s-1006.45s | 右句时间: 1007.39s-1008.59s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_9_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_9_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_9_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_9_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="10" data-category="normal">
+        <div class="sample-header">
+            样本 #010 - 2016年07月N2听力 [23→24]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 校長先生</div>
+            <div class="right-text">右句: あの校長先生は以前コーラス部の指導をされていたことがあると伺ったんですが</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_010.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 183.16s - 192.45s |
+                边界间隔: 0.980s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 184.16s-184.79s | 右句时间: 185.75s-191.45s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_10_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_10_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_10_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_10_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="11" data-category="normal">
+        <div class="sample-header">
+            样本 #011 - 2013年12月N2听力 [139→140]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: ほんと</div>
+            <div class="right-text">右句: じゃあ今度の土曜日バレーボール大会があるんだけど出てよ</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_011.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 809.55s - 816.62s |
+                边界间隔: 0.821s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 810.55s-810.84s | 右句时间: 811.66s-815.62s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_11_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_11_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_11_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_11_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="12" data-category="normal">
+        <div class="sample-header">
+            样本 #012 - 2022年07月N2听力 [313→314]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: どれも面白そうだね午前と午後</div>
+            <div class="right-text">右句: 一つずつ選ぼうよ明日は天気が良さそうだから外を歩いたり自転</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_012.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 2626.78s - 2636.92s |
+                边界间隔: 0.261s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 2627.78s-2630.56s | 右句时间: 2630.82s-2635.92s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_12_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_12_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_12_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_12_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="13" data-category="normal">
+        <div class="sample-header">
+            样本 #013 - 2024年07月N2听力 [411→412]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: あ、そっちじゃなくて自分たちで焼いて食べられるって方</div>
+            <div class="right-text">右句: 買い物は最後にしようよ</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_013.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 2811.79s - 2820.21s |
+                边界间隔: 0.904s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 2812.79s-2816.63s | 右句时间: 2817.53s-2819.21s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_13_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_13_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_13_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_13_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="14" data-category="normal">
+        <div class="sample-header">
+            样本 #014 - 2012年07月N2听力 [146→147]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 私は父が画家でしたが小さい時は絵や彫刻に興味がなくてあれはいつだったかなぁ初めて一人でヨーロッパを旅行した時</div>
+            <div class="right-text">右句: ある美術館で一つの彫刻を見て、その瞬間強く感動して</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_014.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1019.89s - 1038.30s |
+                边界间隔: 0.862s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1020.89s-1031.60s | 右句时间: 1032.46s-1037.30s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_14_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_14_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_14_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_14_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="15" data-category="normal">
+        <div class="sample-header">
+            样本 #015 - 2018年12月N2听力 [80→81]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 過去の展覧会に出したやつ</div>
+            <div class="right-text">右句: 写真に撮って残してあるからいいですね</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_015.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 571.40s - 577.48s |
+                边界间隔: 0.344s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 572.40s-573.78s | 右句时间: 574.12s-576.48s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_15_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_15_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_15_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_15_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="16" data-category="normal">
+        <div class="sample-header">
+            样本 #016 - 2021年12月N2听力 [107→108]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: こんなんじゃみんなに笑われちゃうよねえ今日学校休んじゃダメ</div>
+            <div class="right-text">右句: ダメに決まってるでしょ</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_016.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 757.96s - 768.42s |
+                边界间隔: 0.784s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 758.96s-765.32s | 右句时间: 766.10s-767.42s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_16_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_16_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_16_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_16_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="17" data-category="normal">
+        <div class="sample-header">
+            样本 #017 - 2010年07月N2听力 [114→115]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 男の学生が就職する会社を選んだ理由は何ですか就職決まったんだって先輩に紹介してもらったあの会社うーんあそこも採用の連絡はもらったんだけど、決めたのは先生に紹介してもらった会社</div>
+            <div class="right-text">右句: そこだと大学で勉強したことを活かせそうなんだ</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_017.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 699.13s - 744.50s |
+                边界间隔: 0.942s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 700.13s-739.80s | 右句时间: 740.74s-743.50s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_17_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_17_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_17_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_17_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="18" data-category="normal">
+        <div class="sample-header">
+            样本 #018 - 2012年07月N2听力 [103→104]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: なんてね嘘嘘</div>
+            <div class="right-text">右句: なんだ</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_018.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 620.73s - 633.23s |
+                边界间隔: 0.500s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: N/A | 右句时间: N/A
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_18_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_18_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_18_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_18_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="19" data-category="normal">
+        <div class="sample-header">
+            样本 #019 - 2015年07月N2听力 [248→249]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 5番 うちの社の新しいパソコン</div>
+            <div class="right-text">右句: 発売日から予想を上回る売れ行きらしいよ</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_019.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1756.06s - 1764.16s |
+                边界间隔: 0.422s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1757.06s-1760.10s | 右句时间: 1760.52s-1763.16s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_19_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_19_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_19_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_19_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:exam-label:5番;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="20" data-category="normal">
+        <div class="sample-header">
+            样本 #020 - 2021年12月N2听力 [297→298]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 先週メールでお送りした出張の報告書</div>
+            <div class="right-text">右句: 課長ご覧いただけましたか</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_020.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 2228.26s - 2235.30s |
+                边界间隔: 0.746s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 2229.26s-2231.86s | 右句时间: 2232.61s-2234.30s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_20_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_20_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_20_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_20_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="21" data-category="normal">
+        <div class="sample-header">
+            样本 #021 - 2014年07月N2听力 [19→20]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 課長</div>
+            <div class="right-text">右句: 緑工業から製造の依頼があった部品の件であちらの担当の方と話してまいりました</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_021.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 96.05s - 104.84s |
+                边界间隔: 0.786s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 97.05s-97.23s | 右句时间: 98.02s-103.84s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_21_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_21_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_21_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_21_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="22" data-category="normal">
+        <div class="sample-header">
+            样本 #022 - 2016年12月N2听力 [30→31]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: そうしましたら乗車料金から払い戻しの手数料分</div>
+            <div class="right-text">右句: 100円を差し引いた900円をご返金しますので</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_022.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 152.60s - 161.86s |
+                边界间隔: 0.281s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 153.60s-157.30s | 右句时间: 157.58s-160.86s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_22_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_22_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_22_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_22_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="23" data-category="normal">
+        <div class="sample-header">
+            样本 #023 - 2022年12月N2听力 [169→170]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 利用者の大半は単身で長期で滞在する方も少なくないそうですここでは宿泊者はみんなオーナーの家族と一緒に食事の準備食事を共にするため</div>
+            <div class="right-text">右句: 宿泊者同士すぐに仲良くなりますみんなでバーベキューや花火をすることもあるそうです</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_023.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1457.19s - 1479.50s |
+                边界间隔: 0.721s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1458.19s-1470.92s | 右句时间: 1471.64s-1478.50s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_23_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_23_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_23_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_23_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="24" data-category="normal">
+        <div class="sample-header">
+            样本 #024 - 2018年07月N2听力 [173→174]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 普段は静かな駅ですが今日は朝から大変混雑していますこの山川鉄道</div>
+            <div class="right-text">右句: 今日の最終列車の運転を最後に1世紀近くの歴史に幕を下ろすことになりました沿線にもその姿を一目見ようとカメラを持った大勢の鉄道ファンや観光客が集まっています</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_024.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1296.25s - 1320.08s |
+                边界间隔: 0.781s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1297.25s-1303.90s | 右句时间: 1304.68s-1319.08s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_24_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_24_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_24_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_24_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="25" data-category="normal">
+        <div class="sample-header">
+            样本 #025 - 2010年07月N2听力 [400→401]
+            <span class="sample-category category-normal">普通盲听样本</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: それぞれ半日のコースなので午前に一つ 午後に一つ</div>
+            <div class="right-text">右句: 1日に2つのコースを自由に組み合わせて ご参加いただけます</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_025.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 2500.44s - 2512.06s |
+                边界间隔: 0.641s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 2501.44s-2506.06s | 右句时间: 2506.70s-2511.06s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_25_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_25_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_25_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_25_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+<h2>独立数字标签控制 (5个样本)</h2>
+
+    <div class="sample" data-sample-id="26" data-category="numeric_controls">
+        <div class="sample-header">
+            样本 #026 - 2016年07月N2听力 [200→201]
+            <span class="sample-category category-numeric">独立数字标签控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 2</div>
+            <div class="right-text">右句: 22 用事が終わったらまた来れば</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_026.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1762.65s - 1772.40s |
+                边界间隔: 0.063s |
+                合并分数: 1
+            </p>
+            <p class="context-info">
+                左句时间: N/A | 右句时间: 1768.63s-1771.40s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_26_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_26_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_26_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_26_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="27" data-category="numeric_controls">
+        <div class="sample-header">
+            样本 #027 - 2017年12月N2听力 [225→226]
+            <span class="sample-category category-numeric">独立数字标签控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 2</div>
+            <div class="right-text">右句: 2.</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_027.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1464.69s - 1467.95s |
+                边界间隔: 0.084s |
+                合并分数: 1
+            </p>
+            <p class="context-info">
+                左句时间: 1465.69s-1465.72s | 右句时间: 1465.80s-1466.95s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_27_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_27_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_27_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_27_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="28" data-category="numeric_controls">
+        <div class="sample-header">
+            样本 #028 - 2014年12月N2听力 [295→296]
+            <span class="sample-category category-numeric">独立数字标签控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 2</div>
+            <div class="right-text">右句: え、食欲なかったの?</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_028.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1740.04s - 1744.48s |
+                边界间隔: 0.802s |
+                合并分数: None
+            </p>
+            <p class="context-info">
+                左句时间: 1741.04s-1741.06s | 右句时间: 1741.86s-1743.48s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_28_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_28_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_28_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_28_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: ['cross_segment_response'] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="29" data-category="numeric_controls">
+        <div class="sample-header">
+            样本 #029 - 2011年07月N2听力 [65→66]
+            <span class="sample-category category-numeric">独立数字标签控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 3番。</div>
+            <div class="right-text">右句: 男の先生とリエルマステーは、</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_029.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 365.68s - 371.44s |
+                边界间隔: 0.400s |
+                合并分数: None
+            </p>
+            <p class="context-info">
+                左句时间: 366.68s-367.14s | 右句时间: 367.54s-370.44s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_29_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_29_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_29_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_29_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: ['terminal_punctuation'] | 数字标签: L:exam-label:3番。;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="30" data-category="numeric_controls">
+        <div class="sample-header">
+            样本 #030 - 2015年12月N2听力 [331→332]
+            <span class="sample-category category-numeric">独立数字标签控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 1</div>
+            <div class="right-text">右句: 1 ヨーグルトの味の評判</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_030.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1908.23s - 1913.13s |
+                边界间隔: 0.189s |
+                合并分数: 1
+            </p>
+            <p class="context-info">
+                左句时间: 1909.23s-1909.25s | 右句时间: 1909.44s-1912.13s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_30_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_30_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_30_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_30_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+<h2>其他相似边界控制 (10个样本)</h2>
+
+    <div class="sample" data-sample-id="31" data-category="control">
+        <div class="sample-header">
+            样本 #031 - 2012年12月N2听力 [333→334]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 1</div>
+            <div class="right-text">右句: 今休むのは難しいよね</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_031.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 2211.87s - 2225.32s |
+                边界间隔: 1.453s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: N/A | 右句时间: N/A
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_31_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_31_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_31_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_31_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="32" data-category="control">
+        <div class="sample-header">
+            样本 #032 - 2020年12月N2听力 [163→164]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 3番</div>
+            <div class="right-text">右句: ラジオで男の人が話しています</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_032.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1323.08s - 1329.14s |
+                边界间隔: 1.296s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: 1324.08s-1324.39s | 右句时间: 1325.68s-1328.14s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_32_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_32_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_32_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_32_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:exam-label:3番;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="33" data-category="control">
+        <div class="sample-header">
+            样本 #033 - 2026年07月N2听力 [219→220]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 2若い社員の成長に対する思い</div>
+            <div class="right-text">右句: 社員全員でやってきた仕事の内容 4</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_033.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1603.70s - 1619.07s |
+                边界间隔: 1.352s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: 1604.70s-1608.80s | 右句时间: N/A
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_33_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_33_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_33_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_33_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="34" data-category="control">
+        <div class="sample-header">
+            样本 #034 - 2023年12月N2听力 [170→171]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 農園の人は何について話していますか 1</div>
+            <div class="right-text">右句: リンゴが収穫できる時期の変化 2</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_034.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1649.32s - 1662.70s |
+                边界间隔: 1.381s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: N/A | 右句时间: N/A
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_34_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_34_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_34_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_34_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="35" data-category="control">
+        <div class="sample-header">
+            样本 #035 - 2022年12月N2听力 [379→380]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 質問1</div>
+            <div class="right-text">右句: 2人はサークルのみんなと一緒にいつ桜遊園地に行こうとしていますか</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_035.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 2656.36s - 2667.02s |
+                边界间隔: 1.331s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: 2657.36s-2658.22s | 右句时间: 2659.56s-2666.02s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_35_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_35_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_35_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_35_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="36" data-category="control">
+        <div class="sample-header">
+            样本 #036 - 2014年07月N2听力 [257→258]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 3番</div>
+            <div class="right-text">右句: 忙しいからちょっと手を貸してくれない?</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_036.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1647.24s - 1653.18s |
+                边界间隔: 1.396s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: 1648.24s-1648.55s | 右句时间: 1649.94s-1652.18s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_36_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_36_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_36_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_36_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:exam-label:3番;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="37" data-category="control">
+        <div class="sample-header">
+            样本 #037 - 2016年12月N2听力 [240→241]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 2.働く女性の方向性</div>
+            <div class="right-text">右句: 3.シャンプーの販売実績</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_037.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1324.96s - 1334.96s |
+                边界间隔: 1.760s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: 1325.96s-1327.20s | 右句时间: N/A
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_37_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_37_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_37_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_37_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="38" data-category="control">
+        <div class="sample-header">
+            样本 #038 - 2012年12月N2听力 [361→362]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 3</div>
+            <div class="right-text">右句: ようやく雨、弱まってきたんですね。</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_038.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 2325.01s - 2338.33s |
+                边界间隔: 1.317s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: N/A | 右句时间: N/A
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_38_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_38_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_38_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_38_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="39" data-category="control">
+        <div class="sample-header">
+            样本 #039 - 2013年07月N2听力 [152→153]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 2.コンサート会場の変更</div>
+            <div class="right-text">右句: 3.チケットのプレゼント</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_039.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 984.20s - 994.85s |
+                边界间隔: 3.403s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: 985.20s-987.89s | 右句时间: 991.29s-993.85s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_39_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_39_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_39_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_39_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="40" data-category="control">
+        <div class="sample-header">
+            样本 #040 - 2024年12月N2听力 [129→130]
+            <span class="sample-category category-control">其他相似边界控制</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 4 食料としての蜂蜜の歴史</div>
+            <div class="right-text">右句: 3番 テレビでアナウンサーの男の人と絵本の出版社の人が話しています</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_040.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1419.20s - 1444.02s |
+                边界间隔: 13.491s |
+                合并分数: -2
+            </p>
+            <p class="context-info">
+                左句时间: 1420.20s-1422.80s | 右句时间: 1436.29s-1443.02s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_40_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_40_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_40_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_40_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: unknown | 否决条件: [] | 数字标签: L:no-label;R:exam-label:3番
+        </div>
+    </div>
+
+<h2>已知目标边界验证 (4个样本)</h2>
+
+    <div class="sample" data-sample-id="41" data-category="known_boundaries">
+        <div class="sample-header">
+            样本 #041 - 2025年12月N2听力 [266→267]
+            <span class="sample-category category-known">已知目标边界验证</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 週末の旅行</div>
+            <div class="right-text">右句: バスが遅れて帰りの飛行機に乗り遅れるところでしたよ</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_041.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1805.33s - 1812.67s |
+                边界间隔: 0.684s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1806.33s-1807.19s | 右句时间: 1807.87s-1811.67s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_41_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_41_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_41_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_41_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: merge|frozen=True | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="42" data-category="known_boundaries">
+        <div class="sample-header">
+            样本 #042 - 2025年12月N2听力 [275→276]
+            <span class="sample-category category-known">已知目标边界验证</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 林さん</div>
+            <div class="right-text">右句: 担当してるゲームの開発</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_042.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1837.00s - 1841.51s |
+                边界间隔: 0.723s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1838.00s-1838.43s | 右句时间: 1839.15s-1840.51s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_42_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_42_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_42_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_42_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: merge|frozen=True | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="43" data-category="known_boundaries">
+        <div class="sample-header">
+            样本 #043 - 2025年12月N2听力 [276→277]
+            <span class="sample-category category-known">已知目标边界验证</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 担当してるゲームの開発</div>
+            <div class="right-text">右句: スケジュール通り進んでいますか</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_043.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1838.15s - 1843.79s |
+                边界间隔: 0.828s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1839.15s-1840.51s | 右句时间: 1841.34s-1842.79s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_43_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_43_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_43_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_43_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: merge|frozen=False | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <div class="sample" data-sample-id="44" data-category="known_boundaries">
+        <div class="sample-header">
+            样本 #044 - 2025年12月N2听力 [285→286]
+            <span class="sample-category category-known">已知目标边界验证</span>
+        </div>
+        <div class="text-content">
+            <div class="left-text">左句: 小野さんの卒業論文の締め切り</div>
+            <div class="right-text">右句: 来週って言ってたよねなんとかなりそう</div>
+        </div>
+        <div class="audio-controls">
+            <audio controls preload="metadata">
+                <source src="audio/sample_044.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放。
+            </audio>
+            <p class="metadata">
+                音频范围: 1867.11s - 1875.09s |
+                边界间隔: 0.664s |
+                合并分数: 0
+            </p>
+            <p class="context-info">
+                左句时间: 1868.11s-1870.79s | 右句时间: 1871.45s-1874.09s
+            </p>
+        </div>
+        <div class="annotation-section">
+            <div class="annotation-label">请判断：边界处是否应该切分？</div>
+            <div class="radio-group">
+                <label><input type="radio" name="sample_44_decision" value="should_split"> 应该切分</label>
+                <label><input type="radio" name="sample_44_decision" value="should_not_split"> 不应该切分</label>
+                <label><input type="radio" name="sample_44_decision" value="uncertain"> 不确定</label>
+            </div>
+            <div class="annotation-label" style="margin-top: 15px;">备注（可选）：</div>
+            <textarea class="notes-field" name="sample_44_notes" placeholder="如有特殊观察，请在此记录..."></textarea>
+        </div>
+        <div class="metadata">
+            状态: conditional_merge|frozen=True | 否决条件: [] | 数字标签: L:no-label;R:no-label
+        </div>
+    </div>
+
+
+    <script>
+        function exportAnnotations() {
+            const annotations = [];
+            const samples = document.querySelectorAll('.sample');
+            samples.forEach(sample => {
+                const sampleId = sample.dataset.sampleId;
+                const category = sample.dataset.category;
+                const decision = sample.querySelector(`input[name="sample_${sampleId}_decision"]:checked`);
+                const notes = sample.querySelector(`textarea[name="sample_${sampleId}_notes"]`);
+                annotations.push({
+                    sample_id: parseInt(sampleId),
+                    category: category,
+                    decision: decision ? decision.value : null,
+                    notes: notes ? notes.value : ''
+                });
+            });
+            const dataStr = JSON.stringify(annotations, null, 2);
+            const dataBlob = new Blob([dataStr], {type: 'application/json'});
+            const url = URL.createObjectURL(dataBlob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'annotations_' + new Date().toISOString().slice(0,10) + '.json';
+            link.click();
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>

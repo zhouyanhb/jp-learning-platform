@@ -1,0 +1,87 @@
+=== Round 29D Fix-2 Sample 103 Replay Validation ===
+
+Step 1: Loading frozen benchmark data...
+  Frozen R27 anchor: char=あ, frame=19, prob=0.9983373880386353, time=247.35417582417583
+  Frozen R27 window: 246.97–260.53
+  Frozen R27 candidate_count: 12
+  R24 diagnostic_window: {'start': 246.97, 'end': 248.81, 'expansion_ms': 500}
+  R24 target_text: ありがとうございます
+
+Step 2: Diagnostic window integer samples: 3951520–3980960
+  Window duration: 1840.00 ms
+
+Step 3: Decoding source audio...
+  Source: /Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3
+  SHA-256: e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff
+  Full PCM samples: 40672536
+  Full PCM duration: 2542.0335 s
+  Full PCM SHA-256: df6a276df4b863b61b56bdc3c6c518e4b14e7b6a2ffa99e01c84eb42f82ff130
+  Diagnostic window PCM samples: 29440
+  Diagnostic window PCM SHA-256: 76dcfe6ca902a9f20016387b437e72440137661b385bdc345c0f8c7f5baa4267
+
+Step 4: Loading historical anchors from frozen evidence...
+  Historical anchor count: 10
+    あ: frame=19, time=247.354176, prob=0.9983373880
+    り: frame=26, time=247.495714, prob=0.9972321391
+    が: frame=31, time=247.596813, prob=0.9547556043
+    と: frame=38, time=247.738352, prob=0.9998242259
+    う: frame=42, time=247.819231, prob=0.9999755621
+    ご: frame=45, time=247.879890, prob=0.9999907017
+    ざ: frame=52, time=248.021429, prob=0.9999048710
+    い: frame=56, time=248.102308, prob=0.7466166615
+    ま: frame=61, time=248.203407, prob=1.0000000000
+    す: frame=66, time=248.304505, prob=0.9999991655
+  Historical global samples (time * RATE, rounded): [3957667, 3959931, 3961549, 3963814, 3965108, 3966078, 3968343, 3969637, 3971255, 3972872]
+
+Step 5: Re-extracting anchors via current pipeline...
+  (Using frozen Round 24 CTC alignment results as the anchor source,
+   since AcousticShadowObserver.observe() requires a full PipelineContext)
+
+Step 6: Generating candidates with current AcousticRegionDetector + AcousticSpanCandidateGenerator...
+  Threshold groups: [0.01, 0.03, 0.05]
+    threshold=0.01: 2 regions
+    threshold=0.03: 1 regions
+    threshold=0.05: 2 regions
+  Generated 4 candidate spans
+  candidate_000: samples [3957440, 3973440), duration=1000.0ms, method=base, threshold=0.05
+  candidate_001: samples [3957440, 3973920), duration=1030.0ms, method=base, threshold=0.03
+  candidate_002: samples [3957440, 3974400), duration=1060.0ms, method=base, threshold=0.01
+  candidate_003: samples [3957440, 3980000), duration=1410.0ms, method=extend_after_1, threshold=0.01
+
+Step 7: Comparing current candidates with frozen Round 27 candidate details...
+  Frozen candidate count: 4
+  Current candidate count: 4
+  candidate_000: MATCH [3957440,3973440) vs [3957440,3973440)
+  candidate_001: MATCH [3957440,3973920) vs [3957440,3973920)
+  candidate_002: MATCH [3957440,3974400) vs [3957440,3974400)
+  candidate_003: MATCH [3957440,3980000) vs [3957440,3980000)
+
+Step 8: Comparing generated WAVs with frozen Round 27 WAV files...
+  candidate_000: SHA256 MATCH
+  candidate_001: SHA256 MATCH
+  candidate_002: SHA256 MATCH
+  candidate_003: SHA256 MATCH
+
+Step 9: Comparing current anchors with frozen evidence...
+  Frozen all_anchors count: 10
+  Current anchors count: 10
+  anchor 0 (あ): MATCH
+  anchor 1 (り): MATCH
+  anchor 2 (が): MATCH
+  anchor 3 (と): MATCH
+  anchor 4 (う): MATCH
+  anchor 5 (ご): MATCH
+  anchor 6 (ざ): MATCH
+  anchor 7 (い): MATCH
+  anchor 8 (ま): MATCH
+  anchor 9 (す): MATCH
+
+Step 10: Human acceptance verdict status...
+  baseline_01_left: PENDING_HUMAN_REVIEW
+  baseline_01_union: PENDING_HUMAN_REVIEW
+  candidate_1pct: PENDING_HUMAN_REVIEW
+  candidate_3pct: PENDING_HUMAN_REVIEW
+  candidate_5pct: PENDING_HUMAN_REVIEW
+  Overall: PENDING_HUMAN_REVIEW
+
+Report written to: /Users/vicky/code/language/jp-learning-platform/experiments/round29d_fix2_sample103_replay/round29d_fix2_sample103_replay_evidence.json

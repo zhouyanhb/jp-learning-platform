@@ -1,0 +1,538 @@
+{
+  "metadata": {
+    "generated": "2026-12-13T19:47:25.184107",
+    "round": 11,
+    "description": "Downstream impact audit of target digit anomalies through all pipeline stages",
+    "work_dir": "output/jlpt-n2/.work/20261113_105032_585579/",
+    "samples_analyzed": 5
+  },
+  "samples": {
+    "sample_026": {
+      "recording": "2016年07月N2听力",
+      "stable_id": "2016年07月N2听力_nov13_27b37ae6_200_201",
+      "target_digit": "2",
+      "left_text": "2",
+      "right_text": "2 用事が終わったらまた来れば",
+      "left_pos": 200,
+      "right_pos": 201,
+      "anomaly_type": "duplicate_digit_persistence",
+      "stage_trace": [
+        {
+          "stage": "01_whisper",
+          "status": "unchanged",
+          "segments": 305,
+          "target_segment_pos": 201,
+          "target_segment_text": "2 用事が終わったらまた来れば",
+          "digit_word_index": 0,
+          "digit_confidence": 0.334,
+          "digit_time_range": {
+            "start": 1768.71,
+            "end": 1768.77
+          },
+          "notes": "Whisper outputs '2 用事...' with low confidence 0.334 for the digit"
+        },
+        {
+          "stage": "02_align",
+          "status": "unchanged",
+          "segments": 305,
+          "target_segment_pos": 201,
+          "target_segment_text": "2 用事が終わったらまた来れば",
+          "digit_word_index": 0,
+          "digit_confidence": 0.983,
+          "digit_time_range": {
+            "start": 1768.71,
+            "end": 1769.874
+          },
+          "notes": "CTC alignment increases confidence from 0.334 to 0.983 and expands time range"
+        },
+        {
+          "stage": "04d_transcript_omission_shadow",
+          "status": "unchanged",
+          "segments": 305,
+          "target_segment_pos": 201,
+          "target_segment_text": "2 用事が終わったらまた来れば",
+          "digit_word_index": 0,
+          "digit_confidence": 0.983,
+          "audit": {
+            "consensus_text": "2番",
+            "confidence_validation_passed": false,
+            "context_validation_passed": false,
+            "automatic_replacement_allowed": false
+          },
+          "notes": "Omission shadow audit finds consensus '2番' but blocks automatic replacement"
+        },
+        {
+          "stage": "05_sentence_boundary_resolution",
+          "status": "CHANGED - CRITICAL",
+          "segments": 271,
+          "target_segment_pos": 177,
+          "target_segment_text": "22 用事が終わったらまた来れば",
+          "change_mechanism": "cross_sentence_quantity_unit merge",
+          "merged_from": [
+            {
+              "input_pos": 200,
+              "input_text": "2",
+              "input_confidence": 0.0,
+              "input_time_range": {
+                "start": 1768.626,
+                "end": 1768.647
+              },
+              "duration_seconds": 0.021,
+              "role": "standalone digit, confidence 0.0"
+            },
+            {
+              "input_pos": 201,
+              "input_text": "2 用事が終わったらまた来れば",
+              "input_confidence": 0.983,
+              "input_time_range": {
+                "start": 1768.71,
+                "end": 1771.4
+              },
+              "role": "main sentence with digit '2' at start"
+            }
+          ],
+          "output_structure": {
+            "word_0": {
+              "text": "2",
+              "confidence": 0.0,
+              "time_range": {
+                "start": 1768.626,
+                "end": 1768.647
+              }
+            },
+            "word_1": {
+              "text": "2",
+              "confidence": 0.983,
+              "time_range": {
+                "start": 1768.71,
+                "end": 1769.874
+              }
+            },
+            "note": "Standalone '2' (conf 0.0) becomes word[0], original '2' (conf 0.983) becomes word[1]"
+          },
+          "production_code": "src/jp_learning_platform/infrastructure/japanese_sentence_boundary_resolver.py:2149",
+          "notes": "CRITICAL: Stage 05 merges standalone '2' into next segment via 'cross_sentence_quantity_unit' rule, creating '22' prefix. The low-confidence digit (0.0) is preserved as a word."
+        },
+        {
+          "stage": "07_build",
+          "status": "unchanged",
+          "segments": 271,
+          "target_segment_pos": 177,
+          "target_segment_text": "22 用事が終わったらまた来れば",
+          "subtitle_index": 272,
+          "notes": "Subtitle built from merged segment"
+        },
+        {
+          "stage": "11_write",
+          "status": "unchanged",
+          "segments": 271,
+          "target_segment_pos": 177,
+          "target_segment_text": "22 用事が終わったらまた来れば",
+          "subtitle_index": 272,
+          "notes": "Final output written with duplicate digit preserved"
+        }
+      ],
+      "final_output": {
+        "file": "output/jlpt-n2/2016年07月N2听力.json",
+        "subtitle_index": 280,
+        "text": "22 用事が終わったらまた来れば",
+        "time_range": {
+          "start": 1768.626,
+          "end": 1771.76
+        },
+        "duration_seconds": 3.134,
+        "duplicate_digit_present": true,
+        "notes": "Duplicate digit '22' persists to final output. The standalone '2' (21ms, conf 0.0) was merged into the main sentence, creating a doubled digit prefix."
+      },
+      "key_findings": [
+        "Standalone digit '2' (confidence 0.0, 21ms duration) survives through stage 04d",
+        "Stage 05 merges it into the next segment via 'cross_sentence_quantity_unit' rule",
+        "The merge creates '22' prefix in the final subtitle",
+        "The low-confidence digit (0.0) is NOT filtered or removed",
+        "04c flags position 200 as 'possible_background_speech' (confidence 0.934) but no action taken",
+        "04d audit finds consensus '2番' but blocks automatic replacement",
+        "Duplicate digit persists to final output (subtitle index 280)"
+      ]
+    },
+    "sample_030": {
+      "recording": "2015年12月N2听力",
+      "stable_id": "2015年12月N2听力_nov13_f1538b61_331_332",
+      "target_digit": "1",
+      "left_text": "1",
+      "right_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+      "left_pos": 331,
+      "right_pos": 332,
+      "anomaly_type": "duplicate_digit_persistence",
+      "stage_trace": [
+        {
+          "stage": "01_whisper",
+          "status": "unchanged",
+          "segments": 574,
+          "target_segment_pos": 332,
+          "target_segment_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_word_index": 0,
+          "digit_confidence": 0.142,
+          "digit_time_range": {
+            "start": 1909.44,
+            "end": 1909.52
+          },
+          "notes": "Whisper outputs with very low confidence 0.142 for the digit"
+        },
+        {
+          "stage": "02_align",
+          "status": "unchanged",
+          "segments": 574,
+          "target_segment_pos": 332,
+          "target_segment_text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "digit_word_index": 0,
+          "digit_confidence": 0.983,
+          "digit_time_range": {
+            "start": 1909.44,
+            "end": 1910.621
+          },
+          "notes": "CTC alignment increases confidence from 0.142 to 0.983 and expands time range"
+        },
+        {
+          "stage": "05_sentence_boundary_resolution",
+          "status": "CHANGED",
+          "segments": 460,
+          "target_segment_pos": 273,
+          "target_segment_text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "change_mechanism": "punctuation removal + segment merge",
+          "notes": "Spaces and punctuation removed, digits preserved"
+        },
+        {
+          "stage": "07_build",
+          "status": "unchanged",
+          "segments": 460,
+          "target_segment_pos": 273,
+          "target_segment_text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "subtitle_index": 323,
+          "notes": "Subtitle built with digits preserved"
+        },
+        {
+          "stage": "11_write",
+          "status": "unchanged",
+          "segments": 460,
+          "target_segment_pos": 273,
+          "target_segment_text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+          "subtitle_index": 323,
+          "notes": "Final output written"
+        }
+      ],
+      "final_output": {
+        "file": "output/jlpt-n2/2015年12月N2听力.json",
+        "subtitle_index": 323,
+        "text": "1ヨーグルトの味の評判",
+        "time_range": {
+          "start": 1909.44,
+          "end": 1913.5
+        },
+        "duplicate_digit_present": true,
+        "notes": "First digit '1' preserved in final subtitle. The second digit '2' is in a separate subtitle. Both digits from the original ASR output are preserved."
+      },
+      "key_findings": [
+        "Standalone digit '1' at position 331 is NOT found in later stages (likely merged or removed)",
+        "The main segment at position 332 contains '1 ヨーグルト...2 ヨーグルト...' with both digits",
+        "Stage 05 removes spaces/punctuation but preserves digit structure",
+        "Final subtitle contains first digit '1' as expected",
+        "No duplication mechanism observed for this sample - the original ASR output already contained both digits"
+      ]
+    },
+    "sample_028": {
+      "recording": "2014年12月N2听力",
+      "stable_id": "2014年12月N2听力_nov13_663f6743_295_296",
+      "target_digit": "2",
+      "left_text": "2",
+      "right_text": "え、食欲なかったの?",
+      "left_pos": 295,
+      "right_pos": 296,
+      "anomaly_type": "real_digit_preserved",
+      "stage_trace": [
+        {
+          "stage": "01_whisper",
+          "status": "unchanged",
+          "segments": 444,
+          "standalone_digit_pos": 285,
+          "standalone_digit_text": "2",
+          "standalone_digit_time_range": {
+            "start": 1741.04,
+            "end": 1741.44
+          },
+          "notes": "Standalone digit '2' present in Whisper output"
+        },
+        {
+          "stage": "02_align",
+          "status": "unchanged",
+          "segments": 454,
+          "standalone_digit_pos": 295,
+          "standalone_digit_text": "2",
+          "standalone_digit_time_range": {
+            "start": 1741.04,
+            "end": 1741.061
+          },
+          "notes": "CTC alignment tightens time range to 21ms"
+        },
+        {
+          "stage": "04d_transcript_omission_shadow",
+          "status": "unchanged",
+          "segments": 454,
+          "standalone_digit_pos": 295,
+          "standalone_digit_text": "2",
+          "standalone_digit_time_range": {
+            "start": 1741.04,
+            "end": 1741.061
+          },
+          "notes": "Standalone digit survives through 04d"
+        },
+        {
+          "stage": "05_sentence_boundary_resolution",
+          "status": "unchanged",
+          "segments": 346,
+          "standalone_digit_pos": 223,
+          "standalone_digit_text": "2",
+          "standalone_digit_time_range": {
+            "start": 1741.04,
+            "end": 1741.061
+          },
+          "notes": "Standalone digit survives stage 05 as separate segment"
+        },
+        {
+          "stage": "07_build",
+          "status": "unchanged",
+          "segments": 346,
+          "standalone_digit_pos": 223,
+          "standalone_digit_text": "2",
+          "subtitle_index": 280,
+          "notes": "Standalone digit becomes subtitle index 280"
+        },
+        {
+          "stage": "11_write",
+          "status": "unchanged",
+          "segments": 346,
+          "standalone_digit_pos": 223,
+          "standalone_digit_text": "2",
+          "subtitle_index": 280,
+          "notes": "Final output written"
+        }
+      ],
+      "final_output": {
+        "file": "output/jlpt-n2/2014年12月N2听力.json",
+        "subtitle_index": 280,
+        "text": "2",
+        "time_range": {
+          "start": 1741.04,
+          "end": 1741.69
+        },
+        "duration_seconds": 0.65,
+        "duplicate_digit_present": false,
+        "notes": "REAL digit '2' preserved as standalone subtitle. This is a legitimate question number, not a duplicate."
+      },
+      "key_findings": [
+        "Standalone digit '2' is preserved through all stages",
+        "No merge occurs at stage 05 (unlike sample_026)",
+        "Final subtitle contains just '2' as a standalone subtitle",
+        "This is a REAL digit (question number 2), not a duplicate artifact",
+        "The right_text 'え、食欲なかったの?' is in a separate segment"
+      ]
+    },
+    "sample_031": {
+      "recording": "2012年12月N2听力",
+      "stable_id": "2012年12月N2听力_nov13_d3e30053_333_334",
+      "target_digit": "1",
+      "left_text": "1",
+      "right_text": "今休むのは難しいよね",
+      "left_pos": 333,
+      "right_pos": 334,
+      "anomaly_type": "real_digit_merged",
+      "stage_trace": [
+        {
+          "stage": "01_whisper",
+          "status": "unchanged",
+          "segments": 456,
+          "standalone_digit_pos": 333,
+          "standalone_digit_text": "1",
+          "standalone_digit_time_range": {
+            "start": 2217.66,
+            "end": 2218.06
+          },
+          "notes": "Standalone digit '1' present in Whisper output"
+        },
+        {
+          "stage": "02_align",
+          "status": "unchanged",
+          "segments": 460,
+          "standalone_digit_pos": 333,
+          "standalone_digit_text": "1",
+          "standalone_digit_time_range": {
+            "start": 2217.849,
+            "end": 2217.871
+          },
+          "notes": "CTC alignment tightens time range to 22ms"
+        },
+        {
+          "stage": "04d_transcript_omission_shadow",
+          "status": "unchanged",
+          "segments": 460,
+          "standalone_digit_pos": 333,
+          "standalone_digit_text": "1",
+          "standalone_digit_time_range": {
+            "start": 2217.849,
+            "end": 2217.871
+          },
+          "notes": "Standalone digit survives through 04d"
+        },
+        {
+          "stage": "05_sentence_boundary_resolution",
+          "status": "CHANGED - MERGED",
+          "segments": 401,
+          "merged_segment_pos": 299,
+          "merged_segment_text": "1今休むのは難しいよね",
+          "digit_word_index": 0,
+          "digit_confidence": 0.0,
+          "digit_time_range": {
+            "start": 2217.849,
+            "end": 2217.871
+          },
+          "notes": "CRITICAL: Standalone '1' merged into next segment, creating '1今休むのは難しいよね'"
+        },
+        {
+          "stage": "07a_subtitle_display_normalization",
+          "status": "unchanged",
+          "segments": 401,
+          "merged_segment_pos": 299,
+          "merged_segment_text": "1今休むのは難しいよね",
+          "subtitle_index": 368,
+          "subtitle_text": "1今休むのは難しいよね？",
+          "notes": "Question mark added at 07a"
+        },
+        {
+          "stage": "11_write",
+          "status": "unchanged",
+          "segments": 401,
+          "merged_segment_pos": 299,
+          "merged_segment_text": "1今休むのは難しいよね",
+          "subtitle_index": 368,
+          "notes": "Final output written"
+        }
+      ],
+      "final_output": {
+        "file": "output/jlpt-n2/2012年12月N2听力.json",
+        "subtitle_index": 368,
+        "text": "1今休むのは難しいよね？",
+        "time_range": {
+          "start": 2217.849,
+          "end": 2220.839
+        },
+        "duration_seconds": 2.99,
+        "duplicate_digit_present": false,
+        "notes": "REAL digit '1' merged into sentence as prefix. This is a legitimate question number 1, preserved but merged into the sentence text."
+      },
+      "key_findings": [
+        "Standalone digit '1' merged into next segment at stage 05",
+        "Unlike sample_026, this is NOT a duplicate - it's a real question number",
+        "The digit is preserved as prefix '1今休むのは難しいよね'",
+        "Question mark added at stage 07a",
+        "The merge mechanism is similar to sample_026 but this is a legitimate digit"
+      ]
+    },
+    "sample_038": {
+      "recording": "2012年12月N2听力",
+      "stable_id": "2012年12月N2听力_nov13_d3e30053_361_362",
+      "target_digit": "3",
+      "left_text": "3",
+      "right_text": "ようやく雨、弱まってきたんですね。",
+      "left_pos": 361,
+      "right_pos": 362,
+      "anomaly_type": "real_digit_merged",
+      "stage_trace": [
+        {
+          "stage": "01_whisper",
+          "status": "unchanged",
+          "segments": 456,
+          "standalone_digit_pos": 361,
+          "standalone_digit_text": "3",
+          "standalone_digit_time_range": {
+            "start": 2330.95,
+            "end": 2331.21
+          },
+          "notes": "Standalone digit '3' present in Whisper output"
+        },
+        {
+          "stage": "02_align",
+          "status": "unchanged",
+          "segments": 460,
+          "standalone_digit_pos": 361,
+          "standalone_digit_text": "3",
+          "standalone_digit_time_range": {
+            "start": 2330.993,
+            "end": 2331.015
+          },
+          "notes": "CTC alignment tightens time range to 22ms"
+        },
+        {
+          "stage": "04d_transcript_omission_shadow",
+          "status": "unchanged",
+          "segments": 460,
+          "standalone_digit_pos": 361,
+          "standalone_digit_text": "3",
+          "standalone_digit_time_range": {
+            "start": 2330.993,
+            "end": 2331.015
+          },
+          "notes": "Standalone digit survives through 04d"
+        },
+        {
+          "stage": "05_sentence_boundary_resolution",
+          "status": "CHANGED - MERGED",
+          "segments": 401,
+          "merged_segment_pos": 316,
+          "merged_segment_text": "3ようやく雨、弱まってきたんですね。",
+          "digit_word_index": 0,
+          "digit_confidence": 0.0,
+          "digit_time_range": {
+            "start": 2330.993,
+            "end": 2331.015
+          },
+          "notes": "CRITICAL: Standalone '3' merged into next segment, creating '3ようやく雨、弱まってきたんですね。'"
+        },
+        {
+          "stage": "07_build",
+          "status": "unchanged",
+          "segments": 401,
+          "merged_segment_pos": 316,
+          "merged_segment_text": "3ようやく雨、弱まってきたんですね。",
+          "subtitle_index": 385,
+          "notes": "Subtitle built from merged segment"
+        },
+        {
+          "stage": "11_write",
+          "status": "unchanged",
+          "segments": 401,
+          "merged_segment_pos": 316,
+          "merged_segment_text": "3ようやく雨、弱まってきたByName. ",
+          "subtitle_index": 385,
+          "notes": "Final output written"
+        }
+      ],
+      "final_output": {
+        "file": "output/jlpt-n2/2012年12月N2听力.json",
+        "subtitle_index": 385,
+        "text": "3ようやく雨、弱まってきたByName. ",
+        "time_range": {
+          "start": 2330.993,
+          "end": 2334.51
+        },
+        "duration_seconds": 3.517,
+        "duplicate_digit_present": false,
+        "notes": "REAL digit '3' merged into sentence as prefix. This is a legitimate question number 3, preserved but merged into the sentence text."
+      },
+      "key_findings": [
+        "Standalone digit '3' merged into next segment at stage 05",
+        "This is NOT a duplicate - it's a real question number",
+        "The digit is preserved as prefix '3ようやく雨、弱まってきたByName. '",
+        "The merge mechanism is similar to samples 026 and 031"
+      ]
+    }
+  }
+}

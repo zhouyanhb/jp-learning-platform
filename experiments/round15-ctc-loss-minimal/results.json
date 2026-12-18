@@ -1,0 +1,249 @@
+{
+  "round": 15,
+  "version": "v2",
+  "purpose": "Minimal viable competitive CTC loss experiment on two duplicate pairs",
+  "scoring_function": "torch.nn.functional.ctc_loss with reduction='none', zero_infinity=False",
+  "model": {
+    "name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+    "language": "ja",
+    "device": "cpu",
+    "dictionary_size": 2341,
+    "blank_id": 0
+  },
+  "source_audio": {
+    "path": "input/source/2016年07月N2听力.mp3",
+    "sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+    "decode": "ffmpeg -f f32le -ac 1 -ar 16000 pipe:1",
+    "decoded_samples": 40672536
+  },
+  "synthetic_tests": {
+    "test1_single_token_finite": {
+      "description": "Single token in peaked distribution should have finite log prob",
+      "log_prob": 0.0,
+      "is_finite": true,
+      "passed": true
+    },
+    "test2_two_frames_impossible": {
+      "description": "Two frames cannot produce consecutive same tokens (needs blank between)",
+      "log_prob": -Infinity,
+      "is_negative_inf": true,
+      "passed": true
+    },
+    "test3_three_frames_possible": {
+      "description": "Three frames can produce same token via token-blank-token",
+      "log_prob": 0.0,
+      "is_finite": true,
+      "passed": true
+    },
+    "test4_enumeration_crosscheck": {
+      "description": "Cross-check with manual enumeration for target without consecutive repeats",
+      "manual_log_prob": -0.30287417850495874,
+      "ctc_log_prob": -0.3028741478919983,
+      "difference": 3.0612960444376114e-08,
+      "passed": true
+    },
+    "all_passed": true
+  },
+  "samples": [
+    {
+      "sample_id": 26,
+      "recording": "2016年07月N2听力",
+      "human_note": "1768.310-1768.770 contains complete digit pronunciation",
+      "left": {
+        "position": 200,
+        "text": "2",
+        "time_range_stage_01": [
+          1768.31,
+          1768.71
+        ],
+        "time_range_stage_04": [
+          1768.626,
+          1768.647
+        ]
+      },
+      "right": {
+        "position": 201,
+        "text": "2 用事が終わったらまた来れば",
+        "time_range_stage_01": [
+          1768.71,
+          1771.5
+        ],
+        "time_range_stage_04": [
+          1768.71,
+          1771.4
+        ]
+      },
+      "audio_window": {
+        "start_seconds": 1768.31,
+        "end_seconds": 1771.5,
+        "duration_seconds": 3.1900000000000546,
+        "sample_start": 28292960,
+        "sample_end_exclusive": 28344000,
+        "samples": 51040
+      },
+      "duplicate_prefix": "2",
+      "hypotheses": {
+        "H1_delete_duplicate": {
+          "text": "用事が終わったらまた来れば",
+          "token_ids": [
+            1433,
+            207,
+            28,
+            1637,
+            92,
+            50,
+            47,
+            87,
+            76,
+            47,
+            1120,
+            90,
+            63
+          ],
+          "token_count": 13,
+          "log_probability": -38.14178466796875
+        },
+        "H2_keep_duplicate": {
+          "text": "2 用事が終わったらまた来れば",
+          "token_ids": [
+            8,
+            1433,
+            207,
+            28,
+            1637,
+            92,
+            50,
+            47,
+            87,
+            76,
+            47,
+            1120,
+            90,
+            63
+          ],
+          "token_count": 14,
+          "log_probability": -41.65504837036133
+        }
+      },
+      "winner": "H1",
+      "margin": 3.513263702392578,
+      "emission_shape": [
+        159,
+        2341
+      ]
+    },
+    {
+      "sample_id": 103,
+      "recording": "2016年07月N2听力",
+      "human_note": "Left has complete pronunciation, right duplicate has no pronunciation",
+      "left": {
+        "position": 36,
+        "text": "ありがとうございます",
+        "time_range_stage_01": [
+          247.47,
+          247.83
+        ],
+        "time_range_stage_04": [
+          247.47,
+          247.83
+        ]
+      },
+      "right": {
+        "position": 37,
+        "text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+        "time_range_stage_01": [
+          247.83,
+          260.03
+        ],
+        "time_range_stage_04": [
+          247.89,
+          259.91
+        ]
+      },
+      "audio_window": {
+        "start_seconds": 247.47,
+        "end_seconds": 260.03,
+        "duration_seconds": 12.559999999999974,
+        "sample_start": 3959520,
+        "sample_end_exclusive": 4160479,
+        "samples": 200959
+      },
+      "duplicate_prefix": "ございます",
+      "hypotheses": {
+        "H1_delete_duplicate": {
+          "text": "早速やってみます 女の先生はこの後まず何をしますか",
+          "token_ids": [
+            1058,
+            2058,
+            82,
+            50,
+            53,
+            77,
+            76,
+            41,
+            607,
+            61,
+            316,
+            1430,
+            62,
+            35,
+            61,
+            821,
+            76,
+            42,
+            252,
+            93,
+            39,
+            76,
+            41,
+            27
+          ],
+          "token_count": 24,
+          "log_probability": -128.7916259765625
+        },
+        "H2_keep_duplicate": {
+          "text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+          "token_ids": [
+            36,
+            38,
+            23,
+            76,
+            41,
+            1058,
+            2058,
+            82,
+            50,
+            53,
+            77,
+            76,
+            41,
+            607,
+            61,
+            316,
+            1430,
+            62,
+            35,
+            61,
+            821,
+            76,
+            42,
+            252,
+            93,
+            39,
+            76,
+            41,
+            27
+          ],
+          "token_count": 29,
+          "log_probability": -52.45514678955078
+        }
+      },
+      "winner": "H2",
+      "margin": 76.33647918701172,
+      "emission_shape": [
+        627,
+        2341
+      ]
+    }
+  ]
+}

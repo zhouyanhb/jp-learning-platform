@@ -1,0 +1,1279 @@
+{
+ "round": 15,
+ "purpose": "Competitive CTC hypothesis on duplicate pairs to determine which side has real acoustic evidence for target text",
+ "method": {
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+  "approach": "Full-text CTC backtracking with log_softmax emission. Each hypothesis is a complete text string aligned to audio. Higher total_log_prob indicates stronger acoustic evidence.",
+  "score_caveat": "total_log_prob sums per-frame log-prob of non-blank tokens. Shorter texts naturally have fewer frames. Compare mean_log_prob_per_frame for fair comparison across different text lengths.",
+  "blank_handling": "tokens = char_ids only; blank_id passed separately",
+  "emission_kind": "log_softmax"
+ },
+ "source_audio_hashes": {
+  "2016年07月N2听力": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+  "2019年12月N2听力": "e4b312d459d46bcb213b6f8f9c692ddab0f84b60bc6d404ac0a3d5c7ed983c09",
+  "2010年12月N2听力": "e50df8bbcc3e338d0469a93844fb7200394e9ddf6d26eded68b5d0bc346cd9fc"
+ },
+ "samples": [
+  {
+   "sample_id": 101,
+   "recording": "2016年07月N2听力",
+   "source_audio_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+   "left": {
+    "position": 280,
+    "text": "2",
+    "time_range": {
+     "start_seconds": 2349.245,
+     "end_seconds": 2349.266
+    },
+    "stage_04_confidence": 0.0
+   },
+   "right": {
+    "position": 281,
+    "text": "2 店のインテリアを変える",
+    "time_range": {
+     "start_seconds": 2349.33,
+     "end_seconds": 2352.11
+    },
+    "stage_04_confidence": 0.982
+   },
+   "known_error_type": "pending",
+   "experiments": [
+    {
+     "experiment_id": "101_left_target",
+     "description": "CTC on left audio with target='2'",
+     "audio_window": {
+      "start_seconds": 2349.245,
+      "end_seconds": 2349.266,
+      "duration_seconds": 0.021,
+      "n_samples": 336
+     },
+     "hypotheses": [
+      {
+       "text": "2",
+       "backtrack_found": true,
+       "total_log_prob": 0.0,
+       "mean_log_prob_per_frame": null,
+       "frames": 0,
+       "n_tokens": 1,
+       "n_path_steps": 1,
+       "window_duration_seconds": 0.021,
+       "emission_frames": 1,
+       "per_char_spans": [],
+       "label": "target_2",
+       "hypothesis_text": "2"
+      }
+     ]
+    },
+    {
+     "experiment_id": "101_right_target",
+     "description": "CTC on right audio with target='2' (the first char)",
+     "audio_window": {
+      "start_seconds": 2349.33,
+      "end_seconds": 2352.11,
+      "duration_seconds": 2.78,
+      "n_samples": 44480
+     },
+     "hypotheses": [
+      {
+       "text": "2",
+       "backtrack_found": true,
+       "total_log_prob": 0.0,
+       "mean_log_prob_per_frame": null,
+       "frames": 0,
+       "n_tokens": 1,
+       "n_path_steps": 1,
+       "window_duration_seconds": 2.78,
+       "emission_frames": 138,
+       "per_char_spans": [],
+       "label": "target_2",
+       "hypothesis_text": "2"
+      },
+      {
+       "text": "2店のインテリアを変える",
+       "backtrack_found": true,
+       "total_log_prob": -2151.3904514312744,
+       "mean_log_prob_per_frame": -26.89238064289093,
+       "frames": 80,
+       "n_tokens": 12,
+       "n_path_steps": 137,
+       "window_duration_seconds": 2.78,
+       "emission_frames": 138,
+       "per_char_spans": [
+        {
+         "char": "2",
+         "char_id": 8,
+         "frames": 16,
+         "mean_log_prob": -28.329282522201538,
+         "span_start_frame": 57,
+         "span_end_frame": 73
+        },
+        {
+         "char": "店",
+         "char_id": 779,
+         "frames": 11,
+         "mean_log_prob": -25.73488460887562,
+         "span_start_frame": 73,
+         "span_end_frame": 84
+        },
+        {
+         "char": "の",
+         "char_id": 61,
+         "frames": 6,
+         "mean_log_prob": -24.426061312357586,
+         "span_start_frame": 84,
+         "span_end_frame": 90
+        },
+        {
+         "char": "イ",
+         "char_id": 98,
+         "frames": 5,
+         "mean_log_prob": -20.33212203979492,
+         "span_start_frame": 90,
+         "span_end_frame": 95
+        },
+        {
+         "char": "ン",
+         "char_id": 170,
+         "frames": 7,
+         "mean_log_prob": -19.475524357387,
+         "span_start_frame": 95,
+         "span_end_frame": 102
+        },
+        {
+         "char": "テ",
+         "char_id": 129,
+         "frames": 5,
+         "mean_log_prob": -25.225160980224608,
+         "span_start_frame": 102,
+         "span_end_frame": 107
+        },
+        {
+         "char": "リ",
+         "char_id": 165,
+         "frames": 7,
+         "mean_log_prob": -30.830306461879186,
+         "span_start_frame": 107,
+         "span_end_frame": 114
+        },
+        {
+         "char": "ア",
+         "char_id": 96,
+         "frames": 8,
+         "mean_log_prob": -29.241217374801636,
+         "span_start_frame": 114,
+         "span_end_frame": 122
+        },
+        {
+         "char": "を",
+         "char_id": 93,
+         "frames": 8,
+         "mean_log_prob": -28.188530445098877,
+         "span_start_frame": 122,
+         "span_end_frame": 130
+        },
+        {
+         "char": "変",
+         "char_id": 585,
+         "frames": 6,
+         "mean_log_prob": -35.05453109741211,
+         "span_start_frame": 130,
+         "span_end_frame": 136
+        },
+        {
+         "char": "え",
+         "char_id": 25,
+         "frames": 1,
+         "mean_log_prob": -18.789432525634766,
+         "span_start_frame": 136,
+         "span_end_frame": 137
+        }
+       ],
+       "label": "full_right_text",
+       "hypothesis_text": "2店のインテリアを変える"
+      }
+     ]
+    },
+    {
+     "experiment_id": "101_combined_competitive",
+     "description": "Competitive: combined audio with '2' vs '2店のインテリアを変える'",
+     "audio_window": {
+      "start_seconds": 2349.245,
+      "end_seconds": 2352.1099999999997,
+      "duration_seconds": 2.865,
+      "n_samples": 45840
+     },
+     "hypotheses": [
+      {
+       "text": "2",
+       "backtrack_found": true,
+       "total_log_prob": 0.0,
+       "mean_log_prob_per_frame": null,
+       "frames": 0,
+       "n_tokens": 1,
+       "n_path_steps": 1,
+       "window_duration_seconds": 2.865,
+       "emission_frames": 143,
+       "per_char_spans": [],
+       "label": "just_2",
+       "hypothesis_text": "2"
+      },
+      {
+       "text": "2店のインテリアを変える",
+       "backtrack_found": true,
+       "total_log_prob": -2194.562928199768,
+       "mean_log_prob_per_frame": -27.4320366024971,
+       "frames": 80,
+       "n_tokens": 12,
+       "n_path_steps": 142,
+       "window_duration_seconds": 2.865,
+       "emission_frames": 143,
+       "per_char_spans": [
+        {
+         "char": "2",
+         "char_id": 8,
+         "frames": 16,
+         "mean_log_prob": -29.797714352607727,
+         "span_start_frame": 62,
+         "span_end_frame": 78
+        },
+        {
+         "char": "店",
+         "char_id": 779,
+         "frames": 10,
+         "mean_log_prob": -27.194585418701173,
+         "span_start_frame": 78,
+         "span_end_frame": 88
+        },
+        {
+         "char": "の",
+         "char_id": 61,
+         "frames": 6,
+         "mean_log_prob": -24.94203821818034,
+         "span_start_frame": 88,
+         "span_end_frame": 94
+        },
+        {
+         "char": "イ",
+         "char_id": 98,
+         "frames": 6,
+         "mean_log_prob": -20.85886065165202,
+         "span_start_frame": 94,
+         "span_end_frame": 100
+        },
+        {
+         "char": "ン",
+         "char_id": 170,
+         "frames": 6,
+         "mean_log_prob": -18.943033536275227,
+         "span_start_frame": 100,
+         "span_end_frame": 106
+        },
+        {
+         "char": "テ",
+         "char_id": 129,
+         "frames": 5,
+         "mean_log_prob": -25.19923038482666,
+         "span_start_frame": 106,
+         "span_end_frame": 111
+        },
+        {
+         "char": "リ",
+         "char_id": 165,
+         "frames": 7,
+         "mean_log_prob": -29.84866632734026,
+         "span_start_frame": 111,
+         "span_end_frame": 118
+        },
+        {
+         "char": "ア",
+         "char_id": 96,
+         "frames": 8,
+         "mean_log_prob": -29.725982189178467,
+         "span_start_frame": 118,
+         "span_end_frame": 126
+        },
+        {
+         "char": "を",
+         "char_id": 93,
+         "frames": 8,
+         "mean_log_prob": -27.624303340911865,
+         "span_start_frame": 126,
+         "span_end_frame": 134
+        },
+        {
+         "char": "変",
+         "char_id": 585,
+         "frames": 7,
+         "mean_log_prob": -35.04307419913156,
+         "span_start_frame": 134,
+         "span_end_frame": 141
+        },
+        {
+         "char": "え",
+         "char_id": 25,
+         "frames": 1,
+         "mean_log_prob": -18.349430084228516,
+         "span_start_frame": 141,
+         "span_end_frame": 142
+        }
+       ],
+       "label": "2店のインテリアを変える",
+       "hypothesis_text": "2店のインテリアを変える"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sample_id": 102,
+   "recording": "2019年12月N2听力",
+   "source_audio_sha256": "e4b312d459d46bcb213b6f8f9c692ddab0f84b60bc6d404ac0a3d5c7ed983c09",
+   "left": {
+    "position": 278,
+    "text": "1",
+    "time_range": {
+     "start_seconds": 1733.851,
+     "end_seconds": 1733.872
+    },
+    "stage_04_confidence": 0.0
+   },
+   "right": {
+    "position": 279,
+    "text": "1 留学の後もずっと?すごいね",
+    "time_range": {
+     "start_seconds": 1734.04,
+     "end_seconds": 1737.539
+    },
+    "stage_04_confidence": 0.983
+   },
+   "known_error_type": "pending",
+   "experiments": [
+    {
+     "experiment_id": "102_left_target",
+     "description": "CTC on left audio with target='1'",
+     "audio_window": {
+      "start_seconds": 1733.851,
+      "end_seconds": 1733.872,
+      "duration_seconds": 0.021,
+      "n_samples": 336
+     },
+     "hypotheses": [
+      {
+       "text": "1",
+       "backtrack_found": true,
+       "total_log_prob": 0.0,
+       "mean_log_prob_per_frame": null,
+       "frames": 0,
+       "n_tokens": 1,
+       "n_path_steps": 1,
+       "window_duration_seconds": 0.021,
+       "emission_frames": 1,
+       "per_char_spans": [],
+       "label": "target_1",
+       "hypothesis_text": "1"
+      }
+     ]
+    },
+    {
+     "experiment_id": "102_right_target",
+     "description": "CTC on right audio with target='1'",
+     "audio_window": {
+      "start_seconds": 1734.04,
+      "end_seconds": 1737.539,
+      "duration_seconds": 3.499,
+      "n_samples": 55984
+     },
+     "hypotheses": [
+      {
+       "text": "1",
+       "backtrack_found": true,
+       "total_log_prob": 0.0,
+       "mean_log_prob_per_frame": null,
+       "frames": 0,
+       "n_tokens": 1,
+       "n_path_steps": 1,
+       "window_duration_seconds": 3.499,
+       "emission_frames": 174,
+       "per_char_spans": [],
+       "label": "target_1",
+       "hypothesis_text": "1"
+      },
+      {
+       "text": "1留学の後もずっと?すごいね",
+       "error": "char '?' not in dictionary",
+       "label": "full_right_text",
+       "hypothesis_text": "1留学の後もずっと?すごいね"
+      }
+     ]
+    },
+    {
+     "experiment_id": "102_combined_competitive",
+     "description": "Competitive: combined audio with '1' vs full right text",
+     "audio_window": {
+      "start_seconds": 1733.851,
+      "end_seconds": 1737.5390000000002,
+      "duration_seconds": 3.688,
+      "n_samples": 59008
+     },
+     "hypotheses": [
+      {
+       "text": "1",
+       "backtrack_found": true,
+       "total_log_prob": 0.0,
+       "mean_log_prob_per_frame": null,
+       "frames": 0,
+       "n_tokens": 1,
+       "n_path_steps": 1,
+       "window_duration_seconds": 3.688,
+       "emission_frames": 184,
+       "per_char_spans": [],
+       "label": "just_1",
+       "hypothesis_text": "1"
+      },
+      {
+       "text": "1留学の後もずっとすごいね",
+       "backtrack_found": true,
+       "total_log_prob": -3138.8130140304565,
+       "mean_log_prob_per_frame": -27.0587328795729,
+       "frames": 116,
+       "n_tokens": 13,
+       "n_path_steps": 184,
+       "window_duration_seconds": 3.688,
+       "emission_frames": 184,
+       "per_char_spans": [
+        {
+         "char": "1",
+         "char_id": 7,
+         "frames": 10,
+         "mean_log_prob": -31.84848051071167,
+         "span_start_frame": 68,
+         "span_end_frame": 78
+        },
+        {
+         "char": "留",
+         "char_id": 1444,
+         "frames": 13,
+         "mean_log_prob": -31.551183480482834,
+         "span_start_frame": 78,
+         "span_end_frame": 91
+        },
+        {
+         "char": "学",
+         "char_id": 646,
+         "frames": 10,
+         "mean_log_prob": -28.214831161499024,
+         "span_start_frame": 91,
+         "span_end_frame": 101
+        },
+        {
+         "char": "の",
+         "char_id": 61,
+         "frames": 7,
+         "mean_log_prob": -22.501665115356445,
+         "span_start_frame": 101,
+         "span_end_frame": 108
+        },
+        {
+         "char": "後",
+         "char_id": 821,
+         "frames": 7,
+         "mean_log_prob": -27.268736703055247,
+         "span_start_frame": 108,
+         "span_end_frame": 115
+        },
+        {
+         "char": "も",
+         "char_id": 80,
+         "frames": 10,
+         "mean_log_prob": -28.09305648803711,
+         "span_start_frame": 115,
+         "span_end_frame": 125
+        },
+        {
+         "char": "ず",
+         "char_id": 42,
+         "frames": 2,
+         "mean_log_prob": -24.164912223815918,
+         "span_start_frame": 125,
+         "span_end_frame": 127
+        },
+        {
+         "char": "っ",
+         "char_id": 50,
+         "frames": 36,
+         "mean_log_prob": -24.27050468656752,
+         "span_start_frame": 127,
+         "span_end_frame": 163
+        },
+        {
+         "char": "と",
+         "char_id": 55,
+         "frames": 7,
+         "mean_log_prob": -28.802085331508092,
+         "span_start_frame": 163,
+         "span_end_frame": 170
+        },
+        {
+         "char": "す",
+         "char_id": 41,
+         "frames": 8,
+         "mean_log_prob": -31.80539298057556,
+         "span_start_frame": 170,
+         "span_end_frame": 178
+        },
+        {
+         "char": "ご",
+         "char_id": 36,
+         "frames": 5,
+         "mean_log_prob": -22.035760498046876,
+         "span_start_frame": 178,
+         "span_end_frame": 183
+        },
+        {
+         "char": "い",
+         "char_id": 23,
+         "frames": 1,
+         "mean_log_prob": -10.386597633361816,
+         "span_start_frame": 183,
+         "span_end_frame": 184
+        }
+       ],
+       "label": "1留学の後もずっとすごいね",
+       "hypothesis_text": "1留学の後もずっとすごいね"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sample_id": 103,
+   "recording": "2016年07月N2听力",
+   "source_audio_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+   "left": {
+    "position": 36,
+    "text": "ありがとうございます",
+    "time_range": {
+     "start_seconds": 247.47,
+     "end_seconds": 247.83
+    },
+    "stage_04_confidence": 0.061
+   },
+   "right": {
+    "position": 37,
+    "text": "ございます早速やってみます 女の先生はこの後まず何をしますか",
+    "time_range": {
+     "start_seconds": 247.89,
+     "end_seconds": 259.91
+    },
+    "stage_04_confidence": 1.0
+   },
+   "known_error_type": "type_2_complete_left_no_right_pronunciation",
+   "experiments": [
+    {
+     "experiment_id": "103_left_arigatou",
+     "description": "CTC on left audio with 'ありがとうございます'",
+     "audio_window": {
+      "start_seconds": 247.47,
+      "end_seconds": 247.83,
+      "duration_seconds": 0.36,
+      "n_samples": 5760
+     },
+     "hypotheses": [
+      {
+       "text": "ありがとうございます",
+       "backtrack_found": true,
+       "total_log_prob": -265.50185203552246,
+       "mean_log_prob_per_frame": -16.593865752220154,
+       "frames": 16,
+       "n_tokens": 10,
+       "n_path_steps": 17,
+       "window_duration_seconds": 0.36,
+       "emission_frames": 17,
+       "per_char_spans": [
+        {
+         "char": "あ",
+         "char_id": 22,
+         "frames": 5,
+         "mean_log_prob": -14.9023588180542,
+         "span_start_frame": 1,
+         "span_end_frame": 6
+        },
+        {
+         "char": "り",
+         "char_id": 88,
+         "frames": 4,
+         "mean_log_prob": -19.196181774139404,
+         "span_start_frame": 6,
+         "span_end_frame": 10
+        },
+        {
+         "char": "が",
+         "char_id": 28,
+         "frames": 1,
+         "mean_log_prob": -15.0498685836792,
+         "span_start_frame": 10,
+         "span_end_frame": 11
+        },
+        {
+         "char": "と",
+         "char_id": 55,
+         "frames": 1,
+         "mean_log_prob": -16.179237365722656,
+         "span_start_frame": 11,
+         "span_end_frame": 12
+        },
+        {
+         "char": "う",
+         "char_id": 24,
+         "frames": 1,
+         "mean_log_prob": -14.639554977416992,
+         "span_start_frame": 12,
+         "span_end_frame": 13
+        },
+        {
+         "char": "ご",
+         "char_id": 36,
+         "frames": 1,
+         "mean_log_prob": -17.344091415405273,
+         "span_start_frame": 13,
+         "span_end_frame": 14
+        },
+        {
+         "char": "ざ",
+         "char_id": 38,
+         "frames": 1,
+         "mean_log_prob": -20.328718185424805,
+         "span_start_frame": 14,
+         "span_end_frame": 15
+        },
+        {
+         "char": "い",
+         "char_id": 23,
+         "frames": 1,
+         "mean_log_prob": -14.375186920166016,
+         "span_start_frame": 15,
+         "span_end_frame": 16
+        },
+        {
+         "char": "ま",
+         "char_id": 76,
+         "frames": 1,
+         "mean_log_prob": -16.288673400878906,
+         "span_start_frame": 16,
+         "span_end_frame": 17
+        }
+       ],
+       "label": "full_left",
+       "hypothesis_text": "ありがとうございます"
+      },
+      {
+       "text": "ございます",
+       "backtrack_found": true,
+       "total_log_prob": -216.5537815093994,
+       "mean_log_prob_per_frame": -16.657983193030724,
+       "frames": 13,
+       "n_tokens": 5,
+       "n_path_steps": 14,
+       "window_duration_seconds": 0.36,
+       "emission_frames": 17,
+       "per_char_spans": [
+        {
+         "char": "ご",
+         "char_id": 36,
+         "frames": 3,
+         "mean_log_prob": -22.414971987406414,
+         "span_start_frame": 1,
+         "span_end_frame": 4
+        },
+        {
+         "char": "ざ",
+         "char_id": 38,
+         "frames": 2,
+         "mean_log_prob": -18.875269889831543,
+         "span_start_frame": 4,
+         "span_end_frame": 6
+        },
+        {
+         "char": "い",
+         "char_id": 23,
+         "frames": 7,
+         "mean_log_prob": -14.318028586251396,
+         "span_start_frame": 6,
+         "span_end_frame": 13
+        },
+        {
+         "char": "ま",
+         "char_id": 76,
+         "frames": 1,
+         "mean_log_prob": -11.332125663757324,
+         "span_start_frame": 13,
+         "span_end_frame": 14
+        }
+       ],
+       "label": "gozaimasu_only",
+       "hypothesis_text": "ございます"
+      }
+     ]
+    },
+    {
+     "experiment_id": "103_right_gozaimasu",
+     "description": "CTC on right audio with 'ございます' (the overlap text)",
+     "audio_window": {
+      "start_seconds": 247.89,
+      "end_seconds": 259.90999999999997,
+      "duration_seconds": 12.02,
+      "n_samples": 192320
+     },
+     "hypotheses": [
+      {
+       "text": "ございます",
+       "backtrack_found": true,
+       "total_log_prob": -445.8828411102295,
+       "mean_log_prob_per_frame": -27.867677569389343,
+       "frames": 16,
+       "n_tokens": 5,
+       "n_path_steps": 22,
+       "window_duration_seconds": 12.02,
+       "emission_frames": 600,
+       "per_char_spans": [
+        {
+         "char": "ご",
+         "char_id": 36,
+         "frames": 5,
+         "mean_log_prob": -26.782655334472658,
+         "span_start_frame": 6,
+         "span_end_frame": 11
+        },
+        {
+         "char": "ざ",
+         "char_id": 38,
+         "frames": 4,
+         "mean_log_prob": -32.867159843444824,
+         "span_start_frame": 11,
+         "span_end_frame": 15
+        },
+        {
+         "char": "い",
+         "char_id": 23,
+         "frames": 6,
+         "mean_log_prob": -27.057806968688965,
+         "span_start_frame": 15,
+         "span_end_frame": 21
+        },
+        {
+         "char": "ま",
+         "char_id": 76,
+         "frames": 1,
+         "mean_log_prob": -18.154083251953125,
+         "span_start_frame": 21,
+         "span_end_frame": 22
+        }
+       ],
+       "label": "gozaimasu",
+       "hypothesis_text": "ございます"
+      }
+     ]
+    },
+    {
+     "experiment_id": "103_right_start_competitive",
+     "description": "Competitive on first 1s of right audio: 'ございます' vs '早速やってみます'",
+     "audio_window": {
+      "start_seconds": 247.89,
+      "end_seconds": 248.89,
+      "duration_seconds": 1.0,
+      "n_samples": 16000
+     },
+     "hypotheses": [
+      {
+       "text": "ございます",
+       "backtrack_found": true,
+       "total_log_prob": -426.8376750946045,
+       "mean_log_prob_per_frame": -28.455845006306966,
+       "frames": 15,
+       "n_tokens": 5,
+       "n_path_steps": 21,
+       "window_duration_seconds": 1.0,
+       "emission_frames": 49,
+       "per_char_spans": [
+        {
+         "char": "ご",
+         "char_id": 36,
+         "frames": 5,
+         "mean_log_prob": -27.0746150970459,
+         "span_start_frame": 6,
+         "span_end_frame": 11
+        },
+        {
+         "char": "ざ",
+         "char_id": 38,
+         "frames": 4,
+         "mean_log_prob": -35.39322805404663,
+         "span_start_frame": 11,
+         "span_end_frame": 15
+        },
+        {
+         "char": "い",
+         "char_id": 23,
+         "frames": 5,
+         "mean_log_prob": -26.079191970825196,
+         "span_start_frame": 15,
+         "span_end_frame": 20
+        },
+        {
+         "char": "ま",
+         "char_id": 76,
+         "frames": 1,
+         "mean_log_prob": -19.4957275390625,
+         "span_start_frame": 20,
+         "span_end_frame": 21
+        }
+       ],
+       "label": "gozaimasu",
+       "hypothesis_text": "ございます"
+      },
+      {
+       "text": "早速やってみます",
+       "backtrack_found": true,
+       "total_log_prob": -473.59754371643066,
+       "mean_log_prob_per_frame": -29.599846482276917,
+       "frames": 16,
+       "n_tokens": 8,
+       "n_path_steps": 21,
+       "window_duration_seconds": 1.0,
+       "emission_frames": 49,
+       "per_char_spans": [
+        {
+         "char": "早",
+         "char_id": 1058,
+         "frames": 1,
+         "mean_log_prob": -30.176984786987305,
+         "span_start_frame": 5,
+         "span_end_frame": 6
+        },
+        {
+         "char": "速",
+         "char_id": 2058,
+         "frames": 4,
+         "mean_log_prob": -36.118484020233154,
+         "span_start_frame": 6,
+         "span_end_frame": 10
+        },
+        {
+         "char": "や",
+         "char_id": 82,
+         "frames": 1,
+         "mean_log_prob": -20.10222816467285,
+         "span_start_frame": 10,
+         "span_end_frame": 11
+        },
+        {
+         "char": "っ",
+         "char_id": 50,
+         "frames": 3,
+         "mean_log_prob": -26.390005111694336,
+         "span_start_frame": 11,
+         "span_end_frame": 14
+        },
+        {
+         "char": "て",
+         "char_id": 53,
+         "frames": 1,
+         "mean_log_prob": -26.254335403442383,
+         "span_start_frame": 14,
+         "span_end_frame": 15
+        },
+        {
+         "char": "み",
+         "char_id": 77,
+         "frames": 5,
+         "mean_log_prob": -30.78486328125,
+         "span_start_frame": 15,
+         "span_end_frame": 20
+        },
+        {
+         "char": "ま",
+         "char_id": 76,
+         "frames": 1,
+         "mean_log_prob": -19.4957275390625,
+         "span_start_frame": 20,
+         "span_end_frame": 21
+        }
+       ],
+       "label": "hayasuba_yattemimasu",
+       "hypothesis_text": "早速やってみます"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sample_id": 104,
+   "recording": "2010年12月N2听力",
+   "source_audio_sha256": "e50df8bbcc3e338d0469a93844fb7200394e9ddf6d26eded68b5d0bc346cd9fc",
+   "left": {
+    "position": 452,
+    "text": "ちょっと人が多そうだね",
+    "time_range": {
+     "start_seconds": 2599.371,
+     "end_seconds": 2600.928
+    },
+    "stage_04_confidence": 0.557
+   },
+   "right": {
+    "position": 453,
+    "text": "そうだね",
+    "time_range": {
+     "start_seconds": 2601.436,
+     "end_seconds": 2602.087
+    },
+    "stage_04_confidence": 0.95
+   },
+   "known_error_type": "pending",
+   "experiments": [
+    {
+     "experiment_id": "104_left_soudane",
+     "description": "CTC on left audio ending with 'そうだね'",
+     "audio_window": {
+      "start_seconds": 2599.371,
+      "end_seconds": 2600.928,
+      "duration_seconds": 1.557,
+      "n_samples": 24912
+     },
+     "hypotheses": [
+      {
+       "text": "ちょっと人が多そうだね",
+       "backtrack_found": true,
+       "total_log_prob": -1204.7984157651663,
+       "mean_log_prob_per_frame": -16.28105967250225,
+       "frames": 74,
+       "n_tokens": 11,
+       "n_path_steps": 75,
+       "window_duration_seconds": 1.557,
+       "emission_frames": 77,
+       "per_char_spans": [
+        {
+         "char": "ち",
+         "char_id": 49,
+         "frames": 8,
+         "mean_log_prob": -17.56007021665573,
+         "span_start_frame": 1,
+         "span_end_frame": 9
+        },
+        {
+         "char": "ょ",
+         "char_id": 85,
+         "frames": 1,
+         "mean_log_prob": -16.31545639038086,
+         "span_start_frame": 9,
+         "span_end_frame": 10
+        },
+        {
+         "char": "っ",
+         "char_id": 50,
+         "frames": 22,
+         "mean_log_prob": -16.362769435075197,
+         "span_start_frame": 10,
+         "span_end_frame": 32
+        },
+        {
+         "char": "と",
+         "char_id": 55,
+         "frames": 11,
+         "mean_log_prob": -19.20176636088978,
+         "span_start_frame": 32,
+         "span_end_frame": 43
+        },
+        {
+         "char": "人",
+         "char_id": 218,
+         "frames": 9,
+         "mean_log_prob": -14.759455151028103,
+         "span_start_frame": 43,
+         "span_end_frame": 52
+        },
+        {
+         "char": "が",
+         "char_id": 28,
+         "frames": 8,
+         "mean_log_prob": -14.728926301002502,
+         "span_start_frame": 52,
+         "span_end_frame": 60
+        },
+        {
+         "char": "多",
+         "char_id": 589,
+         "frames": 5,
+         "mean_log_prob": -20.3315149307251,
+         "span_start_frame": 60,
+         "span_end_frame": 65
+        },
+        {
+         "char": "そ",
+         "char_id": 45,
+         "frames": 4,
+         "mean_log_prob": -11.119856595993042,
+         "span_start_frame": 65,
+         "span_end_frame": 69
+        },
+        {
+         "char": "う",
+         "char_id": 24,
+         "frames": 5,
+         "mean_log_prob": -13.91752643585205,
+         "span_start_frame": 69,
+         "span_end_frame": 74
+        },
+        {
+         "char": "だ",
+         "char_id": 48,
+         "frames": 1,
+         "mean_log_prob": -10.410900115966797,
+         "span_start_frame": 74,
+         "span_end_frame": 75
+        }
+       ],
+       "label": "full_left",
+       "hypothesis_text": "ちょっと人が多そうだね"
+      },
+      {
+       "text": "そうだね",
+       "backtrack_found": true,
+       "total_log_prob": -78.36614847183228,
+       "mean_log_prob_per_frame": -13.06102474530538,
+       "frames": 6,
+       "n_tokens": 4,
+       "n_path_steps": 7,
+       "window_duration_seconds": 1.557,
+       "emission_frames": 77,
+       "per_char_spans": [
+        {
+         "char": "そ",
+         "char_id": 45,
+         "frames": 1,
+         "mean_log_prob": -3.646960735321045,
+         "span_start_frame": 1,
+         "span_end_frame": 2
+        },
+        {
+         "char": "う",
+         "char_id": 24,
+         "frames": 4,
+         "mean_log_prob": -12.006824731826782,
+         "span_start_frame": 2,
+         "span_end_frame": 6
+        },
+        {
+         "char": "だ",
+         "char_id": 48,
+         "frames": 1,
+         "mean_log_prob": -26.6918888092041,
+         "span_start_frame": 6,
+         "span_end_frame": 7
+        }
+       ],
+       "label": "soudane_only",
+       "hypothesis_text": "そうだね"
+      }
+     ]
+    },
+    {
+     "experiment_id": "104_right_soudane",
+     "description": "CTC on right audio with 'そうだね'",
+     "audio_window": {
+      "start_seconds": 2601.436,
+      "end_seconds": 2602.087,
+      "duration_seconds": 0.651,
+      "n_samples": 10416
+     },
+     "hypotheses": [
+      {
+       "text": "そうだね",
+       "backtrack_found": true,
+       "total_log_prob": -336.4393620491028,
+       "mean_log_prob_per_frame": -16.821968102455138,
+       "frames": 20,
+       "n_tokens": 4,
+       "n_path_steps": 31,
+       "window_duration_seconds": 0.651,
+       "emission_frames": 32,
+       "per_char_spans": [
+        {
+         "char": "そ",
+         "char_id": 45,
+         "frames": 13,
+         "mean_log_prob": -19.653044627262997,
+         "span_start_frame": 11,
+         "span_end_frame": 24
+        },
+        {
+         "char": "う",
+         "char_id": 24,
+         "frames": 6,
+         "mean_log_prob": -12.0312127272288,
+         "span_start_frame": 24,
+         "span_end_frame": 30
+        },
+        {
+         "char": "だ",
+         "char_id": 48,
+         "frames": 1,
+         "mean_log_prob": -8.762505531311035,
+         "span_start_frame": 30,
+         "span_end_frame": 31
+        }
+       ],
+       "label": "soudane",
+       "hypothesis_text": "そうだね"
+      }
+     ]
+    },
+    {
+     "experiment_id": "104_combined_competitive",
+     "description": "Competitive: combined audio with 'そうだね' vs 'ちょっと人が多そうだね'",
+     "audio_window": {
+      "start_seconds": 2599.371,
+      "end_seconds": 2602.087,
+      "duration_seconds": 2.716,
+      "n_samples": 43456
+     },
+     "hypotheses": [
+      {
+       "text": "そうだね",
+       "backtrack_found": true,
+       "total_log_prob": -212.57963943481445,
+       "mean_log_prob_per_frame": -17.714969952901203,
+       "frames": 12,
+       "n_tokens": 4,
+       "n_path_steps": 17,
+       "window_duration_seconds": 2.716,
+       "emission_frames": 135,
+       "per_char_spans": [
+        {
+         "char": "そ",
+         "char_id": 45,
+         "frames": 4,
+         "mean_log_prob": -21.890438556671143,
+         "span_start_frame": 5,
+         "span_end_frame": 9
+        },
+        {
+         "char": "う",
+         "char_id": 24,
+         "frames": 7,
+         "mean_log_prob": -15.012879507882255,
+         "span_start_frame": 9,
+         "span_end_frame": 16
+        },
+        {
+         "char": "だ",
+         "char_id": 48,
+         "frames": 1,
+         "mean_log_prob": -19.9277286529541,
+         "span_start_frame": 16,
+         "span_end_frame": 17
+        }
+       ],
+       "label": "soudane",
+       "hypothesis_text": "そうだね"
+      },
+      {
+       "text": "ちょっと人が多そうだね",
+       "backtrack_found": true,
+       "total_log_prob": -1309.1615199395455,
+       "mean_log_prob_per_frame": -17.225809472888756,
+       "frames": 76,
+       "n_tokens": 11,
+       "n_path_steps": 77,
+       "window_duration_seconds": 2.716,
+       "emission_frames": 135,
+       "per_char_spans": [
+        {
+         "char": "ち",
+         "char_id": 49,
+         "frames": 8,
+         "mean_log_prob": -19.161313630640507,
+         "span_start_frame": 1,
+         "span_end_frame": 9
+        },
+        {
+         "char": "ょ",
+         "char_id": 85,
+         "frames": 1,
+         "mean_log_prob": -18.40125846862793,
+         "span_start_frame": 9,
+         "span_end_frame": 10
+        },
+        {
+         "char": "っ",
+         "char_id": 50,
+         "frames": 22,
+         "mean_log_prob": -15.885987547078086,
+         "span_start_frame": 10,
+         "span_end_frame": 32
+        },
+        {
+         "char": "と",
+         "char_id": 55,
+         "frames": 11,
+         "mean_log_prob": -17.946968252008613,
+         "span_start_frame": 32,
+         "span_end_frame": 43
+        },
+        {
+         "char": "人",
+         "char_id": 218,
+         "frames": 10,
+         "mean_log_prob": -15.706591987609864,
+         "span_start_frame": 43,
+         "span_end_frame": 53
+        },
+        {
+         "char": "が",
+         "char_id": 28,
+         "frames": 7,
+         "mean_log_prob": -14.649312700544085,
+         "span_start_frame": 53,
+         "span_end_frame": 60
+        },
+        {
+         "char": "多",
+         "char_id": 589,
+         "frames": 5,
+         "mean_log_prob": -23.63617858886719,
+         "span_start_frame": 60,
+         "span_end_frame": 65
+        },
+        {
+         "char": "そ",
+         "char_id": 45,
+         "frames": 4,
+         "mean_log_prob": -14.573414087295532,
+         "span_start_frame": 65,
+         "span_end_frame": 69
+        },
+        {
+         "char": "う",
+         "char_id": 24,
+         "frames": 7,
+         "mean_log_prob": -18.9597898210798,
+         "span_start_frame": 69,
+         "span_end_frame": 76
+        },
+        {
+         "char": "だ",
+         "char_id": 48,
+         "frames": 1,
+         "mean_log_prob": -21.75718879699707,
+         "span_start_frame": 76,
+         "span_end_frame": 77
+        }
+       ],
+       "label": "chotto_hito_ga_ousoudane",
+       "hypothesis_text": "ちょっと人が多そうだね"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

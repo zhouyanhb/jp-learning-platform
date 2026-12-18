@@ -1,0 +1,139 @@
+=== Round 29E Integration Validation ===
+[FROZEN] Loaded Round 29D Fix-2 Sample 103 Replay Validation
+[DECODE] Decoding frozen MP3 source...
+[DECODE] Decoded 40672536 samples
+[FROZEN WINDOW] Verified: 76dcfe6ca902a9f20016387b437e72440137661b385bdc345c0f8c7f5baa4267
+[TEMP WAV] Built: sample103_diag_window_16bit.wav (58924 bytes)
+[READER] Real PcmWindow: 0..29440, 29440 samples
+[READER] int16 roundtrip SHA: f80a6ca035d7941def5885231968419017d2ad680fdf09fe516c81fcacf3558d (differs from frozen f32 by quantization)
+[MODEL] Loading WhisperX aligner...
+/Users/vicky/.pyenv/versions/3.12.0/lib/python3.12/site-packages/transformers/configuration_utils.py:335: UserWarning: Passing `gradient_checkpointing` to a config initialization is deprecated and will be removed in v5 Transformers. Using `model.gradient_checkpointing_enable()` instead, or if you are using the `Trainer` API, pass `gradient_checkpointing=True` in your `TrainingArguments`.
+  warnings.warn(
+[MODEL] Loaded: wav2vec2, vocab=2341
+[OBSERVER] Created: /Users/vicky/code/language/jp-learning-platform/reports/round29e
+[CTC] Extracting state...
+[CTC] State: blank_id=0, dict_size=2341
+[EMISSION] Measuring real model output shape for full window...
+[EMISSION] Shape: torch.Size([1, 91, 2341])
+[ANCHORS] Extracting real CTC anchors...
+[ANCHORS] Extracted 10 anchors
+  あ (frame 19, sample 6080)
+  り (frame 26, sample 8320)
+  が (frame 31, sample 9920)
+  と (frame 38, sample 12160)
+  う (frame 42, sample 13440)
+  ご (frame 45, sample 14400)
+  ざ (frame 52, sample 16640)
+  い (frame 57, sample 18240)
+  ま (frame 61, sample 19520)
+  す (frame 66, sample 21120)
+[FROZEN ANCHORS] 10 anchors in frozen evidence
+  あ (frame 19, global_sample 3957667)
+  り (frame 26, global_sample 3959931)
+  が (frame 31, global_sample 3961549)
+  と (frame 38, global_sample 3963814)
+  う (frame 42, global_sample 3965108)
+  ご (frame 45, global_sample 3966078)
+  ざ (frame 52, global_sample 3968343)
+  い (frame 56, global_sample 3969637)
+  ま (frame 61, global_sample 3971255)
+  す (frame 66, global_sample 3972872)
+[CANDIDATES] Building candidate_result with 4 candidates
+  candidate_000: [3957440, 3973440)
+  candidate_001: [3957440, 3973920)
+  candidate_002: [3957440, 3974400)
+  candidate_003: [3957440, 3980000)
+[RANK] Running real _rank()...
+[RANK RESULT] ranking_status=NO_ELIGIBLE
+[RANK RESULT] review_candidate=None
+[RANK RESULT] action=ABSTAIN
+[CANDIDATE DETAILS] 4 candidates with CTC results
+  candidate_000:
+    duration_ms=1000
+    float32_pcm_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    wav_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    ctc_status=MISSING
+    ctc_score=None
+    ctc_error=Candidate outside window bounds
+  candidate_001:
+    duration_ms=1030
+    float32_pcm_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    wav_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    ctc_status=MISSING
+    ctc_score=None
+    ctc_error=Candidate outside window bounds
+  candidate_002:
+    duration_ms=1060
+    float32_pcm_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    wav_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    ctc_status=MISSING
+    ctc_score=None
+    ctc_error=Candidate outside window bounds
+  candidate_003:
+    duration_ms=1410
+    float32_pcm_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    wav_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    ctc_status=MISSING
+    ctc_score=None
+    ctc_error=Candidate outside window bounds
+[FEATURES] 4 boundary feature entries
+  Candidate 0:
+    head_span=[28160, 29440]
+    tail_span=[28160, 29440]
+    head_rms_80=None
+    tail_rms_80=None
+    measurement_complete=False
+  Candidate 1:
+    head_span=[28160, 29440]
+    tail_span=[28160, 29440]
+    head_rms_80=None
+    tail_rms_80=None
+    measurement_complete=False
+  Candidate 2:
+    head_span=[28160, 29440]
+    tail_span=[28160, 29440]
+    head_rms_80=None
+    tail_rms_80=None
+    measurement_complete=False
+  Candidate 3:
+    head_span=[28160, 29440]
+    tail_span=[28160, 29440]
+    head_rms_80=None
+    tail_rms_80=None
+    measurement_complete=False
+[COMPARISON] Comparing with frozen candidates...
+  Candidate 0:
+    ranges_match=True
+    ranked: [3957440, 3973440)
+    frozen: [3957440, 3973440)
+    ranked wav_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (float32 placeholder)
+  Candidate 1:
+    ranges_match=True
+    ranked: [3957440, 3973920)
+    frozen: [3957440, 3973920)
+    ranked wav_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (float32 placeholder)
+  Candidate 2:
+    ranges_match=True
+    ranked: [3957440, 3974400)
+    frozen: [3957440, 3974400)
+    ranked wav_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (float32 placeholder)
+  Candidate 3:
+    ranges_match=True
+    ranked: [3957440, 3980000)
+    frozen: [3957440, 3980000)
+    ranked wav_sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (float32 placeholder)
+[SUPPLEMENTARY] Computing standalone CTC scores (diagnostic only)...
+    Standalone CTC failed: RuntimeError: Calculated padded input size per channel: (0). Kernel size: (10). Kernel size can't be greater than actual input size
+    Standalone CTC failed: RuntimeError: Calculated padded input size per channel: (0). Kernel size: (10). Kernel size can't be greater than actual input size
+    Standalone CTC failed: RuntimeError: Calculated padded input size per channel: (0). Kernel size: (10). Kernel size can't be greater than actual input size
+    Standalone CTC failed: RuntimeError: Calculated padded input size per channel: (0). Kernel size: (10). Kernel size can't be greater than actual input size
+[CROSS-CHECK] Running frozen V2-A ranker directly...
+[CROSS-CHECK] Frozen ranker result: {'review_candidate': None, 'ranking_status': 'NO_ELIGIBLE', 'action': 'ABSTAIN'}
+[FATAL] NameError: name 'expected_frames' is not defined
+Traceback (most recent call last):
+  File "/Users/vicky/code/language/jp-learning-platform/validate_round29e_integration.py", line 385, in <module>
+    main()
+  File "/Users/vicky/code/language/jp-learning-platform/validate_round29e_integration.py", line 319, in main
+    "expected_frames": expected_frames,
+                       ^^^^^^^^^^^^^^^
+NameError: name 'expected_frames' is not defined

@@ -1,0 +1,980 @@
+{
+  "schema": "round34b-existing-veto-replay-v1",
+  "bundle_sha256": "effae22f6dbee8748675ca4b3fd54fbfc1cde1cde9b54230fcf858ebe6be2789",
+  "implementation_sha256": "b3cc53bfaad673774156883578543f5b439e8bd0095e32c7f5e242005ec7c3f3",
+  "focus_evidence": [
+    "contextual_argument_or_question_dependency",
+    "word_fragment_reconstruction"
+  ],
+  "rows": [
+    {
+      "id": "R34B-2023-01",
+      "year": "2023",
+      "edge_seconds": [
+        1024.499,
+        1025.123
+      ],
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "original_sentence_ranges": [
+        [
+          1023.523,
+          1024.499
+        ],
+        [
+          1025.123,
+          1027.674
+        ]
+      ],
+      "original_sentence_texts": [
+        "食事に運動に",
+        "これからも健康第一で頑張りましょう 会"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6240000000000236,
+          "left_end_seconds": 1024.499,
+          "left_segment_position": 131,
+          "left_text": "食事に運動に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 132,
+          "right_start_seconds": 1025.123,
+          "right_text": "これからも健康第一で頑張りましょう",
+          "score": 4,
+          "word_index": 5
+        }
+      ],
+      "eligibility": "EXISTING_DURATION_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2023-02",
+      "year": "2023",
+      "edge_seconds": [
+        1377.1,
+        1378.161
+      ],
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "original_sentence_ranges": [
+        [
+          1367.341,
+          1377.1
+        ],
+        [
+          1378.161,
+          1383.62
+        ]
+      ],
+      "original_sentence_texts": [
+        "体が床から浮きます背骨の骨と骨がつながっているところが少し伸びて1センチくらい背が伸びるんですよ",
+        "わー私も宇宙飛行士になってそういう体験してみたいです"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "word_fragment_reconstruction",
+              "score": 6
+            },
+            {
+              "name": "long_cross_segment_gap",
+              "score": -2
+            }
+          ],
+          "gap_seconds": 1.0610000000001492,
+          "left_end_seconds": 1377.1,
+          "left_segment_position": 148,
+          "left_text": "背骨の骨と骨がつながっているところが少し伸びて1センチくらい背が伸びるんですよ",
+          "reason": "cross_asr_word_fragment_reconstruction",
+          "right_segment_position": 149,
+          "right_start_seconds": 1378.161,
+          "right_text": "わー",
+          "score": 4,
+          "word_index": 38
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "DIFFERENT_SPEAKER_ERRONEOUS_MERGE"
+    },
+    {
+      "id": "R34B-2023-03",
+      "year": "2023",
+      "edge_seconds": [
+        1397.98,
+        1398.14
+      ],
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "original_sentence_ranges": [
+        [
+          1384.44,
+          1397.98
+        ],
+        [
+          1398.14,
+          1408.99
+        ]
+      ],
+      "original_sentence_texts": [
+        "ええぜひなってくださいそれから顔が丸くなるんですよ 地球では重力で下に引っ張られて下半身に行っていた血液などが上半身に",
+        "行きやすくなるので他には足の裏の皮が柔らかくなります これは地面に足をつけて歩かないからですね"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.16000000000008185,
+          "left_end_seconds": 1397.98,
+          "left_segment_position": 150,
+          "left_text": "地球では重力で下に引っ張られて下半身に行っていた血液などが上半身に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 150,
+          "right_start_seconds": 1398.14,
+          "right_text": "行きやすくなるので他には足の裏の皮が柔らかくなります",
+          "score": 5,
+          "word_index": 57
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.16000000000008185,
+          "left_end_seconds": 1397.98,
+          "left_segment_position": 150,
+          "left_text": "地球では重力で下に引っ張られて下半身に行っていた血液などが上半身に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 150,
+          "right_start_seconds": 1398.14,
+          "right_text": "行きやすくなるので",
+          "score": 5,
+          "word_index": 32
+        }
+      ],
+      "eligibility": "GAP_BELOW_EXISTING_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2023-04",
+      "year": "2023",
+      "edge_seconds": [
+        2042.77,
+        2043.333
+      ],
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "original_sentence_ranges": [
+        [
+          2034.551,
+          2042.77
+        ],
+        [
+          2043.333,
+          2045.569
+        ]
+      ],
+      "original_sentence_texts": [
+        "他にはストローとか空き缶とか工作の材料をこちらで事前に切っておいて準備の時間を短縮するという手もありますが",
+        "それでそんなに時間が変わるでしょうか"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5630000000001019,
+          "left_end_seconds": 2042.77,
+          "left_segment_position": 289,
+          "left_text": "他にはストローとか空き缶とか工作の材料をこちらで事前に切っておいて準備の時間を短縮するという手もありますが",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 290,
+          "right_start_seconds": 2043.333,
+          "right_text": "それでそんなに時間が変わるでしょうか",
+          "score": 4,
+          "word_index": 52
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2024-05",
+      "year": "2024",
+      "edge_seconds": [
+        80.6,
+        81.364
+      ],
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "original_sentence_ranges": [
+        [
+          70.53,
+          80.6
+        ],
+        [
+          81.364,
+          84.019
+        ]
+      ],
+      "original_sentence_texts": [
+        "問題1ではまず質問を聞いてください それから話を聞いて問題用紙の1から4の中から",
+        "最も良いものを一つ選んでください"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.76400000000001,
+          "left_end_seconds": 80.6,
+          "left_segment_position": 13,
+          "left_text": "問題1ではまず質問を聞いてください それから話を聞いて問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 14,
+          "right_start_seconds": 81.364,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 38
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.76400000000001,
+          "left_end_seconds": 80.6,
+          "left_segment_position": 13,
+          "left_text": "それから話を聞いて問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 13,
+          "right_start_seconds": 81.364,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 38
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2024-06",
+      "year": "2024",
+      "edge_seconds": [
+        558.76,
+        559.5
+      ],
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "original_sentence_ranges": [
+        [
+          553.841,
+          558.76
+        ],
+        [
+          559.5,
+          564.4
+        ]
+      ],
+      "original_sentence_texts": [
+        "乗って帰ろうとしたら自転車がなくて 置いといた場所の地面に",
+        "駐輪禁止区域のため移動しましたって 紙が貼られてたんだよ"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.7400000000000091,
+          "left_end_seconds": 558.76,
+          "left_segment_position": 100,
+          "left_text": "乗って帰ろうとしたら自転車がなくて 置いといた場所の地面に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 101,
+          "right_start_seconds": 559.5,
+          "right_text": "駐輪禁止区域のため移動しましたって 紙が貼られてたんだよ",
+          "score": 4,
+          "word_index": 27
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.7400000000000091,
+          "left_end_seconds": 558.76,
+          "left_segment_position": 85,
+          "left_text": "乗って帰ろうとしたら自転車がなくて置いといた場所の地面に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 85,
+          "right_start_seconds": 559.5,
+          "right_text": "駐輪禁止区域のため移動しましたって紙が貼られてたんだよ",
+          "score": 4,
+          "word_index": 27
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2024-07",
+      "year": "2024",
+      "edge_seconds": [
+        1337.972,
+        1337.972
+      ],
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "original_sentence_ranges": null,
+      "original_sentence_texts": null,
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "word_fragment_reconstruction",
+              "score": 6
+            },
+            {
+              "name": "incomplete_predicate_chain",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.12200000000007094,
+          "left_end_seconds": 1337.972,
+          "left_segment_position": 184,
+          "left_text": "転職というと経験を積んでそれを生かし",
+          "reason": "cross_asr_word_fragment_reconstruction",
+          "right_segment_position": 184,
+          "right_start_seconds": 1337.972,
+          "right_text": "より給料のいいところに移っていく人もいますけど、どちらかというと現状に不満や不足を感じて居心地のいい場所を求める人が多いように感じます",
+          "score": 11,
+          "word_index": 17
+        }
+      ],
+      "eligibility": "NOT_ORIGINAL_ADJACENT_SENTENCE_EDGE",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2024-08",
+      "year": "2024",
+      "edge_seconds": [
+        2719.64,
+        2720.283
+      ],
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "original_sentence_ranges": [
+        [
+          2716.402,
+          2719.64
+        ],
+        [
+          2720.283,
+          2722.878
+        ]
+      ],
+      "original_sentence_texts": [
+        "それぞれ問題用紙の1から4の中から",
+        "最も良いものを一つ選んでください"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6430000000000291,
+          "left_end_seconds": 2719.64,
+          "left_segment_position": 414,
+          "left_text": "それから2つの質問を聞いてそれぞれ問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 416,
+          "right_start_seconds": 2720.283,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 29
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2025-09",
+      "year": "2025",
+      "edge_seconds": [
+        80.28,
+        81.044
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          70.22,
+          80.28
+        ],
+        [
+          81.044,
+          83.699
+        ]
+      ],
+      "original_sentence_texts": [
+        "問題1ではまず質問を聞いてください それから話を聞いて問題用紙の1から4の中から",
+        "最も良いものを一つ選んでください"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.7639999999999958,
+          "left_end_seconds": 80.28,
+          "left_segment_position": 12,
+          "left_text": "問題1ではまず質問を聞いてください それから話を聞いて問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 13,
+          "right_start_seconds": 81.044,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 38
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.7639999999999958,
+          "left_end_seconds": 80.28,
+          "left_segment_position": 12,
+          "left_text": "それから話を聞いて問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 12,
+          "right_start_seconds": 81.044,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 38
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2025-10",
+      "year": "2025",
+      "edge_seconds": [
+        443.48,
+        444.081
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          435.281,
+          443.48
+        ],
+        [
+          444.081,
+          453.12
+        ]
+      ],
+      "original_sentence_texts": [
+        "参加者へのアンケートの実施並びに回収もありがとうございました これからテントの片付けを行います安全の観点から",
+        "作業の前に作業用手袋をするのを忘れないでください 受付の机と椅子については畳んだテントと一緒にトラックに積み込んでください"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6009999999999991,
+          "left_end_seconds": 443.48,
+          "left_segment_position": 73,
+          "left_text": "参加者へのアンケートの実施並びに回収もありがとうございました これからテントの片付けを行います安全の観点から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 74,
+          "right_start_seconds": 444.081,
+          "right_text": "作業の前に作業用手袋をするのを忘れないでください 受付の机と椅子については畳んだテントと一緒にトラックに積み込んでください",
+          "score": 4,
+          "word_index": 52
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6009999999999991,
+          "left_end_seconds": 443.48,
+          "left_segment_position": 66,
+          "left_text": "安全の観点から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 66,
+          "right_start_seconds": 444.081,
+          "right_text": "作業の前に作業用手袋をするのを忘れないでください受付の机と椅子については畳んだテントと一緒にトラックに積み込んでください",
+          "score": 4,
+          "word_index": 90
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6009999999999991,
+          "left_end_seconds": 443.48,
+          "left_segment_position": 66,
+          "left_text": "安全の観点から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 66,
+          "right_start_seconds": 444.081,
+          "right_text": "作業の前に作業用手袋をするのを忘れないでください",
+          "score": 4,
+          "word_index": 6
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2025-11",
+      "year": "2025",
+      "edge_seconds": [
+        1129.759,
+        1130.282
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1127.263,
+          1129.759
+        ],
+        [
+          1130.282,
+          1133.38
+        ]
+      ],
+      "original_sentence_texts": [
+        "多い方がいいかなと思ってそうしたんですが",
+        "健康のためには少し減らしてみましょうか"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5229999999999109,
+          "left_end_seconds": 1129.759,
+          "left_segment_position": 189,
+          "left_text": "多い方がいいかなと思ってそうしたんですが",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 190,
+          "right_start_seconds": 1130.282,
+          "right_text": "健康のためには少し減らしてみましょうか",
+          "score": 4,
+          "word_index": 19
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "DIFFERENT_SPEAKER_ERRONEOUS_MERGE"
+    },
+    {
+      "id": "R34B-2025-12",
+      "year": "2025",
+      "edge_seconds": [
+        1139.72,
+        1140.287
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1136.022,
+          1139.72
+        ],
+        [
+          1140.287,
+          1141.08
+        ]
+      ],
+      "original_sentence_texts": [
+        "現在販売中のよりサラダの量は増やしてみましたが",
+        "それはどうですか"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5670000000000073,
+          "left_end_seconds": 1139.72,
+          "left_segment_position": 192,
+          "left_text": "現在販売中のよりサラダの量は増やしてみましたが",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 193,
+          "right_start_seconds": 1140.287,
+          "right_text": "それはどうですか",
+          "score": 4,
+          "word_index": 22
+        }
+      ],
+      "eligibility": "EXISTING_DURATION_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2025-13",
+      "year": "2025",
+      "edge_seconds": [
+        1227.659,
+        1228.184
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1224.423,
+          1227.659
+        ],
+        [
+          1228.184,
+          1229.94
+        ]
+      ],
+      "original_sentence_texts": [
+        "ハテナマーククエスチョンマークみたいだったことに",
+        "すっかり心を奪われました"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5249999999998636,
+          "left_end_seconds": 1227.659,
+          "left_segment_position": 199,
+          "left_text": "猫の飼い主を探すイベントで真っ先に目についたのがこの子でした他の子は元気に飛び回って自分をアピールしていましたがこの子はずっと寝ているかあくびをしているかマイペースな猫だなと思いました尻尾の形が先が曲がっていてハテナマーククエスチョンマークみたいだったことに",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 202,
+          "right_start_seconds": 1228.184,
+          "right_text": "すっかり心を奪われました",
+          "score": 4,
+          "word_index": 128
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5249999999998636,
+          "left_end_seconds": 1227.659,
+          "left_segment_position": 176,
+          "left_text": "尻尾の形が先が曲がっていてハテナマーククエスチョンマークみたいだったことに",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 176,
+          "right_start_seconds": 1228.184,
+          "right_text": "すっかり心を奪われました",
+          "score": 4,
+          "word_index": 128
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2025-14",
+      "year": "2025",
+      "edge_seconds": [
+        1543.86,
+        1543.94
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1531.22,
+          1543.86
+        ],
+        [
+          1543.94,
+          1554.54
+        ]
+      ],
+      "original_sentence_texts": [
+        "家具は良し月とともに木の模様が美しくなり色が変化していく面白さがあります 木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と",
+        "言えます何年も経ってその傷に愛着が湧くこともあるんです 10年後20年後思い描きながら家具を選ぶのも楽しいのではないでしょうか"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.08000000000015461,
+          "left_end_seconds": 1543.86,
+          "left_segment_position": 244,
+          "left_text": "家具は良し月とともに木の模様が美しくなり色が変化していく面白さがあります 木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 245,
+          "right_start_seconds": 1543.94,
+          "right_text": "言えます何年も経ってその傷に愛着が湧くこともあるんです",
+          "score": 5,
+          "word_index": 72
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.08000000000015461,
+          "left_end_seconds": 1543.86,
+          "left_segment_position": 212,
+          "left_text": "木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 212,
+          "right_start_seconds": 1543.94,
+          "right_text": "言えます何年も経ってその傷に愛着が湧くこともあるんです",
+          "score": 5,
+          "word_index": 101
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.08000000000015461,
+          "left_end_seconds": 1543.86,
+          "left_segment_position": 212,
+          "left_text": "木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 212,
+          "right_start_seconds": 1543.94,
+          "right_text": "言えます",
+          "score": 5,
+          "word_index": 36
+        }
+      ],
+      "eligibility": "GAP_BELOW_EXISTING_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2025-15",
+      "year": "2025",
+      "edge_seconds": [
+        1609.74,
+        1609.8
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1607.704,
+          1609.74
+        ],
+        [
+          1609.8,
+          1614.42
+        ]
+      ],
+      "original_sentence_texts": [
+        "西山町に古くからあるお菓子屋さんに",
+        "お邪魔しています小さな店内には キャンディーやグミなど昔懐かしい"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.05999999999994543,
+          "left_end_seconds": 1609.74,
+          "left_segment_position": 254,
+          "left_text": "西山町に古くからあるお菓子屋さんに",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 255,
+          "right_start_seconds": 1609.8,
+          "right_text": "お邪魔しています",
+          "score": 5,
+          "word_index": 16
+        }
+      ],
+      "eligibility": "GAP_BELOW_EXISTING_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2025-16",
+      "year": "2025",
+      "edge_seconds": [
+        2437.239,
+        2437.903
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          2434.343,
+          2437.239
+        ],
+        [
+          2437.903,
+          2441.36
+        ]
+      ],
+      "original_sentence_texts": [
+        "あとこれはまた別の案なんですが",
+        "少人数なら活動内容を思い切って変えて"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6639999999997599,
+          "left_end_seconds": 2437.239,
+          "left_segment_position": 346,
+          "left_text": "あとこれはまた別の案なんですが",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 347,
+          "right_start_seconds": 2437.903,
+          "right_text": "少人数なら活動内容を思い切って変えて試合みたいなこともできるんじゃないですか",
+          "score": 4,
+          "word_index": 14
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED"
+    },
+    {
+      "id": "R34B-2025-17",
+      "year": "2025",
+      "edge_seconds": [
+        2590.16,
+        2590.982
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          2585.86,
+          2590.16
+        ],
+        [
+          2590.982,
+          2593.7
+        ]
+      ],
+      "original_sentence_texts": [
+        "最後は東山車で20分ほど上がったところから",
+        "海に沈む夕日を眺めることができます"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.8220000000001164,
+          "left_end_seconds": 2590.16,
+          "left_segment_position": 413,
+          "left_text": "最後は東山車で20分ほど上がったところから",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 414,
+          "right_start_seconds": 2590.982,
+          "right_text": "海に沈む夕日を眺めることができます",
+          "score": 4,
+          "word_index": 20
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED"
+    }
+  ],
+  "automatic_action": "ABSTAIN"
+}

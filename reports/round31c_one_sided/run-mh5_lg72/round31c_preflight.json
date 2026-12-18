@@ -1,0 +1,3200 @@
+{
+  "protocol": {
+    "schema": "round31c-one-sided-v1",
+    "automatic_action": "ABSTAIN",
+    "selection": "All 24 non-control successful Round31B rows; no human labels read. One closest feasible endpoint per direction; original included in same frozen ranking group.",
+    "joint": "Move exactly shared boundary only, keep both outer endpoints; otherwise preserve all other ranges. Reject existing/new overlaps involving changed cues.",
+    "scope": "At most 24 rank calls, 5 ranges per group, 1 model load, 3 PCM reads. At most 24 blind pairs. No threshold search."
+  },
+  "script_sha256": "20b2e44f38b0d9bf23c46ec98b290d8ffd17492bb2223ebcfd0640704b8e3407",
+  "source_evidence_sha256": "fe91af25e5a7df75b3103f046295529960ced9e11f7629d7c4da890fc0a5b0df",
+  "source_preflight_sha256": "65696fe295b225b0d5f03d84b9893b8f1776778f4af482f253af7614d52c3f66",
+  "protected_inputs_sha256": {
+    "/Users/vicky/code/language/jp-learning-platform/reports/round31b_window_coverage/run-f599py4m/round31b_window_evidence.json": "fe91af25e5a7df75b3103f046295529960ced9e11f7629d7c4da890fc0a5b0df",
+    "/Users/vicky/code/language/jp-learning-platform/reports/round31b_window_coverage/run-f599py4m/window_preflight.json": "65696fe295b225b0d5f03d84b9893b8f1776778f4af482f253af7614d52c3f66",
+    "/Users/vicky/Downloads/round31b_window_coverage.py": "67ee5c656e6239638abc1d49379ff10791b050d15360855177604e6d012d0f24",
+    "/Users/vicky/Downloads/round31a_defect_audit.py": "24d6b47185a72120599100e815708057aedd8f9bb1f26ea86e52e1f978193537",
+    "/Users/vicky/code/language/jp-learning-platform/output/round29g-shadow/acoustic-shadow-report.json": "4be513bc4f39694c46fdfcf6cf54de9f9b42af4ba05eed6870cb63abc5a03a14",
+    "/Users/vicky/code/language/jp-learning-platform/output/round29f-production/2025年07月N2听力.json": "bdfb974185c404d82c51046b5f352456b429528e55f49923317418e5e2027c0e",
+    "/Users/vicky/code/language/jp-learning-platform/input/source/2025年07月N2听力.mp3": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+    "/Users/vicky/code/language/jp-learning-platform/output/round29g-shadow/normalized-audio/4dcf9bee9a78-h93_ylwy/pcm-s16le-mono-16000-v1.wav": "e89ba251d8eaebd58d87f57c405a8c40cc1d40a9b49b34c4898dd30789c2f4a3",
+    "/Users/vicky/code/language/jp-learning-platform/output/round29f-production/2025年07月N2听力.srt": "2a8641fc1edc4fc0be8fb63ec4e626547511b86d8c14ebe96a6c89f945091a9b",
+    "/Users/vicky/code/language/jp-learning-platform/reports/round29i_holdout/run-21a6o7m8/acoustic-shadow-report.json": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+    "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/2024年07月N2听力.json": "a141a472c2c9648ac9c662a21a391ded7aa303ae6142a66a0d68791041528638",
+    "/Users/vicky/code/language/jp-learning-platform/input/source/2024年07月N2听力.mp3": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+    "/Users/vicky/code/language/jp-learning-platform/reports/round29i_holdout/run-21a6o7m8/normalized-audio/dbc033e5fdce-emjqhy4k/pcm-s16le-mono-16000-v1.wav": "eb15ddb15764577182a35564de1aec9090db2bb3343d221008709c92c9fb3430",
+    "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/2024年07月N2听力.srt": "360167febdf5bb2df3d9a744c13c63e4138600a1bf5205503dd538b078da9dd0",
+    "/Users/vicky/code/language/jp-learning-platform/reports/round29j_holdout/run-lcwuygpf/acoustic-shadow-report.json": "eb2eb155f48129b1988552d04c1523bbd168eec79ad45f0bbaff245b1c93617a",
+    "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/2023年07月N2听力.json": "5dcc19dbf49f0d29965e8eb2ed684a9690a0b347fc2bf085c8f23be19576496d",
+    "/Users/vicky/code/language/jp-learning-platform/input/source/2023年07月N2听力.mp3": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+    "/Users/vicky/code/language/jp-learning-platform/reports/round29j_holdout/run-lcwuygpf/normalized-audio/b170f04689e3-5lqlvco6/pcm-s16le-mono-16000-v1.wav": "1f5b93c66d200e1cc7a71622316a4ede982fed63270ebe4bb539e06ecbbb20e0",
+    "/Users/vicky/code/language/jp-learning-platform/output/jlpt-n2/2023年07月N2听力.srt": "ced189aca4e00dbf6328b2e33e9e449f526f9c1736464b03a38c1d44fc955fef"
+  },
+  "static_summary": {
+    "cohort": 24,
+    "with_options": 23,
+    "options": 43,
+    "joint_options": 21,
+    "direction_counts": {
+      "HEAD_EXTEND": 19,
+      "TAIL_EXTEND": 11,
+      "TAIL_TRIM": 11,
+      "HEAD_TRIM": 2
+    },
+    "rejected_endpoint_counts": {
+      "ANCHOR_SUPPORT_NOT_CONTAINED": 37,
+      "NEW_OTHER_OVERLAP": 5
+    }
+  },
+  "automatic_action": "ABSTAIN",
+  "plans": [
+    {
+      "item_id": "R31A-008",
+      "year": "2025",
+      "identity": {
+        "index": 287,
+        "text": "木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と言えます",
+        "source_sentence_index": 268,
+        "start_char": 0,
+        "end_char": 41
+      },
+      "target_text": "木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と言えます",
+      "window": [
+        24601776,
+        24724512
+      ],
+      "original": [
+        24609776,
+        24716512
+      ],
+      "options": [
+        {
+          "old": [
+            24609776,
+            24716512
+          ],
+          "new": [
+            24609456,
+            24716512
+          ],
+          "side": "HEAD",
+          "change_range": [
+            24609456,
+            24609776
+          ],
+          "joint": {
+            "index": 286,
+            "text": "木で作られた家具は良し月とともに木の模様が美しくなり色が変化していく面白さがあります",
+            "old": [
+              24486352,
+              24609776
+            ],
+            "new": [
+              24486352,
+              24609456
+            ],
+            "union": [
+              24486352,
+              24716512
+            ],
+            "neighbor_first": true
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 286,
+              "text": "木で作られた家具は良し月とともに木の模様が美しくなり色が変化していく面白さがあります",
+              "range": [
+                24486352,
+                24609776
+              ]
+            },
+            {
+              "side": "next",
+              "index": 288,
+              "text": "何年も経ってその傷に愛着が湧くこともあるんです",
+              "range": [
+                24716512,
+                24786720
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              24609456,
+              24710256
+            ],
+            [
+              24609456,
+              24724512
+            ],
+            [
+              24609456,
+              24710096
+            ],
+            [
+              24609456,
+              24707697
+            ]
+          ]
+        },
+        {
+          "old": [
+            24609776,
+            24716512
+          ],
+          "new": [
+            24609776,
+            24724512
+          ],
+          "side": "TAIL",
+          "change_range": [
+            24716512,
+            24724512
+          ],
+          "joint": {
+            "index": 288,
+            "text": "何年も経ってその傷に愛着が湧くこともあるんです",
+            "old": [
+              24716512,
+              24786720
+            ],
+            "new": [
+              24724512,
+              24786720
+            ],
+            "union": [
+              24609776,
+              24786720
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 286,
+              "text": "木で作られた家具は良し月とともに木の模様が美しくなり色が変化していく面白さがあります",
+              "range": [
+                24486352,
+                24609776
+              ]
+            },
+            {
+              "side": "next",
+              "index": 288,
+              "text": "何年も経ってその傷に愛着が湧くこともあるんです",
+              "range": [
+                24716512,
+                24786720
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              24609456,
+              24724512
+            ],
+            [
+              24601776,
+              24724512
+            ]
+          ]
+        },
+        {
+          "old": [
+            24609776,
+            24716512
+          ],
+          "new": [
+            24609776,
+            24710256
+          ],
+          "side": "TAIL",
+          "change_range": [
+            24710256,
+            24716512
+          ],
+          "joint": {
+            "index": 288,
+            "text": "何年も経ってその傷に愛着が湧くこともあるんです",
+            "old": [
+              24716512,
+              24786720
+            ],
+            "new": [
+              24710256,
+              24786720
+            ],
+            "union": [
+              24609776,
+              24786720
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 286,
+              "text": "木で作られた家具は良し月とともに木の模様が美しくなり色が変化していく面白さがあります",
+              "range": [
+                24486352,
+                24609776
+              ]
+            },
+            {
+              "side": "next",
+              "index": 288,
+              "text": "何年も経ってその傷に愛着が湧くこともあるんです",
+              "range": [
+                24716512,
+                24786720
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              24609456,
+              24710256
+            ],
+            [
+              24601776,
+              24710256
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 1
+      },
+      "distinct_endpoint_options": 6,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-012",
+      "year": "2025",
+      "identity": {
+        "index": 355,
+        "text": "1お粥だけは食べられてよかったね",
+        "source_sentence_index": 333,
+        "start_char": 0,
+        "end_char": 16
+      },
+      "target_text": "1お粥だけは食べられてよかったね",
+      "window": [
+        31027040,
+        31096464
+      ],
+      "original": [
+        31035040,
+        31088464
+      ],
+      "options": [
+        {
+          "old": [
+            31035040,
+            31088464
+          ],
+          "new": [
+            31038880,
+            31088464
+          ],
+          "side": "HEAD",
+          "change_range": [
+            31035040,
+            31038880
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 354,
+              "text": "昨日は腹痛でお粥すら食べられなかったんだ",
+              "range": [
+                30944032,
+                30996640
+              ]
+            },
+            {
+              "side": "next",
+              "index": 356,
+              "text": "2何も食べられなかったの",
+              "range": [
+                31121376,
+                31161104
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "HEAD_TRIM",
+          "source_candidate_ranges": [
+            [
+              31038880,
+              31086400
+            ],
+            [
+              31038880,
+              31086080
+            ],
+            [
+              31038880,
+              31085760
+            ]
+          ]
+        },
+        {
+          "old": [
+            31035040,
+            31088464
+          ],
+          "new": [
+            31035040,
+            31086400
+          ],
+          "side": "TAIL",
+          "change_range": [
+            31086400,
+            31088464
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 354,
+              "text": "昨日は腹痛でお粥すら食べられなかったんだ",
+              "range": [
+                30944032,
+                30996640
+              ]
+            },
+            {
+              "side": "next",
+              "index": 356,
+              "text": "2何も食べられなかったの",
+              "range": [
+                31121376,
+                31161104
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              31038880,
+              31086400
+            ]
+          ]
+        }
+      ],
+      "rejected": {},
+      "distinct_endpoint_options": 4,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-013",
+      "year": "2025",
+      "identity": {
+        "index": 321,
+        "text": "3 ぐっすり寝られない人の特徴",
+        "source_sentence_index": 300,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "target_text": "3 ぐっすり寝られない人の特徴",
+      "window": [
+        27953600,
+        28018864
+      ],
+      "original": [
+        27961600,
+        28010864
+      ],
+      "options": [
+        {
+          "old": [
+            27961600,
+            28010864
+          ],
+          "new": [
+            27953600,
+            28010864
+          ],
+          "side": "HEAD",
+          "change_range": [
+            27953600,
+            27961600
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 320,
+              "text": "2 健康に必要な睡眠時間",
+              "range": [
+                27835856,
+                27896000
+              ]
+            },
+            {
+              "side": "next",
+              "index": 322,
+              "text": "4 睡眠不足の人がかかりやすい病気",
+              "range": [
+                28061776,
+                28130400
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              27953600,
+              28008960
+            ],
+            [
+              27953600,
+              28005441
+            ],
+            [
+              27953600,
+              28008800
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 3
+      },
+      "distinct_endpoint_options": 4,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-015",
+      "year": "2025",
+      "identity": {
+        "index": 122,
+        "text": "女の子はどうして学校へ行きたくないのですか？",
+        "source_sentence_index": 116,
+        "start_char": 0,
+        "end_char": 21
+      },
+      "target_text": "女の子はどうして学校へ行きたくないのですか",
+      "window": [
+        9575408,
+        9650496
+      ],
+      "original": [
+        9583408,
+        9642496
+      ],
+      "options": [
+        {
+          "old": [
+            9583408,
+            9642496
+          ],
+          "new": [
+            9583248,
+            9642496
+          ],
+          "side": "HEAD",
+          "change_range": [
+            9583248,
+            9583408
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 121,
+              "text": "例母親と高校生の女の子が話しています",
+              "range": [
+                9497280,
+                9564640
+              ]
+            },
+            {
+              "side": "next",
+              "index": 123,
+              "text": "ど",
+              "range": [
+                9642496,
+                9652896
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              9583248,
+              9642128
+            ]
+          ]
+        },
+        {
+          "old": [
+            9583408,
+            9642496
+          ],
+          "new": [
+            9583408,
+            9642128
+          ],
+          "side": "TAIL",
+          "change_range": [
+            9642128,
+            9642496
+          ],
+          "joint": {
+            "index": 123,
+            "text": "ど",
+            "old": [
+              9642496,
+              9652896
+            ],
+            "new": [
+              9642128,
+              9652896
+            ],
+            "union": [
+              9583408,
+              9652896
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 121,
+              "text": "例母親と高校生の女の子が話しています",
+              "range": [
+                9497280,
+                9564640
+              ]
+            },
+            {
+              "side": "next",
+              "index": 123,
+              "text": "ど",
+              "range": [
+                9642496,
+                9652896
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              9583248,
+              9642128
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 1
+      },
+      "distinct_endpoint_options": 4,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-023",
+      "year": "2025",
+      "identity": {
+        "index": 203,
+        "text": "それを友達に話したら紹介してくれたんです",
+        "source_sentence_index": 193,
+        "start_char": 0,
+        "end_char": 20
+      },
+      "target_text": "それを友達に話したら紹介してくれたんです",
+      "window": [
+        16383888,
+        16451408
+      ],
+      "original": [
+        16391888,
+        16443408
+      ],
+      "options": [
+        {
+          "old": [
+            16391888,
+            16443408
+          ],
+          "new": [
+            16391408,
+            16443408
+          ],
+          "side": "HEAD",
+          "change_range": [
+            16391408,
+            16391888
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 202,
+              "text": "うちはアパートなんで庭がないんですが、花を育ててみたいとずっと思ってたんですよ",
+              "range": [
+                16280260,
+                16385540
+              ]
+            },
+            {
+              "side": "next",
+              "index": 204,
+              "text": "綺麗になると街の人にも喜んでもらえてやりがいもありますよ",
+              "range": [
+                16450112,
+                16518592
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              16391408,
+              16443248
+            ],
+            [
+              16391408,
+              16451408
+            ]
+          ]
+        },
+        {
+          "old": [
+            16391888,
+            16443408
+          ],
+          "new": [
+            16391888,
+            16443568
+          ],
+          "side": "TAIL",
+          "change_range": [
+            16443408,
+            16443568
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 202,
+              "text": "うちはアパートなんで庭がないんですが、花を育ててみたいとずっと思ってたんですよ",
+              "range": [
+                16280260,
+                16385540
+              ]
+            },
+            {
+              "side": "next",
+              "index": 204,
+              "text": "綺麗になると街の人にも喜んでもらえてやりがいもありますよ",
+              "range": [
+                16450112,
+                16518592
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              16391088,
+              16443568
+            ],
+            [
+              16383888,
+              16443568
+            ]
+          ]
+        },
+        {
+          "old": [
+            16391888,
+            16443408
+          ],
+          "new": [
+            16391888,
+            16443248
+          ],
+          "side": "TAIL",
+          "change_range": [
+            16443248,
+            16443408
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 202,
+              "text": "うちはアパートなんで庭がないんですが、花を育ててみたいとずっと思ってたんですよ",
+              "range": [
+                16280260,
+                16385540
+              ]
+            },
+            {
+              "side": "next",
+              "index": 204,
+              "text": "綺麗になると街の人にも喜んでもらえてやりがいもありますよ",
+              "range": [
+                16450112,
+                16518592
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              16391408,
+              16443248
+            ],
+            [
+              16383888,
+              16443248
+            ],
+            [
+              16391888,
+              16443248
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "NEW_OTHER_OVERLAP": 2,
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 1
+      },
+      "distinct_endpoint_options": 7,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-036",
+      "year": "2025",
+      "identity": {
+        "index": 101,
+        "text": "女の学生はこの後まず何をしますか？",
+        "source_sentence_index": 96,
+        "start_char": 0,
+        "end_char": 16
+      },
+      "target_text": "女の学生はこの後まず何をしますか",
+      "window": [
+        7795216,
+        7862720
+      ],
+      "original": [
+        7803216,
+        7854720
+      ],
+      "options": [
+        {
+          "old": [
+            7803216,
+            7854720
+          ],
+          "new": [
+            7803056,
+            7854720
+          ],
+          "side": "HEAD",
+          "change_range": [
+            7803056,
+            7803216
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 100,
+              "text": "大学で美術サークルの男の部長と女の学生が話しています",
+              "range": [
+                7712528,
+                7795888
+              ]
+            },
+            {
+              "side": "next",
+              "index": 102,
+              "text": "いよいよ明日から展覧会が始まるけどよろしく",
+              "range": [
+                7882096,
+                7942736
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              7803056,
+              7854097
+            ],
+            [
+              7803056,
+              7856176
+            ]
+          ]
+        },
+        {
+          "old": [
+            7803216,
+            7854720
+          ],
+          "new": [
+            7803216,
+            7856176
+          ],
+          "side": "TAIL",
+          "change_range": [
+            7854720,
+            7856176
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 100,
+              "text": "大学で美術サークルの男の部長と女の学生が話しています",
+              "range": [
+                7712528,
+                7795888
+              ]
+            },
+            {
+              "side": "next",
+              "index": 102,
+              "text": "いよいよ明日から展覧会が始まるけどよろしく",
+              "range": [
+                7882096,
+                7942736
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              7803056,
+              7856176
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 1
+      },
+      "distinct_endpoint_options": 6,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-047",
+      "year": "2025",
+      "identity": {
+        "index": 232,
+        "text": "ラジオで女の人が自分の家で飼っている猫について話しています。",
+        "source_sentence_index": 220,
+        "start_char": 0,
+        "end_char": 30
+      },
+      "target_text": "ラジオで女の人が自分の家で飼っている猫について話しています。",
+      "window": [
+        18860016,
+        18969616
+      ],
+      "original": [
+        18868016,
+        18954016
+      ],
+      "options": [
+        {
+          "old": [
+            18868016,
+            18954016
+          ],
+          "new": [
+            18867696,
+            18954016
+          ],
+          "side": "HEAD",
+          "change_range": [
+            18867696,
+            18868016
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 231,
+              "text": "6番",
+              "range": [
+                18835904,
+                18846304
+              ]
+            },
+            {
+              "side": "next",
+              "index": 233,
+              "text": "女の人がイベントでこの猫を選んだ一番の理由は何ですか?",
+              "range": [
+                18954016,
+                19042720
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              18867696,
+              18946737
+            ],
+            [
+              18867696,
+              18948016
+            ],
+            [
+              18867696,
+              18966736
+            ],
+            [
+              18867696,
+              18969616
+            ]
+          ]
+        },
+        {
+          "old": [
+            18868016,
+            18954016
+          ],
+          "new": [
+            18868016,
+            18966736
+          ],
+          "side": "TAIL",
+          "change_range": [
+            18954016,
+            18966736
+          ],
+          "joint": {
+            "index": 233,
+            "text": "女の人がイベントでこの猫を選んだ一番の理由は何ですか?",
+            "old": [
+              18954016,
+              19042720
+            ],
+            "new": [
+              18966736,
+              19042720
+            ],
+            "union": [
+              18868016,
+              19042720
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 231,
+              "text": "6番",
+              "range": [
+                18835904,
+                18846304
+              ]
+            },
+            {
+              "side": "next",
+              "index": 233,
+              "text": "女の人がイベントでこの猫を選んだ一番の理由は何ですか?",
+              "range": [
+                18954016,
+                19042720
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              18867536,
+              18966736
+            ],
+            [
+              18867696,
+              18966736
+            ]
+          ]
+        },
+        {
+          "old": [
+            18868016,
+            18954016
+          ],
+          "new": [
+            18868016,
+            18949616
+          ],
+          "side": "TAIL",
+          "change_range": [
+            18949616,
+            18954016
+          ],
+          "joint": {
+            "index": 233,
+            "text": "女の人がイベントでこの猫を選んだ一番の理由は何ですか?",
+            "old": [
+              18954016,
+              19042720
+            ],
+            "new": [
+              18949616,
+              19042720
+            ],
+            "union": [
+              18868016,
+              19042720
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 231,
+              "text": "6番",
+              "range": [
+                18835904,
+                18846304
+              ]
+            },
+            {
+              "side": "next",
+              "index": 233,
+              "text": "女の人がイベントでこの猫を選んだ一番の理由は何ですか?",
+              "range": [
+                18954016,
+                19042720
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              18867536,
+              18949616
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 1
+      },
+      "distinct_endpoint_options": 9,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-052",
+      "year": "2025",
+      "identity": {
+        "index": 294,
+        "text": "4タグを長く使う方法",
+        "source_sentence_index": 275,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "target_text": "4タグを長く使う方法",
+      "window": [
+        25362336,
+        25427776
+      ],
+      "original": [
+        25370336,
+        25419776
+      ],
+      "options": [
+        {
+          "old": [
+            25370336,
+            25419776
+          ],
+          "new": [
+            25369216,
+            25419776
+          ],
+          "side": "HEAD",
+          "change_range": [
+            25369216,
+            25370336
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 293,
+              "text": "3木の家具の魅力",
+              "range": [
+                25273520,
+                25315136
+              ]
+            },
+            {
+              "side": "next",
+              "index": 295,
+              "text": "3番",
+              "range": [
+                25571072,
+                25581472
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              25369216,
+              25414817
+            ],
+            [
+              25369216,
+              25417856
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 3
+      },
+      "distinct_endpoint_options": 5,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-053",
+      "year": "2025",
+      "identity": {
+        "index": 147,
+        "text": "あ石川さん今日は食品メーカーの企業説明会に行くんだ",
+        "source_sentence_index": 141,
+        "start_char": 0,
+        "end_char": 25
+      },
+      "target_text": "あ石川さん今日は食品メーカーの企業説明会に行くんだ",
+      "window": [
+        11570736,
+        11655056
+      ],
+      "original": [
+        11578736,
+        11647056
+      ],
+      "options": [],
+      "rejected": {
+        "NEW_OTHER_OVERLAP": 1,
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 3
+      },
+      "distinct_endpoint_options": 4,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-005",
+      "year": "2024",
+      "identity": {
+        "index": 80,
+        "text": "この雑誌では通常はお店で一番の人気料理の写真を撮らせてもらうんですが、",
+        "source_sentence_index": 75,
+        "start_char": 0,
+        "end_char": 35
+      },
+      "target_text": "この雑誌では通常はお店で一番の人気料理の写真を撮らせてもらうんですが、",
+      "window": [
+        6105776,
+        6215520
+      ],
+      "original": [
+        6113776,
+        6207440
+      ],
+      "options": [
+        {
+          "old": [
+            6113776,
+            6207440
+          ],
+          "new": [
+            6113776,
+            6209296
+          ],
+          "side": "TAIL",
+          "change_range": [
+            6207440,
+            6209296
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 79,
+              "text": "はいえっと説明しますね",
+              "range": [
+                6058928,
+                6100208
+              ]
+            },
+            {
+              "side": "next",
+              "index": 81,
+              "text": "今回この写真はお店から提供していただくことになっています",
+              "range": [
+                6213040,
+                6285040
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              6113776,
+              6209296
+            ]
+          ]
+        }
+      ],
+      "rejected": {},
+      "distinct_endpoint_options": 2,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-007",
+      "year": "2024",
+      "identity": {
+        "index": 227,
+        "text": "ああそれ友達がやってたでも私は送り返すのも面倒だなと思って",
+        "source_sentence_index": 210,
+        "start_char": 0,
+        "end_char": 29
+      },
+      "target_text": "ああそれ友達がやってたでも私は送り返すのも面倒だなと思って",
+      "window": [
+        19359360,
+        19479040
+      ],
+      "original": [
+        19367360,
+        19471040
+      ],
+      "options": [
+        {
+          "old": [
+            19367360,
+            19471040
+          ],
+          "new": [
+            19363200,
+            19471040
+          ],
+          "side": "HEAD",
+          "change_range": [
+            19363200,
+            19367360
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 226,
+              "text": "気に入ればそのまま買い取れるし気に入らなければ返せばいいし",
+              "range": [
+                19290256,
+                19352336
+              ]
+            },
+            {
+              "side": "next",
+              "index": 228,
+              "text": "うーん僕は毎日シンプルな服を着てるよ",
+              "range": [
+                19483520,
+                19543280
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              19363200,
+              19466561
+            ],
+            [
+              19363200,
+              19471840
+            ],
+            [
+              19363200,
+              19471680
+            ],
+            [
+              19363200,
+              19471040
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 3
+      },
+      "distinct_endpoint_options": 4,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-009",
+      "year": "2024",
+      "identity": {
+        "index": 414,
+        "text": "今日の会議でのプレゼン先輩が休みだから私がやらざるを得なくなって",
+        "source_sentence_index": 382,
+        "start_char": 0,
+        "end_char": 32
+      },
+      "target_text": "今日の会議でのプレゼン先輩が休みだから私がやらざるを得なくなって",
+      "window": [
+        38229840,
+        38342400
+      ],
+      "original": [
+        38237840,
+        38334400
+      ],
+      "options": [
+        {
+          "old": [
+            38237840,
+            38334400
+          ],
+          "new": [
+            38237520,
+            38334400
+          ],
+          "side": "HEAD",
+          "change_range": [
+            38237520,
+            38237840
+          ],
+          "joint": {
+            "index": 413,
+            "text": "8番",
+            "old": [
+              38211840,
+              38237840
+            ],
+            "new": [
+              38211840,
+              38237520
+            ],
+            "union": [
+              38211840,
+              38334400
+            ],
+            "neighbor_first": true
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 413,
+              "text": "8番",
+              "range": [
+                38211840,
+                38237840
+              ]
+            },
+            {
+              "side": "next",
+              "index": 415,
+              "text": "1 プレゼンやらなくてよくなったの",
+              "range": [
+                38372640,
+                38422864
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              38237520,
+              38332560
+            ],
+            [
+              38237520,
+              38332240
+            ],
+            [
+              38237520,
+              38331920
+            ]
+          ]
+        },
+        {
+          "old": [
+            38237840,
+            38334400
+          ],
+          "new": [
+            38237840,
+            38332560
+          ],
+          "side": "TAIL",
+          "change_range": [
+            38332560,
+            38334400
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 413,
+              "text": "8番",
+              "range": [
+                38211840,
+                38237840
+              ]
+            },
+            {
+              "side": "next",
+              "index": 415,
+              "text": "1 プレゼンやらなくてよくなったの",
+              "range": [
+                38372640,
+                38422864
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              38237520,
+              38332560
+            ]
+          ]
+        }
+      ],
+      "rejected": {},
+      "distinct_endpoint_options": 4,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-010",
+      "year": "2024",
+      "identity": {
+        "index": 391,
+        "text": "3 やっぱり経験がないといけないのか？",
+        "source_sentence_index": 359,
+        "start_char": 0,
+        "end_char": 18
+      },
+      "target_text": "3 やっぱり経験がないといけないのか",
+      "window": [
+        36005440,
+        36074240
+      ],
+      "original": [
+        36013440,
+        36066240
+      ],
+      "options": [
+        {
+          "old": [
+            36013440,
+            36066240
+          ],
+          "new": [
+            36005440,
+            36066240
+          ],
+          "side": "HEAD",
+          "change_range": [
+            36005440,
+            36013440
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 390,
+              "text": "2 経験がなくてもいいんだね",
+              "range": [
+                35933440,
+                35973584
+              ]
+            },
+            {
+              "side": "next",
+              "index": 392,
+              "text": "4番",
+              "range": [
+                36201296,
+                36227936
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              36005440,
+              36064320
+            ],
+            [
+              36005440,
+              36064000
+            ],
+            [
+              36005440,
+              36063840
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 3
+      },
+      "distinct_endpoint_options": 4,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-021",
+      "year": "2024",
+      "identity": {
+        "index": 259,
+        "text": "ボールを正確に蹴る高い技術力や足の速さなどの高い身体能力はもちろん",
+        "source_sentence_index": 238,
+        "start_char": 11,
+        "end_char": 45
+      },
+      "target_text": "ボールを正確に蹴る高い技術力や 足の速さなどの高い身体能力はもちろん",
+      "window": [
+        22964976,
+        23123280
+      ],
+      "original": [
+        23006000,
+        23115280
+      ],
+      "options": [
+        {
+          "old": [
+            23006000,
+            23115280
+          ],
+          "new": [
+            23005776,
+            23115280
+          ],
+          "side": "HEAD",
+          "change_range": [
+            23005776,
+            23006000
+          ],
+          "joint": {
+            "index": 258,
+            "text": "サッカーで勝つためには",
+            "old": [
+              22972976,
+              23006000
+            ],
+            "new": [
+              22972976,
+              23005776
+            ],
+            "union": [
+              22972976,
+              23115280
+            ],
+            "neighbor_first": true
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 258,
+              "text": "サッカーで勝つためには",
+              "range": [
+                22972976,
+                23006000
+              ]
+            },
+            {
+              "side": "next",
+              "index": 260,
+              "text": "精神力の強さも求められます",
+              "range": [
+                23126560,
+                23174288
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              23005776,
+              23115376
+            ],
+            [
+              23005776,
+              23115056
+            ],
+            [
+              23005776,
+              23114896
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 3
+      },
+      "distinct_endpoint_options": 9,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-041",
+      "year": "2024",
+      "identity": {
+        "index": 409,
+        "text": "だけど緊張のあまり食欲もないよ",
+        "source_sentence_index": 377,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "target_text": "だけど緊張のあまり食欲もないよ",
+      "window": [
+        37740192,
+        37808800
+      ],
+      "original": [
+        37748192,
+        37800800
+      ],
+      "options": [
+        {
+          "old": [
+            37748192,
+            37800800
+          ],
+          "new": [
+            37740192,
+            37800800
+          ],
+          "side": "HEAD",
+          "change_range": [
+            37740192,
+            37748192
+          ],
+          "joint": {
+            "index": 408,
+            "text": "今日の午後商品発表会で話すん",
+            "old": [
+              37700400,
+              37748192
+            ],
+            "new": [
+              37700400,
+              37740192
+            ],
+            "union": [
+              37700400,
+              37800800
+            ],
+            "neighbor_first": true
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 408,
+              "text": "今日の午後商品発表会で話すん",
+              "range": [
+                37700400,
+                37748192
+              ]
+            },
+            {
+              "side": "next",
+              "index": 410,
+              "text": "1 ずいぶん落ち着いてるんだね",
+              "range": [
+                37854128,
+                37887344
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              37740192,
+              37798912
+            ],
+            [
+              37740192,
+              37798592
+            ],
+            [
+              37740192,
+              37798432
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 3
+      },
+      "distinct_endpoint_options": 4,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-045",
+      "year": "2024",
+      "identity": {
+        "index": 98,
+        "text": "あ記念品の納品は3時だったね",
+        "source_sentence_index": 91,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "target_text": "あ記念品の納品は3時だったね",
+      "window": [
+        7552480,
+        7625696
+      ],
+      "original": [
+        7560480,
+        7617696
+      ],
+      "options": [
+        {
+          "old": [
+            7560480,
+            7617696
+          ],
+          "new": [
+            7560320,
+            7617696
+          ],
+          "side": "HEAD",
+          "change_range": [
+            7560320,
+            7560480
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 97,
+              "text": "まだ届いていないんですよ",
+              "range": [
+                7524032,
+                7552992
+              ]
+            },
+            {
+              "side": "next",
+              "index": 99,
+              "text": "あと1時間か",
+              "range": [
+                7617696,
+                7636576
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              7560320,
+              7608960
+            ],
+            [
+              7560320,
+              7619520
+            ],
+            [
+              7560320,
+              7624160
+            ],
+            [
+              7560320,
+              7625696
+            ],
+            [
+              7560320,
+              7608800
+            ],
+            [
+              7560320,
+              7619360
+            ],
+            [
+              7560320,
+              7608320
+            ],
+            [
+              7560320,
+              7624000
+            ]
+          ]
+        },
+        {
+          "old": [
+            7560480,
+            7617696
+          ],
+          "new": [
+            7560480,
+            7619360
+          ],
+          "side": "TAIL",
+          "change_range": [
+            7617696,
+            7619360
+          ],
+          "joint": {
+            "index": 99,
+            "text": "あと1時間か",
+            "old": [
+              7617696,
+              7636576
+            ],
+            "new": [
+              7619360,
+              7636576
+            ],
+            "union": [
+              7560480,
+              7636576
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 97,
+              "text": "まだ届いていないんですよ",
+              "range": [
+                7524032,
+                7552992
+              ]
+            },
+            {
+              "side": "next",
+              "index": 99,
+              "text": "あと1時間か",
+              "range": [
+                7617696,
+                7636576
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              7560320,
+              7619360
+            ],
+            [
+              7552480,
+              7619360
+            ]
+          ]
+        },
+        {
+          "old": [
+            7560480,
+            7617696
+          ],
+          "new": [
+            7560480,
+            7608960
+          ],
+          "side": "TAIL",
+          "change_range": [
+            7608960,
+            7617696
+          ],
+          "joint": {
+            "index": 99,
+            "text": "あと1時間か",
+            "old": [
+              7617696,
+              7636576
+            ],
+            "new": [
+              7608960,
+              7636576
+            ],
+            "union": [
+              7560480,
+              7636576
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 97,
+              "text": "まだ届いていないんですよ",
+              "range": [
+                7524032,
+                7552992
+              ]
+            },
+            {
+              "side": "next",
+              "index": 99,
+              "text": "あと1時間か",
+              "range": [
+                7617696,
+                7636576
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              7560320,
+              7608960
+            ],
+            [
+              7552480,
+              7608960
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "NEW_OTHER_OVERLAP": 1
+      },
+      "distinct_endpoint_options": 10,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-049",
+      "year": "2024",
+      "identity": {
+        "index": 304,
+        "text": "3歯の正しいケアの仕方",
+        "source_sentence_index": 278,
+        "start_char": 0,
+        "end_char": 11
+      },
+      "target_text": "3歯の正しいケアの仕方",
+      "window": [
+        27591040,
+        27709328
+      ],
+      "original": [
+        27599040,
+        27701328
+      ],
+      "options": [
+        {
+          "old": [
+            27599040,
+            27701328
+          ],
+          "new": [
+            27595040,
+            27701328
+          ],
+          "side": "HEAD",
+          "change_range": [
+            27595040,
+            27599040
+          ],
+          "joint": {
+            "index": 303,
+            "text": "2歯の役割",
+            "old": [
+              27514080,
+              27599040
+            ],
+            "new": [
+              27514080,
+              27595040
+            ],
+            "union": [
+              27514080,
+              27701328
+            ],
+            "neighbor_first": true
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 303,
+              "text": "2歯の役割",
+              "range": [
+                27514080,
+                27599040
+              ]
+            },
+            {
+              "side": "next",
+              "index": 305,
+              "text": "4歯の病気の原因",
+              "range": [
+                27701328,
+                27798128
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              27595040,
+              27700000
+            ],
+            [
+              27595040,
+              27703040
+            ]
+          ]
+        },
+        {
+          "old": [
+            27599040,
+            27701328
+          ],
+          "new": [
+            27649440,
+            27701328
+          ],
+          "side": "HEAD",
+          "change_range": [
+            27599040,
+            27649440
+          ],
+          "joint": {
+            "index": 303,
+            "text": "2歯の役割",
+            "old": [
+              27514080,
+              27599040
+            ],
+            "new": [
+              27514080,
+              27649440
+            ],
+            "union": [
+              27514080,
+              27701328
+            ],
+            "neighbor_first": true
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 303,
+              "text": "2歯の役割",
+              "range": [
+                27514080,
+                27599040
+              ]
+            },
+            {
+              "side": "next",
+              "index": 305,
+              "text": "4歯の病気の原因",
+              "range": [
+                27701328,
+                27798128
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "HEAD_TRIM",
+          "source_candidate_ranges": [
+            [
+              27649440,
+              27700160
+            ],
+            [
+              27649440,
+              27703360
+            ]
+          ]
+        },
+        {
+          "old": [
+            27599040,
+            27701328
+          ],
+          "new": [
+            27599040,
+            27703040
+          ],
+          "side": "TAIL",
+          "change_range": [
+            27701328,
+            27703040
+          ],
+          "joint": {
+            "index": 305,
+            "text": "4歯の病気の原因",
+            "old": [
+              27701328,
+              27798128
+            ],
+            "new": [
+              27703040,
+              27798128
+            ],
+            "union": [
+              27599040,
+              27798128
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 303,
+              "text": "2歯の役割",
+              "range": [
+                27514080,
+                27599040
+              ]
+            },
+            {
+              "side": "next",
+              "index": 305,
+              "text": "4歯の病気の原因",
+              "range": [
+                27701328,
+                27798128
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              27649600,
+              27703040
+            ],
+            [
+              27595040,
+              27703040
+            ],
+            [
+              27594400,
+              27703040
+            ],
+            [
+              27591040,
+              27703040
+            ]
+          ]
+        },
+        {
+          "old": [
+            27599040,
+            27701328
+          ],
+          "new": [
+            27599040,
+            27700160
+          ],
+          "side": "TAIL",
+          "change_range": [
+            27700160,
+            27701328
+          ],
+          "joint": {
+            "index": 305,
+            "text": "4歯の病気の原因",
+            "old": [
+              27701328,
+              27798128
+            ],
+            "new": [
+              27700160,
+              27798128
+            ],
+            "union": [
+              27599040,
+              27798128
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 303,
+              "text": "2歯の役割",
+              "range": [
+                27514080,
+                27599040
+              ]
+            },
+            {
+              "side": "next",
+              "index": 305,
+              "text": "4歯の病気の原因",
+              "range": [
+                27701328,
+                27798128
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              27649440,
+              27700160
+            ],
+            [
+              27594400,
+              27700160
+            ],
+            [
+              27591040,
+              27700160
+            ],
+            [
+              27649600,
+              27700160
+            ]
+          ]
+        }
+      ],
+      "rejected": {},
+      "distinct_endpoint_options": 10,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-057",
+      "year": "2024",
+      "identity": {
+        "index": 279,
+        "text": "10代から80代までの人に調査をしたところ",
+        "source_sentence_index": 255,
+        "start_char": 0,
+        "end_char": 21
+      },
+      "target_text": "10代から80代までの人に調査をしたところ",
+      "window": [
+        25596512,
+        25662112
+      ],
+      "original": [
+        25604512,
+        25654112
+      ],
+      "options": [
+        {
+          "old": [
+            25604512,
+            25654112
+          ],
+          "new": [
+            25603872,
+            25654112
+          ],
+          "side": "HEAD",
+          "change_range": [
+            25603872,
+            25604512
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 278,
+              "text": "買わないと言っていた人も、最近この方法を利用するようになってきたそうです",
+              "range": [
+                25493904,
+                25579360
+              ]
+            },
+            {
+              "side": "next",
+              "index": 280,
+              "text": "忙しくて買いに行く時間がない？",
+              "range": [
+                25667232,
+                25704192
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              25603872,
+              25653312
+            ],
+            [
+              25603872,
+              25653152
+            ]
+          ]
+        },
+        {
+          "old": [
+            25604512,
+            25654112
+          ],
+          "new": [
+            25604512,
+            25653472
+          ],
+          "side": "TAIL",
+          "change_range": [
+            25653472,
+            25654112
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 278,
+              "text": "買わないと言っていた人も、最近この方法を利用するようになってきたそうです",
+              "range": [
+                25493904,
+                25579360
+              ]
+            },
+            {
+              "side": "next",
+              "index": 280,
+              "text": "忙しくて買いに行く時間がない？",
+              "range": [
+                25667232,
+                25704192
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              25603712,
+              25653472
+            ]
+          ]
+        }
+      ],
+      "rejected": {},
+      "distinct_endpoint_options": 5,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-003",
+      "year": "2023",
+      "identity": {
+        "index": 129,
+        "text": "山本さんあのちょっと伺いたいんですけど",
+        "source_sentence_index": 117,
+        "start_char": 0,
+        "end_char": 20
+      },
+      "target_text": "山本さん あのちょっと伺いたいんですけど",
+      "window": [
+        11778256,
+        11919680
+      ],
+      "original": [
+        11786256,
+        11850736
+      ],
+      "options": [
+        {
+          "old": [
+            11786256,
+            11850736
+          ],
+          "new": [
+            11784176,
+            11850736
+          ],
+          "side": "HEAD",
+          "change_range": [
+            11784176,
+            11786256
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 128,
+              "text": "男の人が学校の手伝いを始めた理由は何ですか？",
+              "range": [
+                11310816,
+                11393440
+              ]
+            },
+            {
+              "side": "next",
+              "index": 130,
+              "text": "保護者として小学校のお手伝いの活動に参加されてますよね？",
+              "range": [
+                11850736,
+                11915056
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              11784176,
+              11842256
+            ],
+            [
+              11784176,
+              11856976
+            ],
+            [
+              11784176,
+              11860656
+            ],
+            [
+              11784176,
+              11869776
+            ]
+          ]
+        },
+        {
+          "old": [
+            11786256,
+            11850736
+          ],
+          "new": [
+            11786256,
+            11856976
+          ],
+          "side": "TAIL",
+          "change_range": [
+            11850736,
+            11856976
+          ],
+          "joint": {
+            "index": 130,
+            "text": "保護者として小学校のお手伝いの活動に参加されてますよね？",
+            "old": [
+              11850736,
+              11915056
+            ],
+            "new": [
+              11856976,
+              11915056
+            ],
+            "union": [
+              11786256,
+              11915056
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 128,
+              "text": "男の人が学校の手伝いを始めた理由は何ですか？",
+              "range": [
+                11310816,
+                11393440
+              ]
+            },
+            {
+              "side": "next",
+              "index": 130,
+              "text": "保護者として小学校のお手伝いの活動に参加されてますよね？",
+              "range": [
+                11850736,
+                11915056
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              11784016,
+              11856976
+            ],
+            [
+              11784176,
+              11856976
+            ]
+          ]
+        },
+        {
+          "old": [
+            11786256,
+            11850736
+          ],
+          "new": [
+            11786256,
+            11842416
+          ],
+          "side": "TAIL",
+          "change_range": [
+            11842416,
+            11850736
+          ],
+          "joint": {
+            "index": 130,
+            "text": "保護者として小学校のお手伝いの活動に参加されてますよね？",
+            "old": [
+              11850736,
+              11915056
+            ],
+            "new": [
+              11842416,
+              11915056
+            ],
+            "union": [
+              11786256,
+              11915056
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 128,
+              "text": "男の人が学校の手伝いを始めた理由は何ですか？",
+              "range": [
+                11310816,
+                11393440
+              ]
+            },
+            {
+              "side": "next",
+              "index": 130,
+              "text": "保護者として小学校のお手伝いの活動に参加されてますよね？",
+              "range": [
+                11850736,
+                11915056
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              11784016,
+              11842416
+            ]
+          ]
+        }
+      ],
+      "rejected": {},
+      "distinct_endpoint_options": 11,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-025",
+      "year": "2023",
+      "identity": {
+        "index": 53,
+        "text": "ありがとうでもやっぱりクレジットカードがないとこんな時本当不便だね",
+        "source_sentence_index": 47,
+        "start_char": 0,
+        "end_char": 33
+      },
+      "target_text": "ありがとうでもやっぱりクレジットカードがないとこんな時本当不便だね",
+      "window": [
+        3968640,
+        4064480
+      ],
+      "original": [
+        3976640,
+        4056480
+      ],
+      "options": [
+        {
+          "old": [
+            3976640,
+            4056480
+          ],
+          "new": [
+            3968640,
+            4056480
+          ],
+          "side": "HEAD",
+          "change_range": [
+            3968640,
+            3976640
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 52,
+              "text": "支払いが済んだ用紙の写真を添付すればホームページから申し込みできるって書いてあったよ",
+              "range": [
+                3861776,
+                3955216
+              ]
+            },
+            {
+              "side": "next",
+              "index": 54,
+              "text": "そうだね",
+              "range": [
+                4059968,
+                4070368
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              3968640,
+              4056000
+            ],
+            [
+              3968640,
+              4064480
+            ],
+            [
+              3968640,
+              4055680
+            ],
+            [
+              3968640,
+              4055360
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 4
+      },
+      "distinct_endpoint_options": 5,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-028",
+      "year": "2023",
+      "identity": {
+        "index": 226,
+        "text": "背骨の骨と骨がつながっているところが少し伸びて1センチくらい背が伸びるんですよわー",
+        "source_sentence_index": 202,
+        "start_char": 0,
+        "end_char": 41
+      },
+      "target_text": "背骨の骨と骨がつながっているところが少し伸びて1センチくらい背が伸びるんですよわー",
+      "window": [
+        21912096,
+        22078800
+      ],
+      "original": [
+        21920096,
+        22070800
+      ],
+      "options": [
+        {
+          "old": [
+            21920096,
+            22070800
+          ],
+          "new": [
+            21920096,
+            22078800
+          ],
+          "side": "TAIL",
+          "change_range": [
+            22070800,
+            22078800
+          ],
+          "joint": {
+            "index": 227,
+            "text": "私も宇宙飛行士になってそういう体験してみたいです",
+            "old": [
+              22070800,
+              22138480
+            ],
+            "new": [
+              22078800,
+              22138480
+            ],
+            "union": [
+              21920096,
+              22138480
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 225,
+              "text": "体が床から浮きます",
+              "range": [
+                21877456,
+                21920096
+              ]
+            },
+            {
+              "side": "next",
+              "index": 227,
+              "text": "私も宇宙飛行士になってそういう体験してみたいです",
+              "range": [
+                22070800,
+                22138480
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              21918976,
+              22078800
+            ],
+            [
+              21919296,
+              22078800
+            ],
+            [
+              21919776,
+              22078800
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 3
+      },
+      "distinct_endpoint_options": 4,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-033",
+      "year": "2023",
+      "identity": {
+        "index": 154,
+        "text": "うーんそういうわけじゃないんだけど新しい着物は学生には高いからね",
+        "source_sentence_index": 137,
+        "start_char": 0,
+        "end_char": 32
+      },
+      "target_text": "うーんそういうわけじゃないんだけど新しい着物は学生には高いからね",
+      "window": [
+        14146512,
+        14265712
+      ],
+      "original": [
+        14154512,
+        14257712
+      ],
+      "options": [
+        {
+          "old": [
+            14154512,
+            14257712
+          ],
+          "new": [
+            14146512,
+            14257712
+          ],
+          "side": "HEAD",
+          "change_range": [
+            14146512,
+            14154512
+          ],
+          "joint": {
+            "index": 153,
+            "text": "へー特に古い着物が好きなの？",
+            "old": [
+              14106096,
+              14154512
+            ],
+            "new": [
+              14106096,
+              14146512
+            ],
+            "union": [
+              14106096,
+              14257712
+            ],
+            "neighbor_first": true
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 153,
+              "text": "へー特に古い着物が好きなの？",
+              "range": [
+                14106096,
+                14154512
+              ]
+            },
+            {
+              "side": "next",
+              "index": 155,
+              "text": "そう僕も結構興味あるんだけど",
+              "range": [
+                14262576,
+                14315152
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              14146512,
+              14258192
+            ],
+            [
+              14146512,
+              14265712
+            ],
+            [
+              14146512,
+              14257872
+            ],
+            [
+              14146512,
+              14257552
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "ANCHOR_SUPPORT_NOT_CONTAINED": 4
+      },
+      "distinct_endpoint_options": 5,
+      "original_contains_all_supports": false,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-046",
+      "year": "2023",
+      "identity": {
+        "index": 51,
+        "text": "えそうなんだ知らなかったもう一度ホームページ見てみる",
+        "source_sentence_index": 45,
+        "start_char": 0,
+        "end_char": 26
+      },
+      "target_text": "えそうなんだ知らなかったもう一度ホームページ見てみる",
+      "window": [
+        3772512,
+        3857632
+      ],
+      "original": [
+        3780512,
+        3849632
+      ],
+      "options": [
+        {
+          "old": [
+            3780512,
+            3849632
+          ],
+          "new": [
+            3780512,
+            3849792
+          ],
+          "side": "TAIL",
+          "change_range": [
+            3849632,
+            3849792
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 50,
+              "text": "確認してみて",
+              "range": [
+                3761888,
+                3776608
+              ]
+            },
+            {
+              "side": "next",
+              "index": 52,
+              "text": "支払いが済んだ用紙の写真を添付すればホームページから申し込みできるって書いてあったよ",
+              "range": [
+                3861776,
+                3955216
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              3780512,
+              3849792
+            ],
+            [
+              3772512,
+              3849792
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "NEW_OTHER_OVERLAP": 1
+      },
+      "distinct_endpoint_options": 3,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "item_id": "R31A-056",
+      "year": "2023",
+      "identity": {
+        "index": 149,
+        "text": "よく着物を着てるけど着物って高いんだよね？",
+        "source_sentence_index": 133,
+        "start_char": 0,
+        "end_char": 20
+      },
+      "target_text": "よく着物を着てるけど着物って高いんだよね",
+      "window": [
+        13834896,
+        13904800
+      ],
+      "original": [
+        13842896,
+        13896800
+      ],
+      "options": [
+        {
+          "old": [
+            13842896,
+            13896800
+          ],
+          "new": [
+            13842096,
+            13896800
+          ],
+          "side": "HEAD",
+          "change_range": [
+            13842096,
+            13842896
+          ],
+          "joint": null,
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 148,
+              "text": "着物を似合ってるね",
+              "range": [
+                13808720,
+                13830160
+              ]
+            },
+            {
+              "side": "next",
+              "index": 150,
+              "text": "そんなことないよ",
+              "range": [
+                13896800,
+                13920544
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "HEAD_EXTEND",
+          "source_candidate_ranges": [
+            [
+              13842096,
+              13889296
+            ],
+            [
+              13842096,
+              13902416
+            ],
+            [
+              13842096,
+              13904800
+            ],
+            [
+              13842096,
+              13889136
+            ],
+            [
+              13842096,
+              13900656
+            ]
+          ]
+        },
+        {
+          "old": [
+            13842896,
+            13896800
+          ],
+          "new": [
+            13842896,
+            13900656
+          ],
+          "side": "TAIL",
+          "change_range": [
+            13896800,
+            13900656
+          ],
+          "joint": {
+            "index": 150,
+            "text": "そんなことないよ",
+            "old": [
+              13896800,
+              13920544
+            ],
+            "new": [
+              13900656,
+              13920544
+            ],
+            "union": [
+              13842896,
+              13920544
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 148,
+              "text": "着物を似合ってるね",
+              "range": [
+                13808720,
+                13830160
+              ]
+            },
+            {
+              "side": "next",
+              "index": 150,
+              "text": "そんなことないよ",
+              "range": [
+                13896800,
+                13920544
+              ]
+            }
+          ],
+          "effect": "ADD",
+          "direction": "TAIL_EXTEND",
+          "source_candidate_ranges": [
+            [
+              13842096,
+              13900656
+            ]
+          ]
+        },
+        {
+          "old": [
+            13842896,
+            13896800
+          ],
+          "new": [
+            13842896,
+            13889296
+          ],
+          "side": "TAIL",
+          "change_range": [
+            13889296,
+            13896800
+          ],
+          "joint": {
+            "index": 150,
+            "text": "そんなことないよ",
+            "old": [
+              13896800,
+              13920544
+            ],
+            "new": [
+              13889296,
+              13920544
+            ],
+            "union": [
+              13842896,
+              13920544
+            ],
+            "neighbor_first": false
+          },
+          "adjacent": [
+            {
+              "side": "previous",
+              "index": 148,
+              "text": "着物を似合ってるね",
+              "range": [
+                13808720,
+                13830160
+              ]
+            },
+            {
+              "side": "next",
+              "index": 150,
+              "text": "そんなことないよ",
+              "range": [
+                13896800,
+                13920544
+              ]
+            }
+          ],
+          "effect": "REMOVE",
+          "direction": "TAIL_TRIM",
+          "source_candidate_ranges": [
+            [
+              13842096,
+              13889296
+            ]
+          ]
+        }
+      ],
+      "rejected": {},
+      "distinct_endpoint_options": 6,
+      "original_contains_all_supports": true,
+      "automatic_action": "ABSTAIN"
+    }
+  ],
+  "protected_inputs_unchanged": true
+}

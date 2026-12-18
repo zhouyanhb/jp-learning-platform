@@ -1,0 +1,1645 @@
+{
+  "scope": "exploratory_recovery_candidate_generation",
+  "status": "OK",
+  "manifest_sha256": "e03d3d15662fa70a24f7fe51df2465796375543cd435896324e8274e0187f04b",
+  "manifest_and_preflight_unchanged": true,
+  "preflight_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/pcm_preflight_runs/20261214_170510/pcm_preflight_results.json",
+  "preflight_sha256": "30cb0d5c9024d874019ee7102b10eb8de34558319eef4c2da80903b711682c82",
+  "ffmpeg_version": "ffmpeg version 7.1.5 Copyright (c) 2000-2026 the FFmpeg developers",
+  "parameters": {
+    "sample_rate": 16000,
+    "window_ms": 20.0,
+    "step_ms": 10.0,
+    "thresholds": [
+      0.01,
+      0.03,
+      0.05
+    ],
+    "max_extend_before": 3,
+    "max_extend_after": 3,
+    "max_candidate_duration_samples": null
+  },
+  "unique_full_decodes": 3,
+  "samples": [
+    {
+      "sample_id": "028",
+      "status": "OK",
+      "reason": "Exploratory candidates generated; completeness unassessed",
+      "candidates": [
+        {
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27853760,
+          "generation_method": "base",
+          "source_threshold": 0.05,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.05
+            ],
+            "sources": [
+              {
+                "threshold": 0.05,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    1600,
+                    5760
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_000",
+          "audio_path": "028/candidate_000.wav",
+          "local_start_sample": 1600,
+          "local_end_sample_exclusive": 5760,
+          "start_time": 1740.6,
+          "end_time": 1740.86,
+          "duration_samples": 4160,
+          "duration_ms": 260.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "276634d77bb4778163883dbcd4004f346e9809961ee3540c7966a84b5f553ed7",
+          "float32_pcm_sha256": "d80d3be609ffdf775a3b51f819443188e7d7fea601444a15da9b1795f3eaa792",
+          "frames": 4160,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27853920,
+          "generation_method": "base",
+          "source_threshold": 0.03,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.03
+            ],
+            "sources": [
+              {
+                "threshold": 0.03,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    1600,
+                    5920
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_001",
+          "audio_path": "028/candidate_001.wav",
+          "local_start_sample": 1600,
+          "local_end_sample_exclusive": 5920,
+          "start_time": 1740.6,
+          "end_time": 1740.87,
+          "duration_samples": 4320,
+          "duration_ms": 270.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "0f226c16c0fe6a12fb5a3d22907d8d9141ca8173e306fccb1ff1a4c0437b1021",
+          "float32_pcm_sha256": "560d79b451dc9a3db25deaaff66d485505a3de54b0913cbbe0356b560558a536",
+          "frames": 4320,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27854080,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.01
+            ],
+            "sources": [
+              {
+                "threshold": 0.01,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    1600,
+                    6080
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_002",
+          "audio_path": "028/candidate_002.wav",
+          "local_start_sample": 1600,
+          "local_end_sample_exclusive": 6080,
+          "start_time": 1740.6,
+          "end_time": 1740.88,
+          "duration_samples": 4480,
+          "duration_ms": 280.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "5ac05a07813dfa4edd95527e8cb752bd61df495f728f2779e990406c9d1ab981",
+          "float32_pcm_sha256": "88949dfe3c89b95bbe5ef3fff59d994a039972da90ebd7ad076a84be11031416",
+          "frames": 4480,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        }
+      ],
+      "regions_by_threshold": {
+        "0.01": [
+          {
+            "start_sample": 1600,
+            "end_sample_exclusive": 6080,
+            "peak_rms": 0.4542951454674178,
+            "mean_rms": 0.2974488577388091,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          }
+        ],
+        "0.03": [
+          {
+            "start_sample": 1600,
+            "end_sample_exclusive": 5920,
+            "peak_rms": 0.4542951454674178,
+            "mean_rms": 0.3086580011255925,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          }
+        ],
+        "0.05": [
+          {
+            "start_sample": 1600,
+            "end_sample_exclusive": 5760,
+            "peak_rms": 0.4542951454674178,
+            "mean_rms": 0.32045236095156326,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          }
+        ]
+      },
+      "anchor_samples": [
+        27850616
+      ],
+      "pcm_preflight": {
+        "sample_id": "028",
+        "target_text": "2",
+        "status": "OK",
+        "reason": "Current PCM and coordinates compatible; historical byte identity unproven",
+        "adapter_status": "OK",
+        "loader_status": "OK",
+        "historical_pcm_identity": "BLOCKED",
+        "historical_pcm_identity_reason": "No historical source MP3 or float32 PCM digest established",
+        "anchors": [
+          {
+            "target_index": 0,
+            "token": "二",
+            "frame_index": 8,
+            "probability": 0.999833,
+            "local_time_seconds": 0.16347826086962414,
+            "global_time_seconds": 1740.6634782608696,
+            "global_sample": 27850616,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2014年12月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_single_d9w389t5/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_single_d9w389t5/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round19b-acoustic-region-v2/results.txt",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round19b-acoustic-region-v2/recover_regions.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round19-single-span-probe/ctc_probs.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round19-single-span-probe/probe.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round19-single-span-probe/results.txt"
+            ],
+            "local_sample": 2616
+          }
+        ],
+        "seek_comparison": {
+          "reference_samples": 15040,
+          "local_samples": 15040,
+          "reference_sha256": "2e5576cf0b0448d3610e7e4f99cc8402bdec9d4bccc89388760697fc33b498ff",
+          "local_sha256": "2e5576cf0b0448d3610e7e4f99cc8402bdec9d4bccc89388760697fc33b498ff",
+          "exact": true,
+          "different_samples": 0,
+          "max_abs_difference": 0.0,
+          "rms_difference": 0.0
+        },
+        "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2014年12月N2听力.mp3",
+        "window_start": 1740.5,
+        "window_end": 1741.44,
+        "window_start_sample": 27848000,
+        "window_end_sample": 27863040,
+        "expected_window_samples": 15040,
+        "expected_count_basis": "probe results.txt directly records PCM samples",
+        "sample_rate": 16000,
+        "channels": 1,
+        "dtype": "float32 little-endian",
+        "historical_evidence_sha256": {
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round19b-acoustic-region-v2/results.txt": "464c90a35e0778b4b27e58a6a2544993e7604811fdec31280fc4af1b5711ef4c",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round19b-acoustic-region-v2/recover_regions.py": "568fcb4a3ffc71e998ee7e48a98adc0eacae03e4e417f21229a78a63cb0b21f7",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round19-single-span-probe/ctc_probs.csv": "63f407456f5d366e602311a16659e16843ee345a2b569058f45aaa550e7b9c59",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round19-single-span-probe/probe.py": "f614160833629a6a06020583148e5f5a280eef04e73b03e21a207f5052b0537c",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round19-single-span-probe/results.txt": "6f617b5438d40da8d2b8ccfdf4ec72f7023adc0d669d194054fa0e1021808fba"
+        },
+        "standardized_evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_single_d9w389t5/standardized_evidence.json",
+        "source_sha256": "bc489b6bbd7f6c8aecea4e74f37cfd9dde241c4adc24021b0911801968c586a7",
+        "full_pcm_sha256": "7dbbeedbb9fe9a61f41a45090a31fd7c1a5b3166d7c20b0422071af8a425d797",
+        "total_pcm_samples": 39546479,
+        "actual_window_samples": 15040,
+        "window_pcm_sha256": "2e5576cf0b0448d3610e7e4f99cc8402bdec9d4bccc89388760697fc33b498ff",
+        "finite_pcm": true,
+        "historical_evidence_unchanged": true
+      }
+    },
+    {
+      "sample_id": "026",
+      "status": "OK",
+      "reason": "Exploratory candidates generated; completeness unassessed",
+      "candidates": [
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28301280,
+          "generation_method": "base",
+          "source_threshold": 0.03,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.03
+            ],
+            "sources": [
+              {
+                "threshold": 0.03,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    11840,
+                    16320
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_000",
+          "audio_path": "026/candidate_000.wav",
+          "local_start_sample": 11840,
+          "local_end_sample_exclusive": 16320,
+          "start_time": 1768.55,
+          "end_time": 1768.83,
+          "duration_samples": 4480,
+          "duration_ms": 280.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "cfcbb15f3997a9728e546632a96f4f5a5730de7599226d127ae96be40801c5f6",
+          "float32_pcm_sha256": "423c4439839a774f8e8d0bffbe185f279a6d92a3f4207dd0e6541406cdc2d9f9",
+          "frames": 4480,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28301440,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.01
+            ],
+            "sources": [
+              {
+                "threshold": 0.01,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    11840,
+                    16480
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_001",
+          "audio_path": "026/candidate_001.wav",
+          "local_start_sample": 11840,
+          "local_end_sample_exclusive": 16480,
+          "start_time": 1768.55,
+          "end_time": 1768.84,
+          "duration_samples": 4640,
+          "duration_ms": 290.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "abb9d0f578e3e8aaabebcd03523782843968d5491aadb8f74286492613bf5570",
+          "float32_pcm_sha256": "0df0dbb2ba27e13df3909467675852bc7975a551660e5d2e18b9a3e4ae352cb6",
+          "frames": 4640,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 28296960,
+          "end_sample_exclusive": 28301120,
+          "generation_method": "base",
+          "source_threshold": 0.05,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.05
+            ],
+            "sources": [
+              {
+                "threshold": 0.05,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    12000,
+                    16160
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_002",
+          "audio_path": "026/candidate_002.wav",
+          "local_start_sample": 12000,
+          "local_end_sample_exclusive": 16160,
+          "start_time": 1768.56,
+          "end_time": 1768.82,
+          "duration_samples": 4160,
+          "duration_ms": 260.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "68026ccd461ad9b2f91c94038882a5f7e84ea57c15bbf488ab292c593c82ae88",
+          "float32_pcm_sha256": "3af1e0d3fc4877672ef4ea1dfa9e8de2111a15f82c9a0990dd2c9f33a263ce36",
+          "frames": 4160,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        }
+      ],
+      "regions_by_threshold": {
+        "0.01": [
+          {
+            "start_sample": 11840,
+            "end_sample_exclusive": 16480,
+            "peak_rms": 0.4590124794625945,
+            "mean_rms": 0.28107945179332283,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          }
+        ],
+        "0.03": [
+          {
+            "start_sample": 11840,
+            "end_sample_exclusive": 16320,
+            "peak_rms": 0.4590124794625945,
+            "mean_rms": 0.2910863474653287,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          }
+        ],
+        "0.05": [
+          {
+            "start_sample": 12000,
+            "end_sample_exclusive": 16160,
+            "peak_rms": 0.4590124794625945,
+            "mean_rms": 0.31297012538365526,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          }
+        ]
+      },
+      "anchor_samples": [
+        28297938
+      ],
+      "pcm_preflight": {
+        "sample_id": "026",
+        "target_text": "2",
+        "status": "OK",
+        "reason": "Current PCM and coordinates compatible; historical byte identity unproven",
+        "adapter_status": "OK",
+        "loader_status": "OK",
+        "historical_pcm_identity": "BLOCKED",
+        "historical_pcm_identity_reason": "No historical source MP3 or float32 PCM digest established",
+        "anchors": [
+          {
+            "target_index": 0,
+            "token": "二",
+            "frame_index": 40,
+            "probability": 0.99977475,
+            "local_time_seconds": 0.8111111111111313,
+            "global_time_seconds": 1768.621111111111,
+            "global_sample": 28297938,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_single_5a0eotxi/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_single_5a0eotxi/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/results.txt",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/run_round20.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/ctc_probs.csv"
+            ],
+            "local_sample": 12978
+          }
+        ],
+        "seek_comparison": null,
+        "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+        "window_start": 1767.81,
+        "window_end": 1769.27,
+        "window_start_sample": 28284960,
+        "window_end_sample": 28308320,
+        "expected_window_samples": 23360,
+        "expected_count_basis": "generator rounded slice endpoints; checked against complete CSV lattice (not independently logged)",
+        "sample_rate": 16000,
+        "channels": 1,
+        "dtype": "float32 little-endian",
+        "historical_evidence_sha256": {
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/results.txt": "ce18e713d418651582007dc0ceabc7aa8abbad133309f98f5d0feb99e5878fde",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/run_round20.py": "98fd1e24c858dc0514f05357045b51871c06a02042e3afd893cf7dad6fc8c407",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/ctc_probs.csv": "e8615418ad6d4f322ca8aa37823d05c8e79e50c6444a284e11617f19df920ee2"
+        },
+        "standardized_evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_single_5a0eotxi/standardized_evidence.json",
+        "source_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+        "full_pcm_sha256": "df6a276df4b863b61b56bdc3c6c518e4b14e7b6a2ffa99e01c84eb42f82ff130",
+        "total_pcm_samples": 40672536,
+        "actual_window_samples": 23360,
+        "window_pcm_sha256": "995474757544b78ef7565529184bdb13740446dc01340ed2483f2da3fb0103cf",
+        "finite_pcm": true,
+        "historical_evidence_unchanged": true
+      }
+    },
+    {
+      "sample_id": "030",
+      "status": "OK",
+      "reason": "Exploratory candidates generated; completeness unassessed",
+      "candidates": [
+        {
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30549280,
+          "generation_method": "base",
+          "source_threshold": 0.03,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.03,
+              0.05
+            ],
+            "sources": [
+              {
+                "threshold": 0.03,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    10720,
+                    12640
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              },
+              {
+                "threshold": 0.05,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    10720,
+                    12640
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_000",
+          "audio_path": "030/candidate_000.wav",
+          "local_start_sample": 10720,
+          "local_end_sample_exclusive": 12640,
+          "start_time": 1909.21,
+          "end_time": 1909.33,
+          "duration_samples": 1920,
+          "duration_ms": 120.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+          "float32_pcm_sha256": "8a03afabb61eef17f8da35256546a7887e40b3d44a36bf20a22558589d2efbd4",
+          "frames": 1920,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30549440,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.01
+            ],
+            "sources": [
+              {
+                "threshold": 0.01,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    10720,
+                    12800
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_001",
+          "audio_path": "030/candidate_001.wav",
+          "local_start_sample": 10720,
+          "local_end_sample_exclusive": 12800,
+          "start_time": 1909.21,
+          "end_time": 1909.34,
+          "duration_samples": 2080,
+          "duration_ms": 130.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "98fcb04f8afb913eda6f5c8b896935b564b9d5086e9f02ab7e4b4bebb4d797dd",
+          "float32_pcm_sha256": "90550b0d1af81bbfe632c3ed4935885d6a5284756f7679cef5ea8db3a9c6e974",
+          "frames": 2080,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30553280,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.03,
+          "included_regions": [
+            0,
+            1
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 1,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.03,
+              0.05
+            ],
+            "sources": [
+              {
+                "threshold": 0.03,
+                "generation_method": "extend_after_1",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0,
+                  1
+                ],
+                "region_ranges_local": [
+                  [
+                    10720,
+                    12640
+                  ],
+                  [
+                    13280,
+                    16640
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 1,
+                "anchor_coverage_risk": false
+              },
+              {
+                "threshold": 0.05,
+                "generation_method": "extend_after_1",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0,
+                  1
+                ],
+                "region_ranges_local": [
+                  [
+                    10720,
+                    12640
+                  ],
+                  [
+                    13280,
+                    16640
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 1,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_002",
+          "audio_path": "030/candidate_002.wav",
+          "local_start_sample": 10720,
+          "local_end_sample_exclusive": 16640,
+          "start_time": 1909.21,
+          "end_time": 1909.58,
+          "duration_samples": 5920,
+          "duration_ms": 370.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "9030c2a506a67b1fd4e69d275615b3c132d2ff7d278d1d38bcbab3e11c2fa02a",
+          "float32_pcm_sha256": "4df748437bf3aaa6b83725801d25982f7dcf4236cda4c51d7564fc5513a357cf",
+          "frames": 5920,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 30547360,
+          "end_sample_exclusive": 30553440,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "included_regions": [
+            0,
+            1
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 1,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.01
+            ],
+            "sources": [
+              {
+                "threshold": 0.01,
+                "generation_method": "extend_after_1",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0,
+                  1
+                ],
+                "region_ranges_local": [
+                  [
+                    10720,
+                    12800
+                  ],
+                  [
+                    13280,
+                    16800
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 1,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_003",
+          "audio_path": "030/candidate_003.wav",
+          "local_start_sample": 10720,
+          "local_end_sample_exclusive": 16800,
+          "start_time": 1909.21,
+          "end_time": 1909.59,
+          "duration_samples": 6080,
+          "duration_ms": 380.0,
+          "anchor_count": 1,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "402b265dac4bcd6d687bf06df45e78465437629d06ced64f21fd7b68c5567202",
+          "float32_pcm_sha256": "e03c7104184a5d6ee6de97b35fa7f075e2765113e4e2a905295a9738ac197159",
+          "frames": 6080,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        }
+      ],
+      "regions_by_threshold": {
+        "0.01": [
+          {
+            "start_sample": 10720,
+            "end_sample_exclusive": 12800,
+            "peak_rms": 0.3389379212608818,
+            "mean_rms": 0.159824787288406,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 13280,
+            "end_sample_exclusive": 16800,
+            "peak_rms": 0.3827139725286523,
+            "mean_rms": 0.1784360953502811,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          }
+        ],
+        "0.03": [
+          {
+            "start_sample": 10720,
+            "end_sample_exclusive": 12640,
+            "peak_rms": 0.3389379212608818,
+            "mean_rms": 0.17381063914685654,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 13280,
+            "end_sample_exclusive": 16640,
+            "peak_rms": 0.3827139725286523,
+            "mean_rms": 0.18682404512601833,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          }
+        ],
+        "0.05": [
+          {
+            "start_sample": 10720,
+            "end_sample_exclusive": 12640,
+            "peak_rms": 0.3389379212608818,
+            "mean_rms": 0.17381063914685654,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 13280,
+            "end_sample_exclusive": 16640,
+            "peak_rms": 0.3827139725286523,
+            "mean_rms": 0.18682404512601833,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          }
+        ]
+      },
+      "anchor_samples": [
+        30547669
+      ],
+      "pcm_preflight": {
+        "sample_id": "030",
+        "target_text": "1",
+        "status": "OK",
+        "reason": "Current PCM and coordinates compatible; historical byte identity unproven",
+        "adapter_status": "OK",
+        "loader_status": "OK",
+        "historical_pcm_identity": "BLOCKED",
+        "historical_pcm_identity_reason": "No historical source MP3 or float32 PCM digest established",
+        "anchors": [
+          {
+            "target_index": 0,
+            "token": "一",
+            "frame_index": 34,
+            "probability": 0.9988966,
+            "local_time_seconds": 0.6893150684932152,
+            "global_time_seconds": 1909.2293150684932,
+            "global_sample": 30547669,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2015年12月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_single_cgkew4w7/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_single_cgkew4w7/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/results.txt",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/run_round21.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/ctc_probs.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round22-multi-region-diagnosis/sample_030/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round22-multi-region-diagnosis/sample_030/run_round22.py"
+            ],
+            "local_sample": 11029
+          }
+        ],
+        "seek_comparison": null,
+        "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2015年12月N2听力.mp3",
+        "window_start": 1908.54,
+        "window_end": 1910.02,
+        "window_start_sample": 30536640,
+        "window_end_sample": 30560320,
+        "expected_window_samples": 23680,
+        "expected_count_basis": "generator rounded slice endpoints; checked against complete CSV lattice (not independently logged)",
+        "sample_rate": 16000,
+        "channels": 1,
+        "dtype": "float32 little-endian",
+        "historical_evidence_sha256": {
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/results.txt": "42d0f6eea9f569487c965024e7aa8e6085701149a4e06c0e9576c7ab667218f2",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/run_round21.py": "061a2c447ab37522374d96b6990f76420da751fb40a2d4a28339142a4ead6e8c",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/ctc_probs.csv": "dc00da2a7112f59d004dcd274ea5e9960fb3aad0f05575e74ca442182b5217c4",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round22-multi-region-diagnosis/sample_030/results.json": "e8873f8bb4c9959536d32ab29dc12c84d3859c0b1e542830989d5c17635c6b2e",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round22-multi-region-diagnosis/sample_030/run_round22.py": "23a6bec444a886bd9d3ef7fddb1a61d64f926ade8fffcb1a0fc182fa227ea06f"
+        },
+        "standardized_evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_single_cgkew4w7/standardized_evidence.json",
+        "source_sha256": "628f95d3de17a5e271c47babd525d9d41f626427fc3bb10e60ced070e992fe3d",
+        "full_pcm_sha256": "a3a19ed83171b8ffe21e54ea2e256ba68444e07c3363e9e9836bfa518b5abfce",
+        "total_pcm_samples": 49888896,
+        "actual_window_samples": 23680,
+        "window_pcm_sha256": "5b53bfefa682c3bb1aae54578cf6ca9ca56f0ba78f254722920669e0ec276b14",
+        "finite_pcm": true,
+        "historical_evidence_unchanged": true
+      }
+    },
+    {
+      "sample_id": "103",
+      "status": "OK",
+      "reason": "Exploratory candidates generated; completeness unassessed",
+      "candidates": [
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973440,
+          "generation_method": "base",
+          "source_threshold": 0.05,
+          "included_regions": [
+            0,
+            1
+          ],
+          "base_region_indices": [
+            0,
+            1
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": true,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0,
+              1
+            ],
+            "source_thresholds": [
+              0.05
+            ],
+            "sources": [
+              {
+                "threshold": 0.05,
+                "generation_method": "base",
+                "base_regions": [
+                  0,
+                  1
+                ],
+                "included_regions": [
+                  0,
+                  1
+                ],
+                "region_ranges_local": [
+                  [
+                    5920,
+                    11840
+                  ],
+                  [
+                    12320,
+                    21920
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": true
+              }
+            ]
+          },
+          "candidate_id": "candidate_000",
+          "audio_path": "103/candidate_000.wav",
+          "local_start_sample": 5920,
+          "local_end_sample_exclusive": 21920,
+          "start_time": 247.34,
+          "end_time": 248.34,
+          "duration_samples": 16000,
+          "duration_ms": 1000.0,
+          "anchor_count": 10,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+          "float32_pcm_sha256": "42d7bb06e5c162eba67c39cc5a9b33a12136254e79fcd1496d514dd59396658c",
+          "frames": 16000,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973920,
+          "generation_method": "base",
+          "source_threshold": 0.03,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.03
+            ],
+            "sources": [
+              {
+                "threshold": 0.03,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    5920,
+                    22400
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_001",
+          "audio_path": "103/candidate_001.wav",
+          "local_start_sample": 5920,
+          "local_end_sample_exclusive": 22400,
+          "start_time": 247.34,
+          "end_time": 248.37,
+          "duration_samples": 16480,
+          "duration_ms": 1030.0,
+          "anchor_count": 10,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+          "float32_pcm_sha256": "3ef9430d68f309c464286738a08aa3ea25e56ba4488ed0c7d93db70c4257e88c",
+          "frames": 16480,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3974400,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "included_regions": [
+            0
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 0,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.01
+            ],
+            "sources": [
+              {
+                "threshold": 0.01,
+                "generation_method": "base",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0
+                ],
+                "region_ranges_local": [
+                  [
+                    5920,
+                    22880
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 0,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_002",
+          "audio_path": "103/candidate_002.wav",
+          "local_start_sample": 5920,
+          "local_end_sample_exclusive": 22880,
+          "start_time": 247.34,
+          "end_time": 248.4,
+          "duration_samples": 16960,
+          "duration_ms": 1060.0,
+          "anchor_count": 10,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+          "float32_pcm_sha256": "eda23a4911e38ed2e4140e59514f9ee5806058ecadea5078da862e7059c4ec52",
+          "frames": 16960,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3980000,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "included_regions": [
+            0,
+            1
+          ],
+          "base_region_indices": [
+            0
+          ],
+          "extends_before": 0,
+          "extends_after": 1,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true,
+          "source_mapping": {
+            "base_regions": [
+              0
+            ],
+            "source_thresholds": [
+              0.01
+            ],
+            "sources": [
+              {
+                "threshold": 0.01,
+                "generation_method": "extend_after_1",
+                "base_regions": [
+                  0
+                ],
+                "included_regions": [
+                  0,
+                  1
+                ],
+                "region_ranges_local": [
+                  [
+                    5920,
+                    22880
+                  ],
+                  [
+                    24000,
+                    28480
+                  ]
+                ],
+                "extends_before": 0,
+                "extends_after": 1,
+                "anchor_coverage_risk": false
+              }
+            ]
+          },
+          "candidate_id": "candidate_003",
+          "audio_path": "103/candidate_003.wav",
+          "local_start_sample": 5920,
+          "local_end_sample_exclusive": 28480,
+          "start_time": 247.34,
+          "end_time": 248.75,
+          "duration_samples": 22560,
+          "duration_ms": 1410.0,
+          "anchor_count": 10,
+          "covers_all_anchors": true,
+          "pronunciation_completeness": "UNASSESSED",
+          "wav_sha256": "4f5af34f00d760136ec9df5f794442045c0ba28c838afc1f41b1ab0e74f253d5",
+          "float32_pcm_sha256": "49bb9a8353c97b81048bf8617986063f4cf0a8f25aa072772c7465f6ee05bf1c",
+          "frames": 22560,
+          "sample_rate": 16000,
+          "channels": 1,
+          "sample_width": 2,
+          "clipped_samples": 0,
+          "quantization": "clip[-1,1]*32767; truncate toward zero; little-endian PCM16"
+        }
+      ],
+      "regions_by_threshold": {
+        "0.01": [
+          {
+            "start_sample": 5920,
+            "end_sample_exclusive": 22880,
+            "peak_rms": 0.42621740203172553,
+            "mean_rms": 0.24490693046562026,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 24000,
+            "end_sample_exclusive": 28480,
+            "peak_rms": 0.010376236106330376,
+            "mean_rms": 0.007818796626159709,
+            "threshold": 0.01,
+            "touches_window_edge": false
+          }
+        ],
+        "0.03": [
+          {
+            "start_sample": 5920,
+            "end_sample_exclusive": 22400,
+            "peak_rms": 0.42621740203172553,
+            "mean_rms": 0.25426677337893294,
+            "threshold": 0.03,
+            "touches_window_edge": false
+          }
+        ],
+        "0.05": [
+          {
+            "start_sample": 5920,
+            "end_sample_exclusive": 11840,
+            "peak_rms": 0.4152326041738183,
+            "mean_rms": 0.29382067415331864,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          },
+          {
+            "start_sample": 12320,
+            "end_sample_exclusive": 21920,
+            "peak_rms": 0.42621740203172553,
+            "mean_rms": 0.2543262438047174,
+            "threshold": 0.05,
+            "touches_window_edge": false
+          }
+        ]
+      },
+      "anchor_samples": [
+        3957667,
+        3959931,
+        3961549,
+        3963814,
+        3965108,
+        3966078,
+        3968343,
+        3969637,
+        3971255,
+        3972872
+      ],
+      "pcm_preflight": {
+        "sample_id": "103",
+        "target_text": "ありがとうございます",
+        "status": "OK",
+        "reason": "Current PCM and coordinates compatible; historical byte identity unproven",
+        "adapter_status": "OK",
+        "loader_status": "OK",
+        "historical_pcm_identity": "BLOCKED",
+        "historical_pcm_identity_reason": "No historical source MP3 or float32 PCM digest established",
+        "anchors": [
+          {
+            "target_index": 0,
+            "token": "あ",
+            "frame_index": 19,
+            "probability": 0.9983373880386353,
+            "local_time_seconds": 0.3841758241758271,
+            "global_time_seconds": 247.35417582417583,
+            "global_sample": 3957667,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 6147
+          },
+          {
+            "target_index": 1,
+            "token": "り",
+            "frame_index": 26,
+            "probability": 0.9972321391105652,
+            "local_time_seconds": 0.5257142857142867,
+            "global_time_seconds": 247.49571428571429,
+            "global_sample": 3959931,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 8411
+          },
+          {
+            "target_index": 2,
+            "token": "が",
+            "frame_index": 31,
+            "probability": 0.9547556042671204,
+            "local_time_seconds": 0.6268131868131945,
+            "global_time_seconds": 247.5968131868132,
+            "global_sample": 3961549,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 10029
+          },
+          {
+            "target_index": 3,
+            "token": "と",
+            "frame_index": 38,
+            "probability": 0.9998242259025574,
+            "local_time_seconds": 0.7683516483516541,
+            "global_time_seconds": 247.73835164835165,
+            "global_sample": 3963814,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 12294
+          },
+          {
+            "target_index": 4,
+            "token": "う",
+            "frame_index": 42,
+            "probability": 0.9999755620956421,
+            "local_time_seconds": 0.8492307692307577,
+            "global_time_seconds": 247.81923076923076,
+            "global_sample": 3965108,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 13588
+          },
+          {
+            "target_index": 5,
+            "token": "ご",
+            "frame_index": 45,
+            "probability": 0.999990701675415,
+            "local_time_seconds": 0.9098901098901138,
+            "global_time_seconds": 247.8798901098901,
+            "global_sample": 3966078,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 14558
+          },
+          {
+            "target_index": 6,
+            "token": "ざ",
+            "frame_index": 52,
+            "probability": 0.9999048709869385,
+            "local_time_seconds": 1.0514285714285734,
+            "global_time_seconds": 248.02142857142857,
+            "global_sample": 3968343,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 16823
+          },
+          {
+            "target_index": 7,
+            "token": "い",
+            "frame_index": 56,
+            "probability": 0.7466166615486145,
+            "local_time_seconds": 1.1323076923077053,
+            "global_time_seconds": 248.1023076923077,
+            "global_sample": 3969637,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 18117
+          },
+          {
+            "target_index": 8,
+            "token": "ま",
+            "frame_index": 61,
+            "probability": 1.0,
+            "local_time_seconds": 1.2334065934065848,
+            "global_time_seconds": 248.20340659340658,
+            "global_sample": 3971255,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 19735
+          },
+          {
+            "target_index": 9,
+            "token": "す",
+            "frame_index": 66,
+            "probability": 0.9999991655349731,
+            "local_time_seconds": 1.3345054945054926,
+            "global_time_seconds": 248.3045054945055,
+            "global_sample": 3972872,
+            "sample_rate": 16000,
+            "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+            "evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+            "evidence_sources": [
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py",
+              "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt"
+            ],
+            "local_sample": 21352
+          }
+        ],
+        "seek_comparison": null,
+        "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+        "window_start": 246.97,
+        "window_end": 248.81,
+        "window_start_sample": 3951520,
+        "window_end_sample": 3980960,
+        "expected_window_samples": 29440,
+        "expected_count_basis": "recorded_pcm_samples",
+        "sample_rate": 16000,
+        "channels": 1,
+        "dtype": "float32 little-endian",
+        "historical_evidence_sha256": {
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json": "61fcdcb83596c6b93a2a1782ea04aa74353dd7e9fae1d67ee2a068b439f73702",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv": "746ca31341595d872cf87d90b80f481277395f5302f13baf268ececaacbd8052",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py": "087f32ec7835c9de29b7386323ba235ac3518149bd4bedf92dfd5e6244b94b69",
+          "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt": "339a3eeb0c2c16cc339344584a0fd5cd64cfa1f005dd6752e38043fef2dcfa39"
+        },
+        "standardized_evidence_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/candidate_runs/20261214_171132/normalized/round27a_adapter_w2iqqs7d/standardized_evidence.json",
+        "source_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+        "full_pcm_sha256": "df6a276df4b863b61b56bdc3c6c518e4b14e7b6a2ffa99e01c84eb42f82ff130",
+        "total_pcm_samples": 40672536,
+        "actual_window_samples": 29440,
+        "window_pcm_sha256": "76dcfe6ca902a9f20016387b437e72440137661b385bdc345c0f8c7f5baa4267",
+        "finite_pcm": true,
+        "historical_evidence_unchanged": true
+      }
+    }
+  ],
+  "candidate_count": 14,
+  "safety_controls": "not executed; separate future text safety evaluation"
+}

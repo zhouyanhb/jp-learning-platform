@@ -1,0 +1,3261 @@
+{
+  "schema": "round33b-final-review-manifest-v1",
+  "replay_sha256": "5e5f7b4ff556752ffed45865d59860256939d73d089f72d00f9b5f3c4cbccf85",
+  "audit_sha256": "9ebb88575225012fe1b7ec9da47c46458d9fd33752eedb98ce1374c2ef926c7a",
+  "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+  "official_sha256": "24e07a1a4634a32321eb6f50f49de59a2fd4343878e442d01de1751dc0a94563",
+  "pcm_wav_sha256": "e89ba251d8eaebd58d87f57c405a8c40cc1d40a9b49b34c4898dd30789c2f4a3",
+  "sample_rate": 16000,
+  "pairs": [
+    {
+      "id": "item-001",
+      "index": 159,
+      "text": "先生先週に比べて右の足首調子だいぶ良くなったんです",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            12887040,
+            12966080
+          ],
+          "wav_sha256": "0fcdb96524294a843dd8d9b305be752953f44926e233d258aa72a6cfb96337f0"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            12881120,
+            12966080
+          ],
+          "wav_sha256": "fdb91eda4988ac6cdc3b4272f39c78d5aa0869b64703367238f09f2da744250a"
+        }
+      },
+      "context_sha256": "4bb5c00e8eafb0aae8ef7b09dbc04790f9ecb5bd38deaf1083aa2499e61fc89e"
+    },
+    {
+      "id": "item-002",
+      "index": 252,
+      "text": "皆さん通信販売を利用されたことがありますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            21607360,
+            21674368
+          ],
+          "wav_sha256": "21f55688b71f378bb2227ee4fbed1ea17a15cc194f7efb7e00c2351f7186a299"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            21601760,
+            21674368
+          ],
+          "wav_sha256": "60b7de4dd0f783be770401e726d5f380b6a2426e47dc1798a1eb293da8a9dd33"
+        }
+      },
+      "context_sha256": "7ba644b942907bff81e07a9688ad5d71d332d6a65b3777229dc312d382f95a3e"
+    },
+    {
+      "id": "item-003",
+      "index": 375,
+      "text": "尾野さんご両親と相談した上でどの学校を受験するか決めてくださいね",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            33031088,
+            33108960
+          ],
+          "wav_sha256": "25e26f704a4ece20b233e780bcfac7766059f4d37c054d1daa50739e91ff4bd8"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            33031088,
+            33112848
+          ],
+          "wav_sha256": "b5c81ec60bff62bb542113c09fede6cfaadbc85333cb670270c6541c26518505"
+        }
+      },
+      "context_sha256": "36f9b9f8a77d8710b2fbd6873ee36ac0223147a890cb2894dbcf4ff9eaf8fe3a"
+    },
+    {
+      "id": "item-004",
+      "index": 357,
+      "text": "3 調子悪くてもお粥なら食べられるからね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            31217600,
+            31284144
+          ],
+          "wav_sha256": "e1a6a388cd11ba4abfadac393457e94acce82b21dd4d921b234dc5bcec80e1ac"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            31220800,
+            31284144
+          ],
+          "wav_sha256": "cdbf9a5de8972471d38f0b4757599780d50ca1414cc0e4bffa642c3f1984f6f5"
+        }
+      },
+      "context_sha256": "86d893b251457ecb434f47d9dd957588be7f8be51f392a4b6cc5d22930bef352"
+    },
+    {
+      "id": "item-005",
+      "index": 215,
+      "text": "山田さん試作のお弁当を食べてみましたよ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            17606480,
+            17658480
+          ],
+          "wav_sha256": "80b5571f234086b98dbc7cfd2a38d03299125d3f8d1fc7c2d0ddf78c37837f03"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            17609360,
+            17658480
+          ],
+          "wav_sha256": "f4be3853e26e8414212e9d0a3f461a4ff5a506db50ca38317a479ed3cfc50aa2"
+        }
+      },
+      "context_sha256": "651d7d386e4724377668ed4da7942035b9938b8268f29167df9ccc3b1999b358"
+    },
+    {
+      "id": "item-006",
+      "index": 39,
+      "text": "中村さん新しい図書のコーナーに置く本が届いたよ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            3090736,
+            3153456
+          ],
+          "wav_sha256": "a82a50378471e10feb496bc3ac685923a05e46959338b6d0ebca99833ad24cf2"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            3093296,
+            3153456
+          ],
+          "wav_sha256": "1e030b1fa74100ca24b856214f16f44211077c67cafac207edd7b33583c2fcce"
+        }
+      },
+      "context_sha256": "02a5baf72e62794ca985f57edbc773e855c0aa6c6922e9f817c2698244ab99ce"
+    },
+    {
+      "id": "item-007",
+      "index": 106,
+      "text": "変えてよかったね",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            8152112,
+            8167472
+          ],
+          "wav_sha256": "8e20586a828803f2a28ef930539e22172a8f8bc31fad290815bd736df45f225c"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            8152112,
+            8164960
+          ],
+          "wav_sha256": "c4b0804891dd8e8b7a92e454410fdfcb3375dfb32a4d130da21220a2490b02d6"
+        }
+      },
+      "context_sha256": "b81471976c06473bb713f6505db68d7d39005431d9c32de72f40bdeb7e7d9b36"
+    },
+    {
+      "id": "item-008",
+      "index": 152,
+      "text": "うん植物の図鑑とか植物専門の本を作ってる出版社があってそこに入りたいんだ",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            11944816,
+            12069456
+          ],
+          "wav_sha256": "9fb6bc5c31203f75dfacde8315be83d790accfd3f89c05adbea16d391ab49013"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            11944816,
+            12067040
+          ],
+          "wav_sha256": "4e8a84a143e663931e838ab2480bc71f6cecda10f722168d5d3df86f174af842"
+        }
+      },
+      "context_sha256": "92840e096842375da6db0b4741472015ec0f110568902c65650afee57953f0dc"
+    },
+    {
+      "id": "item-009",
+      "index": 153,
+      "text": "へー専門分野を生かすんだったらそういう道もあるね",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            12078896,
+            12147216
+          ],
+          "wav_sha256": "15d5541689fdae26cf11d2861a45bedeaad82bdd6a84c85bc8ecea1119c8f5f7"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            12078896,
+            12144800
+          ],
+          "wav_sha256": "80153f8645422318075dc4f363151a542043bb9f0e5c15592a30a28aa89195c3"
+        }
+      },
+      "context_sha256": "b68c03c2c5f891cdc0aef8ba5b547caf6a649a142e29765f0d59fa2ee3d2ab78"
+    },
+    {
+      "id": "item-010",
+      "index": 444,
+      "text": "今回は時間的に厳しいけど次回からは範囲を広げる必要があるね",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            39403552,
+            39480944
+          ],
+          "wav_sha256": "9bf626ced7c41da8b2b157c273838dcbf4cee51c4157ee21143d720d14a2d8d6"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            39403552,
+            39483232
+          ],
+          "wav_sha256": "de30c5e2cb4872d38d8516abae110467c83db19f48a54e33b87d59789062b3f3"
+        }
+      },
+      "context_sha256": "e24f872c3a9a48286dd96c15ddfccf8ab4df4315749a128744a5a72f4fbb4d68"
+    },
+    {
+      "id": "item-011",
+      "index": 350,
+      "text": "回答用紙の問題4の例のところを見てください",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            30589136,
+            30665616
+          ],
+          "wav_sha256": "d4838608fefcbbd72ee329dcf69083b8812323c657235ce0ea7b0c1a9420ea18"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            30589136,
+            30663360
+          ],
+          "wav_sha256": "1f2d2598f490447bf7ee7a2a53d1167b13f320db0e2873478df0b651d2f252c2"
+        }
+      },
+      "context_sha256": "3bfac1e5332fca2b8498ff3ae06d7c2aa1d55c05382169d8dd63b20c0bc40866"
+    },
+    {
+      "id": "item-012",
+      "index": 421,
+      "text": "他のイベントと日が重なってしまったようでね",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            37838824,
+            37884424
+          ],
+          "wav_sha256": "934b21086a0f1932c92380e3c19e81218dfce8c791de1d8c25c360358e82fab2"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            37838824,
+            37882224
+          ],
+          "wav_sha256": "63574185a89256ea3c6895fd7cca83149e813427a98b6e9904386886e3da22ea"
+        }
+      },
+      "context_sha256": "04763748806182c2b8485cd56c5020d81e16fe6f65cf76585a60c2a219d947b2"
+    },
+    {
+      "id": "item-013",
+      "index": 474,
+      "text": "いいね高いところから海に沈む夕日を見るのもいいと思うんだけど、",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            42123856,
+            42196656
+          ],
+          "wav_sha256": "614506b47087c2ea761f7c724ecda64c8c85112174cc7e0f1c9361da2d06c3db"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            42123856,
+            42194480
+          ],
+          "wav_sha256": "d094b147dd56d129c93a7bfb0a091885e54eb60629e7cbed37d410b836a14ee4"
+        }
+      },
+      "context_sha256": "8b3431abf72684c43c01d7f1233eb39d12b6162304ee4091a10599150da3e8a3"
+    },
+    {
+      "id": "item-014",
+      "index": 237,
+      "text": "尻尾の形が先が曲がっていてハテナマーククエスチョンマークみたいだったことに",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            19537488,
+            19644688
+          ],
+          "wav_sha256": "dde9401e5a20c57024262c47c1cda7bece22eb10e4af4a434014858413e6077e"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            19537488,
+            19642544
+          ],
+          "wav_sha256": "50fe59cf2d0be01ee3c6eabf6a4e1afe62c146de3fb34df116a019fcf468a034"
+        }
+      },
+      "context_sha256": "68705cf9e2b6192a78dc02bdf0d23c6e015a372bd56fb5251b7d6c04912db617"
+    },
+    {
+      "id": "item-015",
+      "index": 41,
+      "text": "新しい本に抜けてるページがないかどうか、今加藤さんが確認しているとこで",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            3185472,
+            3265104
+          ],
+          "wav_sha256": "841181cfd0a86783f91e562582e998a78103ba6c983b2f2d9547073b1a04f10e"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            3185472,
+            3267232
+          ],
+          "wav_sha256": "d26a6d1141221d2ee3b1ebef7fce350598ad6121e769f33e0426156e6e09cc57"
+        }
+      },
+      "context_sha256": "8aea829b57815c7399edaa2b77a4ecb6ecdf471e8967ab92bd4af4c942c50a26"
+    },
+    {
+      "id": "item-016",
+      "index": 188,
+      "text": "スタンプを集めるレクリエーションとか、農業に関するクイズに答えるグループワークがあったんだけど",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            14758592,
+            14851232
+          ],
+          "wav_sha256": "a28d9d2e4498f27fc3c397468f625cd4f489a961627c4ff04821ad63f17ae750"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            14758592,
+            14849104
+          ],
+          "wav_sha256": "918321e360723ac01ae7213e62b3acb5965a9d7726d4c1911e34ad84e6b8630a"
+        }
+      },
+      "context_sha256": "e1be0807b6cc081c6199a4b3e3b61748d822462dc13f530d5bc06122ac982da1"
+    },
+    {
+      "id": "item-017",
+      "index": 190,
+      "text": "授業中はおとなしいけど、クイズは得意だとか、",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            14914976,
+            14972224
+          ],
+          "wav_sha256": "81b401b5b5aa88fcaaec0fc8ceb93f1fc4682da2fde9f1d637132738465be803"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            14914976,
+            14974336
+          ],
+          "wav_sha256": "f4e453c1a5846672545285fa4f1d8a8cd4358b304bcc0d44ce8ff9436857c1cf"
+        }
+      },
+      "context_sha256": "72963593021072be11eefc56d838faaf99ded4c60d39f91ea603dde4c51e463a"
+    },
+    {
+      "id": "item-018",
+      "index": 218,
+      "text": "健康のために塩分の量に気を使っている人も多いから",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            17806112,
+            17875520
+          ],
+          "wav_sha256": "907395e3f0f877a68cffdeb31b7d0820e4734638bbe4278113cca0084140e8e6"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            17806112,
+            17877632
+          ],
+          "wav_sha256": "879d9437fecbcb7578485764d8ced809c669e2d8ed9b7b2ca00b2a9a5053f2eb"
+        }
+      },
+      "context_sha256": "66dac51833f325ed059f6ee7a43b4b9a28c0d5e83309f328221d2620577eb273"
+    },
+    {
+      "id": "item-019",
+      "index": 348,
+      "text": "3残りはあとこれだけです",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            30444928,
+            30494384
+          ],
+          "wav_sha256": "a66efd31e8834ec5d006b5c95697a13b32a003179e60f0d3136af1dd2c446d66"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            30442848,
+            30494384
+          ],
+          "wav_sha256": "4a11957bd1feadd2ea939d43249f5c1efcc2df462fc80f5c1ef09acb426ba2fc"
+        }
+      },
+      "context_sha256": "f5e56087bb646a6f895dc859b888fd0a3834ea822fbf7afbaa6dc8c0fd2ab5e3"
+    },
+    {
+      "id": "item-020",
+      "index": 385,
+      "text": "新しく出たイヤホン、認知があるだけにどの店にも残ってなかったよ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            34135536,
+            34212960
+          ],
+          "wav_sha256": "0d8a219d8ba58f44a85fa003601226e418e615836bdf232a4151acb631f8d714"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            34133456,
+            34212960
+          ],
+          "wav_sha256": "a2b7a1437bcf9aab1464e53e90eb77e2f219ae5dee11d448dc5884e3f360ebbd"
+        }
+      },
+      "context_sha256": "1ebd022c9cdf74de89a72478d26631741b9cf5e93e6dca0ea8d24de8cc4b31f4"
+    },
+    {
+      "id": "item-021",
+      "index": 390,
+      "text": "兄とを2年前に言い合いしちゃってその時会ったきりなんだ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            34707568,
+            34769760
+          ],
+          "wav_sha256": "ff455493a4174601d4e84c3c58a4eceb65208ea7b3188c0c8e8522517154d863"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            34709648,
+            34769760
+          ],
+          "wav_sha256": "a7d47004fc046e26e916c9865e9e1ae00d7360e56504eb45d02df7d194a285ca"
+        }
+      },
+      "context_sha256": "4638e960bbca0c673fba1611ddc19330089bdd18645f1dc3807c45ce8cd644bd"
+    },
+    {
+      "id": "item-022",
+      "index": 394,
+      "text": "3お兄さんとよく会ってるんだね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            35002032,
+            35058224
+          ],
+          "wav_sha256": "8d0c9de881b1f68ce952e4adca3c01b2323a9de8271caa8890d4f8ee1784be2a"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            35004112,
+            35058224
+          ],
+          "wav_sha256": "7aef4038fa54fa0767767810832375ece6651985799774a25d5fbd6e9a99218d"
+        }
+      },
+      "context_sha256": "95b58cac2423d031095afc2de8c5d971d9ee56b16fb9ea4f2cc36b8a119a0cc1"
+    },
+    {
+      "id": "item-023",
+      "index": 96,
+      "text": "受付の机と椅子については畳んだテントと一緒にトラックに積み込んでください",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            7167824,
+            7251984
+          ],
+          "wav_sha256": "859f4fb4518ebeeb2ea25200c063f6376bb92948d9c98f9a4ccdc31a3bca5651"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            7167824,
+            7249920
+          ],
+          "wav_sha256": "9899ba1269aab64a3719544fd0b7d8a873e4f67c0df8679481cbf1634a975b25"
+        }
+      },
+      "context_sha256": "5b2d33e4bd7342add5ad8fe5383c16d0e6744f42c1c9a7f14bb2243be68d8b04"
+    },
+    {
+      "id": "item-024",
+      "index": 420,
+      "text": "再来週の親子サッカー教室参加申し込みの締め切りが今日なんだけど、",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            37758736,
+            37836496
+          ],
+          "wav_sha256": "92fd1626b5923717d27798bf9259fd0694b1672039595973e9c68c1271f9f934"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            37758736,
+            37834480
+          ],
+          "wav_sha256": "7c7a22429389e578632b944f8c10270651f3a1777c4e8167efd1be16190fad1b"
+        }
+      },
+      "context_sha256": "7015d0f3a48b9435201cd18bf901edcdabf30ca1b788133e517d858d9a169e43"
+    },
+    {
+      "id": "item-025",
+      "index": 432,
+      "text": "例えば会場ですが、参加者を50組と設定していたので一番大きい試合用のグラウンドを押さえていましたが、",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            38487680,
+            38637760
+          ],
+          "wav_sha256": "b802980d126653ae4664be79072a60e97c492f804ce55fb49e698e4a3b82f36a"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            38487680,
+            38635760
+          ],
+          "wav_sha256": "9734e6e96871009c0a24a6d4e1ba9aeed4f0bf59c5d2bf60c8c28b02cc15e5ac"
+        }
+      },
+      "context_sha256": "e4543b9ae409c2b5a56e6a7522ae7aaf08051563434b35d8da0e8757ce7aaf64"
+    },
+    {
+      "id": "item-026",
+      "index": 207,
+      "text": "思ったよりいろいろな年齢の方がおかかがいらしてね",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            16583056,
+            16636336
+          ],
+          "wav_sha256": "bf4381244aad33996f0122fa656191f15f2b23104ae853cef52f63eaf49be2d4"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            16583056,
+            16634400
+          ],
+          "wav_sha256": "601ab83aba67909d397c4b336de2049c4b2db186c2b7530fea8d33bec2001659"
+        }
+      },
+      "context_sha256": "da5e98d2c64357841396246123a9327e1b49cf03e2c3830797023d4c92f9379e"
+    },
+    {
+      "id": "item-027",
+      "index": 112,
+      "text": "はいじゃあさっきのところだけ調整してくれる",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            8538080,
+            8589600
+          ],
+          "wav_sha256": "a3525f6dd8804989841e0db84063c890e1b25fb56d3daafa1d1e35dcf92b2ed5"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            8536160,
+            8589600
+          ],
+          "wav_sha256": "28e4d88fd38560feb1866e81c1c1582c2418007689b02793f95150084ec1d5e9"
+        }
+      },
+      "context_sha256": "6c594862420cd67b0c451ce71295ea70adaed6cb18f2e3edfde16016b8b40416"
+    },
+    {
+      "id": "item-028",
+      "index": 211,
+      "text": "男の人が公園ボランティアを始めた理由は何ですか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            16949968,
+            17008928
+          ],
+          "wav_sha256": "39d9b1c30b1af56bb02026819f4a2559d7605019d93d2e2dd793937465986a28"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            16948048,
+            17008928
+          ],
+          "wav_sha256": "b3c6a850c85c74624b440096a024b2b3ea3e7530a3cdd198bbf274ae17650c68"
+        }
+      },
+      "context_sha256": "2ec13996901aa8d061eb504944d2b8bce5460a6acf723ca28349ec00d22fac56"
+    },
+    {
+      "id": "item-029",
+      "index": 362,
+      "text": "3 雨の景色も綺麗だったね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            31760016,
+            31816480
+          ],
+          "wav_sha256": "7c8bff3a4966085696a24d77761c315436bd25ce608bcaa3add3bad7aa633114"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            31761936,
+            31816480
+          ],
+          "wav_sha256": "d9530cc4dc67330a242cf329a1ad60fbbe59a5ae8e0821c48bf9f6682ce4b270"
+        }
+      },
+      "context_sha256": "400321a177184524ca3792ac0cad96bb6c6b8f00b07f626beff279b0b7465dd1"
+    },
+    {
+      "id": "item-030",
+      "index": 47,
+      "text": "それと再来週の子供向けのイベントのことなんだけど、",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            3469296,
+            3522960
+          ],
+          "wav_sha256": "670506a8a679f7f560a51d9796b598db876d08604581d516146c9bb4e951b0f5"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            3469296,
+            3524816
+          ],
+          "wav_sha256": "56cf3a188100bdbce6f643c40b8369e95725503bcb862410ee4557eb38fa8957"
+        }
+      },
+      "context_sha256": "0df059dd1737c9fa8e7d4e6418e0d3f7491de27222288773fb9ffeb55d7ea0fb"
+    },
+    {
+      "id": "item-031",
+      "index": 201,
+      "text": "花を植えたり雑草を抜いたり掃除をしたり、",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            16230560,
+            16277760
+          ],
+          "wav_sha256": "83c24e1fb4176b46304afd80552abeae939574afaf53dc41a1b66688c78d488a"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            16230560,
+            16275916
+          ],
+          "wav_sha256": "176c6aa2e5b47eb72046e886eefe13656f9a821afd2edd0ac48488c497256cb5"
+        }
+      },
+      "context_sha256": "7a6eaf8643714ada2be620e745b6e6e702c0722a231a982209aaa5f30d407b7c"
+    },
+    {
+      "id": "item-032",
+      "index": 223,
+      "text": "多い方がいいかなと思ってそうしたんですが健康のためには少し減らしてみましょうか？",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            18036208,
+            18134080
+          ],
+          "wav_sha256": "14317d1b66c918ec1c9e1d6a7ed5934e849edcf993671550e49bcc6953a0753f"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            18036208,
+            18135888
+          ],
+          "wav_sha256": "a74bdff93be0bc6c6c186a0b850db62816f0c77294d3916e492153cc8993f090"
+        }
+      },
+      "context_sha256": "aa12add83e806a118cdf58545ddfb931857e411806908bb90e0170cc9eb3f1e2"
+    },
+    {
+      "id": "item-033",
+      "index": 317,
+      "text": "寝るときの服装が体温調整に向いているかなどが関係します",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            27482912,
+            27559232
+          ],
+          "wav_sha256": "24f9756da5b0474800c35094d3f3b48daec369925fd5d5c1324831f28f608db3"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            27482912,
+            27557424
+          ],
+          "wav_sha256": "5b5b0b81db0be26e661fa0ee26a7a4832dc82f3608a7de003526892808dc9d7a"
+        }
+      },
+      "context_sha256": "620994b53df6eec74207c7111fcdf25249a77d234bdf8f91b94ac5fd299344ba"
+    },
+    {
+      "id": "item-034",
+      "index": 239,
+      "text": "ハテナという名前が浮かびすぐにこの子を買おうと決めました",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            19688992,
+            19757120
+          ],
+          "wav_sha256": "8e9fc403315bbb7e73dead2985b3a118ba4d124fb035666692da612bc7426a5c"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            19688992,
+            19758912
+          ],
+          "wav_sha256": "71044f2b6203d9bc39faf13230cb37b9804422078f318b41571457e1a5127d6c"
+        }
+      },
+      "context_sha256": "510820327ee35fa61e484266dc002359c2b5fa390c469a2ad9f392b1644cb86f"
+    },
+    {
+      "id": "item-035",
+      "index": 378,
+      "text": "3 親に相談しなくても問題ないってことですか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            33330736,
+            33396480
+          ],
+          "wav_sha256": "8e9ffe0d95e75f7b9fa8024cf4e116e08e3ca630e39f4b15eecdecc6693dfd04"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            33328976,
+            33396480
+          ],
+          "wav_sha256": "6657135243a49b562265458fc2a081b2ceac20f0f8fcd07e64f5b82582a3cb95"
+        }
+      },
+      "context_sha256": "b83c1033827d042bff69be4e4d5366a7d0fa8054d8792f9da6c1ee58452d6117"
+    },
+    {
+      "id": "item-036",
+      "index": 21,
+      "text": "えーっとこの授業を休むときは必ず前の日までに連絡してください",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            1671056,
+            1768000
+          ],
+          "wav_sha256": "3c95d4938904fb61a30e488bff7db3e4929d7db7e6286273772fc1550b81f601"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            1671056,
+            1769616
+          ],
+          "wav_sha256": "8fdf91ac6aed9597035031194e14d23612e31244ff5d291f8cfdcfcd3aeb2d67"
+        }
+      },
+      "context_sha256": "94335a999737e88f68d8b61fd7f4aa0a5cecf9414073755a4e00963c885acdc4"
+    },
+    {
+      "id": "item-037",
+      "index": 281,
+      "text": "3一人で旅をする時の注意点",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            23996480,
+            24060288
+          ],
+          "wav_sha256": "6520a29898dc1a623c78fbf1dfe088d0b749207eba941438c1e542c4ee2d7d29"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            23998080,
+            24060288
+          ],
+          "wav_sha256": "590327e722aa5548ee1b56b415e8574bdb82766aae0badcf212336faa0ab877f"
+        }
+      },
+      "context_sha256": "0e955783137d6b9fa9c75d0f0a417fcc3962f365c956780944d129299696b074"
+    },
+    {
+      "id": "item-038",
+      "index": 101,
+      "text": "女の学生はこの後まず何をしますか？",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            7803216,
+            7856176
+          ],
+          "wav_sha256": "23e75203130fb56316ba4841f2ab703f5651af3f7a551590ab615c4500c54894"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            7803216,
+            7854720
+          ],
+          "wav_sha256": "d331b30eb95077a5622b0309e1dabe06be87efd1eee212d7fc19805b1bea9f2f"
+        }
+      },
+      "context_sha256": "1b2383d00d17f40af86829170230e3b5bb5e6467f478a9d726437fc7c5d4e692"
+    },
+    {
+      "id": "item-039",
+      "index": 42,
+      "text": "それが終わったらパソコンに本のデータを登録してくれる",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            3270720,
+            3332480
+          ],
+          "wav_sha256": "10337fe1a9c8680af97af6581f4001e5740ac1b70929e7e6a83a6f5517cca18a"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            3270720,
+            3331040
+          ],
+          "wav_sha256": "f1c035f5d8e9b5e145e66864971855ce1621dad46cec697af2eddef4e35e7227"
+        }
+      },
+      "context_sha256": "a3075deae34e877c4a1e1d6019d4125871df5786b1d928a51c5c7d98818e5e05"
+    },
+    {
+      "id": "item-040",
+      "index": 373,
+      "text": "3 量ちょうどいいんだ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            32809472,
+            32859680
+          ],
+          "wav_sha256": "e7e96b7ff0c0dda6f4056cd1aaf84eeeb25cf47b02f5c371ccc56e4de59376c1"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            32810912,
+            32859680
+          ],
+          "wav_sha256": "05f007334ee290b851e7ba6a7bff67a5e0c552b3e8f60a02c6bdffb690db321f"
+        }
+      },
+      "context_sha256": "497d35ec3f057b6882c838e7423d3230dc9c20f7f4c37f2151131e76ccedf13d"
+    },
+    {
+      "id": "item-041",
+      "index": 460,
+      "text": "小さな山ですが上から麓のお寺が夕日に染まっていく様子を見下ろすことができます",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            41039472,
+            41162352
+          ],
+          "wav_sha256": "5cd1d82eefa2dcf91307b67a770d1ddd48be6f74ab92a249856448f023feb20d"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            41039472,
+            41160960
+          ],
+          "wav_sha256": "f6de2aba9fbb934c33f04e78302861850b5f1e7a8e7a7f16a1830235532ec63c"
+        }
+      },
+      "context_sha256": "6b07769db0a142266e4548efd6ed30697e860a2d244cdf5b2e8c5485f23ad336"
+    },
+    {
+      "id": "item-042",
+      "index": 189,
+      "text": "ああこの人は地図を読むのが上手で頼りになるとか、",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            14863200,
+            14908240
+          ],
+          "wav_sha256": "b1ac07a9bea18fd63589447b979e8a96ac95844798aa2b1fd98abdf3c29b46c8"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            14861920,
+            14908240
+          ],
+          "wav_sha256": "294f8e316bec79cfb7def4bed1610bf21779c3d2677b6dfc5da2e99f2ca6b508"
+        }
+      },
+      "context_sha256": "b978ae4a99b259a4d2e29435385860181bdeb863231e69f8a801bd0dc8cd1021"
+    },
+    {
+      "id": "item-043",
+      "index": 383,
+      "text": "3じゃあゆっくり準備してもいいんだね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            33884992,
+            33955184
+          ],
+          "wav_sha256": "cade58a1cb99a0a1191574183c1976c8754fe3e795608f74da833b61d352c477"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            33886272,
+            33955184
+          ],
+          "wav_sha256": "ad9703ed1665286efc6d0c0765562762ca97bfa76afd178a4d08619f76af496f"
+        }
+      },
+      "context_sha256": "e49493d9523ba6a70cc158ec1fa3ecd4ef7e0b99c833ec76c672eec688af6060"
+    },
+    {
+      "id": "item-044",
+      "index": 425,
+      "text": "それができればいいんですが、すでに申し込んでいる方や選手の都合もありますしね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            38135696,
+            38230576
+          ],
+          "wav_sha256": "32e3098d4205e96639128c84be02fb99b9ce85a27edd1a1a0aa2b7216592d033"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            38134416,
+            38230576
+          ],
+          "wav_sha256": "c120260655e8c3714f9ea46108f07f69bbcdc1c694224203907ee71e758c22e9"
+        }
+      },
+      "context_sha256": "0906b38c67357f0bff666c385e72e2011ccb400864a5331c1abfa5a1b5c51744"
+    },
+    {
+      "id": "item-045",
+      "index": 150,
+      "text": "そう思ってたんだけど今は就職しようと思ってるの",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            11831872,
+            11892640
+          ],
+          "wav_sha256": "a82de1e367859137033e2eaadd5182b123a38bd2cd8768ec87060748bf75a038"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            11831872,
+            11893792
+          ],
+          "wav_sha256": "d934d2403bbbc1f49cf0639273f0038ba0735fd188857e92061497bd4a89422f"
+        }
+      },
+      "context_sha256": "c022f7bb475686e0752301b3b76da2da3c4a16ffd0162ca9e9e835edf75d9f23"
+    },
+    {
+      "id": "item-046",
+      "index": 24,
+      "text": "あそれから休んだときは私の研究室の前の掲示を見て宿題を確認してください",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            1830400,
+            1950400
+          ],
+          "wav_sha256": "3a41438a82f604bb7a8b19848fb036ddd1729cc0ad43357094b6e690eb3c8cfc"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            1830400,
+            1951520
+          ],
+          "wav_sha256": "17d2ba84b033869cda3b40d0c44d3dcd91cab8a450bcefde80094eee43eb3194"
+        }
+      },
+      "context_sha256": "dd8a4a48eb7117b6b0901ccef855ca6b5fb2cd100e5d4a8db0c24a11a0bd4222"
+    },
+    {
+      "id": "item-047",
+      "index": 119,
+      "text": "それから話を聞いて問題用紙の1から4の中から最も良いものを一つ選んでください",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            9231392,
+            9359520
+          ],
+          "wav_sha256": "7a3276a800cf5160a37dca8308abf7497f2c63399b72b2a3bbc74ffc0aa00954"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            9230272,
+            9359520
+          ],
+          "wav_sha256": "8e94b3073b2bb004d2a4605cedce6b2c55e7be8c5ed7ccb951de6e9518095eb7"
+        }
+      },
+      "context_sha256": "06a85f0b922ed9362e55cc5e45dfd981cd3f72184d2307a6662c72ba3ddd00ac"
+    },
+    {
+      "id": "item-048",
+      "index": 280,
+      "text": "2一人の旅とグループの旅の共通点",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            23895280,
+            23970432
+          ],
+          "wav_sha256": "dc88c57351b8f4051c8b6c497415061a5bc77838611b8503e32615e060a42d8b"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            23894160,
+            23970432
+          ],
+          "wav_sha256": "ad369dff9974980a1f84b23959dd7d8968191a007d403598d4c2450dace937b6"
+        }
+      },
+      "context_sha256": "ddaca8d1a38303306b71ce06c5c37d8b1b3880f2c13fe9c36f7a2bb18a830125"
+    },
+    {
+      "id": "item-049",
+      "index": 282,
+      "text": "4一人で旅をする良さ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            24103456,
+            24153552
+          ],
+          "wav_sha256": "5f6fcdc35671c80e1810619fc2fd7f7cd3afa0408f84845861a8ce50d6fec80f"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            24104576,
+            24153552
+          ],
+          "wav_sha256": "4a1be43fcbbc6bae07f6bc006b016ec812619a42cc922542a027c3b4646a5720"
+        }
+      },
+      "context_sha256": "678c64a959b27f2594bb141071d1a9314273f5ab7616d6c3d28db45644cbe1af"
+    },
+    {
+      "id": "item-050",
+      "index": 292,
+      "text": "2 木の色が変化する理由",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            25168496,
+            25225552
+          ],
+          "wav_sha256": "5018ae8af013bd13553c3efff908e5784411541cef45973ec3efec6084596ff3"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            25167376,
+            25225552
+          ],
+          "wav_sha256": "5e600cacbfdf439f2065aff26c5f98b73f1b79e1a1edf589ab7e118782681522"
+        }
+      },
+      "context_sha256": "74b4ae31df6bac0765193f8dba8fa78c975cfb61f28a6a5594ef17ef37a87bd9"
+    },
+    {
+      "id": "item-051",
+      "index": 294,
+      "text": "4タグを長く使う方法",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            25370336,
+            25419776
+          ],
+          "wav_sha256": "4dd0490c3e18b722991b1c6c74095515bf4f72644951e070688a1cd319fd86a3"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            25369216,
+            25419776
+          ],
+          "wav_sha256": "4e236f210aa0852efeb8e5609999771449eb78f22341e6491732bc8d7f3029bf"
+        }
+      },
+      "context_sha256": "cf12b6ddaa7a0cb96cdf07bf7f681f7d8076c44231ab085eb3e19cf9bd7a38d4"
+    },
+    {
+      "id": "item-052",
+      "index": 308,
+      "text": "2 子供に人気のお菓子",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            26651888,
+            26703168
+          ],
+          "wav_sha256": "9f3ec13e68c57547c62238f97a2d9d9b2e191dec7ae6ef1aad30b16f4b709af9"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            26653008,
+            26703168
+          ],
+          "wav_sha256": "66e41c59ff47bf1ad6129f702e89e8afd5fb55ddb3ea7520d21ff4a0efee9a53"
+        }
+      },
+      "context_sha256": "b58337661730fdbf90332c789ac1c163c2fbcd3206f7a901620d9a72a2791d31"
+    },
+    {
+      "id": "item-053",
+      "index": 463,
+      "text": "最後は東山車で20分ほど上がったところから海に沈む夕日を眺めることができます",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            41373760,
+            41502400
+          ],
+          "wav_sha256": "b10bf3be25fbb301a060e8f7809e99cce5371d93b70e327b290f852aa2dfdf42"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            41372640,
+            41502400
+          ],
+          "wav_sha256": "9d0d78db031c9ecb1c9ca81d2839a37e1f3e71eb5d30f21eb064fe1c6c2a40c6"
+        }
+      },
+      "context_sha256": "415f7fda4ff664e0c3f6ecd88afae631926bbe84ab46b8c7172a31dca4cd65a2"
+    },
+    {
+      "id": "item-054",
+      "index": 320,
+      "text": "2 健康に必要な睡眠時間",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            27834896,
+            27896000
+          ],
+          "wav_sha256": "4086ba1f084f1417325c4b2034b799d656bc07d266a17c0e20f38988aa9fc0d3"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            27835856,
+            27896000
+          ],
+          "wav_sha256": "3a44fbca162b652b28ff945426b6b0096e5cff415503603ebdde3914563f8937"
+        }
+      },
+      "context_sha256": "b293f9d48356b2d3ccc7f25cefb34e6d3f3023c5e8429e3b30c2326df45576ff"
+    },
+    {
+      "id": "item-055",
+      "index": 341,
+      "text": "それからそれに対する返事を聞いて1から3の中から最も良いものを一つ選んでください",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            29882272,
+            30019520
+          ],
+          "wav_sha256": "09d8dff2fa2db9e7e92849bfe4a869f4dd03bc86f111ef668cddcae5adecdd2a"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            29883232,
+            30019520
+          ],
+          "wav_sha256": "0f9bb614f1d3931fb532bf48a4f2a8643ec4aeddba3614efb705e884f60c7ebd"
+        }
+      },
+      "context_sha256": "2fbe21bf71bb7668bc5abc89d1c42182a37bcc3caeb81e5a5d574e34f05b0dc3"
+    },
+    {
+      "id": "item-056",
+      "index": 31,
+      "text": "学生は授業を休んだ時どのように宿題を確認しますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            2404352,
+            2493104
+          ],
+          "wav_sha256": "59ce2ca9ad8327e96e6f5ce54263524499f92983a0a696a89acc033a4c09a407"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            2405152,
+            2493104
+          ],
+          "wav_sha256": "b5671f9480df08bcd1e1f633ca0c5c51469b05727248a3c95581ffa5a64f3662"
+        }
+      },
+      "context_sha256": "c53d28dadaea76a80f5ec11f6f01bdce04472073dd05614d031d5efcd442ce0e"
+    },
+    {
+      "id": "item-057",
+      "index": 71,
+      "text": "文房具の会社で、課長と男の人が話しています。",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            5326736,
+            5387136
+          ],
+          "wav_sha256": "7298bdca9ba69ad5daa603c4c0c5cc71521dee6ff8a3229227a78cc03eded78f"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            5327536,
+            5387136
+          ],
+          "wav_sha256": "b2fe1b8acaba3941ffe9bbb026a151c44dc047c044bebd07551f26030f7ba57c"
+        }
+      },
+      "context_sha256": "d22d9c4e8bdb61ef37c8c292a1fdc1775efd097d5dedd459b2fc0df0446339f1"
+    },
+    {
+      "id": "item-058",
+      "index": 143,
+      "text": "大学で女の学生と男の学生が話しています",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            11126944,
+            11198464
+          ],
+          "wav_sha256": "b193805f0b4fbae6ea1e48837a336c2aef63b7368f0b757fe6d600de897db414"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            11127744,
+            11198464
+          ],
+          "wav_sha256": "15fb8aa76df4d2ad63e6556fd3b0a2137401aeecfd9cc6229cc00bc2fd7525cf"
+        }
+      },
+      "context_sha256": "a53cb0faeeb4f299d726f7757dcaabfbffaa5ac7bd3316ed2ebbe0027e713142"
+    },
+    {
+      "id": "item-059",
+      "index": 310,
+      "text": "4 店を長く続ける工夫",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            26872336,
+            26929760
+          ],
+          "wav_sha256": "eeb60daff1dce5e4d71371163cb9172ba3531797e8b064d2aae683862770e4c7"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            26871536,
+            26929760
+          ],
+          "wav_sha256": "b4d0aae016005215be7f2fdc4568efc17d4c649d95f36f588c6b14638e3f72c7"
+        }
+      },
+      "context_sha256": "ff607107d3ed93939e63ca92641e81b157e7ef8893bd39037f044a8f278b3bc6"
+    },
+    {
+      "id": "item-060",
+      "index": 322,
+      "text": "4 睡眠不足の人がかかりやすい病気",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            28060976,
+            28130400
+          ],
+          "wav_sha256": "d32348f8e22ff2a7bb1805fc7bb34a744ffb6456d6221ab719853757fc2887f5"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            28061776,
+            28130400
+          ],
+          "wav_sha256": "487d567d6c062a4fd4b6e7cb95b86fa8ca6edee6b1b5da657d052d24d0e27892"
+        }
+      },
+      "context_sha256": "f2a3615c1d7942131541b2bd2dbe60a08804fc4313bc8a9aa27b5347b8aff88b"
+    },
+    {
+      "id": "item-061",
+      "index": 440,
+      "text": "でも今回は初心者も参加できるイベントということで募集してるんですよ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            39120816,
+            39211216
+          ],
+          "wav_sha256": "85c42cd9693bf0e08846f3b9f9a47dbfcd1180a02169ad80b864bbd99f6389a5"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            39121616,
+            39211216
+          ],
+          "wav_sha256": "cb2fd2f23b23d76357f4de3d54ba437a311126bba79a9fcb97dc276b243301c5"
+        }
+      },
+      "context_sha256": "1bd82efbeebd020d14d19aa935fe3199585887e97d4bc2ed3f69f3066ca5527e"
+    },
+    {
+      "id": "item-062",
+      "index": 240,
+      "text": "顔は鼻の周りの毛が黒くて鼻の穴が大きく見えたのもユニークで可愛かったです",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            19767056,
+            19872320
+          ],
+          "wav_sha256": "dc04257094db31b1f4fdfcb17840adf5d7a1f3933d2a1c3e7689b1fd2934e1cd"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            19767056,
+            19872976
+          ],
+          "wav_sha256": "58c436b23e3469d48894f2815c6827fb5ffd2c66209d99685c129359070091dc"
+        }
+      },
+      "context_sha256": "1eb8cb20b26505e5ae9aeb5f462bfd661aac4de4ac948eeb0ccd0015414cbf93"
+    },
+    {
+      "id": "item-063",
+      "index": 20,
+      "text": "学生は授業を休んだときどのように宿題を確認しますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            1554256,
+            1640480
+          ],
+          "wav_sha256": "e14b10994aa83bc3e1fe9b96e54e3e559470c7d9eabe6b58d89302c4b2bfd1ee"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            1553616,
+            1640480
+          ],
+          "wav_sha256": "dbeff16dd9dbb2988f73a229a96b79bc64f33830a52bafc76ee4c80c4c0927eb"
+        }
+      },
+      "context_sha256": "ef0ddadff961d4ac6ceabbfeaab29c7157fb01ad021d017e6d24f1c7bb6c1a3d"
+    },
+    {
+      "id": "item-064",
+      "index": 32,
+      "text": "最も良いものは3番です",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            2524176,
+            2588960
+          ],
+          "wav_sha256": "eb34bb9920912748585603a6d336f0c70281c17146a5c68ef984c9ef6918b58f"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            2524816,
+            2588960
+          ],
+          "wav_sha256": "7992f9797d8cb66dc1850e87e7a591b2a5a90c2b24f7e56d80dea10b513229e2"
+        }
+      },
+      "context_sha256": "02e7fc09d11cea435e1f566470c633345930ceaf73f97a07df9b7e91d62bb535"
+    },
+    {
+      "id": "item-065",
+      "index": 34,
+      "text": "最も良いものは3番ですから答えはこのように書きます",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            2687056,
+            2778560
+          ],
+          "wav_sha256": "f818f5d9338a49e763814a73adf3c7f61fbdd5e37f25ce36b7e00588fcac7569"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            2687696,
+            2778560
+          ],
+          "wav_sha256": "6b4218b82dfde12fbfe5d4cf00a099f8ae6397552e5c99917a704a69147bff3d"
+        }
+      },
+      "context_sha256": "ccd869fbe470a29519491075f44d642ccd67b4e478d7fbd2d6991ddc3cfbe604"
+    },
+    {
+      "id": "item-066",
+      "index": 84,
+      "text": "商品開発の大まかなスケジュールは会議の資料の最後に載っていますから、",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            6152160,
+            6228088
+          ],
+          "wav_sha256": "b154dc0bc54c0aec4efc7f5b7d943a86ab96bef9dd43eaab22c8d2186b1902f7"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            6151520,
+            6228088
+          ],
+          "wav_sha256": "a5d21d43683b2f3f19a4a850152dd88f23bfa29d721783993e48731a040e340f"
+        }
+      },
+      "context_sha256": "3017039a3a43017f715343e7b386f7f9cc4deb43f259129a9924c0a15eac215b"
+    },
+    {
+      "id": "item-067",
+      "index": 89,
+      "text": "野球場で市役所の職員がアルバイトの人たちに話しています",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            6673200,
+            6756960
+          ],
+          "wav_sha256": "e718d8bf3e55d85f750bae5d34489ec13881c074bdbd88e76df29a4159534823"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            6673840,
+            6756960
+          ],
+          "wav_sha256": "ac1fdae7e6d00c63653698c26e3cfe7d69c662719f8cada0b32def89680ad9fb"
+        }
+      },
+      "context_sha256": "eef671452d63704dd7e43a34d0567111d3f342a0303010b7989093bdcc6ed3c4"
+    },
+    {
+      "id": "item-068",
+      "index": 193,
+      "text": "うんもちろん農業の面白さも実感できたけど、どんなことよりそっちの方が印象に残ってる",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            15116640,
+            15216960
+          ],
+          "wav_sha256": "04298b52b84522d6f4193e1cd647673cdb660f8df6259e182127ae276c87565d"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            15116000,
+            15216960
+          ],
+          "wav_sha256": "9bbfe37ab05a6a64ea74b5bf2c3988b3866f0c851fcc4d8b7a4b0903c043b2c4"
+        }
+      },
+      "context_sha256": "57ebc19326dd57a03e920b4852b229c048ccb0a04c4c5189ac50c81a0d4f730c"
+    },
+    {
+      "id": "item-069",
+      "index": 213,
+      "text": "伝統屋の開発部で女の人と男の人が話しています",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            17249808,
+            17329600
+          ],
+          "wav_sha256": "b098b800c719bd95d4e2eed8181cfc345e65a34541154c56650d84b0d6bdcf99"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            17250448,
+            17329600
+          ],
+          "wav_sha256": "2348ada528afeb1846587131b2cd84af21ca0dbccddbeed99665531fb1a079b1"
+        }
+      },
+      "context_sha256": "1516a0089f373ffc723b004650a86fe9255b79d4ab83c34769611d2f0db066f5"
+    },
+    {
+      "id": "item-070",
+      "index": 290,
+      "text": "ラグを作る職人は何について話していますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            24971856,
+            25058448
+          ],
+          "wav_sha256": "63640e9bfc1414ad317b994d6d2ed9805a5f5321962aa5cffa2bd7ee752d3222"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            24972496,
+            25058448
+          ],
+          "wav_sha256": "fd06348b9029f593837091ef6ad79064841d1380df21c7a80218710b65956750"
+        }
+      },
+      "context_sha256": "513ec7c27e8f2d89d158bda6b870db4b1f0b5aa38b05d4ff666e4932e7fc06e1"
+    },
+    {
+      "id": "item-071",
+      "index": 419,
+      "text": "市のスポーツセンターで職員がイベントについて話しています",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            37653776,
+            37726240
+          ],
+          "wav_sha256": "65d8f1b7b19294597af722e6aa3ae821eef7a0ee5706632edce71dfda725dde2"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            37654416,
+            37726240
+          ],
+          "wav_sha256": "8fd8e6f342c52843693086bbff0d26406b8dd9f3001a7bdaf31d26f9458f8da5"
+        }
+      },
+      "context_sha256": "b299c4d6723e40d5083deacb0a7a2f77d13019cc73f07e66289dc5237a6deef3"
+    },
+    {
+      "id": "item-072",
+      "index": 423,
+      "text": "せっかくプロの選手を3人も指導者として呼んでるんですから参加者は多い方がいいですよね？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            37967376,
+            38073296
+          ],
+          "wav_sha256": "7b789494325fc87a2ff7012fb8c87ffdf4922163bd03a0caf34168f393696215"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            37968016,
+            38073296
+          ],
+          "wav_sha256": "90e556c670ac6c2ae05669491891f9a16d57a045d194b018cb3365da1f8273f6"
+        }
+      },
+      "context_sha256": "6544c2e1186dcf19f90b9b333f57771552414aeebddcc61a1c5fb5c14e6a8f80"
+    },
+    {
+      "id": "item-073",
+      "index": 430,
+      "text": "それもいいですが、今回は少人数のイベントとしてやったらどうでしょうか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            38373472,
+            38464832
+          ],
+          "wav_sha256": "8c2c6df3057ccccca27e2a4f5c1e5bcd755d9cd6bb40852604387ee98d3826a1"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            38372832,
+            38464832
+          ],
+          "wav_sha256": "dafac26a547a1e50b982fc265cf8b8fd2fd6e7e208793955737c559e46387eb4"
+        }
+      },
+      "context_sha256": "4a58f2aee173791c8efe98c60f05a25c131928cb3141fc900b9a0c69a86f510c"
+    },
+    {
+      "id": "item-074",
+      "index": 449,
+      "text": "4 選手の人数を減らす",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            40064992,
+            40114224
+          ],
+          "wav_sha256": "0df677b8a344cc347e0fa3f1dc560ef42de17eccfd7a4c1ae5fd1119b5105feb"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            40065632,
+            40114224
+          ],
+          "wav_sha256": "3e3a55b4814924e33f8e34906b0190891b7bcfb4aaea5abd88b993ab107412a7"
+        }
+      },
+      "context_sha256": "4b1283f160c360a45500b529e3b8f477b4583b223fd4dfdcb3b8cb5436ca0c92"
+    },
+    {
+      "id": "item-075",
+      "index": 10,
+      "text": "問題用紙にメモを取ってもかまいません",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            715216,
+            769616
+          ],
+          "wav_sha256": "ae8edc5ce0422ab1f4502095e2791dd57e8dbc054d9d89d864684ac2cad4fadf"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            715696,
+            769616
+          ],
+          "wav_sha256": "8de4ad16748a14baf01e4a25946af4a47c8e2916a07f2877f0577976fe2489ce"
+        }
+      },
+      "context_sha256": "a63749cfb94fa6a7c4d9e04a1b9b1f27cf70bfb4314f4f300c8519808a813208"
+    },
+    {
+      "id": "item-076",
+      "index": 100,
+      "text": "大学で美術サークルの男の部長と女の学生が話しています",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            7712048,
+            7795888
+          ],
+          "wav_sha256": "8035e04255f51cd477afb8ad6abca65fe022549f936aad6293448ab0f5ac6019"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            7712528,
+            7795888
+          ],
+          "wav_sha256": "2c6887e427f4c01f64284b59b825b87e5ace2caabdb36149fc14b135f92440f0"
+        }
+      },
+      "context_sha256": "f079095677175f73735c9b7b2029ac1cb85d23beda975a72a5add80c1343987d"
+    },
+    {
+      "id": "item-077",
+      "index": 140,
+      "text": "最も良いものは2番ですから答えはこのように書きます",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            10880496,
+            10974720
+          ],
+          "wav_sha256": "aa272797ec27296be8e986c8a733fd1bdb8feed44b141ca57e6490e77ae68219"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            10880976,
+            10974720
+          ],
+          "wav_sha256": "53efbbc7513a4b8625c4c4fd22b025a8bcc4944b2d6f7383203cdbec927610d8"
+        }
+      },
+      "context_sha256": "057ff25eac6ca4a9762f1586e3c1a4091b2b37dd8afb92f8e9f77f89838e2ff2"
+    },
+    {
+      "id": "item-078",
+      "index": 156,
+      "text": "病院で女の人と医者が話しています",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            12543392,
+            12596992
+          ],
+          "wav_sha256": "0f3e9b628f82e7f49e05e5adb540eb60e1c55c70b5a0db4e7dcd7a17c0436a09"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            12542912,
+            12596992
+          ],
+          "wav_sha256": "faecae46823b3ddca071ffa6cf63b876bb801522e76c865b24c6fd865105e468"
+        }
+      },
+      "context_sha256": "c541866acd6a8a038d5d609c753a807e52568e7e6ed977d9fb7945f69db7a29d"
+    },
+    {
+      "id": "item-079",
+      "index": 203,
+      "text": "それを友達に話したら紹介してくれたんです",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            16391408,
+            16443408
+          ],
+          "wav_sha256": "98307c74b8ea5ea1642416aa146c718fd5ec5bf39e7b4289597bde920d98aec2"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            16391888,
+            16443408
+          ],
+          "wav_sha256": "12b558c8dccb5fbb4226beaa1f26156c5d8293eac10511be235f36e723fe5a2f"
+        }
+      },
+      "context_sha256": "b87cd8dc4d9f4d2b91643524843ab102eab3fc891099250e917557de512ed80c"
+    },
+    {
+      "id": "item-080",
+      "index": 307,
+      "text": "1 店をやる喜び",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            26545456,
+            26595184
+          ],
+          "wav_sha256": "39664372fcd6cf5f567cc6688efe0193f706464afe1bac2160786cb90bc418c5"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            26544976,
+            26595184
+          ],
+          "wav_sha256": "d5a6fadecec546f23bed463979a6059d59978c0def014e3dca92f5bb2a6391f9"
+        }
+      },
+      "context_sha256": "030a96b5b0f05e61c03901ceb664b15d0a1b87e267c82cd470f625d25d312c7f"
+    },
+    {
+      "id": "item-081",
+      "index": 318,
+      "text": "専門家は何について話していますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            27646176,
+            27695968
+          ],
+          "wav_sha256": "34de7c4e5c9bc1d38147c5b7238ab5ce1aec7035853b2e134b672c1cfaf1fd9b"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            27646656,
+            27695968
+          ],
+          "wav_sha256": "49c43d91e5df9ac12c1f252c6f815dbd4a7a5631fcb9b40522b08cbbacfb728d"
+        }
+      },
+      "context_sha256": "6d0570c7b435db285322475bd3ead17891f96bc431d6afa90378d57aa3535557"
+    },
+    {
+      "id": "item-082",
+      "index": 351,
+      "text": "最も良いものは1番ですから答えはこのように書きます",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            30693456,
+            30787360
+          ],
+          "wav_sha256": "18f457300ff4dee984075d1042758a6eb36dc77ab0211287233938956d1699f0"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            30692976,
+            30787360
+          ],
+          "wav_sha256": "48ac4a53dd31b1de856c80bd644996139e0038366e9e08222da6eefe6968d7bb"
+        }
+      },
+      "context_sha256": "6614cc3cf89f1cd705c0aaf111060fca660877bc971c949a7ef409b6d6585ede"
+    },
+    {
+      "id": "item-083",
+      "index": 455,
+      "text": "ラジオを聞いて男の人と女の人が話しています",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            40624688,
+            40697744
+          ],
+          "wav_sha256": "6a3b05ccd6a7ad140c7629a03d04830c7d8a1e3d206c15f9b3a2efffac16ed4d"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            40625168,
+            40697744
+          ],
+          "wav_sha256": "b1c49721c02b287b5db76e78ab316b3635d6b2f6c67499e8671fb220fdd85c10"
+        }
+      },
+      "context_sha256": "001cc47dbf291f419e78716cf1d7f76604189129f48d2b984294deec25914d5a"
+    },
+    {
+      "id": "item-084",
+      "index": 25,
+      "text": "友達に聞いたりしないで自分で確かめてちゃんとやってきてくださいね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            1968656,
+            2047920
+          ],
+          "wav_sha256": "341802dce7fd5360ebd2fbdb08bc38dae6f1ad4cb58fbab1d5b66e4cd6e95dfd"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            1968976,
+            2047920
+          ],
+          "wav_sha256": "1e3d4ae5f286f27eb01abb2c84bae15e52c0245c54bffcdd811287c3dc606fde"
+        }
+      },
+      "context_sha256": "eaa69f14b153dfcf7a28a540beb9002256893963a288bb62547cb62e581cf5e9"
+    },
+    {
+      "id": "item-085",
+      "index": 38,
+      "text": "女の職員はこの後まず何をしますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            3006736,
+            3068016
+          ],
+          "wav_sha256": "e80eb1eb4f1566f399534e0a60c14b3e856bd119f8d076530572dc17c2d0f4d4"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            3007056,
+            3068016
+          ],
+          "wav_sha256": "71893e242434ca29f883b6ad4d8913e01eb35169fcf570f94d7bee6588606574"
+        }
+      },
+      "context_sha256": "89ca7753ba2a1b31bbb73da96511caf0ba92ab3f0faaf1dfb79f8e10651cb1ac"
+    },
+    {
+      "id": "item-086",
+      "index": 44,
+      "text": "本にカバーをつけるのは私が担当するね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            3347408,
+            3397008
+          ],
+          "wav_sha256": "17c8eeb000e84f7fb1d600a58eeb17917f1847c61777e0c2878b37ef7191fda9"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            3347728,
+            3397008
+          ],
+          "wav_sha256": "caa2e274f9b180ee0643976e52837cec789ded88b18a9469ab8114f46875b7d3"
+        }
+      },
+      "context_sha256": "931841ff4d6ff5be669758868511dfd9f89aa13c4ce42069274fe70063c35802"
+    },
+    {
+      "id": "item-087",
+      "index": 51,
+      "text": "女の職員はこの後まず何をしますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            3801968,
+            3858528
+          ],
+          "wav_sha256": "c90c539ab32ce3d4c0bc16b40c548b5f09db4c9518a3bc78ba73146ff1cc6c0e"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            3801648,
+            3858528
+          ],
+          "wav_sha256": "6bd10921cb6b1285e2bd98610383f7d4a544a129f2533db636ae9b8e57094324"
+        }
+      },
+      "context_sha256": "8b791f39f5499cb1f5ed9c69f82e0cacddb4091210d02910dc785c3c0dae03d4"
+    },
+    {
+      "id": "item-088",
+      "index": 102,
+      "text": "いよいよ明日から展覧会が始まるけどよろしく",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            7882096,
+            7943056
+          ],
+          "wav_sha256": "bf22256705d3376045ca343c216c4e2976137648990f9ad287e93e60c3eeb236"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            7882096,
+            7942736
+          ],
+          "wav_sha256": "7ac6827292783444d4a63c8d1961ea28b84fcdf809a275704f84640c54688342"
+        }
+      },
+      "context_sha256": "fd14c96294576c439a7cde69e0d8216786e6d24d6859c2424ab79a06737e931b"
+    },
+    {
+      "id": "item-089",
+      "index": 105,
+      "text": "えーと入口のところの絵前回の打ち合わせで出口のところの絵と変えることにしたけど",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            8037328,
+            8152112
+          ],
+          "wav_sha256": "52ace4c81d1b3f1e6786f4852802499092c05e1e5ae7b39d4ac3db33c3af51e0"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            8037648,
+            8152112
+          ],
+          "wav_sha256": "3327c6321cd31ec8c242639eed7da00668d1022efc1768b12d092dcf255705db"
+        }
+      },
+      "context_sha256": "efb2d65771d0e4933c6daf31b63e845c70d7d655552b0be6b4138d538a15454b"
+    },
+    {
+      "id": "item-090",
+      "index": 114,
+      "text": "女の学生はこの後まず何をしますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            8725312,
+            8780448
+          ],
+          "wav_sha256": "3a7e22aab6c43b1518be4d9787d36be0aa767f5bc77e9c7c2d467369bbc8be93"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            8724992,
+            8780448
+          ],
+          "wav_sha256": "810936f0c9dd932f64cd145e71d45a16df1ff047d7b2e3f8a46a1f381413b09d"
+        }
+      },
+      "context_sha256": "8e2e32a1e03d897c0e773c243c0645dac788824a193dd5fca8da7510cca74860"
+    },
+    {
+      "id": "item-091",
+      "index": 197,
+      "text": "最近何か週末にできることを新しく始めたいと思っているんですけど、",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            15990608,
+            16063104
+          ],
+          "wav_sha256": "bfdac0c5f5f0053f40fee84e91939d6e9904321a3f2c347799042ba17b67444c"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            15990288,
+            16063104
+          ],
+          "wav_sha256": "ac64cf43d4d34794f60bbca59bb2a9399190c333d257508b571f4cf0b024cf91"
+        }
+      },
+      "context_sha256": "6991c6bf23c72dd8a58982619f4b2e8c1b3333247a1afd8ac6b311c352a44dfa"
+    },
+    {
+      "id": "item-092",
+      "index": 199,
+      "text": "え、実はね、3ヶ月前から公園ボランティアをしてるんですよ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            16108960,
+            16177424
+          ],
+          "wav_sha256": "ef921a38ef3f37d0cf4c2a9dfb0beba8772b897af834c5407bd5a62ce3b641e8"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            16108640,
+            16177424
+          ],
+          "wav_sha256": "f98d8065c0bca75b4d5ffde1233c47924efc7aa5cc9f1bece08f7fee09445faf"
+        }
+      },
+      "context_sha256": "a02e07315ec0124c1147162ec003b8229fe479b317d433b7e121d92329c86f6f"
+    },
+    {
+      "id": "item-093",
+      "index": 232,
+      "text": "ラジオで女の人が自分の家で飼っている猫について話しています。",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            18868016,
+            18954016
+          ],
+          "wav_sha256": "6ce5e2207456c2d9bee7bf57510775ffe615f82c61c02a66240ca981d8566978"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            18867696,
+            18954016
+          ],
+          "wav_sha256": "4c3fb32ae7e51649807a01742934bbd9d8a88b04a89e4c27b05b481419ce1c18"
+        }
+      },
+      "context_sha256": "6af20c20c127f5dddc53354cd2e8e83dc2e0fb85a47dbaacb82dc94008f4452e"
+    },
+    {
+      "id": "item-094",
+      "index": 354,
+      "text": "昨日は腹痛でお粥すら食べられなかったんだ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            30944032,
+            30996640
+          ],
+          "wav_sha256": "01ab3596f103d5ab155ba7c4eea6b8f101159cc7fb7a354c1acae5a2bad78ffb"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            30943712,
+            30996640
+          ],
+          "wav_sha256": "6e2e6c91a522fef78e261b02f3f827c938d3c901bbc93d33cb96c01f27434b77"
+        }
+      },
+      "context_sha256": "b229052ee65cec6b9d1e8cf968736e2be3013aec89ecb25c607be18edf01cc16"
+    },
+    {
+      "id": "item-095",
+      "index": 371,
+      "text": "1 私ちょっと食べてあげようか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            32636496,
+            32692944
+          ],
+          "wav_sha256": "f4eb1f58c8bd3cb8cafbd14982a992038b776e63c4977a82187661dd7d899371"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            32636176,
+            32692944
+          ],
+          "wav_sha256": "19318e1f1f261180d5d3d020e12bc411b447d9f31fadc14ca807551bfc796187"
+        }
+      },
+      "context_sha256": "ed2d1867b89100ee9a8f624de9a84cf906173f7e00dee58774e34f9e4e41b3ea"
+    },
+    {
+      "id": "item-096",
+      "index": 386,
+      "text": "1人気とは関係ないんだね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            34273568,
+            34328464
+          ],
+          "wav_sha256": "f9f111c0819b584384988ff463a5924caccb7fb66b9b0bc7188751e980548384"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            34273248,
+            34328464
+          ],
+          "wav_sha256": "38f62e6523daed1b2042b40e30056a88a29743aed14c5223fbd45a9fb51e051c"
+        }
+      },
+      "context_sha256": "2295195d98208591e43ff9f565669725b2652e524716812d541a6ff3e37c07e0"
+    },
+    {
+      "id": "item-097",
+      "index": 422,
+      "text": "50組の募集定員のところ20組しか申し込みが来てないんだよ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            37891216,
+            37964336
+          ],
+          "wav_sha256": "6483bf89ba5f6caf89eb570ce49abb3b3cd83fe4e656c52637fcdea360e5f2f2"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            37890896,
+            37964336
+          ],
+          "wav_sha256": "e7e047ef0aea567d5c9f9640d18b1d917b96137d9abbaa5cce7ca51ff2d41924"
+        }
+      },
+      "context_sha256": "b880b5a2658d237a9766e4132d0234ca0f2afecf494912ba0ab8598adf0f5afd"
+    },
+    {
+      "id": "item-098",
+      "index": 438,
+      "text": "あとこれはまた別の案なんですが",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            38949168,
+            38995824
+          ],
+          "wav_sha256": "918144595396a1224eb5d03e577561838fbf2f60ffac797734170d193ecbd440"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            38949488,
+            38995824
+          ],
+          "wav_sha256": "c95e3d316ab22105a07814e16acbfda331dbed7256dcfd6513f934cf51ea9e84"
+        }
+      },
+      "context_sha256": "1079205d6cbd322b4c9713edaba2ceceded93a9c8a89e57ab45488a8778680f5"
+    },
+    {
+      "id": "item-099",
+      "index": 446,
+      "text": "1 開催日を変更する",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            39693776,
+            39748000
+          ],
+          "wav_sha256": "c497b4e800c1c63df5e7fca9816f499442825916e3a2ca4d3e6ff9383746ede3"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            39693456,
+            39748000
+          ],
+          "wav_sha256": "2ee2dc3a79242837f3211b391d79168745143b2b14e3433adfbe082efae6c36a"
+        }
+      },
+      "context_sha256": "1d5b2f1a9ee98e1e1b8b7baee171a0c058ab310b77e66d24a154faee0d016e1f"
+    },
+    {
+      "id": "item-100",
+      "index": 467,
+      "text": "夕日が水に映るとキラキラして綺麗だもんね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            41699216,
+            41755856
+          ],
+          "wav_sha256": "69893899668b6750be5b481e883f6ad7ce65fbd278b05e026b35ca8ed8e67c28"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            41699536,
+            41755856
+          ],
+          "wav_sha256": "0653fb193bd7637dd7516abce1b68ed0aa6fa693d18d5d16615de47d2f17e5cc"
+        }
+      },
+      "context_sha256": "00f184cdb0effd53fb82ec21b3b6fb6d474c7d5b9d4c591a9c992987d59e08bf"
+    },
+    {
+      "id": "item-101",
+      "index": 479,
+      "text": "2人は2日目どこに夕日を見に行きますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            42740176,
+            42796160
+          ],
+          "wav_sha256": "e2fbbbb6c9ee6591c98b018cb3c8fccff96e5fe8afcf9e7c66bcc2959e5d85c3"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            42740496,
+            42796160
+          ],
+          "wav_sha256": "b16ffb77bf4c0788961face0687377a7f16939aa8261badd7e198270bd7b251b"
+        }
+      },
+      "context_sha256": "836ede33aff6aad4cc6e1c471f2f9192d4f828a6276c53d2140a47d0b6d130fd"
+    },
+    {
+      "id": "item-102",
+      "index": 76,
+      "text": "はいえー岡田さんにたかしさん子供向けの商品の開発経験者が入っているので心強いです",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            5698096,
+            5823056
+          ],
+          "wav_sha256": "3f71836ca391f13f94a6b2627c2bd0a02e65e9097d0ab081d52179aaa4deb265"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            5697936,
+            5823056
+          ],
+          "wav_sha256": "d42329bdd0ac5d076afaa66f01b6e38bc4e528fbfc7ca25add00f4a57f41fa28"
+        }
+      },
+      "context_sha256": "164cf096107b4356bf7b1198130b960a0494d5a9fcc0ed20111f0b03c891c1bd"
+    },
+    {
+      "id": "item-103",
+      "index": 92,
+      "text": "本日の市民野球大会を無事終えることができました",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            6898720,
+            6959040
+          ],
+          "wav_sha256": "e47187bc62f5ce8bbe9816f4ebdce9545d4d2b2cc1543671be35b4796e8ef5f1"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            6898720,
+            6958880
+          ],
+          "wav_sha256": "f79667be10f608b616df2fca55476c9d6a343ea52986c9ad4d83e7d6083c3bf7"
+        }
+      },
+      "context_sha256": "d8227d89d5dac39ad42aae3f8a11fa916e174c6aa382d6697fcd6c13745d7e8e"
+    },
+    {
+      "id": "item-104",
+      "index": 103,
+      "text": "じゃあ展覧会用の教室最終チェックしようか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            7948512,
+            8010592
+          ],
+          "wav_sha256": "8e57cd605a0e6098665109f0eedd4cd6df0261ce29589c0d00eec84883082432"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            7948672,
+            8010592
+          ],
+          "wav_sha256": "f8020e8705eb85551afc9c58e6bd54e46af78f9b8b22b4a05f468ea20e07c132"
+        }
+      },
+      "context_sha256": "862bc1ef2e20ebe59360f9424cc163e2f9759aa5f7c69d4812af93d3f74b5f58"
+    },
+    {
+      "id": "item-105",
+      "index": 122,
+      "text": "女の子はどうして学校へ行きたくないのですか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            9583408,
+            9642496
+          ],
+          "wav_sha256": "251ba4baad405572ec00e94a02d9176b8efc3ad3736fbc70b747c9ce986a6357"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            9583248,
+            9642496
+          ],
+          "wav_sha256": "54fe27c5fbb216a4e0544bd9b9e7ca35f744f9b950e39068cb8c94d595e9b089"
+        }
+      },
+      "context_sha256": "5941234b86d7155f5872ad08b401c5f53714cf98bb863b4fe7c206bb372f595b"
+    },
+    {
+      "id": "item-106",
+      "index": 137,
+      "text": "女の子はどうして学校へ行きたくないのですか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            10627376,
+            10688320
+          ],
+          "wav_sha256": "9533617fd9b8c40c32b94d56ff903d3452cf098d2fc26c988c3d7763b1c1e0a2"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            10627536,
+            10688320
+          ],
+          "wav_sha256": "d5b5c1ed930e8e359ad6b6a441dcbe71da7be001aa460593f47ffc910eb47a04"
+        }
+      },
+      "context_sha256": "29174882830ee5608fc307ad9b2f5e149731d6c9165e5d4b8120d8322d4fc402"
+    },
+    {
+      "id": "item-107",
+      "index": 144,
+      "text": "女の学生は卒業したら何をしたいと言っていますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            11206128,
+            11274448
+          ],
+          "wav_sha256": "f63d909b9175c26b3ef03a46f60add212c80e47e17b7f88dd59c7092ce397888"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            11206288,
+            11274448
+          ],
+          "wav_sha256": "7257fbb3b2b64e2e9b400698c6646f07815b78206c38823b24ce8e724f1690d0"
+        }
+      },
+      "context_sha256": "11a057d9fd1bce501f597325b94955dee803622e3031fe5bc9d219d7b7d44461"
+    },
+    {
+      "id": "item-108",
+      "index": 146,
+      "text": "村上くん今日はスーツ着て就職の活動なの",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            11511376,
+            11576176
+          ],
+          "wav_sha256": "a8d70c7e6691aed4bdfb49f7a6ba36213b9332af6d1fb6f4ede0126d4fee6dae"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            11511536,
+            11576176
+          ],
+          "wav_sha256": "bb336c832a8828f52f18ea600856706a2e57837d82a98a5a6bd9a92fe58bc39b"
+        }
+      },
+      "context_sha256": "e08637546c5f333e68b186d42e55feba637877cd4f6dcbc54a0966b59138bbc0"
+    },
+    {
+      "id": "item-109",
+      "index": 148,
+      "text": "へー村上くんで食品関連の企業志望だって",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            11654432,
+            11730592
+          ],
+          "wav_sha256": "e9e6d8fbd161604db7aaca1dc879fcd989145270e458d7e16d5863a750751603"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            11654592,
+            11730592
+          ],
+          "wav_sha256": "ba64e299919275e15593f5a18819d1b369772548b2f632cc879af2554713a691"
+        }
+      },
+      "context_sha256": "8b15e087433f34141c8386a3652e9092bed6b0e9f196b8129fdede5f6b41c840"
+    },
+    {
+      "id": "item-110",
+      "index": 149,
+      "text": "うん石川さんは卒業後大学院で植物の研究続けるんでしょ？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            11738752,
+            11824992
+          ],
+          "wav_sha256": "aa105a5f0307e5939e0a8bbc1da61c61bcc2ec34c84873e97f7ace7733c80c86"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            11738592,
+            11824992
+          ],
+          "wav_sha256": "3de2d2ff02ce178292a74ad6f19990a485916181ea10dee9e12624d116d7dfb9"
+        }
+      },
+      "context_sha256": "34104aecc94306821bf11207ca3d186db0663dc32a8499a53c9b096b928457a2"
+    },
+    {
+      "id": "item-111",
+      "index": 154,
+      "text": "女の学生は卒業したら何をしたいと言っていますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            12233936,
+            12302080
+          ],
+          "wav_sha256": "57b0e95fde3d9ca6631f174ce9dad2b21ba0a95695d4bdb5ad1c4761ac703f7e"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            12234096,
+            12302080
+          ],
+          "wav_sha256": "99f4df9c0ad5706b63e8fa1550bf0f375f434e61910bc6b9b5b9b986132f16bb"
+        }
+      },
+      "context_sha256": "6ab1043bc94ca4998809c52862a0b71c2847812bb7ea33987953cddbb8e6ff05"
+    },
+    {
+      "id": "item-112",
+      "index": 166,
+      "text": "はい日常生活の範囲なら大丈夫です",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            13231888,
+            13284368
+          ],
+          "wav_sha256": "ad5c04436339fbb6e6e67c4d4922ba8de8ab398efaa6bb0889818b9c17e5c520"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            13232048,
+            13284368
+          ],
+          "wav_sha256": "25b4cea1524fe26debaaefd0df8cf88933fcbaccdc1a7a795ed9ef3785a6a214"
+        }
+      },
+      "context_sha256": "9ef3829471cbac138dbbefbd3b86685e9a35c50b12815cedaac153652d9861f4"
+    },
+    {
+      "id": "item-113",
+      "index": 167,
+      "text": "あまり長い時間は献金ですよやめてくださいね",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            13290608,
+            13344528
+          ],
+          "wav_sha256": "4b46ae5920d72b87c9edb7562358bae515f33861fdcb48a2390f5c2866f5a71a"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            13290608,
+            13344368
+          ],
+          "wav_sha256": "e2f678d4afcad25765652dff2df42d9840bd3160377d8d1073904b1adb78ea3a"
+        }
+      },
+      "context_sha256": "2e1afa5650bd33ae1b543571b734d4bb9f4409a7f89e6e6067a62dabfc401ebb"
+    },
+    {
+      "id": "item-114",
+      "index": 176,
+      "text": "マツコート君の学校で農業体験に行くって言ってたよね？",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            14362416,
+            14426576
+          ],
+          "wav_sha256": "d9cc881b520cab78829eda70e6c42e361baee8217ef1687e7f852ab0005bc76b"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            14362416,
+            14426736
+          ],
+          "wav_sha256": "ff0763c878c5cd8481cfe4b5bb3d8b6b62e80da89391549d9cbe2034f32b0699"
+        }
+      },
+      "context_sha256": "7d6d35e08911a977d12d35b34083e2e6a2b776ec68f67a934517cba1a9f695f4"
+    },
+    {
+      "id": "item-115",
+      "index": 184,
+      "text": "美味しい玉ねぎの見分け方とか知らないことばっかりだったよ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            14633936,
+            14683056
+          ],
+          "wav_sha256": "77c1db4fe624977cdec671562a3656497e50c2f1b89c18a9c882a46d07f5c00a"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            14634096,
+            14683056
+          ],
+          "wav_sha256": "a8e2add88a828b60ce4547d163079a5e4819f86197e43e1d08f3dcd0e020ef58"
+        }
+      },
+      "context_sha256": "72c27e807f36749b847c96ee042a485d6b2700e7d58794b597496b827c05fac1"
+    },
+    {
+      "id": "item-116",
+      "index": 196,
+      "text": "女の人と男の人が話しています男の人が公園ボランティアを始めた理由は何ですか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            15642432,
+            15763344
+          ],
+          "wav_sha256": "470d63e3e6b25dc9b3647fa5b3cae85bf27379a4f71f3967e406792d4f5e5d3f"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            15642272,
+            15763344
+          ],
+          "wav_sha256": "132870d6cabf9bb4f82b8f60cbfaafbd5a55b5ffccf593da65ad06012529a100"
+        }
+      },
+      "context_sha256": "9dd8dc4845fc7b23950eb327949405324414b49ae0fa485693972dd36ebeee20"
+    },
+    {
+      "id": "item-117",
+      "index": 204,
+      "text": "綺麗になると街の人にも喜んでもらえてやりがいもありますよ",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            16449952,
+            16518592
+          ],
+          "wav_sha256": "f9be4ebfa34dc21dc523047125b9f0c63f65eaa4b31ca343217672421de7a321"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            16450112,
+            16518592
+          ],
+          "wav_sha256": "cbd35de52e40ed1eab08541e6b1683117ecdc2033443e27a9789f26fa937c25b"
+        }
+      },
+      "context_sha256": "0b4587e7195e9532affd511b6f9ddf04bd4d3f596625c4d3e68e21963f672690"
+    },
+    {
+      "id": "item-118",
+      "index": 210,
+      "text": "いいえ電車だと乗り換えもあって面倒なんですけどバスなら思ったより近いですね",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            16760992,
+            16852304
+          ],
+          "wav_sha256": "bca5c525cafef1621ee9b68274f1f492873d91f44bc61d780c76c521ff5e209f"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            16761152,
+            16852304
+          ],
+          "wav_sha256": "3318aad641b55e6966b9afa75413b0f1e45a6851da4f84ee15dffc214ff5d301"
+        }
+      },
+      "context_sha256": "0481d09b598064c28b0933b041f7a5f4e9a0c84efb196d3bf505c6c00d051c4e"
+    },
+    {
+      "id": "item-119",
+      "index": 225,
+      "text": "現在販売中のよりサラダの量は増やしてみましたがそれはどうですか？",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            18176352,
+            18259552
+          ],
+          "wav_sha256": "e7f15f8d26c07bfb1338d5d0602dded1b4026e8a03245466aa5525d48ec3f955"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            18176352,
+            18259712
+          ],
+          "wav_sha256": "39b74ec19fdebdccb3be910da31c69dcb731a45ba4a14eb96d7c89c7ec568b12"
+        }
+      },
+      "context_sha256": "89dfa38c491c70bb769178a120298c2a51f2157e736148ad8ebe2dde22a90a2c"
+    },
+    {
+      "id": "item-120",
+      "index": 241,
+      "text": "女の人がイベントでこの猫を選んだ一番の理由は何ですか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            19970720,
+            20055520
+          ],
+          "wav_sha256": "0a6b8de73204bc4c3f7cf31bcaf892ba2c5a6fe9aa18708d209a95006e7cb37f"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            19970880,
+            20055520
+          ],
+          "wav_sha256": "4cdb045dd09e6981235f61b04eab44801ec6c760c9c5fd0bf5ba87468af18a2a"
+        }
+      },
+      "context_sha256": "e78cee74507dc283f4b73f9f2bc541c75df47f392398dcf140ca0dd51797ff5e"
+    },
+    {
+      "id": "item-121",
+      "index": 272,
+      "text": "私は旅行が趣味で最近はよく一人で行くんです",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            23098432,
+            23165792
+          ],
+          "wav_sha256": "dc8442c9e2598d74dd69959be869580a87205edc9b0d71cd183dec6435ed6c70"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            23098272,
+            23165792
+          ],
+          "wav_sha256": "a1ad28d11b0da7154e9c2d04208eec16dd5dfc959a4f5f3a8af5a66748961d09"
+        }
+      },
+      "context_sha256": "c915a15af36cba75175edbc1f0b138a0b4fcd89c39cfdeecd33ece0df95c1893"
+    },
+    {
+      "id": "item-122",
+      "index": 306,
+      "text": "お菓子屋の人は何について話していますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            26453520,
+            26509408
+          ],
+          "wav_sha256": "9813d1e01df36b1ec30d9b6ebff48d68b4565054cb0a32e528ad7cec56d49f8f"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            26453360,
+            26509408
+          ],
+          "wav_sha256": "ec0345c3f5a7f9aaddda646020ac4a4d715c843d04c715b0948520c81f4ddb61"
+        }
+      },
+      "context_sha256": "4a65cc34d1f61742a4051db8cf75fac718b59154fe9966d35fb3f22664b82946"
+    },
+    {
+      "id": "item-123",
+      "index": 329,
+      "text": "自動で動きながら、田んぼの水と土をかき混ぜていくんです。",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            28655392,
+            28717152
+          ],
+          "wav_sha256": "e9fd67e68c68557c4163c94063fda17919858addc5033f51be1b0be989634ddb"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            28655232,
+            28717152
+          ],
+          "wav_sha256": "390efddf94a69ee3355ec25aca49b0c04390e5098d667fefe985ec4d53dc19be"
+        }
+      },
+      "context_sha256": "3e2935124a0fdb3e457630d8e99193dbbbca806c048e30998d00b386854c0194"
+    },
+    {
+      "id": "item-124",
+      "index": 331,
+      "text": "雑草を手で取り除いていく作業は非常に大変ですが、",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            28831360,
+            28885280
+          ],
+          "wav_sha256": "10fa066cd1dab9fe421d9170af7be69e313adbb4e1771c921123bac3966931fb"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            28831200,
+            28885280
+          ],
+          "wav_sha256": "691f3be9bb99b11f6f45d1080e860044c478920c9500f092ff42ea5706dcf731"
+        }
+      },
+      "context_sha256": "9ad2d68e6bd84fc5d1e28ee1736dbf0a5f46c0fb6f5b39a3a0a265c42a3d24da"
+    },
+    {
+      "id": "item-125",
+      "index": 332,
+      "text": "この新しい技術を取り入れることによって、その手間を減らすことができるということです。",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            28892000,
+            28979840
+          ],
+          "wav_sha256": "3a6b17d9fbbf16b2882eb7259c3106ca9b577510624bad097a33230c4c399149"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            28892160,
+            28979840
+          ],
+          "wav_sha256": "2a4a07a6a73015326b107c787ea28c0eb62d916d981aa9dcfc061500888855cc"
+        }
+      },
+      "context_sha256": "b4ff5e074d904fdafa8884056b1b2a85ba3e957a104603a75dcde2f73838ecc6"
+    },
+    {
+      "id": "item-126",
+      "index": 344,
+      "text": "今日ちょっと残って仕事してってもらえない？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            30171088,
+            30219200
+          ],
+          "wav_sha256": "06d9e737d03227edcce8dcdbac7126b47592a5d94d0238e3efbd002a9b2a7fe3"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            30170928,
+            30219200
+          ],
+          "wav_sha256": "825ac4c02837f787b970815d9ce120a9366b36d6d57ba0402440694506856c51"
+        }
+      },
+      "context_sha256": "c74e8e1a0f764010d0cfb90d988cea14a03e0c333f343bba66d42cf5c00ffa79"
+    },
+    {
+      "id": "item-127",
+      "index": 439,
+      "text": "少人数なら活動内容を思い切って変えて試合みたいなこともできるんじゃないですか？",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            39001136,
+            39109936
+          ],
+          "wav_sha256": "0d8dadf2c4bcb6f33be237289149044210ef6996ec6296e3ca1a5293fab1daaf"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            39001136,
+            39110096
+          ],
+          "wav_sha256": "f3993017b63fd1d4288be538e2942a3f8c772383ff421f1d7ac3ff3ac5c9d019"
+        }
+      },
+      "context_sha256": "0f2e1b1c0309aef3293fce0bbf511e5651ef0133b3d2fbba829280fae53babd3"
+    },
+    {
+      "id": "item-128",
+      "index": 445,
+      "text": "問題に対応するために何をすることにしましたか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ORIGINAL",
+          "samples": [
+            39593664,
+            39659328
+          ],
+          "wav_sha256": "3b4ba353f16969492729fb2407388d98674fa5fb3286cb104027b32f3b130671"
+        },
+        "B": {
+          "kind": "ADJUSTED",
+          "samples": [
+            39593504,
+            39659328
+          ],
+          "wav_sha256": "b944c0b01efad27d93ca384845cbdeac4c6a68bd0e87e83e75f4d329980f9f0a"
+        }
+      },
+      "context_sha256": "84f676a4c6555c6c607662acfcdb4eb69aa373e58adbd0056cdc717863b43e11"
+    },
+    {
+      "id": "item-129",
+      "index": 466,
+      "text": "天気が良さそうだし2泊するから2回見られるね",
+      "direction": "TAIL_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            41628496,
+            41693456
+          ],
+          "wav_sha256": "a6c7355386b23014047d8d13401ea31078aaa51e4fefbf211df5b23df70f0d04"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            41628496,
+            41693296
+          ],
+          "wav_sha256": "3ef0114f7aae4ebe80e0a35e0cf32b64a3767705f289e34e899272215dca4ce2"
+        }
+      },
+      "context_sha256": "21ba19db636ea614be40b08cfeb674eeb39236f1c8f47ba8d58a5ad849917b3a"
+    },
+    {
+      "id": "item-130",
+      "index": 477,
+      "text": "2人は1日目どこに夕日を見に行きますか？",
+      "direction": "HEAD_EXTEND",
+      "sides": {
+        "A": {
+          "kind": "ADJUSTED",
+          "samples": [
+            42432176,
+            42489920
+          ],
+          "wav_sha256": "5ac3eaaa9631a61e2ab0c664eaa550bb0ac89bd36dcc34614e1fde974c56e821"
+        },
+        "B": {
+          "kind": "ORIGINAL",
+          "samples": [
+            42432336,
+            42489920
+          ],
+          "wav_sha256": "686df8eed294fad0be2678fd2c964c2e1d534b1ac38797fb33d652d5e97880cd"
+        }
+      },
+      "context_sha256": "9b8ed6832f3769fa7f4ec48f65eebc62db07243712c75046e8baeefc7c9a8920"
+    }
+  ]
+}

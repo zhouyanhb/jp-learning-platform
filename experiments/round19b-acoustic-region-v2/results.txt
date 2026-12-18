@@ -1,0 +1,79 @@
+Round 19B V2: Fixed Acoustic Region Recovery
+
+CTC Anchor:
+  Character: 二
+  Frame: 8
+  Time: 1740.663s
+  Probability: 0.999833
+
+RMS Comparison (CSV vs Recomputed):
+  CSV frames: 93
+  Recomputed frames: 93
+  Max difference: 0.00000000
+  Mean difference: 0.00000000
+  Frames with difference > 1e-6: 0
+
+Candidate Regions:
+
+  Threshold 1% of max RMS:
+    RMS threshold: 0.004543
+    Start time: 1740.600s
+    End time: 1740.880s
+    Duration: 0.280s
+    Max RMS in region: 0.454295
+    Contains anchor: True
+    Touches start edge: False
+    Touches end edge: False
+
+  Threshold 3% of max RMS:
+    RMS threshold: 0.013629
+    Start time: 1740.600s
+    End time: 1740.870s
+    Duration: 0.270s
+    Max RMS in region: 0.454295
+    Contains anchor: True
+    Touches start edge: False
+    Touches end edge: False
+
+  Threshold 5% of max RMS:
+    RMS threshold: 0.022715
+    Start time: 1740.600s
+    End time: 1740.860s
+    Duration: 0.260s
+    Max RMS in region: 0.454295
+    Contains anchor: True
+    Touches start edge: False
+    Touches end edge: False
+
+Boundary Differences Between Adjacent Thresholds:
+  3% vs 1%: start +0.000s, end -0.010s
+  5% vs 3%: start +0.000s, end -0.010s
+
+Exported WAV Files:
+  candidate_1pct.wav:
+    Time: 1740.600s ~ 1740.880s
+    Samples: 27849600 ~ 27854080
+    Frames: 4480
+    Sample rate: 16000 Hz
+    Channels: 1
+    Frames match: True
+    PCM match: True
+    SHA256: 5ac05a07813dfa4edd95527e8cb752bd61df495f728f2779e990406c9d1ab981
+  candidate_3pct.wav:
+    Time: 1740.600s ~ 1740.870s
+    Samples: 27849600 ~ 27853920
+    Frames: 4320
+    Sample rate: 16000 Hz
+    Channels: 1
+    Frames match: True
+    PCM match: True
+    SHA256: 0f226c16c0fe6a12fb5a3d22907d8d9141ca8173e306fccb1ff1a4c0437b1021
+  candidate_5pct.wav:
+    Time: 1740.600s ~ 1740.860s
+    Samples: 27849600 ~ 27853760
+    Frames: 4160
+    Sample rate: 16000 Hz
+    Channels: 1
+    Frames match: True
+    PCM match: True
+    SHA256: 276634d77bb4778163883dbcd4004f346e9809961ee3540c7966a84b5f553ed7

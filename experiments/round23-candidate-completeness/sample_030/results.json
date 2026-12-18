@@ -1,0 +1,243 @@
+{
+  "experiment": "Round 23: Independent Candidate Audio CTC Completeness Discrimination",
+  "sample": "030",
+  "model": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+  "candidates": {
+    "A": {
+      "start_time": 1909.21,
+      "end_time": 1909.34,
+      "duration": 0.12999999999988177,
+      "num_samples": 2080,
+      "pcm_sha256": "90550b0d1af81bbfe632c3ed4935885d6a5284756f7679cef5ea8db3a9c6e974",
+      "emission_shape": [
+        1,
+        6,
+        2341
+      ],
+      "emission_sha256": "64b5546fa86ce3915de5af237962dec87abec0ded1a9129f5a976c569f8410c9",
+      "greedy_decode": "",
+      "ichi_max_prob": 0.0,
+      "ichi_max_frame": -1,
+      "blank_probs": {
+        "max": -0.0005570290377363563,
+        "mean": -0.018115902319550514,
+        "min": -0.09608941525220871
+      },
+      "hypotheses": {
+        "H0": {
+          "text": "",
+          "target_ids": [],
+          "log_prob": -0.10869541764259338
+        },
+        "H1": {
+          "text": "一",
+          "target_ids": [
+            175
+          ],
+          "log_prob": -6.8951640129089355
+        },
+        "H2": {
+          "text": "一一",
+          "target_ids": [
+            175,
+            175
+          ],
+          "log_prob": -16.884878158569336
+        },
+        "H3": {
+          "text": "いち",
+          "target_ids": [
+            23,
+            49
+          ],
+          "log_prob": -18.483810424804688
+        }
+      }
+    },
+    "B": {
+      "start_time": 1909.37,
+      "end_time": 1909.59,
+      "duration": 0.22000000000002728,
+      "num_samples": 3520,
+      "pcm_sha256": "188d8cece3ad8539d13721dfa01cd9ccf56cd88729e864bc2f777221eb22f01c",
+      "emission_shape": [
+        1,
+        10,
+        2341
+      ],
+      "emission_sha256": "2385bfc0ceee2a1fc43188afee69db720cfd37cddcf31acef0e8acf9e0820e64",
+      "greedy_decode": "一",
+      "ichi_max_prob": 0.0,
+      "ichi_max_frame": -1,
+      "blank_probs": {
+        "max": -2.7179348762729205e-05,
+        "mean": -0.09742198139429092,
+        "min": -0.9088593125343323
+      },
+      "hypotheses": {
+        "H0": {
+          "text": "",
+          "target_ids": [],
+          "log_prob": -0.974219799041748
+        },
+        "H1": {
+          "text": "一",
+          "target_ids": [
+            175
+          ],
+          "log_prob": -0.9156785607337952
+        },
+        "H2": {
+          "text": "一一",
+          "target_ids": [
+            175,
+            175
+          ],
+          "log_prob": -5.255302429199219
+        },
+        "H3": {
+          "text": "いち",
+          "target_ids": [
+            23,
+            49
+          ],
+          "log_prob": -16.474069595336914
+        }
+      }
+    },
+    "AB": {
+      "start_time": 1909.21,
+      "end_time": 1909.59,
+      "duration": 0.37999999999988177,
+      "num_samples": 6080,
+      "pcm_sha256": "e03c7104184a5d6ee6de97b35fa7f075e2765113e4e2a905295a9738ac197159",
+      "emission_shape": [
+        1,
+        18,
+        2341
+      ],
+      "emission_sha256": "c7444819f54f8e22ba5a2ab27249c9608b42273d90f42a1288be1fed75958627",
+      "greedy_decode": "１",
+      "ichi_max_prob": 0.0,
+      "ichi_max_frame": -1,
+      "blank_probs": {
+        "max": 0.0,
+        "mean": -0.7370972037315369,
+        "min": -9.473307609558105
+      },
+      "hypotheses": {
+        "H0": {
+          "text": "",
+          "target_ids": [],
+          "log_prob": -13.267749786376953
+        },
+        "H1": {
+          "text": "一",
+          "target_ids": [
+            175
+          ],
+          "log_prob": -5.242258548736572
+        },
+        "H2": {
+          "text": "一一",
+          "target_ids": [
+            175,
+            175
+          ],
+          "log_prob": -21.456287384033203
+        },
+        "H3": {
+          "text": "いち",
+          "target_ids": [
+            23,
+            49
+          ],
+          "log_prob": -27.117197036743164
+        }
+      }
+    },
+    "Union": {
+      "start_time": 1909.04,
+      "end_time": 1909.52,
+      "duration": 0.4800000000000182,
+      "num_samples": 7680,
+      "pcm_sha256": "f58470fbe437b002263c1592e17d13b0a4361bad2da6b37c744890750bd6e198",
+      "emission_shape": [
+        1,
+        23,
+        2341
+      ],
+      "emission_sha256": "c66224a93f314cf1e3aa6e0a9c7b2844f4df5667a9a667426b271a216bdc7580",
+      "greedy_decode": "一",
+      "ichi_max_prob": 0.0,
+      "ichi_max_frame": -1,
+      "blank_probs": {
+        "max": 0.0,
+        "mean": -0.3618188798427582,
+        "min": -8.270764350891113
+      },
+      "hypotheses": {
+        "H0": {
+          "text": "",
+          "target_ids": [],
+          "log_prob": -8.321834564208984
+        },
+        "H1": {
+          "text": "一",
+          "target_ids": [
+            175
+          ],
+          "log_prob": -0.05708291754126549
+        },
+        "H2": {
+          "text": "一一",
+          "target_ids": [
+            175,
+            175
+          ],
+          "log_prob": -15.193106651306152
+        },
+        "H3": {
+          "text": "いち",
+          "target_ids": [
+            23,
+            49
+          ],
+          "log_prob": -18.382658004760742
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "A": {
+      "H1_minus_H0": -6.786468595266342,
+      "H1_minus_H2": 9.9897141456604
+    },
+    "B": {
+      "H1_minus_H0": 0.05854123830795288,
+      "H1_minus_H2": 4.339623868465424
+    },
+    "AB": {
+      "H1_minus_H0": 8.02549123764038,
+      "H1_minus_H2": 16.21402883529663
+    },
+    "Union": {
+      "H1_minus_H0": 8.264751646667719,
+      "H1_minus_H2": 15.136023733764887
+    }
+  },
+  "conclusion": "观察到完整与截断候选之间的稳定评分差异",
+  "score_comparison": {
+    "complete_candidates": {
+      "AB": 8.02549123764038,
+      "Union": 8.264751646667719,
+      "average": 8.14512144215405
+    },
+    "truncated_candidates": {
+      "A": -6.786468595266342,
+      "B": 0.05854123830795288,
+      "average": -3.3639636784791946
+    },
+    "difference": 11.509085120633245
+  }
+}

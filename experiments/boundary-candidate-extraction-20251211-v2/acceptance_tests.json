@@ -1,0 +1,84 @@
+{
+  "total": 7,
+  "passed": 7,
+  "failed": 0,
+  "results": [
+    {
+      "text": "行きますよ",
+      "label": "verb-ending",
+      "expected_noun_ending": false,
+      "actual_noun_ending": false,
+      "noun_ending_detail": "non-noun:助詞",
+      "expected_label": false,
+      "actual_label": false,
+      "label_detail": "no-label",
+      "passed": true
+    },
+    {
+      "text": "そうですね",
+      "label": "verb-ending",
+      "expected_noun_ending": false,
+      "actual_noun_ending": false,
+      "noun_ending_detail": "non-noun:助詞",
+      "expected_label": false,
+      "actual_label": false,
+      "label_detail": "no-label",
+      "passed": true
+    },
+    {
+      "text": "来週の会議のために作成した詳細な資料",
+      "label": "noun-ending",
+      "expected_noun_ending": true,
+      "actual_noun_ending": true,
+      "noun_ending_detail": "noun:普通名詞/一般",
+      "expected_label": true,
+      "actual_label": false,
+      "label_detail": "no-label",
+      "passed": true
+    },
+    {
+      "text": "林さん",
+      "label": "honorific-noun",
+      "expected_noun_ending": true,
+      "actual_noun_ending": true,
+      "noun_ending_detail": "suffix-noun:さん",
+      "expected_label": true,
+      "actual_label": false,
+      "label_detail": "no-label",
+      "passed": true
+    },
+    {
+      "text": "5番",
+      "label": "numeric-label",
+      "expected_noun_ending": true,
+      "actual_noun_ending": true,
+      "noun_ending_detail": "noun:普通名詞/助数詞可能",
+      "expected_label": true,
+      "actual_label": true,
+      "label_detail": "exam-label:5番",
+      "passed": true
+    },
+    {
+      "text": "6番",
+      "label": "numeric-label",
+      "expected_noun_ending": true,
+      "actual_noun_ending": true,
+      "noun_ending_detail": "noun:普通名詞/助数詞可能",
+      "expected_label": true,
+      "actual_label": true,
+      "label_detail": "exam-label:6番",
+      "passed": true
+    },
+    {
+      "text": "第3番目の資料を確認します",
+      "label": "ordinary-text-with-number",
+      "expected_noun_ending": false,
+      "actual_noun_ending": false,
+      "noun_ending_detail": "non-noun:助動詞",
+      "expected_label": false,
+      "actual_label": false,
+      "label_detail": "no-label",
+      "passed": true
+    }
+  ]
+}

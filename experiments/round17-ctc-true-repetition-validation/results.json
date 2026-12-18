@@ -1,0 +1,225 @@
+{
+  "round": 17,
+  "created_at": "2026-12-13T23:05:27.378779",
+  "purpose": "CTC validation on true repetition negative controls (Round 16 confirmed)",
+  "method": {
+    "model": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+    "scoring": "torch.nn.functional.ctc_loss with reduction='none', zero_infinity=False",
+    "hypothesis_generation": "Reused from Round 15 V3: find_duplicate_prefix + generate_hypotheses",
+    "audio_coverage": "Stage 04 time range covering both complete sentences",
+    "emission": "Single forward pass per sample, shared by H1 and H2"
+  },
+  "samples": [
+    {
+      "sample_id": "candidate_1",
+      "recording": "2022年12月N2听力",
+      "stable_id": "2022年12月N2听力_nov13_6b38f0bf_237_238",
+      "stage_01": {
+        "left": {
+          "position": 237,
+          "text": "あれアンさん",
+          "time_range": [
+            1965.91,
+            1967.09
+          ]
+        },
+        "right": {
+          "position": 238,
+          "text": "アンさんに会うの大学を卒業して以来だよね",
+          "time_range": [
+            1967.61,
+            1970.89
+          ]
+        }
+      },
+      "stage_04": {
+        "left": {
+          "position": 237,
+          "text": "あれアンさん",
+          "time_range": [
+            1966.073,
+            1967.049
+          ]
+        },
+        "right": {
+          "position": 238,
+          "text": "アンさんに会うの大学を卒業して以来だよね",
+          "time_range": [
+            1967.992,
+            1970.81
+          ]
+        }
+      },
+      "audio_window": {
+        "start_seconds": 1966.073,
+        "end_seconds": 1970.81,
+        "duration_seconds": 4.736999999999853,
+        "sample_start": 31457168,
+        "sample_end_exclusive": 31532960,
+        "samples": 75792,
+        "sha256": "824affbc9649753035099b233a1cf0c78123753fb699d79e68dd13db55a15619"
+      },
+      "emission": {
+        "shape": [
+          236,
+          2341
+        ],
+        "sha256": "4e0dc6e4d9f91e5c4c5f2323a7beac5d892425af1f1705f63c24a1ade9295a47"
+      },
+      "hypotheses": {
+        "duplicate_prefix": "アンさん",
+        "h1_text": "あれアンさんに会うの大学を卒業して以来だよね",
+        "h2_text": "あれアンさんアンさんに会うの大学を卒業して以来だよね",
+        "h1_expected": "あれアンさんに会うの大学を卒業して以来だよね",
+        "h2_expected": "あれアンさんアンさんに会うの大学を卒業して以来だよね",
+        "h1_matches": true,
+        "h2_matches": true,
+        "h1_token_ids": [
+          22,
+          90,
+          96,
+          170,
+          37,
+          94,
+          58,
+          238,
+          24,
+          61,
+          592,
+          646,
+          93,
+          413,
+          1171,
+          39,
+          53,
+          228,
+          1120,
+          48,
+          86,
+          60
+        ],
+        "h2_token_ids": [
+          22,
+          90,
+          96,
+          170,
+          37,
+          94,
+          96,
+          170,
+          37,
+          94,
+          58,
+          238,
+          24,
+          61,
+          592,
+          646,
+          93,
+          413,
+          1171,
+          39,
+          53,
+          228,
+          1120,
+          48,
+          86,
+          60
+        ],
+        "h1_token_count": 22,
+        "h2_token_count": 26,
+        "h1_log_probability": -36.2032356262207,
+        "h2_log_probability": -28.209306716918945,
+        "delta_h1_minus_h2": -7.993928909301758,
+        "winner": "H2",
+        "matches_human_expectation": true
+      },
+      "human_annotation": {
+        "repeat_target": "アンさん",
+        "actually_pronounced_twice": true,
+        "same_speaker": true,
+        "both_sentences_complete": true,
+        "correct_expected": "H2"
+      },
+      "scoring_refused": false
+    },
+    {
+      "sample_id": "candidate_2",
+      "recording": "2015年07月N2听力",
+      "stable_id": "2015年07月N2听力_nov13_6b38f0bf_107_108",
+      "stage_01": {
+        "left": {
+          "position": 107,
+          "text": "吉田さん",
+          "time_range": [
+            802.92,
+            803.76
+          ]
+        },
+        "right": {
+          "position": 108,
+          "text": "吉田さんって前はIT企業に勤めてたんでしょ",
+          "time_range": [
+            804.26,
+            807.94
+          ]
+        }
+      },
+      "stage_04": {
+        "left": {
+          "position": 107,
+          "text": "吉田さん",
+          "time_range": [
+            803.186,
+            803.617
+          ]
+        },
+        "right": {
+          "position": 108,
+          "text": "吉田さんって前はIT企業に勤めてたんでしょ",
+          "time_range": [
+            804.542,
+            807.88
+          ]
+        }
+      },
+      "audio_window": {
+        "start_seconds": 803.186,
+        "end_seconds": 807.88,
+        "duration_seconds": 4.69399999999996,
+        "sample_start": 12850976,
+        "sample_end_exclusive": 12926080,
+        "samples": 75104,
+        "sha256": "ce8ca55822be822fc893fe3bbdbfc7653bbd362bc9c82b9738bd50a694b932c3"
+      },
+      "emission": {
+        "shape": [
+          234,
+          2341
+        ],
+        "sha256": "3c4bd1fbaa000eec83f5ed71baba441b710573199c88be9b7c75467e2401422d"
+      },
+      "hypotheses": {
+        "duplicate_prefix": "吉田さん",
+        "h1_text": "吉田さんって前はIT企業に勤めてたんでしょ",
+        "h2_text": "吉田さん吉田さんって前はIT企業に勤めてたんでしょ",
+        "h1_expected": "吉田さんって前はIT企業に勤めてたんでしょ",
+        "h2_expected": "吉田さん吉田さんって前はIT企業に勤めてたんでしょ",
+        "h1_matches": true,
+        "h2_matches": true
+      },
+      "oov_characters": [
+        "T",
+        "I"
+      ],
+      "scoring_refused": true,
+      "human_annotation": {
+        "repeat_target": "吉田さん",
+        "actually_pronounced_twice": true,
+        "same_speaker": true,
+        "both_sentences_complete": true,
+        "correct_expected": "H2"
+      }
+    }
+  ]
+}

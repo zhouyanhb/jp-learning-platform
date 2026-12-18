@@ -1,0 +1,500 @@
+{
+  "schema": "round29l-catalog-preflight-v1",
+  "scope": "read-only replay on existing official subtitles; no full pipeline",
+  "audit_sha256": "d375e81eb445297385943a47b71efea7326b677e7e098cbc7e3e05f0ef28cf3f",
+  "original_catalog_sha256": "7079ffe99ea34c7932948ddc21426ff04c9775384c2080213e3dea87f6a490a9",
+  "stage_sha256": "7f4e11803193b086b56c20f9766aee46f5979e40ac06113ee3b8a0aa2ae74b75",
+  "manual_catalog_candidate_count": 8,
+  "deferred_count": 3,
+  "delta_catalog_sha256": "4042f5001da22f4b25bcd96adb15f6726ec2e52bc5e067b1555b372a00128506",
+  "candidate_merged_catalog_sha256": "37e707b4c9bacccaf716a4f39d8e36d4ac9d3846f8e7b249906a6dd2658e2da1",
+  "official_output_unchanged": true,
+  "existing_catalog_unchanged": true,
+  "automatic_action": "ABSTAIN",
+  "results": [
+    {
+      "year": "2025",
+      "official_path": "output/round29f-production/2025年07月N2听力.json",
+      "official_sha256": "bdfb974185c404d82c51046b5f352456b429528e55f49923317418e5e2027c0e",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "subtitle_count": 480,
+      "eligible_count": 4,
+      "deferred_count": 1,
+      "delta_stage_applied_indices": [
+        6,
+        11,
+        135,
+        242
+      ],
+      "existing_catalog_already_applies_indices": [
+        79
+      ],
+      "unrelated_subtitles_unchanged": true,
+      "merged_preserves_existing_catalog_effects": true,
+      "decisions": [
+        {
+          "subtitle_index": 6,
+          "text": "天気がいいから散歩しましょう",
+          "original_range_seconds": [
+            23.923,
+            25.98
+          ],
+          "reviewed_range_seconds": [
+            23.9115,
+            26.1215
+          ],
+          "original_range_samples": [
+            382768,
+            415680
+          ],
+          "reviewed_range_samples": [
+            382584,
+            417944
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_000",
+          "candidate_wav_sha256": "dac4587e1a02b312c306ad5040038bf1b8135d9d0746635173a6d701ec00d4c4",
+          "candidate_pcm_sha256": "9780c3b5210574d779cb8a46ce0c7264100f8fcae53e9501a557faaaddba3b03",
+          "frozen_gate_action": "REVIEW_ONLY",
+          "adjacent_region_risk": false,
+          "overlaps": [],
+          "blockers": [],
+          "status": "ELIGIBLE_FOR_HUMAN_CATALOG"
+        },
+        {
+          "subtitle_index": 135,
+          "text": "そんなことより",
+          "original_range_seconds": [
+            651.713,
+            652.487
+          ],
+          "reviewed_range_seconds": [
+            651.603,
+            652.883
+          ],
+          "original_range_samples": [
+            10427408,
+            10439792
+          ],
+          "reviewed_range_samples": [
+            10425648,
+            10446128
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_001",
+          "candidate_wav_sha256": "8c381ee570d163e6ffb45650eb733080ffce6deba3a1e0c472352ed109775649",
+          "candidate_pcm_sha256": "be4eed916a92b5bd80dbeb85837f8bfd6b560c6874d01ee41c82bf92ecc67140",
+          "frozen_gate_action": "VETO_KEEP_ORIGINAL",
+          "adjacent_region_risk": true,
+          "overlaps": [],
+          "blockers": [],
+          "status": "ELIGIBLE_FOR_HUMAN_CATALOG"
+        },
+        {
+          "subtitle_index": 11,
+          "text": "問題用紙を開けてください",
+          "original_range_seconds": [
+            49.312,
+            51.01
+          ],
+          "reviewed_range_seconds": [
+            49.272,
+            51.182
+          ],
+          "original_range_samples": [
+            788992,
+            816160
+          ],
+          "reviewed_range_samples": [
+            788352,
+            818912
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_000",
+          "candidate_wav_sha256": "68b77b5fb54af652c2997b238b678577bd334ff0da2938a2c4f445cbdc948af1",
+          "candidate_pcm_sha256": "f6839e0fc76ea5cbcd912f31466c6ebdd55e53db899f54f403370e044b31b1d4",
+          "frozen_gate_action": "REVIEW_ONLY",
+          "adjacent_region_risk": false,
+          "overlaps": [],
+          "blockers": [],
+          "status": "ELIGIBLE_FOR_HUMAN_CATALOG"
+        },
+        {
+          "subtitle_index": 242,
+          "text": "ここでちょっと休みましょう",
+          "original_range_seconds": [
+            1263.172,
+            1265.05
+          ],
+          "reviewed_range_seconds": [
+            1263.172,
+            1265.202
+          ],
+          "original_range_samples": [
+            20210752,
+            20240800
+          ],
+          "reviewed_range_samples": [
+            20210752,
+            20243232
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_000",
+          "candidate_wav_sha256": "116523646c87a690d9b0fbee723b396631925de94d90833399db3fb78b26a480",
+          "candidate_pcm_sha256": "8404f176ac83c42bc6357708321d13afb4f00ce42056142f1e5dae503328cc6f",
+          "frozen_gate_action": "REVIEW_ONLY",
+          "adjacent_region_risk": false,
+          "overlaps": [],
+          "blockers": [],
+          "status": "ELIGIBLE_FOR_HUMAN_CATALOG"
+        },
+        {
+          "subtitle_index": 247,
+          "text": "話の前に質問はありません",
+          "original_range_seconds": [
+            1316.848,
+            1318.87
+          ],
+          "reviewed_range_seconds": [
+            1316.839,
+            1318.949
+          ],
+          "original_range_samples": [
+            21069568,
+            21101920
+          ],
+          "reviewed_range_samples": [
+            21069424,
+            21103184
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_000",
+          "candidate_wav_sha256": "4d5eb214a27abd9b951f20b6ce17f46f9fb9c8d4ad258cb8c651fe7dd09e03ef",
+          "candidate_pcm_sha256": "f0e0323128051cb5f8cfcd628a448caadb0d8b953fb8c36782244dc6a7461140",
+          "frozen_gate_action": "REVIEW_ONLY",
+          "adjacent_region_risk": false,
+          "overlaps": [
+            {
+              "subtitle_index": 246,
+              "text": "この問題は全体としてどんな内容かを聞く問題です",
+              "range_seconds": [
+                1310.82,
+                1316.848
+              ],
+              "overlap_ms": 9.0
+            }
+          ],
+          "blockers": [
+            "REVIEWED_RANGE_OVERLAPS_OTHER_CUE"
+          ],
+          "status": "DEFERRED"
+        }
+      ],
+      "delta_stage_decisions": [
+        {
+          "text": "天気がいいから散歩しましょう",
+          "original_start_seconds": 23.923,
+          "original_end_seconds": 25.98,
+          "reviewed_start_seconds": 23.9115,
+          "reviewed_end_seconds": 26.1215,
+          "status": "applied",
+          "subtitle_index": 6
+        },
+        {
+          "text": "そんなことより",
+          "original_start_seconds": 651.713,
+          "original_end_seconds": 652.487,
+          "reviewed_start_seconds": 651.603,
+          "reviewed_end_seconds": 652.883,
+          "status": "applied",
+          "subtitle_index": 135
+        },
+        {
+          "text": "問題用紙を開けてください",
+          "original_start_seconds": 49.312,
+          "original_end_seconds": 51.01,
+          "reviewed_start_seconds": 49.272,
+          "reviewed_end_seconds": 51.182,
+          "status": "applied",
+          "subtitle_index": 11
+        },
+        {
+          "text": "ここでちょっと休みましょう",
+          "original_start_seconds": 1263.172,
+          "original_end_seconds": 1265.05,
+          "reviewed_end_seconds": 1265.202,
+          "status": "applied",
+          "subtitle_index": 242
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "official_path": "output/jlpt-n2/2024年07月N2听力.json",
+      "official_sha256": "a141a472c2c9648ac9c662a21a391ded7aa303ae6142a66a0d68791041528638",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "subtitle_count": 504,
+      "eligible_count": 4,
+      "deferred_count": 2,
+      "delta_stage_applied_indices": [
+        11,
+        22,
+        150,
+        252
+      ],
+      "existing_catalog_already_applies_indices": [],
+      "unrelated_subtitles_unchanged": true,
+      "merged_preserves_existing_catalog_effects": true,
+      "decisions": [
+        {
+          "subtitle_index": 6,
+          "text": "天気がいいから散歩しましょう",
+          "original_range_seconds": [
+            23.783,
+            25.85
+          ],
+          "reviewed_range_seconds": [
+            23.7865,
+            26.0065
+          ],
+          "original_range_samples": [
+            380528,
+            413600
+          ],
+          "reviewed_range_samples": [
+            380584,
+            416104
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_000",
+          "candidate_wav_sha256": "4219ac65881000b8fe7a782aa9b61d5445578401ec4546a42ec8b386d1b67c72",
+          "candidate_pcm_sha256": "fd22e1105597b53b1bc0f4bb5ae061a7885fa47e9080b73bc81c506cbc742361",
+          "frozen_gate_action": "REVIEW_ONLY",
+          "adjacent_region_risk": false,
+          "overlaps": [
+            {
+              "subtitle_index": 7,
+              "text": "20",
+              "range_seconds": [
+                25.89,
+                26.54
+              ],
+              "overlap_ms": 116.5
+            }
+          ],
+          "blockers": [
+            "LATER_START_UNSUPPORTED_BY_EXISTING_STAGE",
+            "REVIEWED_RANGE_OVERLAPS_OTHER_CUE"
+          ],
+          "status": "DEFERRED"
+        },
+        {
+          "subtitle_index": 11,
+          "text": "問題用紙を開けてください",
+          "original_range_seconds": [
+            49.622,
+            51.32
+          ],
+          "reviewed_range_seconds": [
+            49.582,
+            51.502
+          ],
+          "original_range_samples": [
+            793952,
+            821120
+          ],
+          "reviewed_range_samples": [
+            793312,
+            824032
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_000",
+          "candidate_wav_sha256": "f12c5fca073ebf2386d63d8cdd22953c904ede5690495ebd8681d34cd1f54db2",
+          "candidate_pcm_sha256": "3c311ac36aad86369350280ea1f8d2a3dde9f78ec187dcf887a0a6f0ea4919cf",
+          "frozen_gate_action": "REVIEW_ONLY",
+          "adjacent_region_risk": false,
+          "overlaps": [],
+          "blockers": [],
+          "status": "ELIGIBLE_FOR_HUMAN_CATALOG"
+        },
+        {
+          "subtitle_index": 22,
+          "text": "メールでもいいですか？",
+          "original_range_seconds": [
+            111.488,
+            112.5
+          ],
+          "reviewed_range_seconds": [
+            111.458,
+            112.698
+          ],
+          "original_range_samples": [
+            1783808,
+            1800000
+          ],
+          "reviewed_range_samples": [
+            1783328,
+            1803168
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_000",
+          "candidate_wav_sha256": "3ab159d63c26ab9bc901234d988f8662137ad38289877289da794c31d0e02e20",
+          "candidate_pcm_sha256": "85509b3e16d4bef3e76555e4d9cfe52095b329363176c688661dfa7b54096d9d",
+          "frozen_gate_action": "REVIEW_ONLY",
+          "adjacent_region_risk": false,
+          "overlaps": [],
+          "blockers": [],
+          "status": "ELIGIBLE_FOR_HUMAN_CATALOG"
+        },
+        {
+          "subtitle_index": 117,
+          "text": "どうすればいいの？",
+          "original_range_seconds": [
+            571.766,
+            573.432
+          ],
+          "reviewed_range_seconds": [
+            571.726,
+            572.686
+          ],
+          "original_range_samples": [
+            9148256,
+            9174912
+          ],
+          "reviewed_range_samples": [
+            9147616,
+            9162976
+          ],
+          "review_original_label": "CROSSTALK",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_000",
+          "candidate_wav_sha256": "836800ce0261a653b592664ee04601d062eb69ae2965d5baf1bb7e990259a440",
+          "candidate_pcm_sha256": "173ac7e7a67482b7ae559d4b6cb6857362c228e130c92260ee9c7cf664501d64",
+          "frozen_gate_action": "REVIEW_ONLY",
+          "adjacent_region_risk": false,
+          "overlaps": [
+            {
+              "subtitle_index": 116,
+              "text": "そうなんだ",
+              "range_seconds": [
+                570.08,
+                571.766
+              ],
+              "overlap_ms": 40.0
+            }
+          ],
+          "blockers": [
+            "REVIEWED_RANGE_OVERLAPS_OTHER_CUE"
+          ],
+          "status": "DEFERRED"
+        },
+        {
+          "subtitle_index": 150,
+          "text": "そんなことより",
+          "original_range_seconds": [
+            729.624,
+            730.417
+          ],
+          "reviewed_range_seconds": [
+            729.524,
+            730.804
+          ],
+          "original_range_samples": [
+            11673984,
+            11686672
+          ],
+          "reviewed_range_samples": [
+            11672384,
+            11692864
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_001",
+          "candidate_wav_sha256": "8c7893524cbd75873abe5cab04530332cb39efa9df6550501889c0f37890eb72",
+          "candidate_pcm_sha256": "a7ac5b69ce546b1c3f0c695c4b615fa2c533f6087852b37772726b919d59983a",
+          "frozen_gate_action": "VETO_KEEP_ORIGINAL",
+          "adjacent_region_risk": true,
+          "overlaps": [],
+          "blockers": [],
+          "status": "ELIGIBLE_FOR_HUMAN_CATALOG"
+        },
+        {
+          "subtitle_index": 252,
+          "text": "そういう理由もあるんですね",
+          "original_range_seconds": [
+            1372.952,
+            1374.43
+          ],
+          "reviewed_range_seconds": [
+            1372.842,
+            1374.792
+          ],
+          "original_range_samples": [
+            21967232,
+            21990880
+          ],
+          "reviewed_range_samples": [
+            21965472,
+            21996672
+          ],
+          "review_original_label": "TAIL_TRUNCATED",
+          "review_candidate_label": "CLEAN",
+          "candidate_id": "candidate_000",
+          "candidate_wav_sha256": "8622fc63d05ae7867aa9687b0746694225cb69edb269a35c5c8263e9c1593825",
+          "candidate_pcm_sha256": "65f88b7ef73feeee9d2a255d8a1411dc14ec64261273a2be3dbe44d48e7549ae",
+          "frozen_gate_action": "REVIEW_ONLY",
+          "adjacent_region_risk": false,
+          "overlaps": [],
+          "blockers": [],
+          "status": "ELIGIBLE_FOR_HUMAN_CATALOG"
+        }
+      ],
+      "delta_stage_decisions": [
+        {
+          "text": "問題用紙を開けてください",
+          "original_start_seconds": 49.622,
+          "original_end_seconds": 51.32,
+          "reviewed_start_seconds": 49.582,
+          "reviewed_end_seconds": 51.502,
+          "status": "applied",
+          "subtitle_index": 11
+        },
+        {
+          "text": "メールでもいいですか？",
+          "original_start_seconds": 111.488,
+          "original_end_seconds": 112.5,
+          "reviewed_start_seconds": 111.458,
+          "reviewed_end_seconds": 112.698,
+          "status": "applied",
+          "subtitle_index": 22
+        },
+        {
+          "text": "そんなことより",
+          "original_start_seconds": 729.624,
+          "original_end_seconds": 730.417,
+          "reviewed_start_seconds": 729.524,
+          "reviewed_end_seconds": 730.804,
+          "status": "applied",
+          "subtitle_index": 150
+        },
+        {
+          "text": "そういう理由もあるんですね",
+          "original_start_seconds": 1372.952,
+          "original_end_seconds": 1374.43,
+          "reviewed_start_seconds": 1372.842,
+          "reviewed_end_seconds": 1374.792,
+          "status": "applied",
+          "subtitle_index": 252
+        }
+      ]
+    }
+  ]
+}

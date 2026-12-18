@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.0, pytest-9.1.1, pluggy-1.6.0 -- /Users/vicky/.pyenv/versions/3.12.0/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/vicky/code/language/jp-learning-platform
+configfile: pyproject.toml
+plugins: anyio-4.14.0
+collecting ... collected 8 items
+
+tests/test_acoustic_shadow_mode.py::TestAcousticShadowObserver::test_observer_produces_report_with_all_statuses PASSED [ 12%]
+tests/test_acoustic_shadow_mode.py::TestAcousticShadowObserver::test_observer_records_blocked_on_missing_audio PASSED [ 25%]
+tests/test_acoustic_shadow_mode.py::TestAcousticShadowObserver::test_observer_writes_audio_previews PASSED [ 37%]
+tests/test_acoustic_shadow_mode.py::TestAcousticShadowObserver::test_observer_reuses_pcm_reader_across_files PASSED [ 50%]
+tests/test_acoustic_shadow_mode.py::TestAcousticShadowModeIntegration::test_shadow_mode_default_off PASSED [ 62%]
+tests/test_acoustic_shadow_mode.py::TestAcousticShadowModeIntegration::test_shadow_mode_hook_called_after_writer PASSED [ 75%]
+tests/test_acoustic_shadow_mode.py::TestAcousticShadowModeIntegration::test_shadow_failure_does_not_break_runner PASSED [ 87%]
+tests/test_acoustic_shadow_mode.py::TestFrozenModuleProvenance::test_frozen_modules_load_with_sha256 PASSED [100%]
+
+============================== 8 passed in 0.56s ===============================

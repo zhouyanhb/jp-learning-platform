@@ -1,0 +1,687 @@
+{
+  "validation_name": "Round 29E Deterministic Engineering Integration Validation",
+  "timestamp": "2026-12-16T19:42:03.697726",
+  "constraints": {
+    "no_production_changes": true,
+    "no_new_thresholds": true,
+    "no_whisper_transcription": true,
+    "no_ranker_changes": true,
+    "no_v2b_development": true,
+    "no_auto_fix": true
+  },
+  "provenance": {
+    "source_mp3_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+    "full_pcm_sha256": "df6a276df4b863b61b56bdc3c6c518e4b14e7b6a2ffa99e01c84eb42f82ff130",
+    "full_pcm_samples": 40672536,
+    "diagnostic_window": {
+      "start_sample_global": 3951520,
+      "end_sample_global": 3980960,
+      "samples": 29440,
+      "duration_ms": 1840.0
+    },
+    "target_text": "ありがとうございます",
+    "sample_rate": 16000
+  },
+  "window_validation": {
+    "window_sha256": "76dcfe6ca902a9f20016387b437e72440137661b385bdc345c0f8c7f5baa4267",
+    "sample_count": 29440,
+    "construction": "PcmWindow constructed directly from raw float32 PCM"
+  },
+  "candidate_generation": {
+    "candidate_count": 4,
+    "candidates": [
+      {
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3974400,
+        "generation_method": "base",
+        "source_threshold": 0.01,
+        "included_regions": [
+          0
+        ],
+        "base_region_indices": [
+          0
+        ],
+        "extends_before": 0,
+        "extends_after": 0,
+        "touches_window_edge": false,
+        "anchor_coverage_risk": false,
+        "adjacent_region_risk": false,
+        "source_mapping": {
+          "base_regions": [
+            0
+          ],
+          "source_thresholds": [
+            0.01
+          ],
+          "sources": [
+            {
+              "threshold": 0.01,
+              "generation_method": "base",
+              "base_regions": [
+                0
+              ],
+              "included_regions": [
+                0
+              ],
+              "region_ranges_local": [
+                [
+                  5920,
+                  22880
+                ]
+              ],
+              "extends_before": 0,
+              "extends_after": 0,
+              "anchor_coverage_risk": false
+            }
+          ]
+        },
+        "_validated_pcm_sha256": "eda23a4911e38ed2e4140e59514f9ee5806058ecadea5078da862e7059c4ec52"
+      },
+      {
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3980000,
+        "generation_method": "extend_after_1",
+        "source_threshold": 0.01,
+        "included_regions": [
+          0,
+          1
+        ],
+        "base_region_indices": [
+          0
+        ],
+        "extends_before": 0,
+        "extends_after": 1,
+        "touches_window_edge": false,
+        "anchor_coverage_risk": false,
+        "adjacent_region_risk": true,
+        "source_mapping": {
+          "base_regions": [
+            0
+          ],
+          "source_thresholds": [
+            0.01
+          ],
+          "sources": [
+            {
+              "threshold": 0.01,
+              "generation_method": "extend_after_1",
+              "base_regions": [
+                0
+              ],
+              "included_regions": [
+                0,
+                1
+              ],
+              "region_ranges_local": [
+                [
+                  5920,
+                  22880
+                ],
+                [
+                  24000,
+                  28480
+                ]
+              ],
+              "extends_before": 0,
+              "extends_after": 1,
+              "anchor_coverage_risk": false
+            }
+          ]
+        },
+        "_validated_pcm_sha256": "49bb9a8353c97b81048bf8617986063f4cf0a8f25aa072772c7465f6ee05bf1c"
+      },
+      {
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3973920,
+        "generation_method": "base",
+        "source_threshold": 0.03,
+        "included_regions": [
+          0
+        ],
+        "base_region_indices": [
+          0
+        ],
+        "extends_before": 0,
+        "extends_after": 0,
+        "touches_window_edge": false,
+        "anchor_coverage_risk": false,
+        "adjacent_region_risk": false,
+        "source_mapping": {
+          "base_regions": [
+            0
+          ],
+          "source_thresholds": [
+            0.03
+          ],
+          "sources": [
+            {
+              "threshold": 0.03,
+              "generation_method": "base",
+              "base_regions": [
+                0
+              ],
+              "included_regions": [
+                0
+              ],
+              "region_ranges_local": [
+                [
+                  5920,
+                  22400
+                ]
+              ],
+              "extends_before": 0,
+              "extends_after": 0,
+              "anchor_coverage_risk": false
+            }
+          ]
+        },
+        "_validated_pcm_sha256": "3ef9430d68f309c464286738a08aa3ea25e56ba4488ed0c7d93db70c4257e88c"
+      },
+      {
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3973440,
+        "generation_method": "base",
+        "source_threshold": 0.05,
+        "included_regions": [
+          0,
+          1
+        ],
+        "base_region_indices": [
+          0,
+          1
+        ],
+        "extends_before": 0,
+        "extends_after": 0,
+        "touches_window_edge": false,
+        "anchor_coverage_risk": true,
+        "adjacent_region_risk": false,
+        "source_mapping": {
+          "base_regions": [
+            0,
+            1
+          ],
+          "source_thresholds": [
+            0.05
+          ],
+          "sources": [
+            {
+              "threshold": 0.05,
+              "generation_method": "base",
+              "base_regions": [
+                0,
+                1
+              ],
+              "included_regions": [
+                0,
+                1
+              ],
+              "region_ranges_local": [
+                [
+                  5920,
+                  11840
+                ],
+                [
+                  12320,
+                  21920
+                ]
+              ],
+              "extends_before": 0,
+              "extends_after": 0,
+              "anchor_coverage_risk": true
+            }
+          ]
+        },
+        "_validated_pcm_sha256": "42d7bb06e5c162eba67c39cc5a9b33a12136254e79fcd1496d514dd59396658c"
+      }
+    ],
+    "generation_basis": {
+      "detector": {
+        "window_ms": 20.0,
+        "step_ms": 10.0,
+        "thresholds": [
+          0.01,
+          0.03,
+          0.05
+        ],
+        "note": "Frozen Round 26B defaults; measurement scales, not decision thresholds."
+      },
+      "generator": "AcousticSpanCandidateGenerator",
+      "generator_reason": null,
+      "anchor_samples": [
+        {
+          "target_index": 0,
+          "token": "あ",
+          "token_id": 22,
+          "frame": 19,
+          "probability": 0.9983374149627902,
+          "global_sample": 3957600
+        },
+        {
+          "target_index": 1,
+          "token": "り",
+          "token_id": 88,
+          "frame": 26,
+          "probability": 0.997232132472134,
+          "global_sample": 3959840
+        },
+        {
+          "target_index": 2,
+          "token": "が",
+          "token_id": 28,
+          "frame": 31,
+          "probability": 0.9547556263536596,
+          "global_sample": 3961440
+        },
+        {
+          "target_index": 3,
+          "token": "と",
+          "token_id": 55,
+          "frame": 38,
+          "probability": 0.999824197207169,
+          "global_sample": 3963680
+        },
+        {
+          "target_index": 4,
+          "token": "う",
+          "token_id": 24,
+          "frame": 42,
+          "probability": 0.9999755626925522,
+          "global_sample": 3964960
+        },
+        {
+          "target_index": 5,
+          "token": "ご",
+          "token_id": 36,
+          "frame": 45,
+          "probability": 0.9999907017622996,
+          "global_sample": 3965920
+        },
+        {
+          "target_index": 6,
+          "token": "ざ",
+          "token_id": 38,
+          "frame": 52,
+          "probability": 0.9999048800367747,
+          "global_sample": 3968160
+        },
+        {
+          "target_index": 7,
+          "token": "い",
+          "token_id": 23,
+          "frame": 57,
+          "probability": 0.9999994039539004,
+          "global_sample": 3969760
+        },
+        {
+          "target_index": 8,
+          "token": "ま",
+          "token_id": 76,
+          "frame": 61,
+          "probability": 1.0,
+          "global_sample": 3971040
+        },
+        {
+          "target_index": 9,
+          "token": "す",
+          "token_id": 41,
+          "frame": 66,
+          "probability": 0.9999991655356624,
+          "global_sample": 3972640
+        }
+      ],
+      "anchor_source": "CTC_VITERBI",
+      "region_count": 5,
+      "candidate_count": 4
+    },
+    "anchor_provenance": {
+      "real_current_pipeline_frames": [
+        19,
+        26,
+        31,
+        38,
+        42,
+        45,
+        52,
+        57,
+        61,
+        66
+      ],
+      "expected_real_frames": [
+        19,
+        26,
+        31,
+        38,
+        42,
+        45,
+        52,
+        57,
+        61,
+        66
+      ],
+      "stale_frozen_replay_frames": [
+        19,
+        26,
+        31,
+        38,
+        42,
+        45,
+        52,
+        56,
+        61,
+        66
+      ],
+      "note": "Index 7 (い): real current model produces frame 57 (prob ~0.99999); stale frozen round29d replay lists frame 56 (prob 0.7466) but that replay reused frozen Round 24 alignment (its log Step 5) and never re-ran CTC inference. All other 9 anchors match the frozen values."
+    }
+  },
+  "ranking": {
+    "ranking_status": "MISSING_BOUNDARY_EVIDENCE",
+    "action": "ABSTAIN",
+    "emission_shape": [
+      91,
+      2341
+    ],
+    "candidates": [
+      {
+        "candidate_id": "candidate_000",
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3974400,
+        "pcm_sha256": "eda23a4911e38ed2e4140e59514f9ee5806058ecadea5078da862e7059c4ec52",
+        "wav_sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+        "ctc_status": "OK",
+        "ctc_candidate_scores": {
+          "logp_blank": -120.0792236328125,
+          "logp_target": -21.25363540649414,
+          "logp_double_target": -283.068115234375
+        },
+        "relation": "UNKNOWN",
+        "text_relation": {
+          "greedy_ids": [
+            22,
+            165,
+            138,
+            55,
+            24,
+            36,
+            38,
+            23,
+            76,
+            41,
+            4
+          ],
+          "greedy_tokens": [
+            "あ",
+            "リ",
+            "ハ",
+            "と",
+            "う",
+            "ご",
+            "ざ",
+            "い",
+            "ま",
+            "す",
+            "|"
+          ],
+          "target_tokens": [
+            "あ",
+            "り",
+            "が",
+            "と",
+            "う",
+            "ご",
+            "ざ",
+            "い",
+            "ま",
+            "す"
+          ],
+          "aliases": [
+            "ありがとうございます"
+          ],
+          "clean": "あリハとうございます"
+        },
+        "head_rms_80": 8.51249211275621e-07,
+        "tail_rms_80": 0.006889612344084455
+      },
+      {
+        "candidate_id": "candidate_001",
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3980000,
+        "pcm_sha256": "49bb9a8353c97b81048bf8617986063f4cf0a8f25aa072772c7465f6ee05bf1c",
+        "wav_sha256": "4f5af34f00d760136ec9df5f794442045c0ba28c838afc1f41b1ab0e74f253d5",
+        "ctc_status": "OK",
+        "ctc_candidate_scores": {
+          "logp_blank": -156.6354217529297,
+          "logp_target": -13.95451545715332,
+          "logp_double_target": -246.72988891601562
+        },
+        "relation": "TARGET_MATCH",
+        "text_relation": {
+          "greedy_ids": [
+            22,
+            88,
+            28,
+            55,
+            24,
+            36,
+            38,
+            23,
+            76,
+            41,
+            4,
+            4
+          ],
+          "greedy_tokens": [
+            "あ",
+            "り",
+            "が",
+            "と",
+            "う",
+            "ご",
+            "ざ",
+            "い",
+            "ま",
+            "す",
+            "|",
+            "|"
+          ],
+          "target_tokens": [
+            "あ",
+            "り",
+            "が",
+            "と",
+            "う",
+            "ご",
+            "ざ",
+            "い",
+            "ま",
+            "す"
+          ],
+          "aliases": [
+            "ありがとうございます"
+          ],
+          "clean": "ありがとうございます"
+        },
+        "head_rms_80": null,
+        "tail_rms_80": null
+      },
+      {
+        "candidate_id": "candidate_002",
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3973920,
+        "pcm_sha256": "3ef9430d68f309c464286738a08aa3ea25e56ba4488ed0c7d93db70c4257e88c",
+        "wav_sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+        "ctc_status": "OK",
+        "ctc_candidate_scores": {
+          "logp_blank": -117.25252532958984,
+          "logp_target": -20.109050750732422,
+          "logp_double_target": -277.9088134765625
+        },
+        "relation": "UNKNOWN",
+        "text_relation": {
+          "greedy_ids": [
+            22,
+            165,
+            138,
+            55,
+            24,
+            36,
+            38,
+            23,
+            76,
+            41,
+            4
+          ],
+          "greedy_tokens": [
+            "あ",
+            "リ",
+            "ハ",
+            "と",
+            "う",
+            "ご",
+            "ざ",
+            "い",
+            "ま",
+            "す",
+            "|"
+          ],
+          "target_tokens": [
+            "あ",
+            "り",
+            "が",
+            "と",
+            "う",
+            "ご",
+            "ざ",
+            "い",
+            "ま",
+            "す"
+          ],
+          "aliases": [
+            "ありがとうございます"
+          ],
+          "clean": "あリハとうございます"
+        },
+        "head_rms_80": 8.51249211275621e-07,
+        "tail_rms_80": 0.011538862546169844
+      },
+      {
+        "candidate_id": "candidate_003",
+        "start_sample": 3957440,
+        "end_sample_exclusive": 3973440,
+        "pcm_sha256": "42d7bb06e5c162eba67c39cc5a9b33a12136254e79fcd1496d514dd59396658c",
+        "wav_sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+        "ctc_status": "OK",
+        "ctc_candidate_scores": {
+          "logp_blank": -110.802001953125,
+          "logp_target": -24.372215270996094,
+          "logp_double_target": -279.2396545410156
+        },
+        "relation": "UNKNOWN",
+        "text_relation": {
+          "greedy_ids": [
+            22,
+            88,
+            138,
+            55,
+            24,
+            36,
+            38,
+            23,
+            76,
+            4
+          ],
+          "greedy_tokens": [
+            "あ",
+            "り",
+            "ハ",
+            "と",
+            "う",
+            "ご",
+            "ざ",
+            "い",
+            "ま",
+            "|"
+          ],
+          "target_tokens": [
+            "あ",
+            "り",
+            "が",
+            "と",
+            "う",
+            "ご",
+            "ざ",
+            "い",
+            "ま",
+            "す"
+          ],
+          "aliases": [
+            "ありがとうございます"
+          ],
+          "clean": "ありハとうございま"
+        },
+        "head_rms_80": 8.51249211275621e-07,
+        "tail_rms_80": 0.024535117390043038
+      }
+    ]
+  },
+  "frozen_v2a_cross_check": {
+    "review_candidate": null,
+    "ranking_status": "MISSING_BOUNDARY_EVIDENCE",
+    "action": "ABSTAIN"
+  },
+  "boundary_feature_provenance": {
+    "candidate_000": {
+      "head_rms_80": 8.51249211275621e-07,
+      "tail_rms_80": 0.006889612344084455,
+      "head_present": true,
+      "tail_present": true
+    },
+    "candidate_001": {
+      "head_rms_80": null,
+      "tail_rms_80": null,
+      "head_present": false,
+      "tail_present": false
+    },
+    "candidate_002": {
+      "head_rms_80": 8.51249211275621e-07,
+      "tail_rms_80": 0.011538862546169844,
+      "head_present": true,
+      "tail_present": true
+    },
+    "candidate_003": {
+      "head_rms_80": 8.51249211275621e-07,
+      "tail_rms_80": 0.024535117390043038,
+      "head_present": true,
+      "tail_present": true
+    }
+  },
+  "historical_comparison": [
+    {
+      "candidate_id": "candidate_000",
+      "start_sample": 3957440,
+      "end_sample_exclusive": 3973440,
+      "pcm_sha256": "42d7bb06e5c162eba67c39cc5a9b33a12136254e79fcd1496d514dd59396658c",
+      "wav_sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28"
+    },
+    {
+      "candidate_id": "candidate_001",
+      "start_sample": 3957440,
+      "end_sample_exclusive": 3973920,
+      "pcm_sha256": "3ef9430d68f309c464286738a08aa3ea25e56ba4488ed0c7d93db70c4257e88c",
+      "wav_sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503"
+    },
+    {
+      "candidate_id": "candidate_002",
+      "start_sample": 3957440,
+      "end_sample_exclusive": 3974400,
+      "pcm_sha256": "eda23a4911e38ed2e4140e59514f9ee5806058ecadea5078da862e7059c4ec52",
+      "wav_sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0"
+    },
+    {
+      "candidate_id": "candidate_003",
+      "start_sample": 3957440,
+      "end_sample_exclusive": 3980000,
+      "pcm_sha256": "49bb9a8353c97b81048bf8617986063f4cf0a8f25aa072772c7465f6ee05bf1c",
+      "wav_sha256": "4f5af34f00d760136ec9df5f794442045c0ba28c838afc1f41b1ab0e74f253d5"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "record_count": 504,
+  "status_counts": {
+    "BLOCKED": 304,
+    "ANALYZED": 200
+  },
+  "trigger_reason_counts": {
+    "LOCAL_WINDOW_BLOCKED": 304,
+    "FINAL_SUBTITLE_WRITTEN": 200
+  },
+  "ranking_status_counts": {
+    "NOT_PERFORMED": 304,
+    "REVIEW_ONLY": 81,
+    "MISSING_BOUNDARY_EVIDENCE": 104,
+    "NO_CANDIDATES": 13,
+    "NO_ELIGIBLE": 2
+  },
+  "generated_candidates": 693,
+  "real_ctc_score_count": 693,
+  "real_analysis_complete_count": 187,
+  "target_match_recommendation_count": 23,
+  "other_recommendation_count": 58,
+  "target_match_recommendations": [
+    {
+      "subtitle_index": 3,
+      "text": "天気がいいから散歩しましょう。",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "6e4f97c9acafd46445af8a0bdea4944e082fe6085a94f4120721d63c92f24703"
+    },
+    {
+      "subtitle_index": 4,
+      "text": "天気がいいから散歩しましょう",
+      "risk_status": "NONE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "9d2b3750ae6dd62e3291387010037b146b7a7ef178e429a37ad9ca4d57208081"
+    },
+    {
+      "subtitle_index": 5,
+      "text": "天気がいいから散歩しましょう",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "d5d1fa211e1b83eea27d3101136997d5f6cd9ae37ec7353d162d6d7a7ce347da"
+    },
+    {
+      "subtitle_index": 6,
+      "text": "天気がいいから散歩しましょう",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "4219ac65881000b8fe7a782aa9b61d5445578401ec4546a42ec8b386d1b67c72"
+    },
+    {
+      "subtitle_index": 11,
+      "text": "問題用紙を開けてください",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "f12c5fca073ebf2386d63d8cdd22953c904ede5690495ebd8681d34cd1f54db2"
+    },
+    {
+      "subtitle_index": 22,
+      "text": "メールでもいいですか？",
+      "risk_status": "NONE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "3ab159d63c26ab9bc901234d988f8662137ad38289877289da794c31d0e02e20"
+    },
+    {
+      "subtitle_index": 89,
+      "text": "よろしくお願いします",
+      "risk_status": "ADJACENT_REGION",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "2676633a94f84f75cbf70c63ab2b6c3027be321366abffa4af93cf1e4fed82b9"
+    },
+    {
+      "subtitle_index": 109,
+      "text": "5番",
+      "risk_status": "NONE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "23a1eff05e7afdf610b3e9bcb53672c022b9ea5c36dff9922fef0ad53b3366aa"
+    },
+    {
+      "subtitle_index": 117,
+      "text": "どうすればいいの？",
+      "risk_status": "ADJACENT_REGION",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "836800ce0261a653b592664ee04601d062eb69ae2965d5baf1bb7e990259a440"
+    },
+    {
+      "subtitle_index": 120,
+      "text": "よく読まなかった",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "0b3b4500c0c9b244ea37b5c1977345ec4838b05fb08964d7f3577beef9403ed4"
+    },
+    {
+      "subtitle_index": 139,
+      "text": "どうしたの？",
+      "risk_status": "ADJACENT_REGION",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "a3234ab1462475b7c9fddf1a86e479eb6e2c1feb69c793dde5353248a52d23a6"
+    },
+    {
+      "subtitle_index": 150,
+      "text": "そんなことより",
+      "risk_status": "ADJACENT_REGION",
+      "candidate_id": "candidate_001",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "8c7893524cbd75873abe5cab04530332cb39efa9df6550501889c0f37890eb72"
+    },
+    {
+      "subtitle_index": 156,
+      "text": "答えはこのように書きます",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_001",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "4cd795016effa25a222805160498f598c223e4593fadf2b8bb06d3023383af63"
+    },
+    {
+      "subtitle_index": 171,
+      "text": "そうでしたか？",
+      "risk_status": "ADJACENT_REGION",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "389f7da91653a423d0107d0dcbc38d568dfb5c7dafecfa3f634a128501eef5a7"
+    },
+    {
+      "subtitle_index": 203,
+      "text": "女の人です",
+      "risk_status": "NONE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "c3da4408d516a01dfae3fd5280fed9cdd924f670da277aab026d20dfc00f3fc9"
+    },
+    {
+      "subtitle_index": 232,
+      "text": "そうかな",
+      "risk_status": "ADJACENT_REGION",
+      "candidate_id": "candidate_001",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "7e579d2c3e472f0a7d182ff666cc6cd36e6f7846346139964ee0fb45983aa385"
+    },
+    {
+      "subtitle_index": 242,
+      "text": "今の会社です",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "a4c5e2f7386a9959daa059254996ad18ffe8a11bbc01f03650718a8ba423a747"
+    },
+    {
+      "subtitle_index": 247,
+      "text": "私の最初の転職がそうでした",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "68e5ece0693bea9920d3d769680fc9ca30ea49a0ee6368c00e6a54e1f4d119b3"
+    },
+    {
+      "subtitle_index": 252,
+      "text": "そういう理由もあるんですね",
+      "risk_status": "NONE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "8622fc63d05ae7867aa9687b0746694225cb69edb269a35c5c8263e9c1593825"
+    },
+    {
+      "subtitle_index": 281,
+      "text": "お茶を飲みながらゆっくりと買い物ができる",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "2655528e5da4e1be5f4508d7597024cee185050d7549fee9740efe50a069524f"
+    },
+    {
+      "subtitle_index": 292,
+      "text": "答えはこのように書きます",
+      "risk_status": "ADJACENT_REGION",
+      "candidate_id": "candidate_001",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "54bdc72a0d9bb59e597f5a81c50452f6425bc37c6a74ad82e91b20560ba0b2d5"
+    },
+    {
+      "subtitle_index": 337,
+      "text": "ラジオでタレントが話しています",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "d47c3069ded792a8ef89f957f32bd5d2df4d49197b9130b2edb73564eb9ee9e1"
+    },
+    {
+      "subtitle_index": 375,
+      "text": "答えはこのように書きます",
+      "risk_status": "ANCHOR_COVERAGE",
+      "candidate_id": "candidate_000",
+      "relation": "TARGET_MATCH",
+      "wav_sha256": "ccd99daebbbaf0a80d248f59be02f14a12ae79f5a78572647e7bcdcb3872777b"
+    }
+  ],
+  "failures": [],
+  "schema": "round29i-holdout-observer-v1",
+  "scope": "Different recording, existing official JSON, public Observer only; not a fresh pipeline run or proof of automatic repair safety",
+  "official_path": "output/jlpt-n2/2024年07月N2听力.json",
+  "official_sha256": "a141a472c2c9648ac9c662a21a391ded7aa303ae6142a66a0d68791041528638",
+  "official_json_and_srt_unchanged": true,
+  "source_path": "input/source/2024年07月N2听力.mp3",
+  "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+  "source_unchanged": true,
+  "shadow_report_path": "/Users/vicky/code/language/jp-learning-platform/reports/round29i_holdout/run-21a6o7m8/acoustic-shadow-report.json",
+  "shadow_report_sha256": "868a30f83dd343f0ea75194b606060a43356078398a38bc4374cddd4f87b8604",
+  "source_code_sha256": {
+    "observer": "7bc8ebae7f0c6c70dd0974b6c808c31ae6bdf145efffc343be2c42c9caf97310",
+    "pcm_reader": "6207df7b72dc648a85acd2a2d84d41bd4ce88e2ffce6b9e0025b7a8f2378bc1a",
+    "feature_module": "52fb8ecd21f7be11dd252c61ee7722249177818460c7c30616ecf05949063792",
+    "aligner_adapter": "b26d33bcd12c1eeccd1738eb87526656d8e2a4fc462cdc8bf489989257a7bba8"
+  },
+  "input_projection": {
+    "segment_count": 392,
+    "sentence_count": 470,
+    "word_count": 8947,
+    "subtitle_count": 504,
+    "subtitles_with_source_ranges": 504,
+    "projection_scope": "Observer-relevant fields only; no learning-word or pipeline-cache reconstruction"
+  },
+  "observer_elapsed_seconds": 159.0277222500008,
+  "human_review": "PENDING",
+  "engineering_pass": true
+}

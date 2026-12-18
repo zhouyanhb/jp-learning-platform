@@ -1,0 +1,162 @@
+{
+  "round": 9,
+  "purpose": "Investigate CTC digit duration inflation for sample_026 and sample_030",
+  "samples": [
+    {
+      "sample_id": "sample_026",
+      "source_audio": {
+        "path": "input/source/2016年07月N2听力.mp3",
+        "sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+        "total_samples": 40672536
+      },
+      "position": 201,
+      "target_char": "2",
+      "target_char_id": 8,
+      "blank_id": 0,
+      "window": {
+        "start": 1768.71,
+        "end": 1768.77,
+        "duration": 0.05999999999994543
+      },
+      "whisperx_result": {
+        "segment_text": "2",
+        "words": [
+          {
+            "word": "2",
+            "start": 0.03,
+            "end": 0.06,
+            "duration": 0.03,
+            "score": 0.0
+          }
+        ],
+        "chars": [
+          {
+            "char": "2",
+            "start": 0.03,
+            "end": 0.06,
+            "duration": 0.03,
+            "score": 0.0
+          }
+        ]
+      },
+      "emission_analysis": {
+        "num_frames": 2,
+        "frame_rate": 33.33333333336365,
+        "target_token": {
+          "peak_probability": 1.331677790261665e-08,
+          "peak_frame": 1,
+          "peak_time": 0.02999999999997272,
+          "mean_probability": 1.307456010124497e-08
+        },
+        "blank_token": {
+          "mean_probability": 0.9935410022735596,
+          "max_probability": 0.9940505623817444
+        }
+      },
+      "backtrack_analysis": {
+        "path_length": 1,
+        "merged": {
+          "label": "2",
+          "start_frame": 1,
+          "end_frame": 2,
+          "duration_frames": 1,
+          "duration_ms": 29.99999999997272,
+          "score": 1.331677790261665e-08
+        },
+        "path": [
+          {
+            "frame_idx": 0,
+            "token_index": 0,
+            "time_index": 1,
+            "score": 1.331677790261665e-08
+          }
+        ]
+      },
+      "production_comparison": {
+        "production_time_range": {
+          "start": 1768.71,
+          "end": 1768.77
+        },
+        "production_duration_ms": 59.99999999994543
+      }
+    },
+    {
+      "sample_id": "sample_030",
+      "source_audio": {
+        "path": "input/source/2015年12月N2听力.mp3",
+        "sha256": "628f95d3de17a5e271c47babd525d9d41f626427fc3bb10e60ced070e992fe3d",
+        "total_samples": 49888896
+      },
+      "position": 332,
+      "target_char": "1",
+      "target_char_id": 7,
+      "blank_id": 0,
+      "window": {
+        "start": 1909.44,
+        "end": 1909.52,
+        "duration": 0.07999999999992724
+      },
+      "whisperx_result": {
+        "segment_text": "1",
+        "words": [
+          {
+            "word": "1",
+            "start": 0.0,
+            "end": 0.027,
+            "duration": 0.027,
+            "score": 0.0
+          }
+        ],
+        "chars": [
+          {
+            "char": "1",
+            "start": 0.0,
+            "end": 0.027,
+            "duration": 0.027,
+            "score": 0.0
+          }
+        ]
+      },
+      "emission_analysis": {
+        "num_frames": 3,
+        "frame_rate": 37.500000000034106,
+        "target_token": {
+          "peak_probability": 1.0920355464349996e-07,
+          "peak_frame": 0,
+          "peak_time": 0.0,
+          "mean_probability": 4.292808952754967e-08
+        },
+        "blank_token": {
+          "mean_probability": 0.9879758358001709,
+          "max_probability": 0.9978042244911194
+        }
+      },
+      "backtrack_analysis": {
+        "path_length": 1,
+        "merged": {
+          "label": "1",
+          "start_frame": 0,
+          "end_frame": 1,
+          "duration_frames": 1,
+          "duration_ms": 26.666666666642413,
+          "score": 1.0920355464349996e-07
+        },
+        "path": [
+          {
+            "frame_idx": 0,
+            "token_index": 0,
+            "time_index": 0,
+            "score": 1.0920355464349996e-07
+          }
+        ]
+      },
+      "production_comparison": {
+        "production_time_range": {
+          "start": 1909.44,
+          "end": 1909.52
+        },
+        "production_duration_ms": 79.99999999992724
+      }
+    }
+  ]
+}

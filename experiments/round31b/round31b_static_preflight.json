@@ -1,0 +1,85 @@
+{
+  "schema": "round31b-cloud-preflight-v1",
+  "protocol": {
+    "rate": 16000,
+    "context_samples_per_side": 8000,
+    "cap_samples": 192000,
+    "sample_plan_sha256": "c0f3ab26744ecca016f73c2072582788a36004d67bbd4114f95fe44b9153c0e4",
+    "blocked_sample_count": 30,
+    "control_ids": [
+      "R31A-004",
+      "R31A-019",
+      "R31A-016",
+      "R31A-018",
+      "R31A-002",
+      "R31A-006"
+    ],
+    "automatic_action": "ABSTAIN",
+    "min_blocked_complete_anchor_chains": 20,
+    "min_blocked_with_candidates": 15,
+    "no_manual_labels_in_planning_or_measurement": true,
+    "selection": "All frozen Round 31A BLOCKED sampled cues, and six pre-specified analyzed replay controls; no substitution.",
+    "stop": "One preflight, then at most 36 generation calls. No threshold search, no ranking, no extra samples.",
+    "success": "Engineering feasibility only: >=20/30 complete anchor chains, >=15/30 with generated candidates, all six controls exactly replay coordinates and candidate ranges, no measurement errors or input changes. No safety claim."
+  },
+  "source_hashes_verified": true,
+  "old_reports_duration_only": {
+    "2025": {
+      "records": 284,
+      "own_cue_plus_context_under_cap": 284,
+      "max_original_duration_seconds": 9.278,
+      "scope": "duration-only; real source-hull planning computed separately"
+    },
+    "2024": {
+      "records": 304,
+      "own_cue_plus_context_under_cap": 304,
+      "max_original_duration_seconds": 9.297,
+      "scope": "duration-only necessary condition, no source hull validation"
+    },
+    "2023": {
+      "records": 264,
+      "own_cue_plus_context_under_cap": 264,
+      "max_original_duration_seconds": 9.419,
+      "scope": "duration-only necessary condition, no source hull validation"
+    }
+  },
+  "2025_verified_official_source_hull_plan": {
+    "total": 284,
+    "status_counts": {
+      "WINDOW_READY": 282,
+      "RESOURCE_CAP_BLOCKED": 2
+    },
+    "mapping_counts": {
+      "FULL_SOURCE_SENTENCE": 230,
+      "EXACT_SOURCE_WORD_HULL": 46,
+      "FULL_SENTENCE_FALLBACK_UNVERIFIED_WORD_MAPPING": 8
+    },
+    "ready_max_window_seconds": 11.65,
+    "ready_total_window_seconds": 1593.4005,
+    "ready_le_3_seconds": 4,
+    "ready_over_3_seconds": 278
+  },
+  "2025_frozen_blocked_sample_plan": {
+    "total": 10,
+    "status_counts": {
+      "WINDOW_READY": 10
+    },
+    "mapping_counts": {
+      "EXACT_SOURCE_WORD_HULL": 1,
+      "FULL_SOURCE_SENTENCE": 9
+    },
+    "ready_max_window_seconds": 7.671,
+    "ready_total_window_seconds": 50.441,
+    "ready_le_3_seconds": 0,
+    "ready_over_3_seconds": 10
+  },
+  "2024_2023_full_source_hull_plan": "PENDING_LOCAL_OFFICIAL_JSON",
+  "real_ctc_measurement": "NOT_RUN",
+  "automatic_action": "ABSTAIN",
+  "script_sha256": "67ee5c656e6239638abc1d49379ff10791b050d15360855177604e6d012d0f24",
+  "test_results": {
+    "passed": 11,
+    "scope": "10 source/window/contract tests (including actual 2025 official JSON), 1 synthetic inference-interface contract; NOT real CTC"
+  },
+  "test_script_sha256": "a641b89b3b4f4511964736df60830e78311aef03289348e99cdc21998b570c5e"
+}

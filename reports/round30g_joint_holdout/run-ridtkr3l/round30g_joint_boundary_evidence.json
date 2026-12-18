@@ -1,0 +1,1007 @@
+{
+  "schema": "round30g-joint-boundary-holdout-v1",
+  "protocol": {
+    "schema": "round30g-frozen-joint-holdout-v1",
+    "round30f_evidence_sha256": "7cd4585fa9565d2df25a14aa3b6d7bdb679fcbdf81802795ce2df5d5960fdc6d",
+    "raw_population": "All raw ANALYZED REVIEW_ONLY recommendations with CTC OK, TARGET_MATCH and earlier end. Preserve old current start.",
+    "topology": "Reuse exact Round30F topology(): valid nonempty original and shortened current and following ranges, exact shared old boundary, zero third-cue intersections with pair outer interval.",
+    "current_ctc": "Reuse Round30E compact_ctc(): original and tail-only measured with same raw local context, both real finite CTC scores and tail-only TARGET_MATCH; preserve exact candidate/PCM/WAV identities.",
+    "proposal": "Move only common boundary to raw recommendation end. Preserve current start, following end and joint PCM exactly.",
+    "next_ctc": "Reuse Round30F compare_next() on joint interval plus 80ms, 30s research computation cap; diagnostic only, no next-text or score-delta selection.",
+    "review": "All individually prepared pairs, both original and proposed current AND following clips, blind mapping, location-specific labels.",
+    "conflicts": "Test each pair separately against original timeline; record shared-cue conflicts, never infer simultaneous safety.",
+    "noneligible": "Count exclusions without review, never infer their acoustic correctness or false-negative rate.",
+    "automatic_action": "ABSTAIN"
+  },
+  "protocol_sha256": "f10093a14e7c91738df1103ba952a70454a71d3bdd4c2cc8b728739fc5380815",
+  "script_sha256": "a65a161a5096e12e70b9c808f3bf1e5ec830d5e5998be592c469cea6c3a526fe",
+  "helper_sha256": {
+    "projection": "e08caafe59956a8cb5960dd206fbb867fa2df80d65aca083299b93c7fb7e7c8c",
+    "pair": "cd356642670bd3cef3bbb978d7c89884a15abfada165c674f2319c2e2e825fc9",
+    "audio": "402798dbfeb7128b30c5e25f0309c20d7ade1af84a47d116e1e5ccca4f93f2f2",
+    "energy": "f4ac272fdf8bc0a40a945cbae549e90fefcc39dd89d22295d232b1b4f4f70c36",
+    "joint": "a0755f58824fe3ee0ea22372b98f877e92a47b7dccc810d9c15aa5924ed0cf4c"
+  },
+  "official_path": "output/jlpt-n2/2021年07月N2听力.json",
+  "official_sha256": "c35b767bbc4c16a41023a2648d9867e72fb271817fce66b23589740d2e2c44b5",
+  "source_path": "input/source/2021年07月N2听力.mp3",
+  "source_sha256": "876bcb0464f424145d7b8cf0746089317b44df778a2a570593e5b443b2669ce9",
+  "raw_report_path": "/Users/vicky/code/language/jp-learning-platform/reports/round30g_joint_holdout/run-ridtkr3l/acoustic-shadow-report.json",
+  "raw_report_sha256": "f6759b0df2b4974bc23fe3250fdd0bab8940adf329e4f064edc4f68e4a883377",
+  "pcm_file": {
+    "path": "/Users/vicky/code/language/jp-learning-platform/reports/round30g_joint_holdout/run-ridtkr3l/normalized-audio/876bcb0464f4-vxx8qs_d/pcm-s16le-mono-16000-v1.wav",
+    "sha256": "02b60e90729aed8785bc886187e83af32b82db36d32bb528c53e4ca1ba62d92a",
+    "sample_rate": 16000,
+    "channels": 1,
+    "sample_width_bytes": 2,
+    "total_samples": 41585267,
+    "duration_seconds": 2599.0791875
+  },
+  "code_sha256": {
+    "observer": "c13b08231a9d3307b4a6bdf2c5397bbaa155be6e903144d55e2417e6e83bf05f",
+    "pcm_reader": "6207df7b72dc648a85acd2a2d84d41bd4ce88e2ffce6b9e0025b7a8f2378bc1a",
+    "aligner": "b26d33bcd12c1eeccd1738eb87526656d8e2a4fc462cdc8bf489989257a7bba8",
+    "feature_module": "52fb8ecd21f7be11dd252c61ee7722249177818460c7c30616ecf05949063792"
+  },
+  "frozen_provenance": {
+    "acoustic_core": {
+      "path": "round26-local-acoustic-realigner/acoustic_core.py",
+      "sha256": "f230bd89e1ac3611f2059547482e2a7a4d2663a1863cfc0ba84103883c3624d5"
+    },
+    "ctc_core": {
+      "path": "round26-local-acoustic-realigner/ctc_core.py",
+      "sha256": "3c07d279f31c085bef78a14956facd9d5007bf8dc508700dd73a227a4d9805bf"
+    },
+    "shadow_ranker": {
+      "path": "round28-candidate-competition/round28g_shadow_ranker.py",
+      "sha256": "4b83491bacbcec695ea5acaef1e787f9003005bdfa8d615cf436152de9ba4e03"
+    },
+    "ctc_candidate_competition": {
+      "path": "round27a-fix-acoustic-candidate-benchmark/ctc_candidate_competition.py",
+      "sha256": "8cec359e4c195c3cf2d056b48c87351ad603a494fe40f73ad16a009aade8dc83"
+    }
+  },
+  "projection": {
+    "segment_count": 325,
+    "sentence_count": 413,
+    "word_count": 7511,
+    "subtitle_count": 430,
+    "subtitles_with_source_ranges": 430,
+    "projection_scope": "Observer-relevant fields only; no learning-word or pipeline-cache reconstruction"
+  },
+  "official_unchanged": true,
+  "model_load_count": 1,
+  "decode_count": 1,
+  "automatic_action": "ABSTAIN",
+  "total_subtitle_count": 430,
+  "raw_observer_status_counts": {
+    "BLOCKED": 244,
+    "ANALYZED": 186
+  },
+  "raw_target_match_count": 14,
+  "earlier_end_count": 13,
+  "topology_eligible_count": 1,
+  "status_counts": {
+    "ABSTAIN_NON_SHARED_BOUNDARY": 12,
+    "PAIR_PREPARED": 1
+  },
+  "next_ctc_status_counts": {
+    "MEASURED": 1
+  },
+  "prepared_pairs_with_shared_cue_conflicts": 0,
+  "records": [
+    {
+      "review_id": "item-001",
+      "identity": {
+        "index": 7,
+        "text": "天気がいいから散歩しましょう。",
+        "source_sentence_index": 6,
+        "start_char": 0,
+        "end_char": 15
+      },
+      "following_identity": {
+        "index": 8,
+        "text": "日本語能力試験懲戒",
+        "source_sentence_index": 7,
+        "start_char": 0,
+        "end_char": 9
+      },
+      "current_original_range": [
+        575088,
+        617760
+      ],
+      "current_shortened_range": [
+        575088,
+        615784
+      ],
+      "next_original_range": [
+        747376,
+        799488
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        574824,
+        615784
+      ],
+      "raw_candidate_pcm_sha256": "99cf6c610db1f09f52739bb0971170b5334c91529a54d2941ca7fb24340aadcf",
+      "raw_candidate_wav_sha256": "64149b178e6f9cc47a49ad55512366fbb33cfdb67efa85dbd944619915508ae7",
+      "transferred_ms": 123.5,
+      "old_boundary_gap_ms": 8101.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-002",
+      "identity": {
+        "index": 20,
+        "text": "一番",
+        "source_sentence_index": 19,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 21,
+        "text": "大学でダンスサークルの男の学生と女の学生が話しています",
+        "source_sentence_index": 20,
+        "start_char": 0,
+        "end_char": 27
+      },
+      "current_original_range": [
+        1884688,
+        1895088
+      ],
+      "current_shortened_range": [
+        1884688,
+        1893808
+      ],
+      "next_original_range": [
+        1910720,
+        2005600
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        1884208,
+        1893808
+      ],
+      "raw_candidate_pcm_sha256": "770a16f8fafe7195363bb42a590f41b3deb1abf0180d1335d6d9a1e1b24a6404",
+      "raw_candidate_wav_sha256": "d0403e6c87c6f1bb7223f435c385d027502a946425c51f23ea5097354cc9100a",
+      "transferred_ms": 80.0,
+      "old_boundary_gap_ms": 977.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-003",
+      "identity": {
+        "index": 22,
+        "text": "男の学生は今日",
+        "source_sentence_index": 21,
+        "start_char": 0,
+        "end_char": 7
+      },
+      "following_identity": {
+        "index": 23,
+        "text": "何をしますか？",
+        "source_sentence_index": 22,
+        "start_char": 0,
+        "end_char": 6
+      },
+      "current_original_range": [
+        2005600,
+        2045408
+      ],
+      "current_shortened_range": [
+        2005600,
+        2045184
+      ],
+      "next_original_range": [
+        2052384,
+        2067856
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_002",
+      "raw_candidate_range": [
+        2013504,
+        2045184
+      ],
+      "raw_candidate_pcm_sha256": "bb2ce4a1bfebfff04ab356e0cabbe4bdcbdf240a9cd2942c5a2a2095eff7df6e",
+      "raw_candidate_wav_sha256": "d8241783ea44d6fdcee024aedd6322208cf62bee75ee15cc355c07f6feee7959",
+      "transferred_ms": 14.0,
+      "old_boundary_gap_ms": 436.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-004",
+      "identity": {
+        "index": 98,
+        "text": "5番",
+        "source_sentence_index": 95,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 99,
+        "text": "大学の事務室で男の学生と職員が話しています",
+        "source_sentence_index": 96,
+        "start_char": 0,
+        "end_char": 21
+      },
+      "current_original_range": [
+        7924784,
+        7935184
+      ],
+      "current_shortened_range": [
+        7924784,
+        7932464
+      ],
+      "next_original_range": [
+        7949440,
+        8028320
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        7923504,
+        7932464
+      ],
+      "raw_candidate_pcm_sha256": "f9e1192c9d3e7925e847d2fbba1aa9f528b3ac9dd561745d6044f9d4042aa9b2",
+      "raw_candidate_wav_sha256": "9552883c2580aafef48f8583825ccc98c477c72ab2c4945fb046334eb3d0ba3d",
+      "transferred_ms": 170.0,
+      "old_boundary_gap_ms": 891.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-005",
+      "identity": {
+        "index": 120,
+        "text": "読む時間があります",
+        "source_sentence_index": 116,
+        "start_char": 0,
+        "end_char": 9
+      },
+      "following_identity": {
+        "index": 121,
+        "text": "それから話を聞いて問題用紙の1から4の中から最も良いものを一つ選んでください",
+        "source_sentence_index": 117,
+        "start_char": 0,
+        "end_char": 38
+      },
+      "current_original_range": [
+        9835984,
+        9860480
+      ],
+      "current_shortened_range": [
+        9835984,
+        9858544
+      ],
+      "next_original_range": [
+        9892688,
+        10056944
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        9835344,
+        9858544
+      ],
+      "raw_candidate_pcm_sha256": "c3d6c7ca191a39adbadfe143bb1b2b8b6b9e4eff0cf7f2bdc55adcffcbae5365",
+      "raw_candidate_wav_sha256": "1bc6229f81fd21da97b53541837a80c566ce5cf15ef377e2d177f622979443d4",
+      "transferred_ms": 121.0,
+      "old_boundary_gap_ms": 2013.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-006",
+      "identity": {
+        "index": 139,
+        "text": "荷物はいつ届く予定ですか？",
+        "source_sentence_index": 135,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "following_identity": {
+        "index": 140,
+        "text": "2番",
+        "source_sentence_index": 136,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "current_original_range": [
+        11522272,
+        11559840
+      ],
+      "current_shortened_range": [
+        11522272,
+        11558016
+      ],
+      "next_original_range": [
+        11807488,
+        11817888
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        11522016,
+        11558016
+      ],
+      "raw_candidate_pcm_sha256": "f2f760e6803168af1e7214b12c10d5850365cfe4274c4e3761a1d443ad5ce803",
+      "raw_candidate_wav_sha256": "ee3c6a95352f42cb957d2decfc156ee1c3332a8ac9d54dd5dd5c3b07bb3ef361",
+      "transferred_ms": 114.0,
+      "old_boundary_gap_ms": 15478.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-007",
+      "identity": {
+        "index": 153,
+        "text": "これはどのチームでも言えることです。",
+        "source_sentence_index": 148,
+        "start_char": 0,
+        "end_char": 18
+      },
+      "following_identity": {
+        "index": 154,
+        "text": "今日は蒸し暑くてチームブルーは途中から足が止まってしまいましたが、",
+        "source_sentence_index": 149,
+        "start_char": 0,
+        "end_char": 33
+      },
+      "current_original_range": [
+        12959056,
+        12989616
+      ],
+      "current_shortened_range": [
+        12959056,
+        12989296
+      ],
+      "next_original_range": [
+        13008160,
+        13079056
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        12958896,
+        12989296
+      ],
+      "raw_candidate_pcm_sha256": "bbe73703ac07b42715904a406f16b5cd401ddb0d346ab0e59fbf9f78ed186007",
+      "raw_candidate_wav_sha256": "0c832c067fc8521bdb3f3c538fae63940a77758c72092277020210da8adb7961",
+      "transferred_ms": 20.0,
+      "old_boundary_gap_ms": 1159.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-008",
+      "identity": {
+        "index": 193,
+        "text": "すみません",
+        "source_sentence_index": 186,
+        "start_char": 0,
+        "end_char": 5
+      },
+      "following_identity": {
+        "index": 194,
+        "text": "今回はやめておきます",
+        "source_sentence_index": 187,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "current_original_range": [
+        17090112,
+        17105264
+      ],
+      "current_shortened_range": [
+        17090112,
+        17098752
+      ],
+      "next_original_range": [
+        17105264,
+        17128800
+      ],
+      "next_expanded_range": [
+        17098752,
+        17128800
+      ],
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        17088672,
+        17098752
+      ],
+      "raw_candidate_pcm_sha256": "68f284a8359193bc82f610ae48f1e126e2d2e953106e5bae6e7faa16ac33de66",
+      "raw_candidate_wav_sha256": "831f7eb29a75a18a2d60872d872bd753bfbcb1f15f2e4b11dd910bb068556766",
+      "transferred_ms": 407.0,
+      "old_boundary_gap_ms": 0.0,
+      "status": "PAIR_PREPARED",
+      "automatic_action": "ABSTAIN",
+      "current_ctc": {
+        "status": "MEASURED",
+        "original": {
+          "range_samples": [
+            17090112,
+            17105264
+          ],
+          "pcm_sha256": "3eface88f904fa0d574ad0d6929cd76557aa9d9661324e7586fb3af1e938c145",
+          "observer_wav_sha256": "3479107c350557cf82acab6b2b998ac6c4be09539df2008bc4af313a8354aded",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              41,
+              77,
+              76,
+              43,
+              94,
+              4
+            ],
+            "greedy_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん",
+              "|"
+            ],
+            "target_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん"
+            ],
+            "aliases": [
+              "すみません"
+            ],
+            "clean": "すみません"
+          },
+          "scores": {
+            "logp_blank": -103.94398498535156,
+            "logp_target": -10.530584335327148,
+            "logp_double_target": -103.29053497314453
+          },
+          "expected_crop_frames_from_geometry": 47,
+          "target_logp_per_expected_frame": -0.22405498585802444,
+          "target_minus_blank_per_expected_frame": 1.987519162766477,
+          "target_minus_double_per_expected_frame": 1.973615971017391,
+          "head_rms_80": 0.1859575654590611,
+          "tail_rms_80": 0.664658892258818
+        },
+        "tail_only": {
+          "range_samples": [
+            17090112,
+            17098752
+          ],
+          "pcm_sha256": "809b9e6b5b601db9394b9d1b5f91539223ed455c305ffed64384862dbb251869",
+          "observer_wav_sha256": "129f9fce27c921795ca356e563d0d3b99e224e9f8d45aba429ff94f7675b07f4",
+          "ctc_status": "OK",
+          "relation": "TARGET_MATCH",
+          "text_relation": {
+            "greedy_ids": [
+              41,
+              77,
+              76,
+              43,
+              94,
+              4
+            ],
+            "greedy_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん",
+              "|"
+            ],
+            "target_tokens": [
+              "す",
+              "み",
+              "ま",
+              "せ",
+              "ん"
+            ],
+            "aliases": [
+              "すみません"
+            ],
+            "clean": "すみません"
+          },
+          "scores": {
+            "logp_blank": -68.5977554321289,
+            "logp_target": -8.461164474487305,
+            "logp_double_target": -95.26490783691406
+          },
+          "expected_crop_frames_from_geometry": 26,
+          "target_logp_per_expected_frame": -0.32542940286489636,
+          "target_minus_blank_per_expected_frame": 2.3129458060631385,
+          "target_minus_double_per_expected_frame": 3.338605513939491,
+          "head_rms_80": 0.1859575654590611,
+          "tail_rms_80": 0.0002538281898458098
+        },
+        "tail_only_target_match": true
+      },
+      "clips": {
+        "current_original": {
+          "role": "current_original",
+          "file": "audio/item-008-current_original.wav",
+          "sample_range": [
+            17090112,
+            17105264
+          ],
+          "wav_sha256": "3479107c350557cf82acab6b2b998ac6c4be09539df2008bc4af313a8354aded",
+          "pcm_sha256": "3eface88f904fa0d574ad0d6929cd76557aa9d9661324e7586fb3af1e938c145"
+        },
+        "current_shortened": {
+          "role": "current_shortened",
+          "file": "audio/item-008-current_shortened.wav",
+          "sample_range": [
+            17090112,
+            17098752
+          ],
+          "wav_sha256": "129f9fce27c921795ca356e563d0d3b99e224e9f8d45aba429ff94f7675b07f4",
+          "pcm_sha256": "809b9e6b5b601db9394b9d1b5f91539223ed455c305ffed64384862dbb251869"
+        },
+        "next_original": {
+          "role": "next_original",
+          "file": "audio/item-008-next_original.wav",
+          "sample_range": [
+            17105264,
+            17128800
+          ],
+          "wav_sha256": "e6420d96d975c8fb3b32aa9fc8e66535d0bb7860e4bc23e696aedc5a1d64173b",
+          "pcm_sha256": "6334ca5560b727656d7425a830de10d67c6d248544398b2a0e67f89d18436ea2"
+        },
+        "next_expanded": {
+          "role": "next_expanded",
+          "file": "audio/item-008-next_expanded.wav",
+          "sample_range": [
+            17098752,
+            17128800
+          ],
+          "wav_sha256": "e19bb685ac0c0a29c5fe9d4bf683aec974fe516d45a81e448f23776d6e01250a",
+          "pcm_sha256": "fb017104ce8b9872f7e9bb4c2bbf1d27afff322810811f8ff4f405dc039457c4"
+        },
+        "transferred": {
+          "role": "transferred",
+          "file": "audio/item-008-transferred.wav",
+          "sample_range": [
+            17098752,
+            17105264
+          ],
+          "wav_sha256": "d435ebe864747a5d8ec304f429cbaee31d99f485d03c3b10e9425422305146b1",
+          "pcm_sha256": "396121ed7a3f22bd6abc4ad2af02eb67e5c71f44795c280c08028cecc21365ea"
+        },
+        "whole_pair": {
+          "role": "whole_pair",
+          "file": "audio/item-008-whole_pair.wav",
+          "sample_range": [
+            17090112,
+            17128800
+          ],
+          "wav_sha256": "44368fc6b7f0cd5cc89cc60f3230fe0a04cee1580d5ab12f2c93586fc638a0bd",
+          "pcm_sha256": "7fc0d300b9df9773e6efc827db0fc6a8fae620bcf0af24f8f4e251f1688feac4"
+        }
+      },
+      "pair_conservation": {
+        "old_outer_range": [
+          17090112,
+          17128800
+        ],
+        "new_outer_range": [
+          17090112,
+          17128800
+        ],
+        "equal_pcm_sha256": "7fc0d300b9df9773e6efc827db0fc6a8fae620bcf0af24f8f4e251f1688feac4",
+        "samples": 38688,
+        "no_gap_or_overlap": true,
+        "no_other_cue_changed_or_overlapped": true
+      },
+      "energy_diagnostic": {
+        "retained": {
+          "range_samples": [
+            17090112,
+            17098752
+          ],
+          "rms": 0.08181896109884948,
+          "absolute_peak": 0.45733642578125,
+          "duration_ms": 540.0,
+          "pcm_sha256": "809b9e6b5b601db9394b9d1b5f91539223ed455c305ffed64384862dbb251869"
+        },
+        "removed": {
+          "range_samples": [
+            17098752,
+            17105264
+          ],
+          "rms": 0.0020856726849512062,
+          "absolute_peak": 0.05657958984375,
+          "duration_ms": 407.0,
+          "pcm_sha256": "396121ed7a3f22bd6abc4ad2af02eb67e5c71f44795c280c08028cecc21365ea"
+        },
+        "relative_rms": 0.025491312245231313,
+        "development_bin": "HIGH"
+      },
+      "next_ctc": {
+        "status": "MEASURED",
+        "target_text": "今回はやめておきます",
+        "target_tokens": [
+          "今",
+          "回",
+          "は",
+          "や",
+          "め",
+          "て",
+          "お",
+          "き",
+          "ま",
+          "す"
+        ],
+        "geometry": {
+          "width": 400,
+          "hop": 320
+        },
+        "emission_shape": [
+          128,
+          2341
+        ],
+        "ranking_status_diagnostic_only": "REVIEW_ONLY",
+        "next_original": {
+          "range_samples": [
+            17105264,
+            17128800
+          ],
+          "pcm_sha256": "6334ca5560b727656d7425a830de10d67c6d248544398b2a0e67f89d18436ea2",
+          "observer_wav_sha256": "e6420d96d975c8fb3b32aa9fc8e66535d0bb7860e4bc23e696aedc5a1d64173b",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              219,
+              238,
+              174,
+              82,
+              79,
+              53,
+              26,
+              29,
+              76,
+              41,
+              4
+            ],
+            "greedy_tokens": [
+              "今",
+              "会",
+              "ー",
+              "や",
+              "め",
+              "て",
+              "お",
+              "き",
+              "ま",
+              "す",
+              "|"
+            ],
+            "target_tokens": [
+              "今",
+              "回",
+              "は",
+              "や",
+              "め",
+              "て",
+              "お",
+              "き",
+              "ま",
+              "す"
+            ],
+            "aliases": [
+              "今回はやめておきます"
+            ],
+            "clean": "今会ーやめておきます"
+          },
+          "scores": {
+            "logp_blank": -111.40895080566406,
+            "logp_target": -22.021717071533203,
+            "logp_double_target": -225.44520568847656
+          },
+          "expected_crop_frames_from_geometry": 73,
+          "target_logp_per_expected_frame": -0.30166735714429044,
+          "target_minus_blank_per_expected_frame": 1.2244826538922036,
+          "target_minus_double_per_expected_frame": 2.78662313173895,
+          "head_rms_80": 0.018920483345053803,
+          "tail_rms_80": 0.020876083262400057
+        },
+        "next_expanded": {
+          "range_samples": [
+            17098752,
+            17128800
+          ],
+          "pcm_sha256": "fb017104ce8b9872f7e9bb4c2bbf1d27afff322810811f8ff4f405dc039457c4",
+          "observer_wav_sha256": "e19bb685ac0c0a29c5fe9d4bf683aec974fe516d45a81e448f23776d6e01250a",
+          "ctc_status": "OK",
+          "relation": "UNKNOWN",
+          "text_relation": {
+            "greedy_ids": [
+              219,
+              238,
+              62,
+              82,
+              79,
+              53,
+              26,
+              29,
+              76,
+              41,
+              4
+            ],
+            "greedy_tokens": [
+              "今",
+              "会",
+              "は",
+              "や",
+              "め",
+              "て",
+              "お",
+              "き",
+              "ま",
+              "す",
+              "|"
+            ],
+            "target_tokens": [
+              "今",
+              "回",
+              "は",
+              "や",
+              "め",
+              "て",
+              "お",
+              "き",
+              "ま",
+              "す"
+            ],
+            "aliases": [
+              "今回はやめておきます"
+            ],
+            "clean": "今会はやめておきます"
+          },
+          "scores": {
+            "logp_blank": -119.64813995361328,
+            "logp_target": -16.981740951538086,
+            "logp_double_target": -217.51547241210938
+          },
+          "expected_crop_frames_from_geometry": 93,
+          "target_logp_per_expected_frame": -0.182599365070302,
+          "target_minus_blank_per_expected_frame": 1.1039397742158623,
+          "target_minus_double_per_expected_frame": 2.1562766823717343,
+          "head_rms_80": 0.1968991284663487,
+          "tail_rms_80": 0.020876083262400057
+        },
+        "expanded_minus_original": {
+          "target_logp_per_expected_frame": 0.11906799207398844,
+          "target_minus_blank_per_expected_frame": -0.12054287967634125,
+          "target_minus_double_per_expected_frame": -0.6303464493672157
+        },
+        "note": "CTC crop scores and exact greedy match are diagnostic, not probabilities of complete/clean speech. No new rank selection.",
+        "window_range": [
+          17088832,
+          17130080
+        ],
+        "window_pcm_sha256": "9c0df67a95e58765b3343376d615c38a777c69d22359970f85f66437461d18c8"
+      },
+      "other_prepared_pairs_sharing_cue": []
+    },
+    {
+      "review_id": "item-009",
+      "identity": {
+        "index": 283,
+        "text": "この話のテーマは何ですか？",
+        "source_sentence_index": 270,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "following_identity": {
+        "index": 284,
+        "text": "1植物の種の運ばれ方",
+        "source_sentence_index": 271,
+        "start_char": 0,
+        "end_char": 10
+      },
+      "current_original_range": [
+        27217616,
+        27256416
+      ],
+      "current_shortened_range": [
+        27217616,
+        27254936
+      ],
+      "next_original_range": [
+        27287552,
+        27344624
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        27217176,
+        27254936
+      ],
+      "raw_candidate_pcm_sha256": "49312ecb25b5c8ae88917df3e2430ad9f5f129b6ef5369d2a62afa0e55a9361c",
+      "raw_candidate_wav_sha256": "390d873dc8e3ec055c65d86a18704d1ef4d52acdad82b400a9344acafa118d64",
+      "transferred_ms": 92.5,
+      "old_boundary_gap_ms": 1946.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-010",
+      "identity": {
+        "index": 317,
+        "text": "最近では一番よかったよね？",
+        "source_sentence_index": 301,
+        "start_char": 0,
+        "end_char": 12
+      },
+      "following_identity": {
+        "index": 318,
+        "text": "2",
+        "source_sentence_index": 302,
+        "start_char": 0,
+        "end_char": 1
+      },
+      "current_original_range": [
+        30852656,
+        30884464
+      ],
+      "current_shortened_range": [
+        30852656,
+        30882256
+      ],
+      "next_original_range": [
+        30916096,
+        30926496
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        30851216,
+        30882256
+      ],
+      "raw_candidate_pcm_sha256": "9c2c1e3744df13c456be33e1bd988662eac6448a4872cb86a7646334ff968fd0",
+      "raw_candidate_wav_sha256": "124321de2b882ed8086197385aa1f02f6973d693c67a4763b8286de33160e88b",
+      "transferred_ms": 138.0,
+      "old_boundary_gap_ms": 1977.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-011",
+      "identity": {
+        "index": 323,
+        "text": "どうもご迷惑をおかけしました",
+        "source_sentence_index": 307,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "following_identity": {
+        "index": 324,
+        "text": "1はいおかげさまで",
+        "source_sentence_index": 308,
+        "start_char": 0,
+        "end_char": 9
+      },
+      "current_original_range": [
+        31252848,
+        31286080
+      ],
+      "current_shortened_range": [
+        31252848,
+        31284344
+      ],
+      "next_original_range": [
+        31333152,
+        31377264
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        31252344,
+        31284344
+      ],
+      "raw_candidate_pcm_sha256": "11d2724ad9a8f9acf87e9d9d70b9be0d8fd0d1ef4f4420f2e666808bf022ff27",
+      "raw_candidate_wav_sha256": "73756dfa120b9675df5cb74b9bc05fc6ed6be2cc15bb5f527dfbc3f1da63a32c",
+      "transferred_ms": 108.5,
+      "old_boundary_gap_ms": 2942.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-012",
+      "identity": {
+        "index": 332,
+        "text": "5番",
+        "source_sentence_index": 316,
+        "start_char": 0,
+        "end_char": 2
+      },
+      "following_identity": {
+        "index": 333,
+        "text": "高木さん今度のスピーチ大会学校の代表に選ばれたからには頑張ってくださいね",
+        "source_sentence_index": 317,
+        "start_char": 0,
+        "end_char": 36
+      },
+      "current_original_range": [
+        32154080,
+        32164480
+      ],
+      "current_shortened_range": [
+        32154080,
+        32163680
+      ],
+      "next_original_range": [
+        32181776,
+        32289520
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        32154720,
+        32163680
+      ],
+      "raw_candidate_pcm_sha256": "aaad632f9a8064af896db666715d5ee6032cf1e002b9e8b0149ead78d7ef1d0d",
+      "raw_candidate_wav_sha256": "8c4b9340575ba1c78f2c31ad2956879ec637dfd45ea83709dabdd84a66d06717",
+      "transferred_ms": 50.0,
+      "old_boundary_gap_ms": 1081.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    },
+    {
+      "review_id": "item-013",
+      "identity": {
+        "index": 407,
+        "text": "女の人と男の人が話しています",
+        "source_sentence_index": 389,
+        "start_char": 0,
+        "end_char": 14
+      },
+      "following_identity": {
+        "index": 408,
+        "text": "南市内で夏休みに行われる自然と科学のイベントをご紹介します",
+        "source_sentence_index": 390,
+        "start_char": 0,
+        "end_char": 29
+      },
+      "current_original_range": [
+        39321600,
+        39365840
+      ],
+      "current_shortened_range": [
+        39321600,
+        39364200
+      ],
+      "next_original_range": [
+        39396960,
+        39480320
+      ],
+      "next_expanded_range": null,
+      "raw_candidate_id": "candidate_000",
+      "raw_candidate_range": [
+        39321160,
+        39364200
+      ],
+      "raw_candidate_pcm_sha256": "b52b0e809118eaba89b12fc9a13db81963b79302f1622ba9989bb2e08fa1e1d0",
+      "raw_candidate_wav_sha256": "8a387465a3def8b57c9d905ef153ead4df99ed0046c2df7b86b119f502ec8aad",
+      "transferred_ms": 102.5,
+      "old_boundary_gap_ms": 1945.0,
+      "status": "ABSTAIN_NON_SHARED_BOUNDARY",
+      "automatic_action": "ABSTAIN"
+    }
+  ],
+  "limitations": [
+    "Independent from known Round30A-F source hashes, not guaranteed unseen in older experiments.",
+    "Prepared pairs are evaluated individually, not applied simultaneously.",
+    "Excluded cues are unchanged; their actual acoustic correctness was not evaluated.",
+    "Conservation and CTC results are not proof of completeness or ownership. Human listening is required."
+  ]
+}

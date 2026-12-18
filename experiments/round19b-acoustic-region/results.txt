@@ -1,0 +1,53 @@
+Round 19B: Local Acoustic Region Recovery
+
+CTC Anchor:
+  Character: 二
+  Frame: 8
+  Time: 1740.663s
+  Probability: 0.999833
+
+RMS Statistics:
+  Total frames: 93
+  Max RMS: 0.454295
+  Mean RMS: 0.086461
+
+Candidate Regions:
+
+  Threshold 1% of max RMS:
+    RMS threshold: 0.004543
+    Start time: 1740.610s
+    End time: 1740.870s
+    Duration: 0.260s
+    Max RMS in region: 0.454295
+    Contains anchor: True
+    Touches start edge: False
+    Touches end edge: False
+
+  Threshold 3% of max RMS:
+    RMS threshold: 0.013629
+    Start time: 1740.610s
+    End time: 1740.860s
+    Duration: 0.250s
+    Max RMS in region: 0.454295
+    Contains anchor: True
+    Touches start edge: False
+    Touches end edge: False
+
+  Threshold 5% of max RMS:
+    RMS threshold: 0.022715
+    Start time: 1740.610s
+    End time: 1740.850s
+    Duration: 0.240s
+    Max RMS in region: 0.454295
+    Contains anchor: True
+    Touches start edge: False
+    Touches end edge: False
+
+Boundary Differences Between Adjacent Thresholds:
+  3% vs 1%: start +0.000s, end -0.010s
+  5% vs 3%: start +0.000s, end -0.010s
+
+Exported WAV Files:
+  candidate_1pct.wav: 1740.610s ~ 1740.870s (1759 ~ 5919, 4160 frames)
+  candidate_3pct.wav: 1740.610s ~ 1740.860s (1759 ~ 5759, 4000 frames)
+  candidate_5pct.wav: 1740.610s ~ 1740.850s (1759 ~ 5599, 3840 frames)

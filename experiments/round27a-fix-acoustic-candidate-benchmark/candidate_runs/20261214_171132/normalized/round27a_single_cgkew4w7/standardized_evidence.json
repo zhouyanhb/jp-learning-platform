@@ -1,0 +1,43 @@
+{
+  "source": "/Users/vicky/code/language/jp-learning-platform/input/source/2015年12月N2听力.mp3",
+  "sample_rate": 16000,
+  "diagnostic_window": {
+    "start": 1908.54,
+    "end": 1910.02
+  },
+  "target_text": "1",
+  "ctc_target_text": "一",
+  "char_alignments": [
+    {
+      "char": "一",
+      "frame": 34,
+      "time": 1909.2293150684932,
+      "probability": 0.9988966
+    }
+  ],
+  "provenance": {
+    "validation_scope": "historical_metadata_only",
+    "recording_path_basis": "generator script directory assumed as historical cwd",
+    "historical_cwd_recorded": false,
+    "historical_audio_digest_verified": false,
+    "source_file_exists": true,
+    "decode_basis": "full decode then sample slice; actual PCM not available",
+    "diagnostic_samples": 23680,
+    "diagnostic_samples_basis": "generator rounded slice endpoints; checked against complete CSV lattice (not independently logged)",
+    "ctc_frames": 73,
+    "ctc_frames_basis": "complete contiguous CSV series for every declared character",
+    "frame_duration_seconds": 0.020273972602739724,
+    "mapping_basis": "original target declaration + explicit historical generator token selection",
+    "historical_txt_time": "1909.229",
+    "historical_txt_time_precision_seconds": 0.001,
+    "coordinate_basis": "full precision CSV checked against generator formula",
+    "token_id": null,
+    "evidence_sha256": {
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/results.txt": "42d0f6eea9f569487c965024e7aa8e6085701149a4e06c0e9576c7ab667218f2",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/run_round21.py": "061a2c447ab37522374d96b6990f76420da751fb40a2d4a28339142a4ead6e8c",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/ctc_probs.csv": "dc00da2a7112f59d004dcd274ea5e9960fb3aad0f05575e74ca442182b5217c4",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round22-multi-region-diagnosis/sample_030/results.json": "e8873f8bb4c9959536d32ab29dc12c84d3859c0b1e542830989d5c17635c6b2e",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round22-multi-region-diagnosis/sample_030/run_round22.py": "23a6bec444a886bd9d3ef7fddb1a61d64f926ade8fffcb1a0fc182fa227ea06f"
+    }
+  }
+}

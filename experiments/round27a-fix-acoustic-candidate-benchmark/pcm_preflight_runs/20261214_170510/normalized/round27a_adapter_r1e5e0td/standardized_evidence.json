@@ -1,0 +1,102 @@
+{
+  "source": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+  "sample_rate": 16000,
+  "diagnostic_window": {
+    "start": 246.97,
+    "end": 248.81
+  },
+  "char_alignments": [
+    {
+      "char": "あ",
+      "frame": 19,
+      "time": 247.35417582417583,
+      "probability": 0.9983373880386353,
+      "token_id": 22
+    },
+    {
+      "char": "り",
+      "frame": 26,
+      "time": 247.49571428571429,
+      "probability": 0.9972321391105652,
+      "token_id": 88
+    },
+    {
+      "char": "が",
+      "frame": 31,
+      "time": 247.5968131868132,
+      "probability": 0.9547556042671204,
+      "token_id": 28
+    },
+    {
+      "char": "と",
+      "frame": 38,
+      "time": 247.73835164835165,
+      "probability": 0.9998242259025574,
+      "token_id": 55
+    },
+    {
+      "char": "う",
+      "frame": 42,
+      "time": 247.81923076923076,
+      "probability": 0.9999755620956421,
+      "token_id": 24
+    },
+    {
+      "char": "ご",
+      "frame": 45,
+      "time": 247.8798901098901,
+      "probability": 0.999990701675415,
+      "token_id": 36
+    },
+    {
+      "char": "ざ",
+      "frame": 52,
+      "time": 248.02142857142857,
+      "probability": 0.9999048709869385,
+      "token_id": 38
+    },
+    {
+      "char": "い",
+      "frame": 56,
+      "time": 248.1023076923077,
+      "probability": 0.7466166615486145,
+      "token_id": 23
+    },
+    {
+      "char": "ま",
+      "frame": 61,
+      "time": 248.20340659340658,
+      "probability": 1.0,
+      "token_id": 76
+    },
+    {
+      "char": "す",
+      "frame": 66,
+      "time": 248.3045054945055,
+      "probability": 0.9999991655349731,
+      "token_id": 41
+    }
+  ],
+  "target_text": "ありがとうございます",
+  "provenance": {
+    "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+    "json_recorded_source": "2016年07月N2听力.mp3",
+    "recording_basis": "generator_path_resolved_from_script_directory_matches_manifest",
+    "historical_cwd_recorded": false,
+    "historical_audio_digest_verified": false,
+    "source_file_exists": true,
+    "validation_scope": "historical_metadata_only",
+    "diagnostic_samples": 29440,
+    "diagnostic_samples_basis": "recorded_pcm_samples",
+    "total_pcm_samples": 40672536,
+    "ctc_frames": 91,
+    "ctc_frames_basis": "recorded_ctc_frames",
+    "frame_duration_seconds": 0.02021978021978022,
+    "evidence_sha256": {
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/results.json": "61fcdcb83596c6b93a2a1782ea04aa74353dd7e9fae1d67ee2a068b439f73702",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/ctc_alignment.csv": "746ca31341595d872cf87d90b80f481277395f5302f13baf268ececaacbd8052",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_round24.py": "087f32ec7835c9de29b7386323ba235ac3518149bd4bedf92dfd5e6244b94b69",
+      "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/run_log.txt": "339a3eeb0c2c16cc339344584a0fd5cd64cfa1f005dd6752e38043fef2dcfa39"
+    }
+  }
+}

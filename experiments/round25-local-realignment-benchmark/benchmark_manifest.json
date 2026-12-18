@@ -1,0 +1,349 @@
+{
+  "benchmark_name": "Round 25A: LocalAcousticRealigner Core Evaluation Dataset",
+  "round": "25A",
+  "description": "Independent sample evaluation dataset for LocalAcousticRealigner",
+  "samples": [
+    {
+      "sample_id": "028",
+      "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2014年12月N2听力.mp3",
+      "target_text": "二",
+      "original_ranges": {
+        "01": null,
+        "02": null,
+        "01_union": null
+      },
+      "candidates": [
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round19b-acoustic-region-v2/candidate_1pct.wav",
+          "start_time": 1740.6,
+          "end_time": 1740.8799999999999,
+          "duration_ms": 279.9999999999727,
+          "sha256": "5ac05a07813dfa4edd95527e8cb752bd61df495f728f2779e990406c9d1ab981",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round19b-acoustic-region-v2",
+          "threshold_pct": 0.01
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round19b-acoustic-region-v2/candidate_3pct.wav",
+          "start_time": 1740.6,
+          "end_time": 1740.87,
+          "duration_ms": 269.9999999999818,
+          "sha256": "0f226c16c0fe6a12fb5a3d22907d8d9141ca8173e306fccb1ff1a4c0437b1021",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round19b-acoustic-region-v2",
+          "threshold_pct": 0.03
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round19b-acoustic-region-v2/candidate_5pct.wav",
+          "start_time": 1740.6,
+          "end_time": 1740.86,
+          "duration_ms": 259.9999999999909,
+          "sha256": "276634d77bb4778163883dbcd4004f346e9809961ee3540c7966a84b5f553ed7",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round19b-acoustic-region-v2",
+          "threshold_pct": 0.05
+        }
+      ],
+      "evidence_paths": [
+        "experiments/round19b-acoustic-region-v2/wav_metadata.csv",
+        "experiments/round19b-acoustic-region-v2/results.txt"
+      ]
+    },
+    {
+      "sample_id": "026",
+      "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+      "target_text": "2",
+      "original_ranges": {
+        "01": [
+          1768.31,
+          1768.71,
+          1768.71,
+          1768.77
+        ],
+        "02": [
+          1768.626,
+          1768.647
+        ],
+        "01_union": [
+          1768.31,
+          1768.77
+        ]
+      },
+      "candidates": [
+        {
+          "candidate_id": "baseline_02",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/baseline_02.wav",
+          "start_time": 1768.626,
+          "end_time": 1768.647,
+          "duration_ms": 20.999999999958163,
+          "sha256": "ed641053dac16bd0df8b232844fb39110f3fb331dc1e5461014b9011eb38e86c",
+          "span_completeness": "truncated_end",
+          "extra_speech": "none",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": null
+        },
+        {
+          "candidate_id": "baseline_01_union",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/baseline_01_union.wav",
+          "start_time": 1768.31,
+          "end_time": 1768.77,
+          "duration_ms": 460.0000000000364,
+          "sha256": "09048e86ad5e89a537e1fb8945a1fdf062f3d7002c331197ff0bcefed35f6cd2",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": null
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/candidate_1pct.wav",
+          "start_time": 1768.55,
+          "end_time": 1768.84,
+          "duration_ms": 289.9999999999636,
+          "sha256": "abb9d0f578e3e8aaabebcd03523782843968d5491aadb8f74286492613bf5570",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": 0.01
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/candidate_3pct.wav",
+          "start_time": 1768.55,
+          "end_time": 1768.83,
+          "duration_ms": 279.9999999999727,
+          "sha256": "cfcbb15f3997a9728e546632a96f4f5a5730de7599226d127ae96be40801c5f6",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": 0.03
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round20-acoustic-span-generalization/sample_026/candidate_5pct.wav",
+          "start_time": 1768.56,
+          "end_time": 1768.82,
+          "duration_ms": 259.9999999999909,
+          "sha256": "68026ccd461ad9b2f91c94038882a5f7e84ea57c15bbf488ab292c593c82ae88",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": 0.05
+        }
+      ],
+      "evidence_paths": [
+        "experiments/round20-acoustic-span-generalization/sample_026/wav_metadata.csv",
+        "experiments/round20-acoustic-span-generalization/sample_026/results.txt"
+      ]
+    },
+    {
+      "sample_id": "030",
+      "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2015年12月N2听力.mp3",
+      "target_text": "1",
+      "original_ranges": {
+        "01": [
+          1909.04,
+          1909.44,
+          1909.44,
+          1909.52
+        ],
+        "02": [
+          1909.229,
+          1909.251
+        ],
+        "01_union": [
+          1909.04,
+          1909.52
+        ]
+      },
+      "candidates": [
+        {
+          "candidate_id": "baseline_02",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/baseline_02.wav",
+          "start_time": 1909.229,
+          "end_time": 1909.251,
+          "duration_ms": 21.999999999934516,
+          "sha256": "d05656e6365b358df0704d5411558ee417758702a10cdbedd74122445cf555d3",
+          "span_completeness": "truncated_end",
+          "extra_speech": "none",
+          "source_experiment": "round21-acoustic-span-generalization"
+        },
+        {
+          "candidate_id": "baseline_01_union",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/baseline_01_union.wav",
+          "start_time": 1909.04,
+          "end_time": 1909.52,
+          "duration_ms": 480.0000000000182,
+          "sha256": "963e0f446d46dc5389659793a07e94af4d7f75b83648c78a8cc626c8af070360",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round21-acoustic-span-generalization"
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/candidate_1pct.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.34,
+          "duration_ms": 129.99999999988177,
+          "sha256": "98fcb04f8afb913eda6f5c8b896935b564b9d5086e9f02ab7e4b4bebb4d797dd",
+          "span_completeness": "truncated_end",
+          "extra_speech": "none",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "threshold_pct": 0.01
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/candidate_3pct.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.33,
+          "duration_ms": 119.99999999989086,
+          "sha256": "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+          "span_completeness": "truncated_end",
+          "extra_speech": "none",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "threshold_pct": 0.03
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round21-acoustic-span-generalization/sample_030/candidate_5pct.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.33,
+          "duration_ms": 119.99999999989086,
+          "sha256": "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+          "span_completeness": "truncated_end",
+          "extra_speech": "none",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "threshold_pct": 0.05
+        },
+        {
+          "candidate_id": "region_next",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round22-multi-region-diagnosis/sample_030/region_next.wav",
+          "start_time": 1909.3700000000001,
+          "end_time": 1909.59,
+          "duration_ms": 219.9999999997999,
+          "sha256": "923be15d81066ca1269739f4af9e07dbdc1d1f2853981da105c534f09ac91f10",
+          "span_completeness": "partial_target",
+          "extra_speech": "none",
+          "source_experiment": "round22-multi-region-diagnosis"
+        },
+        {
+          "candidate_id": "candidate_anchor_next",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round22-multi-region-diagnosis/sample_030/candidate_anchor_next.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.59,
+          "duration_ms": 379.99999999988177,
+          "sha256": "402b265dac4bcd6d687bf06df45e78465437629d06ced64f21fd7b68c5567202",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round22-multi-region-diagnosis"
+        }
+      ],
+      "evidence_paths": [
+        "experiments/round21-acoustic-span-generalization/sample_030/wav_metadata.csv",
+        "experiments/round21-acoustic-span-generalization/sample_030/results.txt",
+        "experiments/round22-multi-region-diagnosis/sample_030/results.json",
+        "experiments/round23-candidate-completeness/sample_030/results.json"
+      ]
+    },
+    {
+      "sample_id": "103",
+      "source_audio": "/Users/vicky/code/language/jp-learning-platform/input/source/2016年07月N2听力.mp3",
+      "target_text": "ありがとうございます",
+      "original_ranges": {
+        "01": [
+          247.47,
+          247.83
+        ],
+        "02": [
+          247.83,
+          248.31
+        ],
+        "01_union": [
+          247.47,
+          248.31
+        ]
+      },
+      "candidates": [
+        {
+          "candidate_id": "baseline_01_left",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/baseline_01_left.wav",
+          "start_time": 247.47,
+          "end_time": 247.83,
+          "duration_ms": 360.00000000001364,
+          "sha256": "0578b12aac32ffcb61971dc6fad1e9aff95797d4d6c58700332c7f76ebb9672c",
+          "span_completeness": "truncated_start_end",
+          "extra_speech": "none",
+          "source_experiment": "round24-multichar-span-recovery"
+        },
+        {
+          "candidate_id": "baseline_01_union",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/baseline_01_union.wav",
+          "start_time": 247.47,
+          "end_time": 248.31,
+          "duration_ms": 840.0000000000034,
+          "sha256": "3eab51449a29177e2d960ebde5e5696c3aff3cb772b6d74741791902803f5bc4",
+          "span_completeness": "truncated_start",
+          "extra_speech": "none",
+          "source_experiment": "round24-multichar-span-recovery"
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/candidate_1pct.wav",
+          "start_time": 247.34,
+          "end_time": 248.39999999999998,
+          "duration_ms": 1059.9999999999739,
+          "sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round24-multichar-span-recovery",
+          "threshold_pct": 0.01
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/candidate_3pct.wav",
+          "start_time": 247.34,
+          "end_time": 248.36999999999998,
+          "duration_ms": 1029.9999999999727,
+          "sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round24-multichar-span-recovery",
+          "threshold_pct": 0.03
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round24-multichar-span-recovery/sample_103/candidate_5pct.wav",
+          "start_time": 247.34,
+          "end_time": 248.34,
+          "duration_ms": 1000.0,
+          "sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+          "span_completeness": "complete",
+          "extra_speech": "none",
+          "source_experiment": "round24-multichar-span-recovery",
+          "threshold_pct": 0.05
+        }
+      ],
+      "evidence_paths": [
+        "experiments/round24-multichar-span-recovery/sample_103/results.json",
+        "experiments/round24-multichar-span-recovery/sample_103/wav_metadata.csv"
+      ]
+    }
+  ],
+  "statistics": {
+    "total_samples": 4,
+    "total_candidates": 20,
+    "source_experiments": [
+      "round20-acoustic-span-generalization",
+      "round21-acoustic-span-generalization",
+      "round19b-acoustic-region-v2",
+      "round22-multi-region-diagnosis",
+      "round24-multichar-span-recovery"
+    ]
+  }
+}

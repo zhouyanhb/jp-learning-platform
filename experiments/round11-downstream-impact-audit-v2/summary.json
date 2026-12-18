@@ -1,0 +1,163 @@
+{
+  "round11_downstream_impact_audit_v2": {
+    "completed_at": "2026-12-13",
+    "tasks_completed": [
+      "Task 1: Complete trace of sample_030 two number '1' values",
+      "Task 2: Sample_031 and sample_038 stage 05 decisions",
+      "Task 3: Final export data playback time ranges"
+    ]
+  },
+  "task1_sample030_trace": {
+    "sample_identity": "2015年12月N2听力_nov13_f1538b61_331_332",
+    "first_number_one": {
+      "original_position": 331,
+      "original_time_range": "1909.040 ~ 1909.440",
+      "after_alignment": {
+        "position": 331,
+        "time_range": "1909.229 ~ 1909.251",
+        "stage": "02_align.json"
+      },
+      "after_stage_05": {
+        "position": 272,
+        "time_range": "1909.229 ~ 1909.251",
+        "text": "1"
+      },
+      "final_status": "Preserved through all stages",
+      "explicit_cleanup_or_merge": "None found"
+    },
+    "second_number_one": {
+      "original_position": 332,
+      "original_time_range": "1909.440 ~ 1909.520",
+      "after_alignment": {
+        "position": 332,
+        "time_range": "1909.440 ~ 1910.621",
+        "stage": "02_align.json"
+      },
+      "after_stage_05": {
+        "position": 273,
+        "time_range": "1909.440 ~ 1918.190",
+        "text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良"
+      },
+      "final_status": "Preserved through all stages",
+      "explicit_cleanup_or_merge": "None found",
+      "text_change": "Spaces removed between stage 04b and stage 05"
+    },
+    "position_shift": {
+      "from": "331, 332",
+      "to": "272, 273",
+      "shift_amount": -59,
+      "cause": "59 segments merged or removed before stage 05 (document went from 574 to 460 segments)",
+      "explicit_merge_records_for_331_332": "Not found in cross_segment_merges"
+    },
+    "key_observation": "Both number '1' values were preserved, not cleaned or merged. The position renumbering was a side effect of earlier segment merges in the document."
+  },
+  "task2_sample031_038_decisions": {
+    "sample_031": {
+      "expected_text": "今休むのは難しいよね",
+      "expected_time": "2217.849~2217.871",
+      "decision_found": {
+        "type": "decision",
+        "reason": "cross_asr_numbering_body",
+        "left_text": "1",
+        "right_text": "今休むのは難しいよね",
+        "segment_position": 312,
+        "gap_seconds": 1.453
+      },
+      "merge_found": false,
+      "note": "Used cross_asr_numbering_body decision, not cross_sentence_quantity_unit"
+    },
+    "sample_038": {
+      "expected_text": "ようやく雨、弱まってきたんですね。",
+      "expected_time": "2330.993~2331.015",
+      "decision_found": {
+        "type": "decision",
+        "reason": "cross_asr_numbering_body",
+        "left_text": "3",
+        "right_text": "ようやく雨、弱まってきたんですね。",
+        "segment_position": 340,
+        "gap_seconds": 1.317
+      },
+      "merge_found": false,
+      "note": "Used cross_asr_numbering_body decision, not cross_sentence_quantity_unit"
+    }
+  },
+  "task3_playback_time_ranges": {
+    "historical_11_write_status": "All 11_write.json files contain metadata only, actual data in separate output files",
+    "current_output_files": {
+      "sample_026": {
+        "file": "output/jlpt-n2/2012年07月N2听力.json",
+        "total_segments": 376,
+        "total_subtitles": 476,
+        "fields_available": {
+          "source_sentence_index": true,
+          "char_offset": true,
+          "learning_word_indexes": true,
+          "clickable_learning_word_indexes": true
+        }
+      },
+      "sample_030": {
+        "file": "output/jlpt-n2/2015年12月N2听力.json",
+        "total_segments": 467,
+        "total_subtitles": 540,
+        "fields_available": {
+          "source_sentence_index": true,
+          "char_offset": true,
+          "learning_word_indexes": true,
+          "clickable_learning_word_indexes": true
+        }
+      },
+      "sample_031": {
+        "file": "output/jlpt-n2/2012年12月N2听力.json",
+        "total_segments": 417,
+        "total_subtitles": 513,
+        "fields_available": {
+          "source_sentence_index": true,
+          "char_offset": true,
+          "learning_word_indexes": true,
+          "clickable_learning_word_indexes": true
+        }
+      },
+      "sample_032": {
+        "file": "output/jlpt-n2/2013年07月N2听力.json",
+        "total_segments": 327,
+        "total_subtitles": 385,
+        "fields_available": {
+          "source_sentence_index": true,
+          "char_offset": true,
+          "learning_word_indexes": true,
+          "clickable_learning_word_indexes": true
+        }
+      },
+      "sample_038": {
+        "file": "output/jlpt-n2/2012年12月N2听力.json",
+        "total_segments": 417,
+        "total_subtitles": 513,
+        "fields_available": {
+          "source_sentence_index": true,
+          "char_offset": true,
+          "learning_word_indexes": true,
+          "clickable_learning_word_indexes": true
+        }
+      }
+    },
+    "time_range_structure": {
+      "original_words": "Found in segments[].sentences[].words[] with start_seconds, end_seconds",
+      "learning_words": "Found in segments[].sentences[].learning_words[] with start_seconds, end_seconds",
+      "subtitles": "Found in subtitles[] with start_seconds, end_seconds, duration_seconds",
+      "note": "Do NOT assume context.document.segments Word time ranges equal final playback ranges"
+    }
+  },
+  "unresolved_issues": [
+    "Task 1: No explicit cross_segment_merge records found for positions 331/332, despite 59-segment shift indicating merges occurred",
+    "Task 1: Text change from '1 ヨーグルトの味の評判' to '1ヨーグルトの味の評判' between stages 04b and 05 has no documented decision record",
+    "Task 2: Neither sample_031 nor sample_038 used cross_sentence_quantity_unit as might have been expected - both used cross_asr_numbering_body",
+    "Task 3: Historical 11_write.json files contain only metadata, not the actual output data structure"
+  ],
+  "output_directory": "experiments/round11-downstream-impact-audit-v2/",
+  "evidence_files": [
+    "task1_sample030_trace.json",
+    "task2_sample031_038_decisions.json",
+    "task3_playback_time_ranges.json",
+    "task3_detailed_field_analysis.json"
+  ]
+}

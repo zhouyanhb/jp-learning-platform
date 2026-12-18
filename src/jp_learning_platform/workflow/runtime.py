@@ -178,16 +178,24 @@ class ExecutionEngine:
                     raise ValueError("stage result name must match the stage name.")
             except Exception as error:
                 if observer is not None:
-                    observer.stage_failed(
-                        StageExecutionEvent(
-                            workflow_name=workflow.name,
-                            pipeline_name=workflow.pipeline.name,
-                            stage_name=stage_name,
-                            context=current_context,
-                            elapsed_seconds=monotonic() - started_at,
-                            error_message=str(error),
+                    try:
+                        observer.stage_failed(
+                            StageExecutionEvent(
+                                workflow_name=workflow.name,
+                                pipeline_name=workflow.pipeline.name,
+                                stage_name=stage_name,
+                                context=current_context,
+                                elapsed_seconds=monotonic() - started_at,
+                                error_message=str(error),
+                            )
                         )
-                    )
+                    except Exception as observer_error:
+                        import sys
+                        print(
+                            f"[WARNING] observer.stage_failed raised an exception during stage '{stage_name}': "
+                            f"{type(observer_error).__name__}: {observer_error}",
+                            file=sys.stderr,
+                        )
                 raise
 
             current_context = result.context

@@ -1,0 +1,26 @@
+{
+  "schema": "acoustic-boundary-extension-audit-v1",
+  "generated_at": "2026-12-18T08:47:39Z",
+  "switch_state": "ENABLED",
+  "frozen_module_shas": {
+    "round31b": "67ee5c656e6239638abc1d49379ff10791b050d15360855177604e6d012d0f24",
+    "round31c": "20b2e44f38b0d9bf23c46ec98b290d8ffd17492bb2223ebcfd0640704b8e3407",
+    "round32a": "cec87cccd6a3ce419379039ebe88edd198f7e0ee07a9a5401499757385f896e6"
+  },
+  "recordings": [
+    {
+      "recording": "2025年07月N2听力",
+      "total_subtitles": 0,
+      "attempted": 0,
+      "applied": 0,
+      "kept_original": 0,
+      "rejection_stats": {
+        "HULL_GATE_ERROR": 284,
+        "NOT_HULL_BLOCKED": 196
+      },
+      "model_load_count": 1,
+      "pcm_decode_count": 1,
+      "records": []
+    }
+  ]
+}

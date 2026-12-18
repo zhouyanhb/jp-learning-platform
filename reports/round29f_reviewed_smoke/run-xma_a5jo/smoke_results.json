@@ -1,0 +1,169 @@
+{
+  "scope": "public Observer smoke only; not full production runner/cache acceptance",
+  "review_path": "/Users/vicky/code/language/jp-learning-platform/data/reviewed_subtitle_timing/2025-07-stationery-tail-review.json",
+  "source_path": "/Users/vicky/code/language/jp-learning-platform/input/source/2025年07月N2听力.mp3",
+  "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+  "normalized_wav_path": "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-xma_a5jo/normalized_audio.wav",
+  "normalized_wav_sha256": "7929fba65f4363ae672fd7f5620659ecb7a8c33f2f083e1b9726dd437fd14329",
+  "external_ffmpeg_decodes": 1,
+  "expected_cues": 3,
+  "record_count": 3,
+  "status_counts": {
+    "BLOCKED": 1,
+    "ANALYZED": 2
+  },
+  "real_analysis_complete_count": 1,
+  "observer_decode_count": 1,
+  "observer_model_load_count": 1,
+  "elapsed_seconds": 14.125913459000003,
+  "per_cue": [
+    {
+      "index": 1,
+      "status": "BLOCKED",
+      "trigger_reason": "LOCAL_WINDOW_BLOCKED",
+      "generator_reason": null,
+      "anchor_count": 0,
+      "generated_candidate_count": 0,
+      "real_ctc_score_count": 0,
+      "real_analysis_complete": false,
+      "ranking_status": "NOT_PERFORMED",
+      "ranking_reason": null,
+      "review_candidate": null,
+      "recommended_candidate": null,
+      "posthoc_timing_comparison": null,
+      "automatic_action": "ABSTAIN",
+      "error": null
+    },
+    {
+      "index": 2,
+      "status": "ANALYZED",
+      "trigger_reason": "FINAL_SUBTITLE_WRITTEN",
+      "generator_reason": "Unmapped characters in text: ? (positions: [16])",
+      "anchor_count": 0,
+      "generated_candidate_count": 0,
+      "real_ctc_score_count": 0,
+      "real_analysis_complete": false,
+      "ranking_status": "NO_CANDIDATES",
+      "ranking_reason": "No acoustic candidate was generated because no real CTC anchor exists in production. No ranking was performed.",
+      "review_candidate": null,
+      "recommended_candidate": null,
+      "posthoc_timing_comparison": null,
+      "automatic_action": "ABSTAIN",
+      "error": null
+    },
+    {
+      "index": 3,
+      "status": "ANALYZED",
+      "trigger_reason": "FINAL_SUBTITLE_WRITTEN",
+      "generator_reason": null,
+      "anchor_count": 17,
+      "generated_candidate_count": 6,
+      "real_ctc_score_count": 6,
+      "real_analysis_complete": true,
+      "ranking_status": "REVIEW_ONLY",
+      "ranking_reason": null,
+      "review_candidate": "candidate_000",
+      "recommended_candidate": {
+        "candidate_id": "candidate_000",
+        "start_sample": 5901984,
+        "end_sample_exclusive": 5937824,
+        "pcm_sha256": "d90e8260cfffd57ea011a67cac7e6609ae36115797ef314772eb26bd3403c5ec",
+        "wav_sha256": "8c7072a34948c027ca23925eb55b32edf18e48d2ae2989eb142e7af2499e38ec",
+        "ctc_status": "OK",
+        "ctc_candidate_scores": {
+          "logp_blank": -260.1134338378906,
+          "logp_target": -11.157794952392578,
+          "logp_double_target": -467.7023620605469
+        },
+        "relation": "TARGET_MATCH",
+        "text_relation": {
+          "greedy_ids": [
+            45,
+            61,
+            1074,
+            62,
+            1493,
+            1927,
+            39,
+            53,
+            31,
+            90,
+            47,
+            87,
+            23,
+            23,
+            54,
+            41,
+            86,
+            4
+          ],
+          "greedy_tokens": [
+            "そ",
+            "の",
+            "時",
+            "は",
+            "相",
+            "談",
+            "し",
+            "て",
+            "く",
+            "れ",
+            "た",
+            "ら",
+            "い",
+            "い",
+            "で",
+            "す",
+            "よ",
+            "|"
+          ],
+          "target_tokens": [
+            "そ",
+            "の",
+            "時",
+            "は",
+            "相",
+            "談",
+            "し",
+            "て",
+            "く",
+            "れ",
+            "た",
+            "ら",
+            "い",
+            "い",
+            "で",
+            "す",
+            "よ"
+          ],
+          "aliases": [
+            "その時は相談してくれたらいいですよ"
+          ],
+          "clean": "その時は相談してくれたらいいですよ"
+        },
+        "head_rms_80": 0.0011508576574919057,
+        "tail_rms_80": 0.0010008514930133843
+      },
+      "posthoc_timing_comparison": {
+        "recommended_range_seconds": [
+          368.874,
+          371.114
+        ],
+        "reviewed_range_seconds": [
+          368.912,
+          371.35
+        ],
+        "start_delta_ms": -37.99999999995407,
+        "end_delta_ms": -236.00000000004684,
+        "reviewed_clip_sha256": "48775b86d5ca99106d3071c67d825144561d59f600fed2b9f2e0fddfc746f11a",
+        "human_label_for_recommendation": "UNVERIFIED_REQUIRES_LISTENING"
+      },
+      "automatic_action": "ABSTAIN",
+      "error": null
+    }
+  ],
+  "observer_report_path": "/Users/vicky/code/language/jp-learning-platform/reports/round29f_reviewed_smoke/run-xma_a5jo/acoustic-shadow-report.json",
+  "failures": [],
+  "smoke_passed": true,
+  "human_safety_acceptance": "NOT_EVALUATED"
+}

@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "recordings": [
+    {
+      "filename": "2025年07月N2听力.mp3",
+      "sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "corrections": [
+        {
+          "text": "天気がいいから散歩しましょう",
+          "original_start_seconds": 23.923,
+          "original_end_seconds": 25.98,
+          "reviewed_start_seconds": 23.9115,
+          "reviewed_end_seconds": 26.1215,
+          "reference": "Round 29J frozen human-review audit (Round 29L verified candidate)",
+          "round29l_evidence": {
+            "audit_sha256": "d375e81eb445297385943a47b71efea7326b677e7e098cbc7e3e05f0ef28cf3f",
+            "subtitle_index": 6,
+            "candidate_id": "candidate_000",
+            "reviewed_range_samples": [
+              382584,
+              417944
+            ],
+            "candidate_wav_sha256": "dac4587e1a02b312c306ad5040038bf1b8135d9d0746635173a6d701ec00d4c4",
+            "candidate_pcm_sha256": "9780c3b5210574d779cb8a46ce0c7264100f8fcae53e9501a557faaaddba3b03",
+            "original_clip_sha256": "ae50f56864b253f1111776d0b0f3f89c7ced1d3e11a9215e538b0435bfabd954",
+            "review_original_label": "TAIL_TRUNCATED",
+            "review_candidate_label": "CLEAN",
+            "frozen_gate_action": "REVIEW_ONLY",
+            "manual_catalog_only": true
+          }
+        },
+        {
+          "text": "そんなことより",
+          "original_start_seconds": 651.713,
+          "original_end_seconds": 652.487,
+          "reviewed_start_seconds": 651.603,
+          "reviewed_end_seconds": 652.883,
+          "reference": "Round 29J frozen human-review audit (Round 29L verified candidate)",
+          "round29l_evidence": {
+            "audit_sha256": "d375e81eb445297385943a47b71efea7326b677e7e098cbc7e3e05f0ef28cf3f",
+            "subtitle_index": 135,
+            "candidate_id": "candidate_001",
+            "reviewed_range_samples": [
+              10425648,
+              10446128
+            ],
+            "candidate_wav_sha256": "8c381ee570d163e6ffb45650eb733080ffce6deba3a1e0c472352ed109775649",
+            "candidate_pcm_sha256": "be4eed916a92b5bd80dbeb85837f8bfd6b560c6874d01ee41c82bf92ecc67140",
+            "original_clip_sha256": "92869ff7229dea9a85d7546467f2304530cfa69cbf696433dcd7b5742f1061c8",
+            "review_original_label": "TAIL_TRUNCATED",
+            "review_candidate_label": "CLEAN",
+            "frozen_gate_action": "VETO_KEEP_ORIGINAL",
+            "manual_catalog_only": true
+          }
+        },
+        {
+          "text": "問題用紙を開けてください",
+          "original_start_seconds": 49.312,
+          "original_end_seconds": 51.01,
+          "reviewed_start_seconds": 49.272,
+          "reviewed_end_seconds": 51.182,
+          "reference": "Round 29J frozen human-review audit (Round 29L verified candidate)",
+          "round29l_evidence": {
+            "audit_sha256": "d375e81eb445297385943a47b71efea7326b677e7e098cbc7e3e05f0ef28cf3f",
+            "subtitle_index": 11,
+            "candidate_id": "candidate_000",
+            "reviewed_range_samples": [
+              788352,
+              818912
+            ],
+            "candidate_wav_sha256": "68b77b5fb54af652c2997b238b678577bd334ff0da2938a2c4f445cbdc948af1",
+            "candidate_pcm_sha256": "f6839e0fc76ea5cbcd912f31466c6ebdd55e53db899f54f403370e044b31b1d4",
+            "original_clip_sha256": "c9fea28084332c15445cc68145ec222cfab9292147cee97e25ec1907b2025b0d",
+            "review_original_label": "TAIL_TRUNCATED",
+            "review_candidate_label": "CLEAN",
+            "frozen_gate_action": "REVIEW_ONLY",
+            "manual_catalog_only": true
+          }
+        },
+        {
+          "text": "ここでちょっと休みましょう",
+          "original_start_seconds": 1263.172,
+          "original_end_seconds": 1265.05,
+          "reviewed_end_seconds": 1265.202,
+          "reference": "Round 29J frozen human-review audit (Round 29L verified candidate)",
+          "round29l_evidence": {
+            "audit_sha256": "d375e81eb445297385943a47b71efea7326b677e7e098cbc7e3e05f0ef28cf3f",
+            "subtitle_index": 242,
+            "candidate_id": "candidate_000",
+            "reviewed_range_samples": [
+              20210752,
+              20243232
+            ],
+            "candidate_wav_sha256": "116523646c87a690d9b0fbee723b396631925de94d90833399db3fb78b26a480",
+            "candidate_pcm_sha256": "8404f176ac83c42bc6357708321d13afb4f00ce42056142f1e5dae503328cc6f",
+            "original_clip_sha256": "f3562ed4cd0f5a6ee79168015e31cbf78c5d768f39964f3cbf2d537e1923cd97",
+            "review_original_label": "TAIL_TRUNCATED",
+            "review_candidate_label": "CLEAN",
+            "frozen_gate_action": "REVIEW_ONLY",
+            "manual_catalog_only": true
+          }
+        }
+      ]
+    },
+    {
+      "filename": "2024年07月N2听力.mp3",
+      "sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "corrections": [
+        {
+          "text": "問題用紙を開けてください",
+          "original_start_seconds": 49.622,
+          "original_end_seconds": 51.32,
+          "reviewed_start_seconds": 49.582,
+          "reviewed_end_seconds": 51.502,
+          "reference": "Round 29J frozen human-review audit (Round 29L verified candidate)",
+          "round29l_evidence": {
+            "audit_sha256": "d375e81eb445297385943a47b71efea7326b677e7e098cbc7e3e05f0ef28cf3f",
+            "subtitle_index": 11,
+            "candidate_id": "candidate_000",
+            "reviewed_range_samples": [
+              793312,
+              824032
+            ],
+            "candidate_wav_sha256": "f12c5fca073ebf2386d63d8cdd22953c904ede5690495ebd8681d34cd1f54db2",
+            "candidate_pcm_sha256": "3c311ac36aad86369350280ea1f8d2a3dde9f78ec187dcf887a0a6f0ea4919cf",
+            "original_clip_sha256": "8f62806fe6525a969cec4e5c0cfea5926af78834340cb3384ff667c06c3e7bd6",
+            "review_original_label": "TAIL_TRUNCATED",
+            "review_candidate_label": "CLEAN",
+            "frozen_gate_action": "REVIEW_ONLY",
+            "manual_catalog_only": true
+          }
+        },
+        {
+          "text": "メールでもいいですか？",
+          "original_start_seconds": 111.488,
+          "original_end_seconds": 112.5,
+          "reviewed_start_seconds": 111.458,
+          "reviewed_end_seconds": 112.698,
+          "reference": "Round 29J frozen human-review audit (Round 29L verified candidate)",
+          "round29l_evidence": {
+            "audit_sha256": "d375e81eb445297385943a47b71efea7326b677e7e098cbc7e3e05f0ef28cf3f",
+            "subtitle_index": 22,
+            "candidate_id": "candidate_000",
+            "reviewed_range_samples": [
+              1783328,
+              1803168
+            ],
+            "candidate_wav_sha256": "3ab159d63c26ab9bc901234d988f8662137ad38289877289da794c31d0e02e20",
+            "candidate_pcm_sha256": "85509b3e16d4bef3e76555e4d9cfe52095b329363176c688661dfa7b54096d9d",
+            "original_clip_sha256": "508b79bee2829db82b290829f130bd1caa94927df225219963f7877d3e3231b6",
+            "review_original_label": "TAIL_TRUNCATED",
+            "review_candidate_label": "CLEAN",
+            "frozen_gate_action": "REVIEW_ONLY",
+            "manual_catalog_only": true
+          }
+        },
+        {
+          "text": "そんなことより",
+          "original_start_seconds": 729.624,
+          "original_end_seconds": 730.417,
+          "reviewed_start_seconds": 729.524,
+          "reviewed_end_seconds": 730.804,
+          "reference": "Round 29J frozen human-review audit (Round 29L verified candidate)",
+          "round29l_evidence": {
+            "audit_sha256": "d375e81eb445297385943a47b71efea7326b677e7e098cbc7e3e05f0ef28cf3f",
+            "subtitle_index": 150,
+            "candidate_id": "candidate_001",
+            "reviewed_range_samples": [
+              11672384,
+              11692864
+            ],
+            "candidate_wav_sha256": "8c7893524cbd75873abe5cab04530332cb39efa9df6550501889c0f37890eb72",
+            "candidate_pcm_sha256": "a7ac5b69ce546b1c3f0c695c4b615fa2c533f6087852b37772726b919d59983a",
+            "original_clip_sha256": "59baad689b5850c3fbc955c86d1c95de03f535dc2062bceb402d97f9a54c0272",
+            "review_original_label": "TAIL_TRUNCATED",
+            "review_candidate_label": "CLEAN",
+            "frozen_gate_action": "VETO_KEEP_ORIGINAL",
+            "manual_catalog_only": true
+          }
+        },
+        {
+          "text": "そういう理由もあるんですね",
+          "original_start_seconds": 1372.952,
+          "original_end_seconds": 1374.43,
+          "reviewed_start_seconds": 1372.842,
+          "reviewed_end_seconds": 1374.792,
+          "reference": "Round 29J frozen human-review audit (Round 29L verified candidate)",
+          "round29l_evidence": {
+            "audit_sha256": "d375e81eb445297385943a47b71efea7326b677e7e098cbc7e3e05f0ef28cf3f",
+            "subtitle_index": 252,
+            "candidate_id": "candidate_000",
+            "reviewed_range_samples": [
+              21965472,
+              21996672
+            ],
+            "candidate_wav_sha256": "8622fc63d05ae7867aa9687b0746694225cb69edb269a35c5c8263e9c1593825",
+            "candidate_pcm_sha256": "65f88b7ef73feeee9d2a255d8a1411dc14ec64261273a2be3dbe44d48e7549ae",
+            "original_clip_sha256": "b07f43e0da9542c3a4e4bae21e5c10ad2fe35fe40a9d6b73fc403f9123678733",
+            "review_original_label": "TAIL_TRUNCATED",
+            "review_candidate_label": "CLEAN",
+            "frozen_gate_action": "REVIEW_ONLY",
+            "manual_catalog_only": true
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+threshold_pct,output_file,start_time,end_time,start_sample,end_sample,num_frames,expected_frames,actual_frames,frames_match,sample_rate,channels,pcm_match,sha256
+0.01,candidate_1pct.wav,1740.6,1740.8799999999999,27849600,27854080,4480,4480,4480,True,16000,1,True,5ac05a07813dfa4edd95527e8cb752bd61df495f728f2779e990406c9d1ab981
+0.03,candidate_3pct.wav,1740.6,1740.87,27849600,27853920,4320,4320,4320,True,16000,1,True,0f226c16c0fe6a12fb5a3d22907d8d9141ca8173e306fccb1ff1a4c0437b1021
+0.05,candidate_5pct.wav,1740.6,1740.86,27849600,27853760,4160,4160,4160,True,16000,1,True,276634d77bb4778163883dbcd4004f346e9809961ee3540c7966a84b5f553ed7

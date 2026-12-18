@@ -1,0 +1,141 @@
+Round 21: Acoustic Span Generalization - sample_030
+
+Source: 2015年12月N2听力.mp3
+Position: 332
+
+Original 01 Word Ranges:
+  First '1': 1909.040 ~ 1909.440
+  Second '1': 1909.440 ~ 1909.520
+  Union: 1909.040 ~ 1909.520s
+
+Aligned 02 Range:
+  1909.229 ~ 1909.251s
+
+Diagnostic Window (±500ms):
+  1908.540 ~ 1910.020s
+  Duration: 1.480s
+
+CTC Results:
+
+  Character '1':
+    Peak frame: 34
+    Peak time: 1909.229s
+    Peak probability: 0.000082
+    Mean probability: 0.000001
+
+  Character '一':
+    Peak frame: 34
+    Peak time: 1909.229s
+    Peak probability: 0.998897
+    Mean probability: 0.013684
+
+  Character 'い':
+    Peak frame: 34
+    Peak time: 1909.229s
+    Peak probability: 0.000142
+    Mean probability: 0.000002
+
+  Character 'ち':
+    Peak frame: 34
+    Peak time: 1909.229s
+    Peak probability: 0.000001
+    Mean probability: 0.000000
+
+RMS Analysis:
+  Frames: 147
+  Range: 0.000000 ~ 0.382714
+  Max RMS: 0.382714
+
+CTC Anchor (一):
+  Frame: 34
+  Time: 1909.229s
+  Probability: 0.998897
+
+Candidate Regions:
+
+  Threshold 1% of max RMS:
+    RMS threshold: 0.003827
+    Start time: 1909.210s
+    End time: 1909.340s
+    Duration: 0.130s
+    Start sample: 30547360
+    End sample: 30549440
+    Max RMS in region: 0.338938
+    Contains anchor: True
+    Touches start edge: False
+    Touches end edge: False
+
+  Threshold 3% of max RMS:
+    RMS threshold: 0.011481
+    Start time: 1909.210s
+    End time: 1909.330s
+    Duration: 0.120s
+    Start sample: 30547360
+    End sample: 30549280
+    Max RMS in region: 0.338938
+    Contains anchor: True
+    Touches start edge: False
+    Touches end edge: False
+
+  Threshold 5% of max RMS:
+    RMS threshold: 0.019136
+    Start time: 1909.210s
+    End time: 1909.330s
+    Duration: 0.120s
+    Start sample: 30547360
+    End sample: 30549280
+    Max RMS in region: 0.338938
+    Contains anchor: True
+    Touches start edge: False
+    Touches end edge: False
+
+Boundary Differences Between Adjacent Thresholds:
+  3% vs 1%: start +0.000s, end -0.010s
+  5% vs 3%: start +0.000s, end +0.000s
+
+Exported WAV Files:
+  baseline_02:
+    Time: 1909.229s ~ 1909.251s
+    Samples: 30547664 ~ 30548016
+    Frames: 352
+    Sample rate: 16000 Hz
+    Channels: 1
+    Frames match: True
+    PCM match: True
+    SHA256: d05656e6365b358df0704d5411558ee417758702a10cdbedd74122445cf555d3
+  baseline_01_union:
+    Time: 1909.040s ~ 1909.520s
+    Samples: 30544640 ~ 30552320
+    Frames: 7680
+    Sample rate: 16000 Hz
+    Channels: 1
+    Frames match: True
+    PCM match: True
+    SHA256: 963e0f446d46dc5389659793a07e94af4d7f75b83648c78a8cc626c8af070360
+  candidate_1pct:
+    Time: 1909.210s ~ 1909.340s
+    Samples: 30547360 ~ 30549440
+    Frames: 2080
+    Sample rate: 16000 Hz
+    Channels: 1
+    Frames match: True
+    PCM match: True
+    SHA256: 98fcb04f8afb913eda6f5c8b896935b564b9d5086e9f02ab7e4b4bebb4d797dd
+  candidate_3pct:
+    Time: 1909.210s ~ 1909.330s
+    Samples: 30547360 ~ 30549280
+    Frames: 1920
+    Sample rate: 16000 Hz
+    Channels: 1
+    Frames match: True
+    PCM match: True
+    SHA256: 2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533
+  candidate_5pct:
+    Time: 1909.210s ~ 1909.330s
+    Samples: 30547360 ~ 30549280
+    Frames: 1920
+    Sample rate: 16000 Hz
+    Channels: 1
+    Frames match: True
+    PCM match: True
+    SHA256: 2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533

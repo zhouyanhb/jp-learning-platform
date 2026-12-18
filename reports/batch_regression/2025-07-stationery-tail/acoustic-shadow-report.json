@@ -1,0 +1,43 @@
+{
+  "schema_version": "acoustic-shadow-mode-v1",
+  "mode": "read-only-shadow",
+  "generated_at": "2026-12-16T13:02:43.564058+00:00",
+  "run_id": "batch_regression_2025-07-stationery-tail",
+  "execution_path": "batch_regression",
+  "official_output_path": "data/reviewed_subtitle_timing/2025-07-stationery-tail-review.json",
+  "frozen_sources": {
+    "acoustic_core": {
+      "path": "round26-local-acoustic-realigner/acoustic_core.py",
+      "sha256": "f230bd89e1ac3611f2059547482e2a7a4d2663a1863cfc0ba84103883c3624d5"
+    },
+    "ctc_core": {
+      "path": "round26-local-acoustic-realigner/ctc_core.py",
+      "sha256": "3c07d279f31c085bef78a14956facd9d5007bf8dc508700dd73a227a4d9805bf"
+    },
+    "shadow_ranker": {
+      "path": "round28-candidate-competition/round28g_shadow_ranker.py",
+      "sha256": "4b83491bacbcec695ea5acaef1e787f9003005bdfa8d615cf436152de9ba4e03"
+    }
+  },
+  "coordinate_contract": {
+    "unit": "integer sample index",
+    "frame": "the audio file named in pcm_file, as resolved during the run",
+    "note": "Raw video time, normalized audio time, and local window time are never mixed. Times are converted to samples exactly once."
+  },
+  "anchor_source": "UNAVAILABLE",
+  "ctc_blocker": "CTC token evidence is not available in the production pipeline. whisperx_aligner.align() does not request return_char_alignments=True and keeps only word-level start/end; no char_start/char_end, emission, trellis, backtrack or blank_id value exists anywhere under src/jp_learning_platform/. Frozen candidate generation requires non-empty integer anchor samples, so candidates are not invented here.",
+  "interpretation_rules": [
+    "RISK is a flag for review, not a confirmed truncation.",
+    "UNKNOWN means evidence is missing; it does not mean the boundary is safe.",
+    "Rank 1 is a review ordering, not a proof of completeness.",
+    "automatic_action is always ABSTAIN in shadow mode."
+  ],
+  "model_load": {
+    "reason": null,
+    "load_count": 0
+  },
+  "decode_count": 0,
+  "report_errors": [],
+  "subtitles": [],
+  "elapsed_seconds": 0.3618222909990436
+}

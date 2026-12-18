@@ -1,0 +1,370 @@
+{
+  "experiment": "Round 22: Multi-Region Acoustic Activity Diagnosis",
+  "sample": "030",
+  "diagnostic_window": {
+    "start": 1908.54,
+    "end": 1910.02
+  },
+  "original_01_ranges": {
+    "first": [
+      1909.04,
+      1909.44
+    ],
+    "second": [
+      1909.44,
+      1909.52
+    ],
+    "union": [
+      1909.04,
+      1909.52
+    ]
+  },
+  "original_02_range": [
+    1909.229,
+    1909.251
+  ],
+  "ctc_anchor": {
+    "char": "一",
+    "frame": 34,
+    "time": 1909.229
+  },
+  "thresholds_pct": [
+    0.01,
+    0.03,
+    0.05
+  ],
+  "regions_by_threshold": {
+    "0.01": [
+      {
+        "start_idx": 67,
+        "end_idx": 78,
+        "start_time": 1909.21,
+        "end_time": 1909.34,
+        "duration": 0.12999999999988177,
+        "max_rms": 0.33893791,
+        "mean_rms": 0.1598247875,
+        "region_id": 0,
+        "gap_from_prev": null,
+        "gap_to_next": 0.03000000000020009,
+        "contains_anchor": true,
+        "relation_to_01_first": "contains",
+        "relation_to_01_second": "disjoint",
+        "relation_to_02": "contained"
+      },
+      {
+        "start_idx": 83,
+        "end_idx": 103,
+        "start_time": 1909.3700000000001,
+        "end_time": 1909.59,
+        "duration": 0.2199999999997999,
+        "max_rms": 0.38271397,
+        "mean_rms": 0.17843609476190475,
+        "region_id": 1,
+        "gap_from_prev": 0.03000000000020009,
+        "gap_to_next": null,
+        "contains_anchor": false,
+        "relation_to_01_first": "overlap",
+        "relation_to_01_second": "contained",
+        "relation_to_02": "disjoint"
+      }
+    ],
+    "0.03": [
+      {
+        "start_idx": 67,
+        "end_idx": 77,
+        "start_time": 1909.21,
+        "end_time": 1909.33,
+        "duration": 0.11999999999989086,
+        "max_rms": 0.33893791,
+        "mean_rms": 0.1738106390909091,
+        "region_id": 0,
+        "gap_from_prev": null,
+        "gap_to_next": 0.040000000000190994,
+        "contains_anchor": true,
+        "relation_to_01_first": "contains",
+        "relation_to_01_second": "disjoint",
+        "relation_to_02": "contained"
+      },
+      {
+        "start_idx": 83,
+        "end_idx": 102,
+        "start_time": 1909.3700000000001,
+        "end_time": 1909.58,
+        "duration": 0.209999999999809,
+        "max_rms": 0.38271397,
+        "mean_rms": 0.18682404449999998,
+        "region_id": 1,
+        "gap_from_prev": 0.040000000000190994,
+        "gap_to_next": null,
+        "contains_anchor": false,
+        "relation_to_01_first": "overlap",
+        "relation_to_01_second": "contained",
+        "relation_to_02": "disjoint"
+      }
+    ],
+    "0.05": [
+      {
+        "start_idx": 67,
+        "end_idx": 77,
+        "start_time": 1909.21,
+        "end_time": 1909.33,
+        "duration": 0.11999999999989086,
+        "max_rms": 0.33893791,
+        "mean_rms": 0.1738106390909091,
+        "region_id": 0,
+        "gap_from_prev": null,
+        "gap_to_next": 0.040000000000190994,
+        "contains_anchor": true,
+        "relation_to_01_first": "contains",
+        "relation_to_01_second": "disjoint",
+        "relation_to_02": "contained"
+      },
+      {
+        "start_idx": 83,
+        "end_idx": 102,
+        "start_time": 1909.3700000000001,
+        "end_time": 1909.58,
+        "duration": 0.209999999999809,
+        "max_rms": 0.38271397,
+        "mean_rms": 0.18682404449999998,
+        "region_id": 1,
+        "gap_from_prev": 0.040000000000190994,
+        "gap_to_next": null,
+        "contains_anchor": false,
+        "relation_to_01_first": "overlap",
+        "relation_to_01_second": "contained",
+        "relation_to_02": "disjoint"
+      }
+    ]
+  },
+  "ctc_analysis_by_threshold": {
+    "0.01": [
+      {
+        "region_id": 0,
+        "ctc_evidence": {
+          "1": {
+            "max_prob": 8.232636e-05,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 6
+          },
+          "一": {
+            "max_prob": 0.9988966,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 6
+          },
+          "い": {
+            "max_prob": 0.00014226239,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 6
+          },
+          "ち": {
+            "max_prob": 8.3757936e-07,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 6
+          }
+        }
+      },
+      {
+        "region_id": 1,
+        "ctc_evidence": {
+          "1": {
+            "max_prob": 2.345882e-09,
+            "max_frame": 43,
+            "max_time": 1909.4117808219178,
+            "count": 11
+          },
+          "一": {
+            "max_prob": 3.0071064e-07,
+            "max_frame": 43,
+            "max_time": 1909.4117808219178,
+            "count": 11
+          },
+          "い": {
+            "max_prob": 1.0661314e-08,
+            "max_frame": 50,
+            "max_time": 1909.553698630137,
+            "count": 11
+          },
+          "ち": {
+            "max_prob": 4.470447e-07,
+            "max_frame": 43,
+            "max_time": 1909.4117808219178,
+            "count": 11
+          }
+        }
+      }
+    ],
+    "0.03": [
+      {
+        "region_id": 0,
+        "ctc_evidence": {
+          "1": {
+            "max_prob": 8.232636e-05,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 5
+          },
+          "一": {
+            "max_prob": 0.9988966,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 5
+          },
+          "い": {
+            "max_prob": 0.00014226239,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 5
+          },
+          "ち": {
+            "max_prob": 8.3757936e-07,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 5
+          }
+        }
+      },
+      {
+        "region_id": 1,
+        "ctc_evidence": {
+          "1": {
+            "max_prob": 2.345882e-09,
+            "max_frame": 43,
+            "max_time": 1909.4117808219178,
+            "count": 11
+          },
+          "一": {
+            "max_prob": 3.0071064e-07,
+            "max_frame": 43,
+            "max_time": 1909.4117808219178,
+            "count": 11
+          },
+          "い": {
+            "max_prob": 1.0661314e-08,
+            "max_frame": 50,
+            "max_time": 1909.553698630137,
+            "count": 11
+          },
+          "ち": {
+            "max_prob": 4.470447e-07,
+            "max_frame": 43,
+            "max_time": 1909.4117808219178,
+            "count": 11
+          }
+        }
+      }
+    ],
+    "0.05": [
+      {
+        "region_id": 0,
+        "ctc_evidence": {
+          "1": {
+            "max_prob": 8.232636e-05,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 5
+          },
+          "一": {
+            "max_prob": 0.9988966,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 5
+          },
+          "い": {
+            "max_prob": 0.00014226239,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 5
+          },
+          "ち": {
+            "max_prob": 8.3757936e-07,
+            "max_frame": 34,
+            "max_time": 1909.2293150684932,
+            "count": 5
+          }
+        }
+      },
+      {
+        "region_id": 1,
+        "ctc_evidence": {
+          "1": {
+            "max_prob": 2.345882e-09,
+            "max_frame": 43,
+            "max_time": 1909.4117808219178,
+            "count": 11
+          },
+          "一": {
+            "max_prob": 3.0071064e-07,
+            "max_frame": 43,
+            "max_time": 1909.4117808219178,
+            "count": 11
+          },
+          "い": {
+            "max_prob": 1.0661314e-08,
+            "max_frame": 50,
+            "max_time": 1909.553698630137,
+            "count": 11
+          },
+          "ち": {
+            "max_prob": 4.470447e-07,
+            "max_frame": 43,
+            "max_time": 1909.4117808219178,
+            "count": 11
+          }
+        }
+      }
+    ]
+  },
+  "wav_outputs": {
+    "region_anchor": {
+      "output_file": "region_anchor.wav",
+      "start_time": 1909.21,
+      "end_time": 1909.34,
+      "start_sample": 30547360,
+      "end_sample": 30549440,
+      "num_frames": 2080,
+      "actual_frames": 2080,
+      "expected_frames": 2080,
+      "frames_match": true,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_match": true,
+      "sha256": "98fcb04f8afb913eda6f5c8b896935b564b9d5086e9f02ab7e4b4bebb4d797dd"
+    },
+    "region_next": {
+      "output_file": "region_next.wav",
+      "start_time": 1909.3700000000001,
+      "end_time": 1909.59,
+      "start_sample": 30549920,
+      "end_sample": 30553440,
+      "num_frames": 3520,
+      "actual_frames": 3520,
+      "expected_frames": 3520,
+      "frames_match": true,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_match": true,
+      "sha256": "923be15d81066ca1269739f4af9e07dbdc1d1f2853981da105c534f09ac91f10"
+    },
+    "candidate_anchor_next": {
+      "output_file": "candidate_anchor_next.wav",
+      "start_time": 1909.21,
+      "end_time": 1909.59,
+      "start_sample": 30547360,
+      "end_sample": 30553440,
+      "num_frames": 6080,
+      "actual_frames": 6080,
+      "expected_frames": 6080,
+      "frames_match": true,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_match": true,
+      "sha256": "402b265dac4bcd6d687bf06df45e78465437629d06ced64f21fd7b68c5567202"
+    }
+  },
+  "duplicate_tracking": {}
+}

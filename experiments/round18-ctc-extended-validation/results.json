@@ -1,0 +1,345 @@
+{
+  "round": 18,
+  "purpose": "Extended CTC validation on three new samples with human-annotated ground truth",
+  "method": {
+    "model": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+    "scoring": "torch.nn.functional.ctc_loss with reduction='none', zero_infinity=False",
+    "hypothesis_generation": "Reused from Round 15 V3: find_duplicate_prefix + generate_hypotheses",
+    "audio_coverage": "Stage 04 time range covering both sentences",
+    "emission": "Single forward pass per sample, shared by H0/H1/H2",
+    "human_annotations": {
+      "030": "digit 1 spoken once, two 01 windows each contain partial pronunciation",
+      "101": "digit 2 spoken once, time attribution unknown",
+      "102": "digit 1 spoken once, time attribution unknown"
+    }
+  },
+  "model": {
+    "name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+    "language": "ja",
+    "device": "cpu",
+    "dictionary_size": 2341,
+    "blank_id": 0
+  },
+  "samples": [
+    {
+      "sample_id": 30,
+      "stable_id": "2015年12月N2听力_nov13_f1538b61_331_332",
+      "recording": "2015年12月N2听力",
+      "human_annotation": "digit 1 spoken once, two 01 windows each contain partial pronunciation",
+      "refused": true,
+      "oov_characters": [
+        "蓋"
+      ],
+      "h0_text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+      "h1_text": "1ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+      "h2_text": "11ヨーグルトの味の評判2ヨーグルトの蓋の改良",
+      "duplicate_prefix": "1",
+      "stage_01": {
+        "left": {
+          "position": 331,
+          "text": "1",
+          "time_range": [
+            1909.04,
+            1909.44
+          ]
+        },
+        "right": {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": [
+            1909.44,
+            1918.33
+          ]
+        }
+      },
+      "stage_04": {
+        "left": {
+          "position": 331,
+          "text": "1",
+          "time_range": [
+            1909.229,
+            1909.251
+          ]
+        },
+        "right": {
+          "position": 332,
+          "text": "1 ヨーグルトの味の評判 2 ヨーグルトの蓋の改良",
+          "time_range": [
+            1909.44,
+            1918.19
+          ]
+        }
+      },
+      "audio_window": {
+        "start_seconds": 1909.229,
+        "end_seconds": 1918.19,
+        "duration_seconds": 8.961000000000013,
+        "sample_start": 30547664,
+        "sample_end_exclusive": 30691040,
+        "samples": 143376,
+        "sha256": "d24e770bcffc5d41ca7d922755946a56666ce739f86d6078cee4c26ea81e120a",
+        "source_sha256": "628f95d3de17a5e271c47babd525d9d41f626427fc3bb10e60ced070e992fe3d"
+      },
+      "emission": {
+        "shape": [
+          447,
+          2341
+        ],
+        "sha256": "298bf5974f611620f5b405258bba4f2a76187e5dc7bf74c1b5415d16f3d1735b"
+      }
+    },
+    {
+      "sample_id": 101,
+      "stable_id": "2016年07月N2听力_nov13_e56464f9_280_281",
+      "recording": "2016年07月N2听力",
+      "human_annotation": "digit 2 spoken once, time attribution unknown",
+      "refused": false,
+      "duplicate_prefix": "2",
+      "h0_text": "2店のインテリアを変える",
+      "h1_text": "2店のインテリアを変える",
+      "h2_text": "22店のインテリアを変える",
+      "h0_clean": "2店のインテリアを変える",
+      "h1_clean": "2店のインテリアを変える",
+      "h2_clean": "22店のインテリアを変える",
+      "h0_token_ids": [
+        8,
+        779,
+        61,
+        98,
+        170,
+        129,
+        165,
+        96,
+        93,
+        585,
+        25,
+        89
+      ],
+      "h1_token_ids": [
+        8,
+        779,
+        61,
+        98,
+        170,
+        129,
+        165,
+        96,
+        93,
+        585,
+        25,
+        89
+      ],
+      "h2_token_ids": [
+        8,
+        8,
+        779,
+        61,
+        98,
+        170,
+        129,
+        165,
+        96,
+        93,
+        585,
+        25,
+        89
+      ],
+      "h0_token_count": 12,
+      "h1_token_count": 12,
+      "h2_token_count": 13,
+      "h0_log_probability": -24.293283462524414,
+      "h1_log_probability": -24.293283462524414,
+      "h2_log_probability": -47.54157638549805,
+      "delta_h1_minus_h0": 0.0,
+      "delta_h2_minus_h1": -23.248292922973633,
+      "winner": "H1",
+      "human_annotation_agreement": {
+        "expected_repetition": false,
+        "ctc_supports_repetition": false,
+        "agrees_with_human": false
+      },
+      "stage_01": {
+        "left": {
+          "position": 280,
+          "text": "2",
+          "time_range": [
+            2349.01,
+            2349.33
+          ]
+        },
+        "right": {
+          "position": 281,
+          "text": "2 店のインテリアを変える",
+          "time_range": [
+            2349.33,
+            2352.17
+          ]
+        }
+      },
+      "stage_04": {
+        "left": {
+          "position": 280,
+          "text": "2",
+          "time_range": [
+            2349.245,
+            2349.266
+          ]
+        },
+        "right": {
+          "position": 281,
+          "text": "2 店のインテリアを変える",
+          "time_range": [
+            2349.33,
+            2352.11
+          ]
+        }
+      },
+      "audio_window": {
+        "start_seconds": 2349.245,
+        "end_seconds": 2352.11,
+        "duration_seconds": 2.8650000000002365,
+        "sample_start": 37587920,
+        "sample_end_exclusive": 37633760,
+        "samples": 45840,
+        "sha256": "4286a956bb0541e5d2e6a5da84d35659a56f63837126690b4675821091125bb6",
+        "source_sha256": "e56464f94c280d3aa095d41825794061fd54c1eed15d4c431352c49e489ab0ff",
+        "source_path": "input/source/2016年07月N2听力.mp3"
+      },
+      "emission": {
+        "shape": [
+          143,
+          2341
+        ],
+        "sha256": "c1d00ecca97c31e7d1140479ae14469cc52da39b50745a94e1dab9af18d88136"
+      }
+    },
+    {
+      "sample_id": 102,
+      "stable_id": "2019年12月N2听力_nov13_e4b312d4_278_279",
+      "recording": "2019年12月N2听力",
+      "human_annotation": "digit 1 spoken once, time attribution unknown",
+      "refused": false,
+      "duplicate_prefix": "1",
+      "h0_text": "1留学の後もずっと?すごいね",
+      "h1_text": "1留学の後もずっと?すごいね",
+      "h2_text": "11留学の後もずっと?すごいね",
+      "h0_clean": "1留学の後もずっとすごいね",
+      "h1_clean": "1留学の後もずっとすごいね",
+      "h2_clean": "11留学の後もずっとすごいね",
+      "h0_token_ids": [
+        7,
+        1444,
+        646,
+        61,
+        821,
+        80,
+        42,
+        50,
+        55,
+        41,
+        36,
+        23,
+        60
+      ],
+      "h1_token_ids": [
+        7,
+        1444,
+        646,
+        61,
+        821,
+        80,
+        42,
+        50,
+        55,
+        41,
+        36,
+        23,
+        60
+      ],
+      "h2_token_ids": [
+        7,
+        7,
+        1444,
+        646,
+        61,
+        821,
+        80,
+        42,
+        50,
+        55,
+        41,
+        36,
+        23,
+        60
+      ],
+      "h0_token_count": 13,
+      "h1_token_count": 13,
+      "h2_token_count": 14,
+      "h0_log_probability": -24.37255096435547,
+      "h1_log_probability": -24.37255096435547,
+      "h2_log_probability": -45.720455169677734,
+      "delta_h1_minus_h0": 0.0,
+      "delta_h2_minus_h1": -21.347904205322266,
+      "winner": "H1",
+      "human_annotation_agreement": {
+        "expected_repetition": false,
+        "ctc_supports_repetition": false,
+        "agrees_with_human": false
+      },
+      "stage_01": {
+        "left": {
+          "position": 278,
+          "text": "昨日、転職した元同僚に会ったんだけど、なんかイキイキしてたよ",
+          "time_range": [
+            1796.79,
+            1801.85
+          ]
+        },
+        "right": {
+          "position": 279,
+          "text": "1",
+          "time_range": [
+            1803.75,
+            1804.15
+          ]
+        }
+      },
+      "stage_04": {
+        "left": {
+          "position": 278,
+          "text": "1",
+          "time_range": [
+            1733.851,
+            1733.872
+          ]
+        },
+        "right": {
+          "position": 279,
+          "text": "1 留学の後もずっと?すごいね",
+          "time_range": [
+            1734.04,
+            1737.539
+          ]
+        }
+      },
+      "audio_window": {
+        "start_seconds": 1733.851,
+        "end_seconds": 1737.539,
+        "duration_seconds": 3.6879999999998745,
+        "sample_start": 27741616,
+        "sample_end_exclusive": 27800624,
+        "samples": 59008,
+        "sha256": "cb2d01ec78c56ccdf04d2ddd8577e597854915185425041e654a193118d45e4f",
+        "source_sha256": "e4b312d459d46bcb213b6f8f9c692ddab0f84b60bc6d404ac0a3d5c7ed983c09",
+        "source_path": "input/source/2019年12月N2听力.mp3"
+      },
+      "emission": {
+        "shape": [
+          184,
+          2341
+        ],
+        "sha256": "f114d0734a7a6b0ba5554262a06b306efe36f2a159d12a7e8ffb28cf146aa82f"
+      }
+    }
+  ]
+}

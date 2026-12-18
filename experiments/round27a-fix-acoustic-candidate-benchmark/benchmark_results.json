@@ -1,0 +1,2071 @@
+{
+  "benchmark_name": "Round 27A-Fix: Acoustic Candidate Recall Benchmark (Validated)",
+  "round": "27A-Fix",
+  "description": "Evaluate candidate generation with proper recall metrics and reference classification",
+  "total_samples": 6,
+  "valid_samples": 4,
+  "blocked_samples": 2,
+  "failed_samples": 0,
+  "average_sample_level_recall": 0.6875,
+  "completeness_check": {
+    "total_samples": 6,
+    "expected_samples": 6,
+    "total_wav_records": 19,
+    "unique_audio_sha256": [
+      "98fcb04f8afb913eda6f5c8b896935b564b9d5086e9f02ab7e4b4bebb4d797dd",
+      "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+      "276634d77bb4778163883dbcd4004f346e9809961ee3540c7966a84b5f553ed7",
+      "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+      "963e0f446d46dc5389659793a07e94af4d7f75b83648c78a8cc626c8af070360",
+      "09048e86ad5e89a537e1fb8945a1fdf062f3d7002c331197ff0bcefed35f6cd2",
+      "3eab51449a29177e2d960ebde5e5696c3aff3cb772b6d74741791902803f5bc4",
+      "0f226c16c0fe6a12fb5a3d22907d8d9141ca8173e306fccb1ff1a4c0437b1021",
+      "abb9d0f578e3e8aaabebcd03523782843968d5491aadb8f74286492613bf5570",
+      "b879a1133b5e334856fd11e6ed5c2daff92dcf4a5f3cd906035bc4bcf9873246",
+      "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+      "0578b12aac32ffcb61971dc6fad1e9aff95797d4d6c58700332c7f76ebb9672c",
+      "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+      "5ac05a07813dfa4edd95527e8cb752bd61df495f728f2779e990406c9d1ab981",
+      "68026ccd461ad9b2f91c94038882a5f7e84ea57c15bbf488ab292c593c82ae88",
+      "d05656e6365b358df0704d5411558ee417758702a10cdbedd74122445cf555d3",
+      "ed641053dac16bd0df8b232844fb39110f3fb331dc1e5461014b9011eb38e86c",
+      "cfcbb15f3997a9728e546632a96f4f5a5730de7599226d127ae96be40801c5f6"
+    ],
+    "missing_audio_files": [],
+    "missing_evidence_files": [],
+    "annotation_fields_complete": true,
+    "issues": [],
+    "unique_audio_count": 18
+  },
+  "samples": [
+    {
+      "sample_id": "028",
+      "status": "OK",
+      "target_text": "2",
+      "source_audio": "input/source/2014\u5e7412\u6708N2\u542c\u529b.mp3",
+      "has_ctc_anchor": true,
+      "anchor_frame": 8,
+      "anchor_time": 1740.663,
+      "anchor_probability": 0.999833,
+      "anchor_character": "\u4e8c",
+      "evidence_file": "experiments/round19b-acoustic-region-v2/results.txt",
+      "window_start_time": 1740.54,
+      "window_end_time": 1741.94,
+      "window_duration_ms": 1400.0,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 2,
+      "regions_3pct_count": 2,
+      "regions_5pct_count": 2,
+      "candidate_count": 4,
+      "candidate_details": [
+        {
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27854080,
+          "start_time": 1740.6,
+          "end_time": 1740.88,
+          "duration_ms": 280.0,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27871040,
+          "start_time": 1740.6,
+          "end_time": 1741.94,
+          "duration_ms": 1340.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "touches_window_edge": true,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27853920,
+          "start_time": 1740.6,
+          "end_time": 1740.87,
+          "duration_ms": 270.0,
+          "generation_method": "base",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 27849600,
+          "end_sample_exclusive": 27853760,
+          "start_time": 1740.6,
+          "end_time": 1740.86,
+          "duration_ms": 260.0,
+          "generation_method": "base",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        }
+      ],
+      "positive_references": [
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "experiments/round19b-acoustic-region-v2/candidate_1pct.wav",
+          "start_time": 1740.6,
+          "end_time": 1740.8799999999999,
+          "duration_ms": 279.9999999999727,
+          "sha256": "5ac05a07813dfa4edd95527e8cb752bd61df495f728f2779e990406c9d1ab981",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round19b-acoustic-region-v2",
+          "threshold_pct": 0.01,
+          "validated_audio_info": {
+            "frames": 4480,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.28
+          }
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "experiments/round19b-acoustic-region-v2/candidate_3pct.wav",
+          "start_time": 1740.6,
+          "end_time": 1740.87,
+          "duration_ms": 269.9999999999818,
+          "sha256": "0f226c16c0fe6a12fb5a3d22907d8d9141ca8173e306fccb1ff1a4c0437b1021",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round19b-acoustic-region-v2",
+          "threshold_pct": 0.03,
+          "validated_audio_info": {
+            "frames": 4320,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.27
+          }
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "experiments/round19b-acoustic-region-v2/candidate_5pct.wav",
+          "start_time": 1740.6,
+          "end_time": 1740.86,
+          "duration_ms": 259.9999999999909,
+          "sha256": "276634d77bb4778163883dbcd4004f346e9809961ee3540c7966a84b5f553ed7",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round19b-acoustic-region-v2",
+          "threshold_pct": 0.05,
+          "validated_audio_info": {
+            "frames": 4160,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.26
+          }
+        }
+      ],
+      "negative_references": [],
+      "recall_metrics_per_reference": [
+        {
+          "reference_id": "candidate_1pct",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": true,
+            "reference_span_coverage": true,
+            "iou": 0.9997767857142857,
+            "additional_duration_ms": 0.0625,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 0.0,
+              "end_boundary_error_ms": 0.0625,
+              "start_boundary_error_samples": 0,
+              "end_boundary_error_samples": 1
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_3pct",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": true,
+            "reference_span_coverage": true,
+            "iou": 1.0,
+            "additional_duration_ms": 0.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 0.0,
+              "end_boundary_error_ms": 0.0,
+              "start_boundary_error_samples": 0,
+              "end_boundary_error_samples": 0
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_5pct",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": true,
+            "reference_span_coverage": true,
+            "iou": 1.0,
+            "additional_duration_ms": 0.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 0.0,
+              "end_boundary_error_ms": 0.0,
+              "start_boundary_error_samples": 0,
+              "end_boundary_error_samples": 0
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        }
+      ],
+      "sample_level_recall": 1.0,
+      "reference_level_match_rate": 1.0,
+      "extra_speech_risk": true,
+      "anchor_coverage": 1.0,
+      "failure_reason": null,
+      "requires_human_listening": true,
+      "intermediate_data": {
+        "ctc_evidence": {
+          "character": "\u4e8c",
+          "frame": 8,
+          "time": 1740.663,
+          "probability": 0.999833
+        },
+        "total_audio_duration": 2471.6549433106575,
+        "target_range": [
+          1741.04,
+          1741.44
+        ],
+        "repeat_range": [
+          1741.04,
+          1741.44
+        ]
+      },
+      "exported_audio_paths": [
+        {
+          "candidate_idx": 0,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_028_candidate_0.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 4480,
+            "expected_frames": 4480,
+            "frames_match": true,
+            "duration_ms": 280.0,
+            "sha256": "7c06a4154e84819dece0974d72ce06dfe8f3c529bce06cabcced5f40448fd6ee"
+          }
+        },
+        {
+          "candidate_idx": 1,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_028_candidate_1.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 21440,
+            "expected_frames": 21440,
+            "frames_match": true,
+            "duration_ms": 1340.0,
+            "sha256": "d1ea08f6c60a5548303347080b1b6f628ac9699483e8fe900c9ac584b9f80895"
+          }
+        },
+        {
+          "candidate_idx": 2,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_028_candidate_2.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 4320,
+            "expected_frames": 4320,
+            "frames_match": true,
+            "duration_ms": 270.0,
+            "sha256": "114ad4642ecd3a10bf8ea2510aacc6032807be6b4b7c75b2c320bc7a96b91752"
+          }
+        },
+        {
+          "candidate_idx": 3,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_028_candidate_3.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 4160,
+            "expected_frames": 4160,
+            "frames_match": true,
+            "duration_ms": 260.0,
+            "sha256": "0b9dceb52b9a775479bfb303b3ee26d1ed67fe25747ef19901ca3ee9cadbd4b7"
+          }
+        }
+      ]
+    },
+    {
+      "sample_id": "026",
+      "status": "OK",
+      "target_text": "2",
+      "source_audio": "input/source/2016\u5e7407\u6708N2\u542c\u529b.mp3",
+      "has_ctc_anchor": true,
+      "anchor_frame": 40,
+      "anchor_time": 1768.621,
+      "anchor_probability": 0.999775,
+      "anchor_character": null,
+      "evidence_file": "experiments/round20-acoustic-span-generalization/sample_026/results.txt",
+      "window_start_time": 1767.81,
+      "window_end_time": 1772.0,
+      "window_duration_ms": 4190.0,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 3,
+      "regions_3pct_count": 6,
+      "regions_5pct_count": 6,
+      "candidate_count": 11,
+      "candidate_details": [
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28301440,
+          "start_time": 1768.55,
+          "end_time": 1768.84,
+          "duration_ms": 290.0,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28327680,
+          "start_time": 1768.55,
+          "end_time": 1770.48,
+          "duration_ms": 1930.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28346240,
+          "start_time": 1768.55,
+          "end_time": 1771.64,
+          "duration_ms": 3090.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28301280,
+          "start_time": 1768.55,
+          "end_time": 1768.83,
+          "duration_ms": 280.0,
+          "generation_method": "base",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28327520,
+          "start_time": 1768.55,
+          "end_time": 1770.47,
+          "duration_ms": 1920.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28333920,
+          "start_time": 1768.55,
+          "end_time": 1770.87,
+          "duration_ms": 2320.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 28296800,
+          "end_sample_exclusive": 28336000,
+          "start_time": 1768.55,
+          "end_time": 1771.0,
+          "duration_ms": 2450.0,
+          "generation_method": "extend_after_3",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 28296960,
+          "end_sample_exclusive": 28301120,
+          "start_time": 1768.56,
+          "end_time": 1768.82,
+          "duration_ms": 260.0,
+          "generation_method": "base",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 28296960,
+          "end_sample_exclusive": 28327360,
+          "start_time": 1768.56,
+          "end_time": 1770.46,
+          "duration_ms": 1900.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 28296960,
+          "end_sample_exclusive": 28333920,
+          "start_time": 1768.56,
+          "end_time": 1770.87,
+          "duration_ms": 2310.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 28296960,
+          "end_sample_exclusive": 28335840,
+          "start_time": 1768.56,
+          "end_time": 1770.99,
+          "duration_ms": 2430.0,
+          "generation_method": "extend_after_3",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        }
+      ],
+      "positive_references": [
+        {
+          "candidate_id": "baseline_01_union",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/baseline_01_union.wav",
+          "start_time": 1768.31,
+          "end_time": 1768.77,
+          "duration_ms": 460.0000000000364,
+          "sha256": "09048e86ad5e89a537e1fb8945a1fdf062f3d7002c331197ff0bcefed35f6cd2",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": null,
+          "validated_audio_info": {
+            "frames": 7360,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.46
+          }
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/candidate_1pct.wav",
+          "start_time": 1768.55,
+          "end_time": 1768.84,
+          "duration_ms": 289.9999999999636,
+          "sha256": "abb9d0f578e3e8aaabebcd03523782843968d5491aadb8f74286492613bf5570",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": 0.01,
+          "validated_audio_info": {
+            "frames": 4640,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.29
+          }
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/candidate_3pct.wav",
+          "start_time": 1768.55,
+          "end_time": 1768.83,
+          "duration_ms": 279.9999999999727,
+          "sha256": "cfcbb15f3997a9728e546632a96f4f5a5730de7599226d127ae96be40801c5f6",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": 0.03,
+          "validated_audio_info": {
+            "frames": 4480,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.28
+          }
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/candidate_5pct.wav",
+          "start_time": 1768.56,
+          "end_time": 1768.82,
+          "duration_ms": 259.9999999999909,
+          "sha256": "68026ccd461ad9b2f91c94038882a5f7e84ea57c15bbf488ab292c593c82ae88",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": 0.05,
+          "validated_audio_info": {
+            "frames": 4160,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.26
+          }
+        }
+      ],
+      "negative_references": [
+        {
+          "candidate_id": "baseline_02",
+          "audio_path": "experiments/round20-acoustic-span-generalization/sample_026/baseline_02.wav",
+          "start_time": 1768.626,
+          "end_time": 1768.647,
+          "duration_ms": 20.999999999958163,
+          "sha256": "ed641053dac16bd0df8b232844fb39110f3fb331dc1e5461014b9011eb38e86c",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round20-acoustic-span-generalization",
+          "threshold_pct": null,
+          "validated_audio_info": {
+            "frames": 336,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.021
+          }
+        }
+      ],
+      "recall_metrics_per_reference": [
+        {
+          "reference_id": "baseline_02",
+          "reference_type": "negative",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": true,
+            "iou": 0.08076923076923077,
+            "additional_duration_ms": 239.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": -66.0,
+              "end_boundary_error_ms": 173.0,
+              "start_boundary_error_samples": -1056,
+              "end_boundary_error_samples": 2768
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "baseline_01_union",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": false,
+            "iou": 0.4230769230769231,
+            "additional_duration_ms": 60.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 240.0,
+              "end_boundary_error_ms": 60.0,
+              "start_boundary_error_samples": 3840,
+              "end_boundary_error_samples": 960
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_1pct",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": true,
+            "reference_span_coverage": true,
+            "iou": 1.0,
+            "additional_duration_ms": 0.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 0.0,
+              "end_boundary_error_ms": 0.0,
+              "start_boundary_error_samples": 0,
+              "end_boundary_error_samples": 0
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_3pct",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": true,
+            "reference_span_coverage": true,
+            "iou": 1.0,
+            "additional_duration_ms": 0.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 0.0,
+              "end_boundary_error_ms": 0.0,
+              "start_boundary_error_samples": 0,
+              "end_boundary_error_samples": 0
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_5pct",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": true,
+            "reference_span_coverage": true,
+            "iou": 1.0,
+            "additional_duration_ms": 0.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 0.0,
+              "end_boundary_error_ms": 0.0,
+              "start_boundary_error_samples": 0,
+              "end_boundary_error_samples": 0
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        }
+      ],
+      "sample_level_recall": 0.75,
+      "reference_level_match_rate": 1.0,
+      "extra_speech_risk": true,
+      "anchor_coverage": 1.0,
+      "failure_reason": null,
+      "requires_human_listening": true,
+      "intermediate_data": {
+        "ctc_evidence": {
+          "frame": 40,
+          "time": 1768.621,
+          "probability": 0.999775
+        },
+        "total_audio_duration": 2542.03346875,
+        "target_range": [
+          1768.31,
+          1768.71
+        ],
+        "repeat_range": [
+          1768.71,
+          1771.5
+        ]
+      },
+      "exported_audio_paths": [
+        {
+          "candidate_idx": 0,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_0.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 4640,
+            "expected_frames": 4640,
+            "frames_match": true,
+            "duration_ms": 290.0,
+            "sha256": "6ccfabd500cc143cd89e9ecbca58ab7d805f882fb81631d82da850f714cafb3c"
+          }
+        },
+        {
+          "candidate_idx": 1,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_1.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 30880,
+            "expected_frames": 30880,
+            "frames_match": true,
+            "duration_ms": 1930.0,
+            "sha256": "887ef2dd7d1f3036b21fce45126ffbbedcd073159eaf5977cbf483be797e999d"
+          }
+        },
+        {
+          "candidate_idx": 2,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_2.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 49440,
+            "expected_frames": 49440,
+            "frames_match": true,
+            "duration_ms": 3090.0,
+            "sha256": "a4b4a4786f9f8ce160937b04cde2779c98a4774f52431de33c3b3e272948520c"
+          }
+        },
+        {
+          "candidate_idx": 3,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_3.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 4480,
+            "expected_frames": 4480,
+            "frames_match": true,
+            "duration_ms": 280.0,
+            "sha256": "52bf3fad67d062ab89e245d5a7b43035e890366b430b500af078a11eb612c403"
+          }
+        },
+        {
+          "candidate_idx": 4,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_4.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 30720,
+            "expected_frames": 30720,
+            "frames_match": true,
+            "duration_ms": 1920.0,
+            "sha256": "ccb235dd34ebc4e2f0cef8a6b11068e0d0fbfaa784e90db1d32e0738d6cef9c3"
+          }
+        },
+        {
+          "candidate_idx": 5,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_5.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 37120,
+            "expected_frames": 37120,
+            "frames_match": true,
+            "duration_ms": 2320.0,
+            "sha256": "74288051dc085e4957c8a0281ee40a428b4680b845464269a14f8e395a59f840"
+          }
+        },
+        {
+          "candidate_idx": 6,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_6.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 39200,
+            "expected_frames": 39200,
+            "frames_match": true,
+            "duration_ms": 2450.0,
+            "sha256": "4893d793d46a45a2bc9dd87f04129c377fe6d37c01f0739476f5e96439fd6c0c"
+          }
+        },
+        {
+          "candidate_idx": 7,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_7.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 4160,
+            "expected_frames": 4160,
+            "frames_match": true,
+            "duration_ms": 260.0,
+            "sha256": "b85ca8eea0c7a62edde8c0822ed2622fcc56c9803c20201a89f35905594669d8"
+          }
+        },
+        {
+          "candidate_idx": 8,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_8.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 30400,
+            "expected_frames": 30400,
+            "frames_match": true,
+            "duration_ms": 1900.0,
+            "sha256": "a09651cf17d5756fdfcd15025b7262eb32bac5a55754be17e497cb23ba51ebd0"
+          }
+        },
+        {
+          "candidate_idx": 9,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_9.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 36960,
+            "expected_frames": 36960,
+            "frames_match": true,
+            "duration_ms": 2310.0,
+            "sha256": "cb1e07b0dea13254f351aec4075283af67c48807c040668470c174bea0816445"
+          }
+        },
+        {
+          "candidate_idx": 10,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_026_candidate_10.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 38880,
+            "expected_frames": 38880,
+            "frames_match": true,
+            "duration_ms": 2430.0,
+            "sha256": "a8e728ec9d76af83a9e5f7904288c297678d5cd49b56c92f7eeb0350145059c6"
+          }
+        }
+      ]
+    },
+    {
+      "sample_id": "030",
+      "status": "OK",
+      "target_text": "1",
+      "source_audio": "input/source/2015\u5e7412\u6708N2\u542c\u529b.mp3",
+      "has_ctc_anchor": true,
+      "anchor_frame": 34,
+      "anchor_time": 1909.229,
+      "anchor_probability": 0.998897,
+      "anchor_character": null,
+      "evidence_file": "experiments/round21-acoustic-span-generalization/sample_030/results.txt",
+      "window_start_time": 1908.54,
+      "window_end_time": 1918.83,
+      "window_duration_ms": 10290.0,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 6,
+      "regions_3pct_count": 7,
+      "regions_5pct_count": 9,
+      "candidate_count": 11,
+      "candidate_details": [
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30549120,
+          "start_time": 1909.2,
+          "end_time": 1909.32,
+          "duration_ms": 120.0,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30553280,
+          "start_time": 1909.2,
+          "end_time": 1909.58,
+          "duration_ms": 380.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30597760,
+          "start_time": 1909.2,
+          "end_time": 1912.36,
+          "duration_ms": 3160.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30649760,
+          "start_time": 1909.2,
+          "end_time": 1915.61,
+          "duration_ms": 6410.0,
+          "generation_method": "extend_after_3",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30553120,
+          "start_time": 1909.2,
+          "end_time": 1909.57,
+          "duration_ms": 370.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30597440,
+          "start_time": 1909.2,
+          "end_time": 1912.34,
+          "duration_ms": 3140.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30649600,
+          "start_time": 1909.2,
+          "end_time": 1915.6,
+          "duration_ms": 6400.0,
+          "generation_method": "extend_after_3",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30548960,
+          "start_time": 1909.2,
+          "end_time": 1909.31,
+          "duration_ms": 110.0,
+          "generation_method": "base",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30552960,
+          "start_time": 1909.2,
+          "end_time": 1909.56,
+          "duration_ms": 360.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30577280,
+          "start_time": 1909.2,
+          "end_time": 1911.08,
+          "duration_ms": 1880.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 30547200,
+          "end_sample_exclusive": 30597280,
+          "start_time": 1909.2,
+          "end_time": 1912.33,
+          "duration_ms": 3130.0,
+          "generation_method": "extend_after_3",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        }
+      ],
+      "positive_references": [
+        {
+          "candidate_id": "baseline_01_union",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/baseline_01_union.wav",
+          "start_time": 1909.04,
+          "end_time": 1909.52,
+          "duration_ms": 480.0000000000182,
+          "sha256": "963e0f446d46dc5389659793a07e94af4d7f75b83648c78a8cc626c8af070360",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "validated_audio_info": {
+            "frames": 7680,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.48
+          }
+        },
+        {
+          "candidate_id": "candidate_anchor_next",
+          "audio_path": "experiments/round22-multi-region-diagnosis/sample_030/candidate_anchor_next.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.59,
+          "duration_ms": 379.99999999988177,
+          "sha256": "402b265dac4bcd6d687bf06df45e78465437629d06ced64f21fd7b68c5567202",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round22-multi-region-diagnosis",
+          "validated_audio_info": {
+            "frames": 6080,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.38
+          }
+        }
+      ],
+      "negative_references": [
+        {
+          "candidate_id": "baseline_02",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/baseline_02.wav",
+          "start_time": 1909.229,
+          "end_time": 1909.251,
+          "duration_ms": 21.999999999934516,
+          "sha256": "d05656e6365b358df0704d5411558ee417758702a10cdbedd74122445cf555d3",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "validated_audio_info": {
+            "frames": 352,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.022
+          }
+        },
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/candidate_1pct.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.34,
+          "duration_ms": 129.99999999988177,
+          "sha256": "98fcb04f8afb913eda6f5c8b896935b564b9d5086e9f02ab7e4b4bebb4d797dd",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "threshold_pct": 0.01,
+          "validated_audio_info": {
+            "frames": 2080,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.13
+          }
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/candidate_3pct.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.33,
+          "duration_ms": 119.99999999989086,
+          "sha256": "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "threshold_pct": 0.03,
+          "validated_audio_info": {
+            "frames": 1920,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.12
+          }
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "experiments/round21-acoustic-span-generalization/sample_030/candidate_5pct.wav",
+          "start_time": 1909.21,
+          "end_time": 1909.33,
+          "duration_ms": 119.99999999989086,
+          "sha256": "2925afdd46a2fc6642b70f6ed310f68b8e657b5752e0a73dcf60b822456d0533",
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "source_experiment": "round21-acoustic-span-generalization",
+          "threshold_pct": 0.05,
+          "validated_audio_info": {
+            "frames": 1920,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.12
+          }
+        },
+        {
+          "candidate_id": "region_next",
+          "audio_path": "experiments/round22-multi-region-diagnosis/sample_030/region_next.wav",
+          "start_time": 1909.3700000000001,
+          "end_time": 1909.59,
+          "duration_ms": 219.9999999997999,
+          "sha256": "923be15d81066ca1269739f4af9e07dbdc1d1f2853981da105c534f09ac91f10",
+          "span_completeness": "partial_target",
+          "extra_speech": "no",
+          "source_experiment": "round22-multi-region-diagnosis",
+          "validated_audio_info": {
+            "frames": 3520,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.22
+          }
+        }
+      ],
+      "recall_metrics_per_reference": [
+        {
+          "reference_id": "baseline_02",
+          "reference_type": "negative",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": true,
+            "iou": 0.2,
+            "additional_duration_ms": 88.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": -29.0,
+              "end_boundary_error_ms": 59.0,
+              "start_boundary_error_samples": -464,
+              "end_boundary_error_samples": 944
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "baseline_01_union",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": false,
+            "iou": 0.6153846153846154,
+            "additional_duration_ms": 40.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 160.0,
+              "end_boundary_error_ms": 40.0,
+              "start_boundary_error_samples": 2560,
+              "end_boundary_error_samples": 640
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_1pct",
+          "reference_type": "negative",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": false,
+            "iou": 0.7857142857142857,
+            "additional_duration_ms": 10.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": -10.0,
+              "end_boundary_error_ms": -20.0,
+              "start_boundary_error_samples": -160,
+              "end_boundary_error_samples": -320
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_3pct",
+          "reference_type": "negative",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": false,
+            "iou": 0.8461538461538461,
+            "additional_duration_ms": 10.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": -10.0,
+              "end_boundary_error_ms": -10.0,
+              "start_boundary_error_samples": -160,
+              "end_boundary_error_samples": -160
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_5pct",
+          "reference_type": "negative",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": false,
+            "iou": 0.8461538461538461,
+            "additional_duration_ms": 10.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": -10.0,
+              "end_boundary_error_ms": -10.0,
+              "start_boundary_error_samples": -160,
+              "end_boundary_error_samples": -160
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "region_next",
+          "reference_type": "negative",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": false,
+            "iou": 0.5384615384615384,
+            "additional_duration_ms": 170.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": -170.0,
+              "end_boundary_error_ms": -10.0,
+              "start_boundary_error_samples": -2720,
+              "end_boundary_error_samples": -160
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_anchor_next",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": false,
+            "iou": 0.9487179487179487,
+            "additional_duration_ms": 10.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": -10.0,
+              "end_boundary_error_ms": -10.0,
+              "start_boundary_error_samples": -160,
+              "end_boundary_error_samples": -160
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        }
+      ],
+      "sample_level_recall": 0.0,
+      "reference_level_match_rate": 1.0,
+      "extra_speech_risk": true,
+      "anchor_coverage": 1.0,
+      "failure_reason": null,
+      "requires_human_listening": true,
+      "intermediate_data": {
+        "ctc_evidence": {
+          "frame": 34,
+          "time": 1909.229,
+          "probability": 0.998897
+        },
+        "total_audio_duration": 3118.0449791666665,
+        "target_range": [
+          1909.04,
+          1909.44
+        ],
+        "repeat_range": [
+          1909.44,
+          1918.33
+        ]
+      },
+      "exported_audio_paths": [
+        {
+          "candidate_idx": 0,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_0.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 1920,
+            "expected_frames": 1920,
+            "frames_match": true,
+            "duration_ms": 120.0,
+            "sha256": "389e17fe3a427e3f648d70ee50be834952971e4d1a6b60a6b882bb5ecf1cf1bf"
+          }
+        },
+        {
+          "candidate_idx": 1,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_1.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 6080,
+            "expected_frames": 6080,
+            "frames_match": true,
+            "duration_ms": 380.0,
+            "sha256": "9202d79df74b011f69db260f56dd489f087c38f3fd972b97c3090a4001b15bc2"
+          }
+        },
+        {
+          "candidate_idx": 2,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_2.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 50560,
+            "expected_frames": 50560,
+            "frames_match": true,
+            "duration_ms": 3160.0,
+            "sha256": "e9e5f115f130221ab260aa1b4751dda3548fe71b5bcbd5511aee727a6025afd1"
+          }
+        },
+        {
+          "candidate_idx": 3,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_3.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 102560,
+            "expected_frames": 102560,
+            "frames_match": true,
+            "duration_ms": 6410.0,
+            "sha256": "9fe31ff052b39ddfb06d29b919bfa9f1c85624ddeeb4c158533c8e10a332d838"
+          }
+        },
+        {
+          "candidate_idx": 4,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_4.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 5920,
+            "expected_frames": 5920,
+            "frames_match": true,
+            "duration_ms": 370.0,
+            "sha256": "6b603d41753b78e2de6aa66f653a963fd46ed8dc6482b0a4d6a8a3c4c26ea399"
+          }
+        },
+        {
+          "candidate_idx": 5,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_5.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 50240,
+            "expected_frames": 50240,
+            "frames_match": true,
+            "duration_ms": 3140.0,
+            "sha256": "75ecf4aca232000557e2c26ebe07dfaa4eac6a5853819e9a3f477901abd4eab7"
+          }
+        },
+        {
+          "candidate_idx": 6,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_6.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 102400,
+            "expected_frames": 102400,
+            "frames_match": true,
+            "duration_ms": 6400.0,
+            "sha256": "dd9fd656e97a5689f02c17cdd59b3b8e92239b944e315935261f8d8fdaf3a966"
+          }
+        },
+        {
+          "candidate_idx": 7,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_7.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 1760,
+            "expected_frames": 1760,
+            "frames_match": true,
+            "duration_ms": 110.0,
+            "sha256": "4283d6ca27c69280666c2ef3acd4359edbbd03fc378dd1ccd23093cb8a3c46d7"
+          }
+        },
+        {
+          "candidate_idx": 8,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_8.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 5760,
+            "expected_frames": 5760,
+            "frames_match": true,
+            "duration_ms": 360.0,
+            "sha256": "ddf98cd4a53dfc30dd48859a2cc17b19d66229ef17be546c075fe05145340d1f"
+          }
+        },
+        {
+          "candidate_idx": 9,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_9.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 30080,
+            "expected_frames": 30080,
+            "frames_match": true,
+            "duration_ms": 1880.0,
+            "sha256": "edd2c7fd42f947ea79277fdc8fd5a06f2feef8ddf4da46d3461c0da064d38aad"
+          }
+        },
+        {
+          "candidate_idx": 10,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_030_candidate_10.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 50080,
+            "expected_frames": 50080,
+            "frames_match": true,
+            "duration_ms": 3130.0,
+            "sha256": "1f7cba13dcfdd00b60fadda964150f55b399f1d3fbc97654531b3e0ec46e96f0"
+          }
+        }
+      ]
+    },
+    {
+      "sample_id": "103",
+      "status": "OK",
+      "target_text": "\u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3059",
+      "source_audio": "input/source/2016\u5e7407\u6708N2\u542c\u529b.mp3",
+      "has_ctc_anchor": true,
+      "anchor_frame": 19,
+      "anchor_time": 247.35417582417583,
+      "anchor_probability": 0.9983373880386353,
+      "anchor_character": "\u3042",
+      "evidence_file": "experiments/round24-multichar-span-recovery/sample_103/results.json",
+      "window_start_time": 246.97,
+      "window_end_time": 260.53,
+      "window_duration_ms": 13560.0,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 9,
+      "regions_3pct_count": 9,
+      "regions_5pct_count": 12,
+      "candidate_count": 12,
+      "candidate_details": [
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3974400,
+          "start_time": 247.34,
+          "end_time": 248.4,
+          "duration_ms": 1060.0,
+          "generation_method": "base",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3980000,
+          "start_time": 247.34,
+          "end_time": 248.75,
+          "duration_ms": 1410.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 4001600,
+          "start_time": 247.34,
+          "end_time": 250.1,
+          "duration_ms": 2760.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 4069440,
+          "start_time": 247.34,
+          "end_time": 254.34,
+          "duration_ms": 7000.0,
+          "generation_method": "extend_after_3",
+          "source_threshold": 0.01,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973920,
+          "start_time": 247.34,
+          "end_time": 248.37,
+          "duration_ms": 1030.0,
+          "generation_method": "base",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3993920,
+          "start_time": 247.34,
+          "end_time": 249.62,
+          "duration_ms": 2280.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 4000800,
+          "start_time": 247.34,
+          "end_time": 250.05,
+          "duration_ms": 2710.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 4066400,
+          "start_time": 247.34,
+          "end_time": 254.15,
+          "duration_ms": 6810.0,
+          "generation_method": "extend_after_3",
+          "source_threshold": 0.03,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3963360,
+          "start_time": 247.34,
+          "end_time": 247.71,
+          "duration_ms": 370.0,
+          "generation_method": "base",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": false
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3973440,
+          "start_time": 247.34,
+          "end_time": 248.34,
+          "duration_ms": 1000.0,
+          "generation_method": "extend_after_1",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3986240,
+          "start_time": 247.34,
+          "end_time": 249.14,
+          "duration_ms": 1800.0,
+          "generation_method": "extend_after_2",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        },
+        {
+          "start_sample": 3957440,
+          "end_sample_exclusive": 3993280,
+          "start_time": 247.34,
+          "end_time": 249.58,
+          "duration_ms": 2240.0,
+          "generation_method": "extend_after_3",
+          "source_threshold": 0.05,
+          "touches_window_edge": false,
+          "anchor_coverage_risk": false,
+          "adjacent_region_risk": true
+        }
+      ],
+      "positive_references": [
+        {
+          "candidate_id": "candidate_1pct",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/candidate_1pct.wav",
+          "start_time": 247.34,
+          "end_time": 248.39999999999998,
+          "duration_ms": 1059.9999999999739,
+          "sha256": "e3baea11e7804237f1d349986fc056ae1216c201c6f006430807c2c3644676e0",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "threshold_pct": 0.01,
+          "validated_audio_info": {
+            "frames": 16960,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 1.06
+          }
+        },
+        {
+          "candidate_id": "candidate_3pct",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/candidate_3pct.wav",
+          "start_time": 247.34,
+          "end_time": 248.36999999999998,
+          "duration_ms": 1029.9999999999727,
+          "sha256": "6793884e83ac14abccd50ea63e3e2cf05b097133d6fc9e0664740c5da0ad4503",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "threshold_pct": 0.03,
+          "validated_audio_info": {
+            "frames": 16480,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 1.03
+          }
+        },
+        {
+          "candidate_id": "candidate_5pct",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/candidate_5pct.wav",
+          "start_time": 247.34,
+          "end_time": 248.34,
+          "duration_ms": 1000.0,
+          "sha256": "4d111e8064a4fa91cadb9b34c25b8e92671342c9c77aacb0fd76c81be08fdc28",
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "threshold_pct": 0.05,
+          "validated_audio_info": {
+            "frames": 16000,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 1.0
+          }
+        }
+      ],
+      "negative_references": [
+        {
+          "candidate_id": "baseline_01_left",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/baseline_01_left.wav",
+          "start_time": 247.47,
+          "end_time": 247.83,
+          "duration_ms": 360.00000000001364,
+          "sha256": "0578b12aac32ffcb61971dc6fad1e9aff95797d4d6c58700332c7f76ebb9672c",
+          "span_completeness": "truncated_both",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "validated_audio_info": {
+            "frames": 5760,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.36
+          }
+        },
+        {
+          "candidate_id": "baseline_01_union",
+          "audio_path": "experiments/round24-multichar-span-recovery/sample_103/baseline_01_union.wav",
+          "start_time": 247.47,
+          "end_time": 248.31,
+          "duration_ms": 840.0000000000034,
+          "sha256": "3eab51449a29177e2d960ebde5e5696c3aff3cb772b6d74741791902803f5bc4",
+          "span_completeness": "truncated_start",
+          "extra_speech": "no",
+          "source_experiment": "round24-multichar-span-recovery",
+          "validated_audio_info": {
+            "frames": 13440,
+            "sample_rate": 16000,
+            "channels": 1,
+            "sample_width": 2,
+            "duration_seconds": 0.84
+          }
+        }
+      ],
+      "recall_metrics_per_reference": [
+        {
+          "reference_id": "baseline_01_left",
+          "reference_type": "negative",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": false,
+            "iou": 0.4897959183673469,
+            "additional_duration_ms": 130.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": -130.0,
+              "end_boundary_error_ms": -120.0,
+              "start_boundary_error_samples": -2080,
+              "end_boundary_error_samples": -1920
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "baseline_01_union",
+          "reference_type": "negative",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": false,
+            "reference_span_coverage": true,
+            "iou": 0.84,
+            "additional_duration_ms": 160.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": -130.0,
+              "end_boundary_error_ms": 30.0,
+              "start_boundary_error_samples": -2080,
+              "end_boundary_error_samples": 480
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_1pct",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": true,
+            "reference_span_coverage": true,
+            "iou": 0.9999410377358491,
+            "additional_duration_ms": 0.0625,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 0.0,
+              "end_boundary_error_ms": 0.0625,
+              "start_boundary_error_samples": 0,
+              "end_boundary_error_samples": 1
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_3pct",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": true,
+            "reference_span_coverage": true,
+            "iou": 0.9999393203883495,
+            "additional_duration_ms": 0.0625,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 0.0,
+              "end_boundary_error_ms": 0.0625,
+              "start_boundary_error_samples": 0,
+              "end_boundary_error_samples": 1
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        },
+        {
+          "reference_id": "candidate_5pct",
+          "reference_type": "positive",
+          "metrics": {
+            "any_overlap": true,
+            "exact_span_match": true,
+            "reference_span_coverage": true,
+            "iou": 1.0,
+            "additional_duration_ms": 0.0,
+            "boundary_metrics": {
+              "start_boundary_error_ms": 0.0,
+              "end_boundary_error_ms": 0.0,
+              "start_boundary_error_samples": 0,
+              "end_boundary_error_samples": 0
+            },
+            "human_verified_completeness": "PENDING_HUMAN_REVIEW"
+          }
+        }
+      ],
+      "sample_level_recall": 1.0,
+      "reference_level_match_rate": 1.0,
+      "extra_speech_risk": true,
+      "anchor_coverage": 1.0,
+      "failure_reason": null,
+      "requires_human_listening": true,
+      "intermediate_data": {
+        "ctc_evidence": {
+          "character": "\u3042",
+          "frame": 19,
+          "time": 247.35417582417583,
+          "probability": 0.9983373880386353,
+          "all_anchors": [
+            {
+              "char": "\u3042",
+              "frame": 19,
+              "time": 247.35417582417583,
+              "probability": 0.9983373880386353,
+              "token_id": 22
+            },
+            {
+              "char": "\u308a",
+              "frame": 26,
+              "time": 247.49571428571429,
+              "probability": 0.9972321391105652,
+              "token_id": 88
+            },
+            {
+              "char": "\u304c",
+              "frame": 31,
+              "time": 247.5968131868132,
+              "probability": 0.9547556042671204,
+              "token_id": 28
+            },
+            {
+              "char": "\u3068",
+              "frame": 38,
+              "time": 247.73835164835165,
+              "probability": 0.9998242259025574,
+              "token_id": 55
+            },
+            {
+              "char": "\u3046",
+              "frame": 42,
+              "time": 247.81923076923076,
+              "probability": 0.9999755620956421,
+              "token_id": 24
+            },
+            {
+              "char": "\u3054",
+              "frame": 45,
+              "time": 247.8798901098901,
+              "probability": 0.999990701675415,
+              "token_id": 36
+            },
+            {
+              "char": "\u3056",
+              "frame": 52,
+              "time": 248.02142857142857,
+              "probability": 0.9999048709869385,
+              "token_id": 38
+            },
+            {
+              "char": "\u3044",
+              "frame": 56,
+              "time": 248.1023076923077,
+              "probability": 0.7466166615486145,
+              "token_id": 23
+            },
+            {
+              "char": "\u307e",
+              "frame": 61,
+              "time": 248.20340659340658,
+              "probability": 1.0,
+              "token_id": 76
+            },
+            {
+              "char": "\u3059",
+              "frame": 66,
+              "time": 248.3045054945055,
+              "probability": 0.9999991655349731,
+              "token_id": 41
+            }
+          ]
+        },
+        "total_audio_duration": 2542.03346875,
+        "target_range": [
+          247.47,
+          247.83
+        ],
+        "repeat_range": [
+          247.83,
+          260.03
+        ]
+      },
+      "exported_audio_paths": [
+        {
+          "candidate_idx": 0,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_0.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 16960,
+            "expected_frames": 16960,
+            "frames_match": true,
+            "duration_ms": 1060.0,
+            "sha256": "b60c33b5f4ac20d7e7048c74b9d5e2e2da234d2b0327e4ba49db0b353e341ca0"
+          }
+        },
+        {
+          "candidate_idx": 1,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_1.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 22560,
+            "expected_frames": 22560,
+            "frames_match": true,
+            "duration_ms": 1410.0,
+            "sha256": "c60b018e89417e3975182a13288f8450491dd2b3cac4518ca51e01cdf35fb7d3"
+          }
+        },
+        {
+          "candidate_idx": 2,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_2.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 44160,
+            "expected_frames": 44160,
+            "frames_match": true,
+            "duration_ms": 2760.0,
+            "sha256": "9a4aa63a07f21f85403c2d55cbb9392575ebdbe19212a569572568bd092081d6"
+          }
+        },
+        {
+          "candidate_idx": 3,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_3.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 112000,
+            "expected_frames": 112000,
+            "frames_match": true,
+            "duration_ms": 7000.0,
+            "sha256": "d2df983b7f0f8adfb91664d9e20f63c6f380c88e76f1f78018fc0029cf3c0711"
+          }
+        },
+        {
+          "candidate_idx": 4,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_4.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 16480,
+            "expected_frames": 16480,
+            "frames_match": true,
+            "duration_ms": 1030.0,
+            "sha256": "691dcd65737fa1abfc910ad10f7b31296e74add50410e1948dc1ce39882f444b"
+          }
+        },
+        {
+          "candidate_idx": 5,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_5.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 36480,
+            "expected_frames": 36480,
+            "frames_match": true,
+            "duration_ms": 2280.0,
+            "sha256": "61d9545904742144810509dd5a6edd9798173f0c5a999ae495859b037eec12ba"
+          }
+        },
+        {
+          "candidate_idx": 6,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_6.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 43360,
+            "expected_frames": 43360,
+            "frames_match": true,
+            "duration_ms": 2710.0,
+            "sha256": "5c187f2c103a54530f8edf07e7425aad95f80f0d6bb7a7cc38c1730f7ef6f18f"
+          }
+        },
+        {
+          "candidate_idx": 7,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_7.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 108960,
+            "expected_frames": 108960,
+            "frames_match": true,
+            "duration_ms": 6810.0,
+            "sha256": "7a69afa027f596501c478afba56770ce568fc3dba12a367094e9d66424d305e8"
+          }
+        },
+        {
+          "candidate_idx": 8,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_8.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 5920,
+            "expected_frames": 5920,
+            "frames_match": true,
+            "duration_ms": 370.0,
+            "sha256": "ad21d70ec8a8667fa812df67c21a436d7f732a7370095fcbad6620fefbc5ae2e"
+          }
+        },
+        {
+          "candidate_idx": 9,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_9.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 16000,
+            "expected_frames": 16000,
+            "frames_match": true,
+            "duration_ms": 1000.0,
+            "sha256": "09a3a2b166359d801d9e1fccd54f408d6550000969012c33431a9d31689057bc"
+          }
+        },
+        {
+          "candidate_idx": 10,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_10.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 28800,
+            "expected_frames": 28800,
+            "frames_match": true,
+            "duration_ms": 1800.0,
+            "sha256": "1ef2b7c6819f082b39102de22742b1f19f6803ea6e2dd21f1f654ebf04170bd9"
+          }
+        },
+        {
+          "candidate_idx": 11,
+          "wav_path": "/Users/vicky/code/language/jp-learning-platform/experiments/round27a-fix-acoustic-candidate-benchmark/audio/sample_103_candidate_11.wav",
+          "validation": {
+            "sample_rate": 16000,
+            "channels": 1,
+            "frames": 35840,
+            "expected_frames": 35840,
+            "frames_match": true,
+            "duration_ms": 2240.0,
+            "sha256": "ae45d3acfa1334a312168475803501e434edc7c0c7af728788dc87ed22a2f219"
+          }
+        }
+      ]
+    },
+    {
+      "sample_id": "true_rep_1",
+      "status": "BLOCKED",
+      "target_text": "\u30a2\u30f3\u3055\u3093",
+      "source_audio": "experiments/boundary-candidate-extraction-20251211-v2/annotation_output_v3/audio/sample_007.mp3",
+      "has_ctc_anchor": false,
+      "anchor_frame": null,
+      "anchor_time": null,
+      "anchor_probability": null,
+      "anchor_character": null,
+      "evidence_file": null,
+      "window_start_time": null,
+      "window_end_time": null,
+      "window_duration_ms": null,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 0,
+      "regions_3pct_count": 0,
+      "regions_5pct_count": 0,
+      "candidate_count": 0,
+      "candidate_details": [],
+      "positive_references": [],
+      "negative_references": [],
+      "recall_metrics_per_reference": [],
+      "sample_level_recall": null,
+      "reference_level_match_rate": null,
+      "extra_speech_risk": false,
+      "anchor_coverage": 0.0,
+      "failure_reason": "No CTC anchor evidence found in any evidence path",
+      "requires_human_listening": true,
+      "intermediate_data": {},
+      "exported_audio_paths": []
+    },
+    {
+      "sample_id": "true_rep_2",
+      "status": "BLOCKED",
+      "target_text": "\u5409\u7530\u3055\u3093",
+      "source_audio": "input/source/2015\u5e7407\u6708N2\u542c\u529b.mp3 (extracted 801.186s-809.88s)",
+      "has_ctc_anchor": false,
+      "anchor_frame": null,
+      "anchor_time": null,
+      "anchor_probability": null,
+      "anchor_character": null,
+      "evidence_file": null,
+      "window_start_time": null,
+      "window_end_time": null,
+      "window_duration_ms": null,
+      "window_boundary_risk": false,
+      "regions_1pct_count": 0,
+      "regions_3pct_count": 0,
+      "regions_5pct_count": 0,
+      "candidate_count": 0,
+      "candidate_details": [],
+      "positive_references": [],
+      "negative_references": [],
+      "recall_metrics_per_reference": [],
+      "sample_level_recall": null,
+      "reference_level_match_rate": null,
+      "extra_speech_risk": false,
+      "anchor_coverage": 0.0,
+      "failure_reason": "No CTC anchor evidence found in any evidence path",
+      "requires_human_listening": true,
+      "intermediate_data": {},
+      "exported_audio_paths": []
+    }
+  ]
+}

@@ -1,0 +1,1931 @@
+{
+  "schema": "round34b-existing-veto-replay-v1",
+  "bundle_sha256": "effae22f6dbee8748675ca4b3fd54fbfc1cde1cde9b54230fcf858ebe6be2789",
+  "implementation_sha256": "b3cc53bfaad673774156883578543f5b439e8bd0095e32c7f5e242005ec7c3f3",
+  "focus_evidence": [
+    "contextual_argument_or_question_dependency",
+    "word_fragment_reconstruction"
+  ],
+  "rows": [
+    {
+      "id": "R34B-2023-01",
+      "year": "2023",
+      "edge_seconds": [
+        1024.499,
+        1025.123
+      ],
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "original_sentence_ranges": [
+        [
+          1023.523,
+          1024.499
+        ],
+        [
+          1025.123,
+          1027.674
+        ]
+      ],
+      "original_sentence_texts": [
+        "食事に運動に",
+        "これからも健康第一で頑張りましょう 会"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6240000000000236,
+          "left_end_seconds": 1024.499,
+          "left_segment_position": 131,
+          "left_text": "食事に運動に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 132,
+          "right_start_seconds": 1025.123,
+          "right_text": "これからも健康第一で頑張りましょう",
+          "score": 4,
+          "word_index": 5
+        }
+      ],
+      "eligibility": "EXISTING_DURATION_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED",
+      "proposed_action": "KEEP_EXISTING_MERGE_NO_EVIDENCE"
+    },
+    {
+      "id": "R34B-2023-02",
+      "year": "2023",
+      "edge_seconds": [
+        1377.1,
+        1378.161
+      ],
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "original_sentence_ranges": [
+        [
+          1367.341,
+          1377.1
+        ],
+        [
+          1378.161,
+          1383.62
+        ]
+      ],
+      "original_sentence_texts": [
+        "体が床から浮きます背骨の骨と骨がつながっているところが少し伸びて1センチくらい背が伸びるんですよ",
+        "わー私も宇宙飛行士になってそういう体験してみたいです"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "word_fragment_reconstruction",
+              "score": 6
+            },
+            {
+              "name": "long_cross_segment_gap",
+              "score": -2
+            }
+          ],
+          "gap_seconds": 1.0610000000001492,
+          "left_end_seconds": 1377.1,
+          "left_segment_position": 148,
+          "left_text": "背骨の骨と骨がつながっているところが少し伸びて1センチくらい背が伸びるんですよ",
+          "reason": "cross_asr_word_fragment_reconstruction",
+          "right_segment_position": 149,
+          "right_start_seconds": 1378.161,
+          "right_text": "わー",
+          "score": 4,
+          "word_index": 38
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "DIFFERENT_SPEAKER_ERRONEOUS_MERGE",
+      "speaker_prediction": {
+        "id": "R34B-2023-02",
+        "relation": "uncertain",
+        "status": "abstained",
+        "observations": [
+          {
+            "id": "R34B-2023-02",
+            "context_margin": 24.0,
+            "relation": "uncertain",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.837864875793457
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.12250307202339172
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              }
+            },
+            "eligible_context_groups": 1,
+            "reason": "insufficient_context_anchors"
+          },
+          {
+            "id": "R34B-2023-02",
+            "context_margin": 32.0,
+            "relation": "different",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.8357155323028564
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.16672269999980927
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.6689928323030472
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.5955207347869873
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.1822836548089981
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.4132370799779892
+              }
+            },
+            "eligible_context_groups": 2,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    },
+    {
+      "id": "R34B-2023-03",
+      "year": "2023",
+      "edge_seconds": [
+        1397.98,
+        1398.14
+      ],
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "original_sentence_ranges": [
+        [
+          1384.44,
+          1397.98
+        ],
+        [
+          1398.14,
+          1408.99
+        ]
+      ],
+      "original_sentence_texts": [
+        "ええぜひなってくださいそれから顔が丸くなるんですよ 地球では重力で下に引っ張られて下半身に行っていた血液などが上半身に",
+        "行きやすくなるので他には足の裏の皮が柔らかくなります これは地面に足をつけて歩かないからですね"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.16000000000008185,
+          "left_end_seconds": 1397.98,
+          "left_segment_position": 150,
+          "left_text": "地球では重力で下に引っ張られて下半身に行っていた血液などが上半身に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 150,
+          "right_start_seconds": 1398.14,
+          "right_text": "行きやすくなるので他には足の裏の皮が柔らかくなります",
+          "score": 5,
+          "word_index": 57
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.16000000000008185,
+          "left_end_seconds": 1397.98,
+          "left_segment_position": 150,
+          "left_text": "地球では重力で下に引っ張られて下半身に行っていた血液などが上半身に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 150,
+          "right_start_seconds": 1398.14,
+          "right_text": "行きやすくなるので",
+          "score": 5,
+          "word_index": 32
+        }
+      ],
+      "eligibility": "GAP_BELOW_EXISTING_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED",
+      "proposed_action": "KEEP_EXISTING_MERGE_NO_EVIDENCE"
+    },
+    {
+      "id": "R34B-2023-04",
+      "year": "2023",
+      "edge_seconds": [
+        2042.77,
+        2043.333
+      ],
+      "source_path": "input/source/2023年07月N2听力.mp3",
+      "source_sha256": "b170f04689e38099a17d055f8f58065f5268a920b968f68331daf9e84a3ec4fc",
+      "original_sentence_ranges": [
+        [
+          2034.551,
+          2042.77
+        ],
+        [
+          2043.333,
+          2045.569
+        ]
+      ],
+      "original_sentence_texts": [
+        "他にはストローとか空き缶とか工作の材料をこちらで事前に切っておいて準備の時間を短縮するという手もありますが",
+        "それでそんなに時間が変わるでしょうか"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5630000000001019,
+          "left_end_seconds": 2042.77,
+          "left_segment_position": 289,
+          "left_text": "他にはストローとか空き缶とか工作の材料をこちらで事前に切っておいて準備の時間を短縮するという手もありますが",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 290,
+          "right_start_seconds": 2043.333,
+          "right_text": "それでそんなに時間が変わるでしょうか",
+          "score": 4,
+          "word_index": 52
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED",
+      "speaker_prediction": {
+        "id": "R34B-2023-04",
+        "relation": "uncertain",
+        "status": "abstained",
+        "observations": [
+          {
+            "id": "R34B-2023-04",
+            "context_margin": 24.0,
+            "relation": "uncertain",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.551134467124939
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.13521374762058258
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              }
+            },
+            "eligible_context_groups": 1,
+            "reason": "insufficient_context_anchors"
+          },
+          {
+            "id": "R34B-2023-04",
+            "context_margin": 32.0,
+            "relation": "different",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.6238167881965637
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.23319926857948303
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.3906175196170807
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_02",
+                    0.3468003273010254
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.13853290677070618
+                  ]
+                ],
+                "best": "SPEAKER_02",
+                "margin": 0.2082674205303192
+              }
+            },
+            "eligible_context_groups": 2,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    },
+    {
+      "id": "R34B-2024-05",
+      "year": "2024",
+      "edge_seconds": [
+        80.6,
+        81.364
+      ],
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "original_sentence_ranges": [
+        [
+          70.53,
+          80.6
+        ],
+        [
+          81.364,
+          84.019
+        ]
+      ],
+      "original_sentence_texts": [
+        "問題1ではまず質問を聞いてください それから話を聞いて問題用紙の1から4の中から",
+        "最も良いものを一つ選んでください"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.76400000000001,
+          "left_end_seconds": 80.6,
+          "left_segment_position": 13,
+          "left_text": "問題1ではまず質問を聞いてください それから話を聞いて問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 14,
+          "right_start_seconds": 81.364,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 38
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.76400000000001,
+          "left_end_seconds": 80.6,
+          "left_segment_position": 13,
+          "left_text": "それから話を聞いて問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 13,
+          "right_start_seconds": 81.364,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 38
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED",
+      "speaker_prediction": {
+        "id": "R34B-2024-05",
+        "relation": "uncertain",
+        "status": "abstained",
+        "observations": [
+          {
+            "id": "R34B-2024-05",
+            "context_margin": 24.0,
+            "relation": "uncertain",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.7124383449554443
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.6495565176010132
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              }
+            },
+            "eligible_context_groups": 1,
+            "reason": "insufficient_context_anchors"
+          },
+          {
+            "id": "R34B-2024-05",
+            "context_margin": 32.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.7517511248588562
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.22609929740428925
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.525651827454567
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.6261266469955444
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.2616075873374939
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.36451905965805054
+              }
+            },
+            "eligible_context_groups": 2,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    },
+    {
+      "id": "R34B-2024-06",
+      "year": "2024",
+      "edge_seconds": [
+        558.76,
+        559.5
+      ],
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "original_sentence_ranges": [
+        [
+          553.841,
+          558.76
+        ],
+        [
+          559.5,
+          564.4
+        ]
+      ],
+      "original_sentence_texts": [
+        "乗って帰ろうとしたら自転車がなくて 置いといた場所の地面に",
+        "駐輪禁止区域のため移動しましたって 紙が貼られてたんだよ"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.7400000000000091,
+          "left_end_seconds": 558.76,
+          "left_segment_position": 100,
+          "left_text": "乗って帰ろうとしたら自転車がなくて 置いといた場所の地面に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 101,
+          "right_start_seconds": 559.5,
+          "right_text": "駐輪禁止区域のため移動しましたって 紙が貼られてたんだよ",
+          "score": 4,
+          "word_index": 27
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.7400000000000091,
+          "left_end_seconds": 558.76,
+          "left_segment_position": 85,
+          "left_text": "乗って帰ろうとしたら自転車がなくて置いといた場所の地面に",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 85,
+          "right_start_seconds": 559.5,
+          "right_text": "駐輪禁止区域のため移動しましたって紙が貼られてたんだよ",
+          "score": 4,
+          "word_index": 27
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED",
+      "speaker_prediction": {
+        "id": "R34B-2024-06",
+        "relation": "same",
+        "status": "stable_diagnostic_candidate",
+        "observations": [
+          {
+            "id": "R34B-2024-06",
+            "context_margin": 24.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_02",
+                    0.6780058145523071
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.4429643750190735
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.14199213683605194
+                  ]
+                ],
+                "best": "SPEAKER_02",
+                "margin": 0.23504143953323364
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_02",
+                    0.7524335384368896
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.4309172034263611
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.1674802452325821
+                  ]
+                ],
+                "best": "SPEAKER_02",
+                "margin": 0.32151633501052856
+              }
+            },
+            "eligible_context_groups": 3,
+            "reason": "uncalibrated_context_ranking"
+          },
+          {
+            "id": "R34B-2024-06",
+            "context_margin": 32.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_02",
+                    0.6800708770751953
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.4350928068161011
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.20193296670913696
+                  ]
+                ],
+                "best": "SPEAKER_02",
+                "margin": 0.24497807025909424
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_02",
+                    0.757941484451294
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.44278034567832947
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.22129489481449127
+                  ]
+                ],
+                "best": "SPEAKER_02",
+                "margin": 0.3151611387729645
+              }
+            },
+            "eligible_context_groups": 3,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    },
+    {
+      "id": "R34B-2024-07",
+      "year": "2024",
+      "edge_seconds": [
+        1337.972,
+        1337.972
+      ],
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "original_sentence_ranges": null,
+      "original_sentence_texts": null,
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "word_fragment_reconstruction",
+              "score": 6
+            },
+            {
+              "name": "incomplete_predicate_chain",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.12200000000007094,
+          "left_end_seconds": 1337.972,
+          "left_segment_position": 184,
+          "left_text": "転職というと経験を積んでそれを生かし",
+          "reason": "cross_asr_word_fragment_reconstruction",
+          "right_segment_position": 184,
+          "right_start_seconds": 1337.972,
+          "right_text": "より給料のいいところに移っていく人もいますけど、どちらかというと現状に不満や不足を感じて居心地のいい場所を求める人が多いように感じます",
+          "score": 11,
+          "word_index": 17
+        }
+      ],
+      "eligibility": "NOT_ORIGINAL_ADJACENT_SENTENCE_EDGE",
+      "prior_human_label": "UNREVIEWED",
+      "proposed_action": "KEEP_EXISTING_MERGE_NO_EVIDENCE"
+    },
+    {
+      "id": "R34B-2024-08",
+      "year": "2024",
+      "edge_seconds": [
+        2719.64,
+        2720.283
+      ],
+      "source_path": "input/source/2024年07月N2听力.mp3",
+      "source_sha256": "dbc033e5fdceddec80ef0ccd89161fd9e18ade4e3e92b40a2f09740662c3eb74",
+      "original_sentence_ranges": [
+        [
+          2716.402,
+          2719.64
+        ],
+        [
+          2720.283,
+          2722.878
+        ]
+      ],
+      "original_sentence_texts": [
+        "それぞれ問題用紙の1から4の中から",
+        "最も良いものを一つ選んでください"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6430000000000291,
+          "left_end_seconds": 2719.64,
+          "left_segment_position": 414,
+          "left_text": "それから2つの質問を聞いてそれぞれ問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 416,
+          "right_start_seconds": 2720.283,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 29
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED",
+      "speaker_prediction": {
+        "id": "R34B-2024-08",
+        "relation": "uncertain",
+        "status": "abstained",
+        "observations": [
+          {
+            "id": "R34B-2024-08",
+            "context_margin": 24.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.7894175052642822
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.36837291717529297
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.42104458808898926
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.7114841341972351
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.42511940002441406
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.28636473417282104
+              }
+            },
+            "eligible_context_groups": 2,
+            "reason": "uncalibrated_context_ranking"
+          },
+          {
+            "id": "R34B-2024-08",
+            "context_margin": 32.0,
+            "relation": "different",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.7212133407592773
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.714433491230011
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.5874274969100952
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.006779849529266357
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_02",
+                    0.6858231425285339
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.6569375991821289
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.5473418235778809
+                  ]
+                ],
+                "best": "SPEAKER_02",
+                "margin": 0.02888554334640503
+              }
+            },
+            "eligible_context_groups": 3,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    },
+    {
+      "id": "R34B-2025-09",
+      "year": "2025",
+      "edge_seconds": [
+        80.28,
+        81.044
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          70.22,
+          80.28
+        ],
+        [
+          81.044,
+          83.699
+        ]
+      ],
+      "original_sentence_texts": [
+        "問題1ではまず質問を聞いてください それから話を聞いて問題用紙の1から4の中から",
+        "最も良いものを一つ選んでください"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.7639999999999958,
+          "left_end_seconds": 80.28,
+          "left_segment_position": 12,
+          "left_text": "問題1ではまず質問を聞いてください それから話を聞いて問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 13,
+          "right_start_seconds": 81.044,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 38
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.7639999999999958,
+          "left_end_seconds": 80.28,
+          "left_segment_position": 12,
+          "left_text": "それから話を聞いて問題用紙の1から4の中から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 12,
+          "right_start_seconds": 81.044,
+          "right_text": "最も良いものを一つ選んでください",
+          "score": 4,
+          "word_index": 38
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED",
+      "speaker_prediction": {
+        "id": "R34B-2025-09",
+        "relation": "uncertain",
+        "status": "abstained",
+        "observations": [
+          {
+            "id": "R34B-2025-09",
+            "context_margin": 24.0,
+            "relation": "uncertain",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.7121936678886414
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.6603588461875916
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              }
+            },
+            "eligible_context_groups": 1,
+            "reason": "insufficient_context_anchors"
+          },
+          {
+            "id": "R34B-2025-09",
+            "context_margin": 32.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.7415202260017395
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.21078133583068848
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.530738890171051
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.6431934237480164
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.22713840007781982
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.41605502367019653
+              }
+            },
+            "eligible_context_groups": 2,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    },
+    {
+      "id": "R34B-2025-10",
+      "year": "2025",
+      "edge_seconds": [
+        443.48,
+        444.081
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          435.281,
+          443.48
+        ],
+        [
+          444.081,
+          453.12
+        ]
+      ],
+      "original_sentence_texts": [
+        "参加者へのアンケートの実施並びに回収もありがとうございました これからテントの片付けを行います安全の観点から",
+        "作業の前に作業用手袋をするのを忘れないでください 受付の机と椅子については畳んだテントと一緒にトラックに積み込んでください"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6009999999999991,
+          "left_end_seconds": 443.48,
+          "left_segment_position": 73,
+          "left_text": "参加者へのアンケートの実施並びに回収もありがとうございました これからテントの片付けを行います安全の観点から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 74,
+          "right_start_seconds": 444.081,
+          "right_text": "作業の前に作業用手袋をするのを忘れないでください 受付の机と椅子については畳んだテントと一緒にトラックに積み込んでください",
+          "score": 4,
+          "word_index": 52
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6009999999999991,
+          "left_end_seconds": 443.48,
+          "left_segment_position": 66,
+          "left_text": "安全の観点から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 66,
+          "right_start_seconds": 444.081,
+          "right_text": "作業の前に作業用手袋をするのを忘れないでください受付の机と椅子については畳んだテントと一緒にトラックに積み込んでください",
+          "score": 4,
+          "word_index": 90
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6009999999999991,
+          "left_end_seconds": 443.48,
+          "left_segment_position": 66,
+          "left_text": "安全の観点から",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 66,
+          "right_start_seconds": 444.081,
+          "right_text": "作業の前に作業用手袋をするのを忘れないでください",
+          "score": 4,
+          "word_index": 6
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED",
+      "speaker_prediction": {
+        "id": "R34B-2025-10",
+        "relation": "same",
+        "status": "stable_diagnostic_candidate",
+        "observations": [
+          {
+            "id": "R34B-2025-10",
+            "context_margin": 24.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.7754001617431641
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.2527320981025696
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.24385614693164825
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.5226680636405945
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.8315883278846741
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.17337565124034882
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.17141836881637573
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.6582126766443253
+              }
+            },
+            "eligible_context_groups": 3,
+            "reason": "uncalibrated_context_ranking"
+          },
+          {
+            "id": "R34B-2025-10",
+            "context_margin": 32.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.7731686234474182
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.3031540811061859
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.24972131848335266
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.4700145423412323
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.8309980034828186
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.25314024090766907
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.1718987077474594
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.5778577625751495
+              }
+            },
+            "eligible_context_groups": 3,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    },
+    {
+      "id": "R34B-2025-11",
+      "year": "2025",
+      "edge_seconds": [
+        1129.759,
+        1130.282
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1127.263,
+          1129.759
+        ],
+        [
+          1130.282,
+          1133.38
+        ]
+      ],
+      "original_sentence_texts": [
+        "多い方がいいかなと思ってそうしたんですが",
+        "健康のためには少し減らしてみましょうか"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5229999999999109,
+          "left_end_seconds": 1129.759,
+          "left_segment_position": 189,
+          "left_text": "多い方がいいかなと思ってそうしたんですが",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 190,
+          "right_start_seconds": 1130.282,
+          "right_text": "健康のためには少し減らしてみましょうか",
+          "score": 4,
+          "word_index": 19
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "DIFFERENT_SPEAKER_ERRONEOUS_MERGE",
+      "speaker_prediction": {
+        "id": "R34B-2025-11",
+        "relation": "different",
+        "status": "stable_diagnostic_candidate",
+        "observations": [
+          {
+            "id": "R34B-2025-11",
+            "context_margin": 24.0,
+            "relation": "different",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.7141350507736206
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.19840998947620392
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.5157250612974167
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.8336355090141296
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.06865404546260834
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.7649814635515213
+              }
+            },
+            "eligible_context_groups": 2,
+            "reason": "uncalibrated_context_ranking"
+          },
+          {
+            "id": "R34B-2025-11",
+            "context_margin": 32.0,
+            "relation": "different",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.7202303409576416
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.22174179553985596
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.49848854541778564
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.8219215869903564
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.06442069262266159
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.7575008943676949
+              }
+            },
+            "eligible_context_groups": 2,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "VETO_MERGE_REVIEW_REQUIRED"
+    },
+    {
+      "id": "R34B-2025-12",
+      "year": "2025",
+      "edge_seconds": [
+        1139.72,
+        1140.287
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1136.022,
+          1139.72
+        ],
+        [
+          1140.287,
+          1141.08
+        ]
+      ],
+      "original_sentence_texts": [
+        "現在販売中のよりサラダの量は増やしてみましたが",
+        "それはどうですか"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5670000000000073,
+          "left_end_seconds": 1139.72,
+          "left_segment_position": 192,
+          "left_text": "現在販売中のよりサラダの量は増やしてみましたが",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 193,
+          "right_start_seconds": 1140.287,
+          "right_text": "それはどうですか",
+          "score": 4,
+          "word_index": 22
+        }
+      ],
+      "eligibility": "EXISTING_DURATION_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED",
+      "proposed_action": "KEEP_EXISTING_MERGE_NO_EVIDENCE"
+    },
+    {
+      "id": "R34B-2025-13",
+      "year": "2025",
+      "edge_seconds": [
+        1227.659,
+        1228.184
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1224.423,
+          1227.659
+        ],
+        [
+          1228.184,
+          1229.94
+        ]
+      ],
+      "original_sentence_texts": [
+        "ハテナマーククエスチョンマークみたいだったことに",
+        "すっかり心を奪われました"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5249999999998636,
+          "left_end_seconds": 1227.659,
+          "left_segment_position": 199,
+          "left_text": "猫の飼い主を探すイベントで真っ先に目についたのがこの子でした他の子は元気に飛び回って自分をアピールしていましたがこの子はずっと寝ているかあくびをしているかマイペースな猫だなと思いました尻尾の形が先が曲がっていてハテナマーククエスチョンマークみたいだったことに",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 202,
+          "right_start_seconds": 1228.184,
+          "right_text": "すっかり心を奪われました",
+          "score": 4,
+          "word_index": 128
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.5249999999998636,
+          "left_end_seconds": 1227.659,
+          "left_segment_position": 176,
+          "left_text": "尻尾の形が先が曲がっていてハテナマーククエスチョンマークみたいだったことに",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 176,
+          "right_start_seconds": 1228.184,
+          "right_text": "すっかり心を奪われました",
+          "score": 4,
+          "word_index": 128
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED",
+      "speaker_prediction": {
+        "id": "R34B-2025-13",
+        "relation": "uncertain",
+        "status": "abstained",
+        "observations": [
+          {
+            "id": "R34B-2025-13",
+            "context_margin": 24.0,
+            "relation": "uncertain",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.879885733127594
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.630692183971405
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              }
+            },
+            "eligible_context_groups": 1,
+            "reason": "insufficient_context_anchors"
+          },
+          {
+            "id": "R34B-2025-13",
+            "context_margin": 32.0,
+            "relation": "uncertain",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.8808597326278687
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.630882203578949
+                  ]
+                ],
+                "best": null,
+                "margin": null
+              }
+            },
+            "eligible_context_groups": 1,
+            "reason": "insufficient_context_anchors"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    },
+    {
+      "id": "R34B-2025-14",
+      "year": "2025",
+      "edge_seconds": [
+        1543.86,
+        1543.94
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1531.22,
+          1543.86
+        ],
+        [
+          1543.94,
+          1554.54
+        ]
+      ],
+      "original_sentence_texts": [
+        "家具は良し月とともに木の模様が美しくなり色が変化していく面白さがあります 木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と",
+        "言えます何年も経ってその傷に愛着が湧くこともあるんです 10年後20年後思い描きながら家具を選ぶのも楽しいのではないでしょうか"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.08000000000015461,
+          "left_end_seconds": 1543.86,
+          "left_segment_position": 244,
+          "left_text": "家具は良し月とともに木の模様が美しくなり色が変化していく面白さがあります 木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 245,
+          "right_start_seconds": 1543.94,
+          "right_text": "言えます何年も経ってその傷に愛着が湧くこともあるんです",
+          "score": 5,
+          "word_index": 72
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.08000000000015461,
+          "left_end_seconds": 1543.86,
+          "left_segment_position": 212,
+          "left_text": "木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 212,
+          "right_start_seconds": 1543.94,
+          "right_text": "言えます何年も経ってその傷に愛着が湧くこともあるんです",
+          "score": 5,
+          "word_index": 101
+        },
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.08000000000015461,
+          "left_end_seconds": 1543.86,
+          "left_segment_position": 212,
+          "left_text": "木の家具は使っている間に傷がつくこともありますが傷はそこで暮らす人の歴史と",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 212,
+          "right_start_seconds": 1543.94,
+          "right_text": "言えます",
+          "score": 5,
+          "word_index": 36
+        }
+      ],
+      "eligibility": "GAP_BELOW_EXISTING_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED",
+      "proposed_action": "KEEP_EXISTING_MERGE_NO_EVIDENCE"
+    },
+    {
+      "id": "R34B-2025-15",
+      "year": "2025",
+      "edge_seconds": [
+        1609.74,
+        1609.8
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          1607.704,
+          1609.74
+        ],
+        [
+          1609.8,
+          1614.42
+        ]
+      ],
+      "original_sentence_texts": [
+        "西山町に古くからあるお菓子屋さんに",
+        "お邪魔しています小さな店内には キャンディーやグミなど昔懐かしい"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            },
+            {
+              "name": "tight_timing",
+              "score": 1
+            }
+          ],
+          "gap_seconds": 0.05999999999994543,
+          "left_end_seconds": 1609.74,
+          "left_segment_position": 254,
+          "left_text": "西山町に古くからあるお菓子屋さんに",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 255,
+          "right_start_seconds": 1609.8,
+          "right_text": "お邪魔しています",
+          "score": 5,
+          "word_index": 16
+        }
+      ],
+      "eligibility": "GAP_BELOW_EXISTING_ELIGIBILITY",
+      "prior_human_label": "UNREVIEWED",
+      "proposed_action": "KEEP_EXISTING_MERGE_NO_EVIDENCE"
+    },
+    {
+      "id": "R34B-2025-16",
+      "year": "2025",
+      "edge_seconds": [
+        2437.239,
+        2437.903
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          2434.343,
+          2437.239
+        ],
+        [
+          2437.903,
+          2441.36
+        ]
+      ],
+      "original_sentence_texts": [
+        "あとこれはまた別の案なんですが",
+        "少人数なら活動内容を思い切って変えて"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.6639999999997599,
+          "left_end_seconds": 2437.239,
+          "left_segment_position": 346,
+          "left_text": "あとこれはまた別の案なんですが",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 347,
+          "right_start_seconds": 2437.903,
+          "right_text": "少人数なら活動内容を思い切って変えて試合みたいなこともできるんじゃないですか",
+          "score": 4,
+          "word_index": 14
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED",
+      "speaker_prediction": {
+        "id": "R34B-2025-16",
+        "relation": "same",
+        "status": "stable_diagnostic_candidate",
+        "observations": [
+          {
+            "id": "R34B-2025-16",
+            "context_margin": 24.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.832395076751709
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.23833858966827393
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.1736431121826172
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.5940564870834351
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.8641318082809448
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.16673855483531952
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.15178155899047852
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.6973932534456253
+              }
+            },
+            "eligible_context_groups": 3,
+            "reason": "uncalibrated_context_ranking"
+          },
+          {
+            "id": "R34B-2025-16",
+            "context_margin": 32.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.8499637246131897
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.2514510750770569
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.18770593404769897
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.5985126495361328
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_00",
+                    0.8693216443061829
+                  ],
+                  [
+                    "SPEAKER_01",
+                    0.1889161765575409
+                  ],
+                  [
+                    "SPEAKER_02",
+                    0.16348932683467865
+                  ]
+                ],
+                "best": "SPEAKER_00",
+                "margin": 0.680405467748642
+              }
+            },
+            "eligible_context_groups": 3,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    },
+    {
+      "id": "R34B-2025-17",
+      "year": "2025",
+      "edge_seconds": [
+        2590.16,
+        2590.982
+      ],
+      "source_path": "input/source/2025年07月N2听力.mp3",
+      "source_sha256": "4dcf9bee9a78b400e02c74b45d22bbacd5cd2401057d989bcc88eeaa220f80de",
+      "original_sentence_ranges": [
+        [
+          2585.86,
+          2590.16
+        ],
+        [
+          2590.982,
+          2593.7
+        ]
+      ],
+      "original_sentence_texts": [
+        "最後は東山車で20分ほど上がったところから",
+        "海に沈む夕日を眺めることができます"
+      ],
+      "decisions": [
+        {
+          "evidence": [
+            {
+              "name": "contextual_argument_or_question_dependency",
+              "score": 4
+            }
+          ],
+          "gap_seconds": 0.8220000000001164,
+          "left_end_seconds": 2590.16,
+          "left_segment_position": 413,
+          "left_text": "最後は東山車で20分ほど上がったところから",
+          "reason": "cross_asr_syntactic_continuation",
+          "right_segment_position": 414,
+          "right_start_seconds": 2590.982,
+          "right_text": "海に沈む夕日を眺めることができます",
+          "score": 4,
+          "word_index": 20
+        }
+      ],
+      "eligibility": "ELIGIBLE",
+      "prior_human_label": "UNREVIEWED",
+      "speaker_prediction": {
+        "id": "R34B-2025-17",
+        "relation": "same",
+        "status": "stable_diagnostic_candidate",
+        "observations": [
+          {
+            "id": "R34B-2025-17",
+            "context_margin": 24.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.8597322106361389
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.5701297521591187
+                  ],
+                  [
+                    "SPEAKER_03",
+                    0.20489737391471863
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.28960245847702026
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.8990491032600403
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.5193374156951904
+                  ],
+                  [
+                    "SPEAKER_03",
+                    0.15661141276359558
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.37971168756484985
+              }
+            },
+            "eligible_context_groups": 3,
+            "reason": "uncalibrated_context_ranking"
+          },
+          {
+            "id": "R34B-2025-17",
+            "context_margin": 32.0,
+            "relation": "same",
+            "sides": {
+              "left": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.8556689023971558
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.5649502277374268
+                  ],
+                  [
+                    "SPEAKER_03",
+                    0.22677777707576752
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.290718674659729
+              },
+              "right": {
+                "ranking": [
+                  [
+                    "SPEAKER_01",
+                    0.9087358713150024
+                  ],
+                  [
+                    "SPEAKER_00",
+                    0.5072938203811646
+                  ],
+                  [
+                    "SPEAKER_03",
+                    0.17218713462352753
+                  ]
+                ],
+                "best": "SPEAKER_01",
+                "margin": 0.4014420509338379
+              }
+            },
+            "eligible_context_groups": 3,
+            "reason": "uncalibrated_context_ranking"
+          }
+        ]
+      },
+      "proposed_action": "KEEP_EXISTING_MERGE"
+    }
+  ],
+  "automatic_action": "ABSTAIN",
+  "status": "MEASURED_REVIEW_REQUIRED",
+  "action_counts": {
+    "KEEP_EXISTING_MERGE_NO_EVIDENCE": 6,
+    "KEEP_EXISTING_MERGE": 10,
+    "VETO_MERGE_REVIEW_REQUIRED": 1
+  },
+  "known_wrong_merge_veto_count": 1,
+  "worker_predictions_sha256": "fba5e17f7ecd01d156f9287a1f06ac5f78463b7db8571beb305a45bbcf89ab4a",
+  "elapsed_seconds": 579.705,
+  "model_files_sha256": {
+    "pyannote/speaker-diarization-3.1/config.yaml": "04ad9cd59a93c3a7c754200ecc9e1c4ba87bf1657ef8a4debf7555e711daeeda",
+    "pyannote/segmentation-3.0/pytorch_model.bin": "da85c29829d4002daedd676e012936488234d9255e65e86dfab9bec6b1729298",
+    "pyannote/wespeaker-voxceleb-resnet34-LM/pytorch_model.bin": "366edf44f4c80889a3eb7a9d7bdf02c4aede3127f7dd15e274dcdb826b143c56",
+    "ecapa/hyperparams.yaml": "6f78854fa04ba59e761437b76a2575d3aba5e5016de3e9b69f0c9a5077fb1a41",
+    "ecapa/embedding_model.ckpt": "0575cb64845e6b9a10db9bcb74d5ac32b326b8dc90352671d345e2ee3d0126a2",
+    "ecapa/mean_var_norm_emb.ckpt": "cd70225b05b37be64fc5a95e24395d804231d43f74b2e1e5a513db7b69b34c33",
+    "ecapa/classifier.ckpt": "fd9e3634fe68bd0a427c95e354c0c677374f62b3f434e45b78599950d860d535",
+    "ecapa/label_encoder.txt": "e13c3a167bb4112685670ee896d20e2b565af16b3a4ceeaa8689fa4d22adb8b9"
+  }
+}

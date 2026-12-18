@@ -1,0 +1,304 @@
+{
+ "round": 7,
+ "purpose": "acoustic review of two human-confirmed retained digits",
+ "samples_in_scope": [
+  "sample_031",
+  "sample_038"
+ ],
+ "explicitly_excluded": [
+  "sample_028 (retained but not re-studied)",
+  "all duplicate-labelled samples"
+ ],
+ "source_audio": {
+  "path": "input/source/2012年12月N2听力.mp3",
+  "sha256": "74c9e9024c7eb156798bf8bc00f5b74101c2fce4b54324ab1563b3b26ec3d51a",
+  "bytes": 8723262,
+  "decode_sample_rate": 16000,
+  "decode_channels": 1,
+  "decode_subtype": "float32 (then PCM_16 on write)",
+  "decode_command": "ffmpeg -i <src> -f f32le -ac 1 -ar 16000 pipe:1",
+  "decoded_samples": 46523136,
+  "decoded_duration_seconds": 2907.696
+ },
+ "decode_policy": {
+  "single_continuous_decode": true,
+  "note": "one ffmpeg decode feeds both the WAV cuts and the RMS, so cut and analysis cannot diverge"
+ },
+ "wav_policy": {
+  "sample_rate": 16000,
+  "channels": 1,
+  "subtype": "PCM_16",
+  "no_denoise": true,
+  "no_silence_trim": true,
+  "no_normalisation": true,
+  "no_speed_change": true
+ },
+ "rms_parameters": {
+  "window_ms": 20,
+  "step_ms": 10,
+  "window_samples": 320,
+  "step_samples": 160,
+  "status": "experimental parameter, not a production threshold",
+  "interpretation_limit": "RMS is acoustic energy only. It cannot establish that a stretch is the target digit, nor that the 01 window is correct or incorrect."
+ },
+ "samples": [
+  {
+   "sample_id": "sample_031",
+   "recording": "2012年12月N2听力",
+   "digit": "1",
+   "position_01": 333,
+   "verdict": "keep",
+   "artifact_01": "output/jlpt-n2/.work/20261113_105032_585579/2012年12月N2听力/01_whisper.json",
+   "window_01": {
+    "start": 2217.66,
+    "end": 2218.06,
+    "duration": 0.40000000000009095
+   },
+   "wavs": {
+    "context": {
+     "path": "experiments/round7-retained-digit-acoustic-review/sample_031/context.wav",
+     "sha256": "9d7165d1721c8d37b5cb35060df3ed60d503364550c1ff6affe76298cb2fb017",
+     "bytes": 140844,
+     "samples": 70400,
+     "duration_seconds": 4.4,
+     "source_sample_start": 35450560,
+     "source_sample_end": 35520960,
+     "source_time_start": 2215.66,
+     "source_time_end": 2220.06,
+     "requested_start": 2215.66,
+     "requested_end": 2220.06
+    },
+    "original": {
+     "path": "experiments/round7-retained-digit-acoustic-review/sample_031/original.wav",
+     "sha256": "0200356ae30ef04cb7c3d1cda4cca083266acda0dbf1504167a660e5ee945957",
+     "bytes": 12844,
+     "samples": 6400,
+     "duration_seconds": 0.4,
+     "source_sample_start": 35482560,
+     "source_sample_end": 35488960,
+     "source_time_start": 2217.66,
+     "source_time_end": 2218.06,
+     "requested_start": 2217.66,
+     "requested_end": 2218.06
+    },
+    "before": {
+     "path": "experiments/round7-retained-digit-acoustic-review/sample_031/before.wav",
+     "sha256": "643f8a8dc8bd9c19225afffad2becfec5426180b3749cb208abdf1a6c8354efc",
+     "bytes": 32044,
+     "samples": 16000,
+     "duration_seconds": 1.0,
+     "source_sample_start": 35466560,
+     "source_sample_end": 35482560,
+     "source_time_start": 2216.66,
+     "source_time_end": 2217.66,
+     "requested_start": 2216.66,
+     "requested_end": 2217.66
+    },
+    "after": {
+     "path": "experiments/round7-retained-digit-acoustic-review/sample_031/after.wav",
+     "sha256": "95145e14934879950609c2f153bd469cde04f92082ac87047d8fba8cc54bd4ab",
+     "bytes": 32044,
+     "samples": 16000,
+     "duration_seconds": 1.0,
+     "source_sample_start": 35488960,
+     "source_sample_end": 35504960,
+     "source_time_start": 2218.06,
+     "source_time_end": 2219.06,
+     "requested_start": 2218.06,
+     "requested_end": 2219.06
+    }
+   },
+   "rms_frames": 239,
+   "rms_region_counts": {
+    "before": 99,
+    "original": 39,
+    "after": 99,
+    "straddles_boundary": 2
+   },
+   "energy_note": "inside/outside aggregates classify by frame overlap, not by the region label, so straddling frames are counted in both where they apply; the region label is a disjoint partition for reading the CSV.",
+   "energy_inside_01_window": {
+    "frames": 39,
+    "mean_rms": 0.05628300116169779,
+    "max_rms": 0.339821427659174,
+    "min_rms": 0.0,
+    "max_dbfs": -9.37498479770097
+   },
+   "energy_outside_01_window": {
+    "frames": 198,
+    "mean_rms": 0.012936844667927546,
+    "max_rms": 0.3983885149565772,
+    "min_rms": 0.0,
+    "max_dbfs": -7.993863804709729
+   },
+   "energy_before_only": {
+    "frames": 99,
+    "mean_rms": 0.0,
+    "max_rms": 0.0,
+    "min_rms": 0.0,
+    "max_dbfs": -Infinity
+   },
+   "energy_after_only": {
+    "frames": 99,
+    "mean_rms": 0.025873689335855092,
+    "max_rms": 0.3983885149565772,
+    "min_rms": 0.0,
+    "max_dbfs": -7.993863804709729
+   },
+   "rms_peak_in_analysis_span": {
+    "s": 2218.09,
+    "e": 2218.11,
+    "rms": 0.398388515,
+    "db": -7.9939,
+    "region": "after",
+    "offset_from_01_start": 0.43
+   },
+   "rms_peak_outside_01_window": {
+    "s": 2218.09,
+    "e": 2218.11,
+    "rms": 0.398388515,
+    "db": -7.9939,
+    "region": "after",
+    "offset_from_01_end": 0.03
+   },
+   "rms_last_frame_fully_inside_01": {
+    "s": 2218.04,
+    "e": 2218.06,
+    "rms": 0.027842631,
+    "db": -31.1058
+   },
+   "rms_zero_energy_frames_inside_01": 7,
+   "rms_zero_energy_first": 2217.66,
+   "rms_zero_energy_last": 2217.72,
+   "rms_first_nonzero_inside_01": 2217.73
+  },
+  {
+   "sample_id": "sample_038",
+   "recording": "2012年12月N2听力",
+   "digit": "3",
+   "position_01": 361,
+   "verdict": "keep",
+   "artifact_01": "output/jlpt-n2/.work/20261113_105032_585579/2012年12月N2听力/01_whisper.json",
+   "window_01": {
+    "start": 2330.95,
+    "end": 2331.21,
+    "duration": 0.2600000000002183
+   },
+   "wavs": {
+    "context": {
+     "path": "experiments/round7-retained-digit-acoustic-review/sample_038/context.wav",
+     "sha256": "a48103ad2b7b559e5a0bd6ef2ef4eb94a4e46b4854b8348da2c5313399a0c434",
+     "bytes": 136364,
+     "samples": 68160,
+     "duration_seconds": 4.26,
+     "source_sample_start": 37263200,
+     "source_sample_end": 37331360,
+     "source_time_start": 2328.95,
+     "source_time_end": 2333.21,
+     "requested_start": 2328.95,
+     "requested_end": 2333.21
+    },
+    "original": {
+     "path": "experiments/round7-retained-digit-acoustic-review/sample_038/original.wav",
+     "sha256": "fb769dbfa1ef7f6ce478d2658c3d4cc951e2a7f1e789ac0ce21f21a944c1f0ed",
+     "bytes": 8364,
+     "samples": 4160,
+     "duration_seconds": 0.26,
+     "source_sample_start": 37295200,
+     "source_sample_end": 37299360,
+     "source_time_start": 2330.95,
+     "source_time_end": 2331.21,
+     "requested_start": 2330.95,
+     "requested_end": 2331.21
+    },
+    "before": {
+     "path": "experiments/round7-retained-digit-acoustic-review/sample_038/before.wav",
+     "sha256": "cb68f70a4559eee6df3796c9d2838475f83d503400f2533cfea8b8b704df37af",
+     "bytes": 32044,
+     "samples": 16000,
+     "duration_seconds": 1.0,
+     "source_sample_start": 37279200,
+     "source_sample_end": 37295200,
+     "source_time_start": 2329.95,
+     "source_time_end": 2330.95,
+     "requested_start": 2329.95,
+     "requested_end": 2330.95
+    },
+    "after": {
+     "path": "experiments/round7-retained-digit-acoustic-review/sample_038/after.wav",
+     "sha256": "36a4971c87982e79297945977fd28ac7afc518b18c5ba81fd53db6c8c893b993",
+     "bytes": 32044,
+     "samples": 16000,
+     "duration_seconds": 1.0,
+     "source_sample_start": 37299360,
+     "source_sample_end": 37315360,
+     "source_time_start": 2331.21,
+     "source_time_end": 2332.21,
+     "requested_start": 2331.21,
+     "requested_end": 2332.21
+    }
+   },
+   "rms_frames": 225,
+   "rms_region_counts": {
+    "before": 99,
+    "original": 25,
+    "after": 99,
+    "straddles_boundary": 2
+   },
+   "energy_note": "inside/outside aggregates classify by frame overlap, not by the region label, so straddling frames are counted in both where they apply; the region label is a disjoint partition for reading the CSV.",
+   "energy_inside_01_window": {
+    "frames": 25,
+    "mean_rms": 0.18340763727274115,
+    "max_rms": 0.36892359295910104,
+    "min_rms": 0.0027675508734049488,
+    "max_dbfs": -8.661271408106215
+   },
+   "energy_outside_01_window": {
+    "frames": 198,
+    "mean_rms": 0.0006894399593272103,
+    "max_rms": 0.06132294302998399,
+    "min_rms": 0.0,
+    "max_dbfs": -24.247540210400494
+   },
+   "energy_before_only": {
+    "frames": 99,
+    "mean_rms": 5.494039949816015e-05,
+    "max_rms": 0.002284901657037988,
+    "min_rms": 0.0,
+    "max_dbfs": -52.82264974754866
+   },
+   "energy_after_only": {
+    "frames": 99,
+    "mean_rms": 0.0013239395191562604,
+    "max_rms": 0.06132294302998399,
+    "min_rms": 0.0,
+    "max_dbfs": -24.247540210400494
+   },
+   "rms_peak_in_analysis_span": {
+    "s": 2331.05,
+    "e": 2331.07,
+    "rms": 0.368923593,
+    "db": -8.6613,
+    "region": "original",
+    "offset_from_01_start": 0.1
+   },
+   "rms_peak_outside_01_window": {
+    "s": 2331.21,
+    "e": 2331.23,
+    "rms": 0.061322943,
+    "db": -24.2475,
+    "region": "after",
+    "offset_from_01_end": 0.0
+   },
+   "rms_last_frame_fully_inside_01": {
+    "s": 2331.19,
+    "e": 2331.21,
+    "rms": 0.138444611,
+    "db": -17.1745
+   },
+   "rms_zero_energy_frames_inside_01": 0,
+   "rms_zero_energy_first": null,
+   "rms_zero_energy_last": null,
+   "rms_first_nonzero_inside_01": 2330.95
+  }
+ ]
+}

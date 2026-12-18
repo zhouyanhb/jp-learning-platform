@@ -1,0 +1,1802 @@
+{
+  "scope": "round28d_ctc_alias_diagnostics_development_only",
+  "status": "OK",
+  "joint_sha256": "c1aaa376f151db033a2f0b8b85cea0f136d624ca98ca67f3a60ba745535ec0da",
+  "pilot_report_sha256": "2bd7768a7b8691b68a131441bd72b324eba4a47cff32f87c7ab2b5c32dfcd46c",
+  "manual_review_sha256": "c09a31503306e348192e4ffa9927578ab6eeb27616e0332b07466641c12781d2",
+  "pool_sha256": "182e645b5b1a89e188ff9486e763c7cc6ba6ceee42ee0bd63f7d1c4b4574183d",
+  "model": {
+    "model_name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+    "model_type": "wav2vec2",
+    "model_state_sha256": "af70337d6f0110b9089249e6b81add437d7eee8ed239ef37337683dc179201b4",
+    "config_sha256": "a9baa4bfc88e6b3b570b824098402ffec8f80f883cfb90e4defd079edd31fbff",
+    "dictionary_sha256": "0350bd644be059159e5df4c3f13f15a2c1e877e6ceb189f883a3513c0d8d41b3",
+    "torch_version": "2.8.0",
+    "whisperx_version": "3.7.9",
+    "transformers_version": "4.57.6",
+    "device": "cpu",
+    "blank_id": 0,
+    "vocab_size": 2341,
+    "conv_width": 400,
+    "conv_hop": 320,
+    "input": "raw mono float32 16kHz; no external normalization or padding"
+  },
+  "unique_full_decodes": 4,
+  "lexical_alternatives": {
+    "ほんと": [
+      "ほんと",
+      "ほんとう",
+      "本当"
+    ],
+    "一": [
+      "一",
+      "いち"
+    ],
+    "二": [
+      "二",
+      "に"
+    ],
+    "三": [
+      "三",
+      "さん"
+    ],
+    "三番": [
+      "三番",
+      "さんばん"
+    ]
+  },
+  "samples": [
+    {
+      "sample_id": 3,
+      "stable_id": "2021年12月N2听力_nov13_bc43dc41_64_65",
+      "target": "写真載せて買いたい人と直接やり取りするやつ",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 6681296,
+          "end_sample_exclusive": 6727040,
+          "wav_sha256": "d35bbb6a48f1430377b7a7cb6b3a1a2c9da69bf7c735558b1760eeb39f5c9109",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "写真載せて買いたい人と直接やり取りするやつ"
+            ],
+            "variants": [
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51
+                ],
+                "logp": -86.65071105957031
+              },
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ|",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51,
+                  4
+                ],
+                "logp": -96.12796020507812
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -86.65063448820955,
+            "alias_minus_blank": 134.11209134186856,
+            "alias_logp_per_frame": -0.6102157358324616,
+            "alias_minus_greedy": -85.0223220196808,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "730a8e6a3bca752d5980892e4a5aaef26fdc1a7feabafba76b23c59e11e28a1d"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 6675696,
+          "end_sample_exclusive": 6735840,
+          "wav_sha256": "ba163bfeed9e60970ef16da099eefce6f19b031529a26af6e4b413d7266cbb0d",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "写真載せて買いたい人と直接やり取りするやつ"
+            ],
+            "variants": [
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51
+                ],
+                "logp": -54.19375228881836
+              },
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ|",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51,
+                  4
+                ],
+                "logp": -40.039794921875
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -40.03979420899856,
+            "alias_minus_blank": 204.70571970701707,
+            "alias_logp_per_frame": -0.2141165465721848,
+            "alias_minus_greedy": -37.96623635529983,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "a9b7e9c528fed505576edb4cc98d79f8e21097ebf8d65d9e44486a0c299be542"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 6679376,
+          "end_sample_exclusive": 6732160,
+          "wav_sha256": "55415b4a266f9aa5e25e8dcb9ac61c3e001fcf79abea2929f8ab23d5cf47cde7",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "写真載せて買いたい人と直接やり取りするやつ"
+            ],
+            "variants": [
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51
+                ],
+                "logp": -55.38630676269531
+              },
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ|",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51,
+                  4
+                ],
+                "logp": -42.53828811645508
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -42.53828548512199,
+            "alias_minus_blank": 196.51832462229987,
+            "alias_logp_per_frame": -0.2593797895434268,
+            "alias_minus_greedy": -40.84481739124992,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "7415603076dc5a7be158fed1444e37d9e01112ff204dec32116b92c1c00fd3f8"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 6681296,
+          "end_sample_exclusive": 6730240,
+          "wav_sha256": "66f706ec9de97c5f39cfeac93561773213f5eb2a95500a503f15317c1d68e457",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "写真載せて買いたい人と直接やり取りするやつ"
+            ],
+            "variants": [
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51
+                ],
+                "logp": -59.1915397644043
+              },
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ|",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51,
+                  4
+                ],
+                "logp": -46.557682037353516
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -46.55767877760125,
+            "alias_minus_blank": 180.46749822435189,
+            "alias_logp_per_frame": -0.3063005182736924,
+            "alias_minus_greedy": -44.82807942094994,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "d562b0d970ef9aaaf57c5c062ce5a39621510d6c36736a1c6da5f4f66b46b12f"
+          }
+        },
+        {
+          "review_id": "probe_05",
+          "start_sample": 6684496,
+          "end_sample_exclusive": 6730240,
+          "wav_sha256": "fd001bcec4732321205a8d69890c653cfa84e1d5e67125923b66d7569b99ae47",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "写真載せて買いたい人と直接やり取りするやつ"
+            ],
+            "variants": [
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51
+                ],
+                "logp": -93.098388671875
+              },
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ|",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51,
+                  4
+                ],
+                "logp": -80.8823471069336
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -80.88234215654282,
+            "alias_minus_blank": 117.05379981123062,
+            "alias_logp_per_frame": -0.5695939588488931,
+            "alias_minus_greedy": -78.15512591279892,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "65fb7bcc2dac7978442bfedc53071e9d3055aba7afdd91af1e6d81803690a6f7"
+          }
+        },
+        {
+          "review_id": "probe_06",
+          "start_sample": 6675696,
+          "end_sample_exclusive": 6748016,
+          "wav_sha256": "c3546cccc2e5c050618ca94bb5eae864ba41f7c457324ee9fd7d1950f16e244b",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "写真載せて買いたい人と直接やり取りするやつ"
+            ],
+            "variants": [
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51
+                ],
+                "logp": -54.30137252807617
+              },
+              {
+                "surface": "写真載せて買いたい人と直接やり取りするやつ|",
+                "ids": [
+                  337,
+                  1499,
+                  2025,
+                  43,
+                  53,
+                  1967,
+                  23,
+                  47,
+                  23,
+                  218,
+                  55,
+                  1492,
+                  983,
+                  82,
+                  88,
+                  440,
+                  88,
+                  41,
+                  89,
+                  82,
+                  51,
+                  4
+                ],
+                "logp": -42.90946960449219
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -42.909458318052344,
+            "alias_minus_blank": 209.1780050608539,
+            "alias_logp_per_frame": -0.1907087036357882,
+            "alias_minus_greedy": -40.211951175031714,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "c8fd7e81128cda3e16c60f70c97df0b8f1f84b97b5c1a3154948ea109a0831ef"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_05": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_06": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 13,
+      "stable_id": "2024年07月N2听力_nov13_c779a0aa_411_412",
+      "target": "自分たちで焼いて食べられるって方",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 45037344,
+          "end_sample_exclusive": 45066064,
+          "wav_sha256": "dff5fbe144c01eadbe479f5558d9255a858a23a20a6e5396bd830520fe730294",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "自分たちで焼いて食べられるって方"
+            ],
+            "variants": [
+              {
+                "surface": "自分たちで焼いて食べられるって方",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049
+                ],
+                "logp": -53.7711181640625
+              },
+              {
+                "surface": "自分たちで焼いて食べられるって方|",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049,
+                  4
+                ],
+                "logp": -44.817474365234375
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -44.817345108304245,
+            "alias_minus_blank": 73.69840196200826,
+            "alias_logp_per_frame": -0.503565675374205,
+            "alias_minus_greedy": -41.62682625225566,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "23e087835be4b702e8701e13b1c97f9f3b7f022015930de75b79a9a26c60a191"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 45034144,
+          "end_sample_exclusive": 45066064,
+          "wav_sha256": "4b381348523667a32774d4bb15450b29ce1a0eb623c8bf89628ff12ad3b4a4a7",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "自分たちで焼いて食べられるって方"
+            ],
+            "variants": [
+              {
+                "surface": "自分たちで焼いて食べられるって方",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049
+                ],
+                "logp": -23.014663696289062
+              },
+              {
+                "surface": "自分たちで焼いて食べられるって方|",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049,
+                  4
+                ],
+                "logp": -13.867965698242188
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -13.867859132800037,
+            "alias_minus_blank": 144.00946020313745,
+            "alias_logp_per_frame": -0.14007938517979834,
+            "alias_minus_greedy": -11.477118261370594,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "138bb363b37baa6b3a111f168fd21d2eaaeeaf03d6018b04046b03b1b425cf17"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 45028544,
+          "end_sample_exclusive": 45084528,
+          "wav_sha256": "31bd57094d09becac9d904fb2da4502d76fe0a4dffd294b153901db113b8cc76",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "自分たちで焼いて食べられるって方"
+            ],
+            "variants": [
+              {
+                "surface": "自分たちで焼いて食べられるって方",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049
+                ],
+                "logp": -35.675079345703125
+              },
+              {
+                "surface": "自分たちで焼いて食べられるって方|",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049,
+                  4
+                ],
+                "logp": -30.4492130279541
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -30.443851724582327,
+            "alias_minus_blank": 185.31884358791768,
+            "alias_logp_per_frame": -0.17496466508380648,
+            "alias_minus_greedy": -28.023589864688528,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "c5ddc8d96715830b41819ea93a73467f39aba5df2b658200e50c858cfc68de25"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 45032224,
+          "end_sample_exclusive": 45067984,
+          "wav_sha256": "b4c7d5bac95acfde79da2cdf6a57c17dd44f7e6062e7f7de2a8c957683484843",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "自分たちで焼いて食べられるって方"
+            ],
+            "variants": [
+              {
+                "surface": "自分たちで焼いて食べられるって方",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049
+                ],
+                "logp": -13.988061904907227
+              },
+              {
+                "surface": "自分たちで焼いて食べられるって方|",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049,
+                  4
+                ],
+                "logp": -6.354328632354736
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -6.353844898238765,
+            "alias_minus_blank": 159.28754304121435,
+            "alias_logp_per_frame": -0.057241845930078965,
+            "alias_minus_greedy": -4.540829198852168,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "e66cef5fface7b92618ab2f28657e1bcbc5ef3e720be2e08c0a5da92141d16db"
+          }
+        },
+        {
+          "review_id": "probe_05",
+          "start_sample": 45034144,
+          "end_sample_exclusive": 45062864,
+          "wav_sha256": "76a16095bcd415e4f887f73ddab9f533a80dcc1423e331e1257e3d03ffaf367b",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "自分たちで焼いて食べられるって方"
+            ],
+            "variants": [
+              {
+                "surface": "自分たちで焼いて食べられるって方",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049
+                ],
+                "logp": -61.58600997924805
+              },
+              {
+                "surface": "自分たちで焼いて食べられるって方|",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049,
+                  4
+                ],
+                "logp": -59.56981658935547
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -59.444805168167306,
+            "alias_minus_blank": 84.85013196562176,
+            "alias_logp_per_frame": -0.6679191591928911,
+            "alias_minus_greedy": -57.683408164039804,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "3f55e938dcd7f366434d3c5a85039d83b6964248bba7fb93f7b064982356b592"
+          }
+        },
+        {
+          "review_id": "probe_06",
+          "start_sample": 45028544,
+          "end_sample_exclusive": 45071664,
+          "wav_sha256": "3e0d1981c0c15308b2d3567b8f5bc2ef53e5a65a584e12df8368f27931769983",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "自分たちで焼いて食べられるって方"
+            ],
+            "variants": [
+              {
+                "surface": "自分たちで焼いて食べられるって方",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049
+                ],
+                "logp": -24.63349151611328
+              },
+              {
+                "surface": "自分たちで焼いて食べられるって方|",
+                "ids": [
+                  1761,
+                  353,
+                  47,
+                  49,
+                  54,
+                  1360,
+                  23,
+                  53,
+                  2255,
+                  71,
+                  87,
+                  90,
+                  89,
+                  50,
+                  53,
+                  1049,
+                  4
+                ],
+                "logp": -11.937015533447266
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -11.937012471555208,
+            "alias_minus_blank": 196.79632493078853,
+            "alias_logp_per_frame": -0.08908218262354634,
+            "alias_minus_greedy": -9.236403264401888,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "c75824f5429f656e184e96c34995c5b4846c7ffcc6221110ff2956344d18fd78"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_05": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_06": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 17,
+      "stable_id": "2010年07月N2听力_nov13_a79f4050_114_115",
+      "target": "決めたのは先生に紹介してもらった会社",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 11801952,
+          "end_sample_exclusive": 11833600,
+          "wav_sha256": "56d54a6a6fe6e50dbc33690ebcb515fca0469c9b5f11300c6aa751e00368551d",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "決めたのは先生に紹介してもらった会社"
+            ],
+            "variants": [
+              {
+                "surface": "決めたのは先生に紹介してもらった会社",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532
+                ],
+                "logp": -69.75556945800781
+              },
+              {
+                "surface": "決めたのは先生に紹介してもらった会社|",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532,
+                  4
+                ],
+                "logp": -70.46310424804688
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -69.35487725625917,
+            "alias_minus_blank": 113.22669623006895,
+            "alias_logp_per_frame": -0.7077028291455018,
+            "alias_minus_greedy": -66.99925091157839,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "fb1a96f63dff54d1ce56ddcfc123bcaac6b9a5a970032f2b7ba68ea1653f6f62"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 11796352,
+          "end_sample_exclusive": 11855872,
+          "wav_sha256": "260b3d4d3825139a814666427caef656a57128d7d0a0aee80a5bcfa16452d414",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "決めたのは先生に紹介してもらった会社"
+            ],
+            "variants": [
+              {
+                "surface": "決めたのは先生に紹介してもらった会社",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532
+                ],
+                "logp": -39.15171813964844
+              },
+              {
+                "surface": "決めたのは先生に紹介してもらった会社|",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532,
+                  4
+                ],
+                "logp": -30.627992630004883
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -30.62779395194848,
+            "alias_minus_blank": 237.0003798761765,
+            "alias_logp_per_frame": -0.1655556429835053,
+            "alias_minus_greedy": -28.289247199018792,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "0843cb8dc9ca43e83d2ab75877ba344517699299aec93e5fd8f24ef714094ca9"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 11801952,
+          "end_sample_exclusive": 11836800,
+          "wav_sha256": "443cedc676c211719e1566447058a9706d26981ad080fb84badadd1ce2d20708",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "決めたのは先生に紹介してもらった会社"
+            ],
+            "variants": [
+              {
+                "surface": "決めたのは先生に紹介してもらった会社",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532
+                ],
+                "logp": -51.5800895690918
+              },
+              {
+                "surface": "決めたのは先生に紹介してもらった会社|",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532,
+                  4
+                ],
+                "logp": -43.218238830566406
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -43.218005246269854,
+            "alias_minus_blank": 150.5569581326364,
+            "alias_logp_per_frame": -0.4001667152432394,
+            "alias_minus_greedy": -39.77166754637972,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "419440b4e5405a4f1a3f0f63a656afeb1b0d7ec81a6a2451cd69bd7dc5fe8233"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 11805152,
+          "end_sample_exclusive": 11836800,
+          "wav_sha256": "1194f3b654024e7d1e1d7c6f3f06b7f6da131302437a2c6cbfb81ac2d9b54ef3",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "決めたのは先生に紹介してもらった会社"
+            ],
+            "variants": [
+              {
+                "surface": "決めたのは先生に紹介してもらった会社",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532
+                ],
+                "logp": -86.7745132446289
+              },
+              {
+                "surface": "決めたのは先生に紹介してもらった会社|",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532,
+                  4
+                ],
+                "logp": -78.3186264038086
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -78.31841378149757,
+            "alias_minus_blank": 117.63062186303368,
+            "alias_logp_per_frame": -0.7991674875663017,
+            "alias_minus_greedy": -75.37902169165382,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "83b882517f1b1a2764bb84589671f2fff4116a416f1b7b29f0ee1e370ca8c6c8"
+          }
+        },
+        {
+          "review_id": "probe_05",
+          "start_sample": 11796352,
+          "end_sample_exclusive": 11842400,
+          "wav_sha256": "1e502df8cfbb1eb59ee99caa21534e12b71ce407ec68ff34fac2f404ae7e29e2",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "決めたのは先生に紹介してもらった会社"
+            ],
+            "variants": [
+              {
+                "surface": "決めたのは先生に紹介してもらった会社",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532
+                ],
+                "logp": -21.83062744140625
+              },
+              {
+                "surface": "決めたのは先生に紹介してもらった会社|",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532,
+                  4
+                ],
+                "logp": -8.28359603881836
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -8.283594730845502,
+            "alias_minus_blank": 239.41516625548263,
+            "alias_logp_per_frame": -0.05792723588003848,
+            "alias_minus_greedy": -7.4783384833250555,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "070f26b3449185c2c4286cc2fcf24bb4140637bdecec6c86ddca21ef76539397"
+          }
+        },
+        {
+          "review_id": "probe_06",
+          "start_sample": 11800032,
+          "end_sample_exclusive": 11838720,
+          "wav_sha256": "21549e143da9ac25ccdbf8cdcc290f666b1db8968501ed85fd6ef254e4d6de98",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "決めたのは先生に紹介してもらった会社"
+            ],
+            "variants": [
+              {
+                "surface": "決めたのは先生に紹介してもらった会社",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532
+                ],
+                "logp": -20.043909072875977
+              },
+              {
+                "surface": "決めたのは先生に紹介してもらった会社|",
+                "ids": [
+                  1234,
+                  79,
+                  47,
+                  61,
+                  62,
+                  316,
+                  1430,
+                  58,
+                  1636,
+                  220,
+                  39,
+                  53,
+                  80,
+                  87,
+                  50,
+                  47,
+                  238,
+                  1532,
+                  4
+                ],
+                "logp": -9.762958526611328
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -9.762924247270243,
+            "alias_minus_blank": 231.72517389726102,
+            "alias_logp_per_frame": -0.08135770206058536,
+            "alias_minus_greedy": -7.370565228944438,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "dd19ed950e640180c18082f8beaaae158e97d3249df9a3cf2d3d6d358d93900d"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "truncated_both",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_05": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_06": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "sample_id": 18,
+      "stable_id": "2012年07月N2听力_nov13_eb9a8c16_103_104",
+      "target": "なんてね嘘嘘",
+      "candidates": [
+        {
+          "review_id": "probe_01",
+          "start_sample": 10003728,
+          "end_sample_exclusive": 10024480,
+          "wav_sha256": "db77301c35c0690e4e31205d7d8fbf1c40f337daaa4f452d88b3463d444cc25b",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "なんてね嘘嘘"
+            ],
+            "variants": [
+              {
+                "surface": "なんてね嘘嘘",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516
+                ],
+                "logp": -46.239837646484375
+              },
+              {
+                "surface": "なんてね嘘嘘|",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516,
+                  4
+                ],
+                "logp": -40.09375762939453
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -40.09161805851421,
+            "alias_minus_blank": -18.31510972721538,
+            "alias_logp_per_frame": -0.6264315321642845,
+            "alias_minus_greedy": -35.75220346195659,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "6cd1bd6ffe7755f00e1e835f79afa3110cffcbc7ac0e6899b4a35e2810af21f4"
+          }
+        },
+        {
+          "review_id": "probe_02",
+          "start_sample": 10001808,
+          "end_sample_exclusive": 10029600,
+          "wav_sha256": "c366e583d890eb333afe31f708221ec0de67cc61d8febd9a072ea31b8462c412",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "なんてね嘘嘘"
+            ],
+            "variants": [
+              {
+                "surface": "なんてね嘘嘘",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516
+                ],
+                "logp": -35.62314987182617
+              },
+              {
+                "surface": "なんてね嘘嘘|",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516,
+                  4
+                ],
+                "logp": -25.256322860717773
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -25.256291402261795,
+            "alias_minus_blank": 40.8242978921718,
+            "alias_logp_per_frame": -0.29367780700304413,
+            "alias_minus_greedy": -21.714486850183548,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "1f93cb6ec3fefa0e548d22912818fbfd0221004b0ad7067dff7f1d4ccb27de11"
+          }
+        },
+        {
+          "review_id": "probe_03",
+          "start_sample": 9998128,
+          "end_sample_exclusive": 10039680,
+          "wav_sha256": "d41bcbaa5e9da870879b5b8fb71cb62ef581f4c66832ecbed497fd41de1f3636",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "なんてね嘘嘘"
+            ],
+            "variants": [
+              {
+                "surface": "なんてね嘘嘘",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516
+                ],
+                "logp": -48.33125305175781
+              },
+              {
+                "surface": "なんてね嘘嘘|",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516,
+                  4
+                ],
+                "logp": -39.78998947143555
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -39.78979424709456,
+            "alias_minus_blank": 45.40579291110856,
+            "alias_logp_per_frame": -0.3084480174193377,
+            "alias_minus_greedy": -38.93583409065383,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "d9035474202e92f4b7ea0fc2b1d72db58329a201e6b508b3430adff8c5c6fec6"
+          }
+        },
+        {
+          "review_id": "probe_04",
+          "start_sample": 10003728,
+          "end_sample_exclusive": 10027680,
+          "wav_sha256": "0fa501e84d9eb1dc8fb38a20ed91e8731e12f7190c78c51f84a13eba8e110c26",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "なんてね嘘嘘"
+            ],
+            "variants": [
+              {
+                "surface": "なんてね嘘嘘",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516
+                ],
+                "logp": -37.359657287597656
+              },
+              {
+                "surface": "なんてね嘘嘘|",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516,
+                  4
+                ],
+                "logp": -29.349754333496094
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -29.349422231696114,
+            "alias_minus_blank": 2.363624795891777,
+            "alias_logp_per_frame": -0.39661381394183937,
+            "alias_minus_greedy": -24.76928354837702,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "63859e0ddf517252acd2cd9449254aaa288b02baac90b65c933f0c457908162b"
+          }
+        },
+        {
+          "review_id": "probe_05",
+          "start_sample": 10006928,
+          "end_sample_exclusive": 10027680,
+          "wav_sha256": "97e1ee3110906cafb98013eab85e5f4610475973540700b8314cd6a43f846633",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "なんてね嘘嘘"
+            ],
+            "variants": [
+              {
+                "surface": "なんてね嘘嘘",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516
+                ],
+                "logp": -41.59353256225586
+              },
+              {
+                "surface": "なんてね嘘嘘|",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516,
+                  4
+                ],
+                "logp": -33.710975646972656
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -33.71059845093777,
+            "alias_minus_blank": -3.4196610272317187,
+            "alias_logp_per_frame": -0.5267281007959027,
+            "alias_minus_greedy": -31.2514688790231,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "a5c18a554449ea6a1d3140599eac3e94e8ab6d42968e270d800919e243065e43"
+          }
+        },
+        {
+          "review_id": "probe_06",
+          "start_sample": 9998128,
+          "end_sample_exclusive": 10033280,
+          "wav_sha256": "0acd05edbb275d2c5ee161d97830bd676f68d1b4cd1252a08fbe8e468249a090",
+          "crop": {
+            "status": "OK",
+            "aliases": [
+              "なんてね嘘嘘"
+            ],
+            "variants": [
+              {
+                "surface": "なんてね嘘嘘",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516
+                ],
+                "logp": -42.153053283691406
+              },
+              {
+                "surface": "なんてね嘘嘘|",
+                "ids": [
+                  57,
+                  94,
+                  53,
+                  60,
+                  516,
+                  516,
+                  4
+                ],
+                "logp": -30.154008865356445
+              }
+            ],
+            "unsupported_variants": [],
+            "logp_alias_union": -30.1540027152889,
+            "alias_minus_blank": 44.7595943916447,
+            "alias_logp_per_frame": -0.2766422267457697,
+            "alias_minus_greedy": -29.043482233225607,
+            "greedy_relation": "UNKNOWN",
+            "greedy_suffix": null,
+            "emission_sha256": "de08d96eb9e0b4d1fefa69275b7869385cfb93ce95fb5e92b2108629954ffeef"
+          }
+        }
+      ],
+      "labels": {
+        "probe_01": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_02": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_03": {
+          "span_completeness": "complete",
+          "extra_speech": "yes",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_04": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_05": {
+          "span_completeness": "truncated_end",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        },
+        "probe_06": {
+          "span_completeness": "complete",
+          "extra_speech": "no",
+          "target_occurrence": "1",
+          "notes": ""
+        }
+      }
+    }
+  ]
+}

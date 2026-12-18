@@ -18,6 +18,9 @@ from jp_learning_platform.application import (
     SubtitlePipelineResult,
 )
 from jp_learning_platform.domain import Document, PipelineContext
+from jp_learning_platform.infrastructure.acoustic_shadow_observer import (
+    AcousticShadowObserver,
+)
 from jp_learning_platform.workflow.progress import (
     NoOpProgressReporter,
     PipelineProgressEvent,
@@ -327,6 +330,19 @@ class SubtitlePipelineRunner:
     phonetic_subtitle_tail: bool = False
     phonetic_shared_boundary: bool = False
 
+    # Acoustic Local Realignment Shadow Mode. Default off. The observer is not
+    # a Stage: it never appears in ``_stages()``, never contributes to
+    # ``_cumulative_stage_fingerprints()``, and never touches the pipeline
+    # context cache. See ``infrastructure/acoustic_shadow_observer.py``.
+    acoustic_shadow_mode: bool = False
+    acoustic_shadow_report_directory: Path | None = None
+    acoustic_shadow_audio_previews: bool = True
+    acoustic_shadow_observer: object | None = None
+
+    # Experimental acoustic boundary extension. Default off; off = zero behavior change.
+    # Independent of acoustic_shadow_mode. Uses frozen R31B/R31C/R32A algorithms.
+    experimental_acoustic_boundary_extension: bool = False
+
     def __post_init__(self) -> None:
         object.__setattr__(
             self,
@@ -459,7 +475,19 @@ class SubtitlePipelineRunner:
             working_directory=context.working_directory,
             run_id=context.run_id,
         )
+        context = self._apply_acoustic_boundary_extension(
+            source_path=source_path,
+            context=context,
+            execution_path="uncached",
+            progress=progress,
+        )
         self._execute_stages((writer_stage,), context, progress)
+        self._observe_acoustic_shadow(
+            source_path=source_path,
+            context=context,
+            execution_path="uncached",
+            progress=progress,
+        )
 
     def _execute_cached(
         self,
@@ -514,7 +542,19 @@ class SubtitlePipelineRunner:
                 working_directory=context.working_directory,
                 run_id=context.run_id,
             )
+            context = self._apply_acoustic_boundary_extension(
+                source_path=source_path,
+                context=context,
+                execution_path="cached",
+                progress=progress,
+            )
             self._execute_stages((writer_stage,), context, progress)
+            self._observe_acoustic_shadow(
+                source_path=source_path,
+                context=context,
+                execution_path="cached",
+                progress=progress,
+            )
 
     def _execute_cached_video(
         self,
@@ -608,7 +648,19 @@ class SubtitlePipelineRunner:
                 working_directory=context.working_directory,
                 run_id=context.run_id,
             )
+            context = self._apply_acoustic_boundary_extension(
+                source_path=source_path,
+                context=context,
+                execution_path="cached-video",
+                progress=progress,
+            )
             self._execute_stages((writer_stage,), context, progress)
+            self._observe_acoustic_shadow(
+                source_path=source_path,
+                context=context,
+                execution_path="cached-video",
+                progress=progress,
+            )
 
     def _resume_cached_processing(
         self,
@@ -820,6 +872,150 @@ class SubtitlePipelineRunner:
         )
         results = self.engine.execute(workflow, context, observer=progress)
         return results[-1].context
+
+    def _observe_acoustic_shadow(
+        self,
+        *,
+        source_path: Path,
+        context: PipelineContext,
+        execution_path: str,
+        progress: "_PipelineRunProgress",
+    ) -> None:
+        """Run the read-only Shadow Observer after the official output is written.
+
+        This is deliberately *not* a pipeline stage. The observer is invoked
+        once per file after the writer stage has produced the official result,
+        on every execution path (uncached, cached, cached video, full cache
+        hit, partial stage-cache hit).
+
+        Failure containment: any exception raised here is swallowed and
+        reported through the progress stream only. The already-written
+        subtitle output is never modified, and no stage fingerprint, cache
+        entry, or review artifact is affected.
+        """
+        if not self.acoustic_shadow_mode:
+            return
+
+        try:
+            observer = self.acoustic_shadow_observer or AcousticShadowObserver(
+                report_directory=(
+                    self.acoustic_shadow_report_directory
+                    if self.acoustic_shadow_report_directory is not None
+                    else context.working_directory / "acoustic-shadow"
+                ),
+                aligner=self.aligner,
+                audio_normalizer=self.audio_normalizer,
+                write_audio_previews=self.acoustic_shadow_audio_previews,
+            )
+            observer.ensure_model_loaded(
+                f"execution-path:{execution_path}"
+            )
+            observer.observe(
+                context=context,
+                source_path=source_path,
+                execution_path=execution_path,
+            )
+            # Keep one instance so a multi-file run decodes each file once.
+            if self.acoustic_shadow_observer is None:
+                object.__setattr__(self, "acoustic_shadow_observer", observer)
+        except Exception as error:  # noqa: BLE001 - shadow must never break production
+            progress.emit(
+                stage_name="acoustic-shadow",
+                status=PipelineProgressStatus.FAILED,
+                context=context,
+                message=f"shadow observer failed: {type(error).__name__}: {error}",
+            )
+
+    def _apply_acoustic_boundary_extension(
+        self,
+        *,
+        source_path: Path,
+        context: PipelineContext,
+        execution_path: str,
+        progress: "_PipelineRunProgress",
+    ) -> PipelineContext:
+        """Apply experimental acoustic boundary extension before writer.
+
+        This is a non-stage pre-writer hook. It never modifies cache, stage
+        fingerprints, or the pipeline context itself. On any failure, original
+        subtitles are preserved and the exception is swallowed.
+
+        Returns the original context if no adjustments were applied, or a new
+        context with the adjusted document if any were.
+
+        Only runs when ``experimental_acoustic_boundary_extension=True``.
+        """
+        if not self.experimental_acoustic_boundary_extension:
+            return context
+
+        try:
+            from jp_learning_platform.infrastructure.acoustic_boundary_extension import (
+                AcousticBoundaryExtensionHook,
+            )
+            from jp_learning_platform.infrastructure.acoustic_shadow_pcm import (
+                PcmEvidenceReader,
+            )
+            from jp_learning_platform.infrastructure.acoustic_shadow_sources import (
+                FrozenAcousticModules,
+            )
+
+            # Create or reuse observer instance (mirrors shadow mode pattern)
+            observer = self.acoustic_shadow_observer
+            if observer is None:
+                from jp_learning_platform.infrastructure.acoustic_shadow_observer import (
+                    AcousticShadowObserver,
+                )
+                observer = AcousticShadowObserver(
+                    report_directory=(
+                        self.acoustic_shadow_report_directory
+                        if self.acoustic_shadow_report_directory is not None
+                        else context.working_directory / "acoustic-shadow"
+                    ),
+                    aligner=self.aligner,
+                    audio_normalizer=self.audio_normalizer,
+                    write_audio_previews=False,  # No previews for extension
+                )
+                # Keep one instance so a multi-file run decodes each file once
+                object.__setattr__(self, "acoustic_shadow_observer", observer)
+
+            # Create PCM reader fresh for each file (PcmEvidenceReader caches internally)
+            pcm_reader = PcmEvidenceReader()
+
+            # Load frozen modules
+            frozen_modules = FrozenAcousticModules()
+
+            # Determine audit report path
+            audit_report_path = (
+                self.acoustic_shadow_report_directory
+                if self.acoustic_shadow_report_directory is not None
+                else context.working_directory / "acoustic-shadow"
+            ) / "boundary-extension-audit.json"
+
+            # Run hook and capture the (potentially) new document
+            hook = AcousticBoundaryExtensionHook(
+                observer=observer,
+                pcm_reader=pcm_reader,
+                frozen_modules=frozen_modules,
+                audit_report_path=audit_report_path,
+            )
+            new_document = hook.run(document=context.document, source_path=source_path)
+
+            # Fix 6: if hook returned a different document, rebind the context
+            # for the writer stage to use
+            if new_document is not context.document:
+                import dataclasses
+                return dataclasses.replace(context, document=new_document)
+
+        except Exception as error:  # noqa: BLE001 - extension must never break production
+            progress.emit(
+                stage_name="acoustic-boundary-extension",
+                status=PipelineProgressStatus.FAILED,
+                context=context,
+                message=f"extension hook failed: {type(error).__name__}: {error}",
+            )
+
+        # No adjustments applied (or early return / failure): return original context
+        return context
 
     def output_path_for(self, source_path: Path, output_directory: Path) -> Path:
         return Path(output_directory) / (

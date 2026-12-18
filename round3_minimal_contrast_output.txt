@@ -1,0 +1,204 @@
+/Users/vicky/.pyenv/versions/3.12.0/lib/python3.12/site-packages/transformers/configuration_utils.py:335: UserWarning: Passing `gradient_checkpointing` to a config initialization is deprecated and will be removed in v5 Transformers. Using `model.gradient_checkpointing_enable()` instead, or if you are using the `Trainer` API, pass `gradient_checkpointing=True` in your `TrainingArguments`.
+  warnings.warn(
+Loading alignment model...
+Model loaded.
+
+================================================================================
+ROUND 3: MINIMAL CONTRAST EXPERIMENT
+================================================================================
+
+Human-confirmed digit location: 1740.500s - 1741.040s
+Duration: 0.540s
+
+Comparing with historical results:
+  Historical: 1741.040-1741.440 (400ms) → 21ms, score=0.0
+  This experiment: 1740.500-1741.040 (540ms)
+
+================================================================================
+Test: ASCII digit
+Text: '2'
+Absolute time: 1740.500s - 1741.040s
+================================================================================
+
+Audio duration: 0.540s
+Audio samples: 8640
+Span for aligner: start=0.000, end=0.540
+
+WhisperX Raw Result:
+  Segment text: '2'
+  Segment start: 0.166
+  Segment end: 0.187
+  Segment duration: 0.021s
+
+  Word: '2'
+    Start: 0.166
+    End: 0.187
+    Duration: 0.021s
+    Duration (ms): 21.0ms
+    Score: 0.0
+    Score type: <class 'numpy.float64'>
+
+  Character alignments (1):
+    Char 0: '2'
+      Start: 0.166
+      End: 0.187
+      Duration: 0.021s (21.0ms)
+      Score: 0.0
+
+  Absolute time mapping:
+    Word start (absolute): 1740.666s
+    Word end (absolute): 1740.687s
+    Window start (absolute): 1740.500s
+    Window end (absolute): 1741.040s
+    Offset from window start: 0.166s
+
+================================================================================
+Test: Hiragana 'ni'
+Text: 'に'
+Absolute time: 1740.500s - 1741.040s
+================================================================================
+
+Audio duration: 0.540s
+Audio samples: 8640
+Span for aligner: start=0.000, end=0.540
+
+WhisperX Raw Result:
+  Segment text: 'に'
+  Segment start: 0.166
+  Segment end: 0.187
+  Segment duration: 0.021s
+
+  Word: 'に'
+    Start: 0.166
+    End: 0.187
+    Duration: 0.021s
+    Duration (ms): 21.0ms
+    Score: 0.0
+    Score type: <class 'numpy.float64'>
+
+  Character alignments (1):
+    Char 0: 'に'
+      Start: 0.166
+      End: 0.187
+      Duration: 0.021s (21.0ms)
+      Score: 0.0
+
+  Absolute time mapping:
+    Word start (absolute): 1740.666s
+    Word end (absolute): 1740.687s
+    Window start (absolute): 1740.500s
+    Window end (absolute): 1741.040s
+    Offset from window start: 0.166s
+
+================================================================================
+Test: Kanji 'two'
+Text: '二'
+Absolute time: 1740.500s - 1741.040s
+================================================================================
+
+Audio duration: 0.540s
+Audio samples: 8640
+Span for aligner: start=0.000, end=0.540
+
+WhisperX Raw Result:
+  Segment text: '二'
+  Segment start: 0.166
+  Segment end: 0.187
+  Segment duration: 0.021s
+
+  Word: '二'
+    Start: 0.166
+    End: 0.187
+    Duration: 0.021s
+    Duration (ms): 21.0ms
+    Score: 0.925
+    Score type: <class 'numpy.float64'>
+
+  Character alignments (1):
+    Char 0: '二'
+      Start: 0.166
+      End: 0.187
+      Duration: 0.021s (21.0ms)
+      Score: 0.925
+
+  Absolute time mapping:
+    Word start (absolute): 1740.666s
+    Word end (absolute): 1740.687s
+    Window start (absolute): 1740.500s
+    Window end (absolute): 1741.040s
+    Offset from window start: 0.166s
+
+================================================================================
+Test: Full-width digit
+Text: '２'
+Absolute time: 1740.500s - 1741.040s
+================================================================================
+
+Audio duration: 0.540s
+Audio samples: 8640
+Span for aligner: start=0.000, end=0.540
+
+WhisperX Raw Result:
+  Segment text: '２'
+  Segment start: 0.166
+  Segment end: 0.187
+  Segment duration: 0.021s
+
+  Word: '２'
+    Start: 0.166
+    End: 0.187
+    Duration: 0.021s
+    Duration (ms): 21.0ms
+    Score: 0.072
+    Score type: <class 'numpy.float64'>
+
+  Character alignments (1):
+    Char 0: '２'
+      Start: 0.166
+      End: 0.187
+      Duration: 0.021s (21.0ms)
+      Score: 0.072
+
+  Absolute time mapping:
+    Word start (absolute): 1740.666s
+    Word end (absolute): 1740.687s
+    Window start (absolute): 1740.500s
+    Window end (absolute): 1741.040s
+    Offset from window start: 0.166s
+
+================================================================================
+SUMMARY: Comparison with Historical Results
+================================================================================
+
+Historical result (silent window 1741.040-1741.440):
+  All characters → 21ms, score=0.0
+
+Current results (human-confirmed window 1740.500-1741.040):
+
+  ASCII digit ('2'):
+    Duration: 0.021s (21.0ms)
+    Score: 0.0
+    ⚠️  Still in 20-21ms range!
+    ⚠️  Score still 0.0
+
+  Hiragana 'ni' ('に'):
+    Duration: 0.021s (21.0ms)
+    Score: 0.0
+    ⚠️  Still in 20-21ms range!
+    ⚠️  Score still 0.0
+
+  Kanji 'two' ('二'):
+    Duration: 0.021s (21.0ms)
+    Score: 0.925
+    ⚠️  Still in 20-21ms range!
+    ✓ Score is non-zero
+
+  Full-width digit ('２'):
+    Duration: 0.021s (21.0ms)
+    Score: 0.072
+    ⚠️  Still in 20-21ms range!
+    ✓ Score is non-zero
+
+================================================================================
+EXPERIMENT COMPLETE
+================================================================================
