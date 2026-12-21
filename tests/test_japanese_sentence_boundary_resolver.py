@@ -2071,6 +2071,90 @@ def test_prefix_partition_rejects_cut_inside_morpheme() -> None:
     )
 
 
+def test_independent_clause_joint_root_splits_distinct_predicates() -> None:
+    """Positive test: two complete clauses with distinct roots should split."""
+    analyzer = SudachiMorphologicalAnalyzer()
+    left_text = "えそうなんだ"
+    right_text = "知らなかったもう一度ホームページ見てみる"
+    
+    left_analysis = analyzer.analyze(left_text)
+    right_analysis = analyzer.analyze(right_text)
+    
+    # Both sides must be complete clauses
+    assert _is_complete_clause(left_analysis)
+    assert _is_complete_clause(right_analysis)
+    
+    # Joint root should detect distinct predicates
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
+        _independent_clause_joint_root,
+    )
+    assert _independent_clause_joint_root(left_text, right_text, left_analysis, right_analysis)
+
+
+def test_independent_clause_joint_root_rejects_quoted_content() -> None:
+    """Negative test: quoted content should not split."""
+    analyzer = SudachiMorphologicalAnalyzer()
+    left_text = "先生说「好的"
+    right_text = "然后离开了"
+    
+    left_analysis = analyzer.analyze(left_text)
+    right_analysis = analyzer.analyze(right_text)
+    
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
+        _independent_clause_joint_root,
+    )
+    # Unbalanced quotation marks should prevent split
+    assert not _independent_clause_joint_root(left_text, right_text, left_analysis, right_analysis)
+
+
+def test_independent_clause_joint_root_rejects_auxiliary_chains() -> None:
+    """Negative test: auxiliary verb chains should not split."""
+    analyzer = SudachiMorphologicalAnalyzer()
+    left_text = "食べて"
+    right_text = "もらった"
+    
+    left_analysis = analyzer.analyze(left_text)
+    right_analysis = analyzer.analyze(right_text)
+    
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
+        _independent_clause_joint_root,
+    )
+    # Right side is not a complete clause (ends with もらった which is auxiliary chain)
+    assert not _independent_clause_joint_root(left_text, right_text, left_analysis, right_analysis)
+
+
+def test_independent_clause_joint_root_rejects_subordinate_clauses() -> None:
+    """Negative test: subordinate clauses should not split."""
+    analyzer = SudachiMorphologicalAnalyzer()
+    left_text = "走る前に"
+    right_text = "ストレッチをする"
+    
+    left_analysis = analyzer.analyze(left_text)
+    right_analysis = analyzer.analyze(right_text)
+    
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
+        _independent_clause_joint_root,
+    )
+    # Left side is not a complete clause (ends with 前に which is subordinate)
+    assert not _independent_clause_joint_root(left_text, right_text, left_analysis, right_analysis)
+
+
+def test_independent_clause_joint_root_rejects_continuous_predicates() -> None:
+    """Negative test: continuous predicates without distinct roots should not split."""
+    analyzer = SudachiMorphologicalAnalyzer()
+    left_text = "책을"
+    right_text = "읽고 있다"
+    
+    left_analysis = analyzer.analyze(left_text)
+    right_analysis = analyzer.analyze(right_text)
+    
+    from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
+        _independent_clause_joint_root,
+    )
+    # Both sides must be complete clauses for the mechanism to trigger
+    assert not _independent_clause_joint_root(left_text, right_text, left_analysis, right_analysis)
+
+
 def test_local_numbering_region_splits_incrementing_items() -> None:
     words = (
         _word("どれを選びますか", 0.0, 0.8),

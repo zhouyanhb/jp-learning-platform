@@ -39,10 +39,13 @@ from jp_learning_platform.workflow.subtitle_builder_stage import (
 # so unrelated/dead helpers do not invalidate output caches. Resolve names at
 # fingerprint time rather than binding function objects once at module import.
 _DISPLAY_HELPER_NAMES = (
+    "_acoustically_supported_response_filler_indexes",
     "_aligned_learning_units",
     "_past_adnominal_boundary_offsets",
+    "_bound_phrase_offsets",
     "_asr_boundary_offsets",
     "_complete_clause_boundary_indexes",
+    "_nested_display_boundary_pairs",
     "_complete_leading_response_boundary_indexes",
     "_display_boundary_priorities",
     "_display_offset",
@@ -188,8 +191,10 @@ class WordSubtitleBuilder:
             return ((sentence.text, display_time, *whole),)
 
         analyzer = self.analyzer or SudachiMorphologicalAnalyzer()
+        supported: set[int] = set()
         boundary_priorities = _display_boundary_priorities(
-            sentence, boundaries, self.syntax_analyzer, self.config.max_chars
+            sentence, boundaries, self.syntax_analyzer, self.config.max_chars,
+            supported=supported,
         )
         from jp_learning_platform.infrastructure.japanese_display_syntax import GinzaDisplaySyntaxAnalyzer
         syntax_tokens = (self.syntax_analyzer or GinzaDisplaySyntaxAnalyzer()).analyze_dependencies(sentence.text)
@@ -201,6 +206,18 @@ class WordSubtitleBuilder:
         )
         response_filler_indexes = _acoustically_supported_response_filler_indexes(
             sentence, boundaries, safe_boundary_indexes, source_path
+        )
+        # A layout preference can choose among linguistically supported cuts.
+        # It must never create a cut at a merely unprotected word boundary.
+        complete_clause_indexes = _complete_clause_boundary_indexes(syntax_tokens, boundaries)
+        complete_response_indexes = _complete_leading_response_boundary_indexes(
+            sentence, boundaries, safe_boundary_indexes
+        )
+        supported.update(response_filler_indexes)
+        supported.update(complete_response_indexes)
+        safe_boundary_indexes = tuple(
+            i for i in safe_boundary_indexes
+            if i in (0, len(boundaries) - 1) or i in supported
         )
         # Let a well-supported short-sentence boundary compete with keeping the
         # whole sentence; exclude weak cuts that fragment a readable cue.
@@ -249,10 +266,6 @@ class WordSubtitleBuilder:
         preserve_without_supported_cut = (
             bounded_without_supported_cut and _has_embedded_topic_predicate(syntax_tokens)
         )
-        complete_clause_indexes = _complete_clause_boundary_indexes(syntax_tokens, boundaries)
-        complete_response_indexes = _complete_leading_response_boundary_indexes(
-            sentence, boundaries, safe_boundary_indexes
-        )
         # An ASR edge is only a small tie-breaker when the dependency graph
         # independently supports this exact safe boundary. It cannot turn a
         # weak cut into a complete clause or override a protected whole/plan.
@@ -268,14 +281,21 @@ class WordSubtitleBuilder:
             if (0 < index < len(boundaries) - 1 and offset in asr_offsets
                     and dependency_boundary_score(syntax_tokens, len(sentence.text[:offset].rstrip())) >= 6.):
                 plan_priorities[index] = plan_priorities.get(index, 0.) + .5
+        # A short main predicate supports the preceding clause edge. It
+        # must still compete with the whole sentence and alternative cuts.
+        if clause_plan:
+            i = clause_plan[1]
+            plan_priorities[i] = max(plan_priorities[i], 6.)
         acoustically_supported_response_restart = bool(response_filler_indexes)
         plan = ((0, len(boundaries) - 1)
                 if (preserve_embedded or preserve_without_supported_cut)
                 and not acoustically_supported_response_restart
-                else clause_plan or _select_display_plan(
+                else _select_display_plan(
             boundaries, plan_priorities, safe_boundary_indexes,
             self.config.max_chars, self.config.max_duration_seconds, complete_clause_indexes,
             complete_response_indexes,
+            _nested_display_boundary_pairs(syntax_tokens, boundaries,
+                                           safe_boundary_indexes, complete_clause_indexes),
         ))
         # Keep the bounded sentence together if its only chosen cut detaches
         # a modified additive argument and no supported clause cut remains.
@@ -355,6 +375,52 @@ def _complete_clause_boundary_indexes(tokens, boundaries):
                 cursor = token.end
         ends.add(cursor)
     return frozenset(i for i, (offset, _) in enumerate(boundaries) if offset in ends)
+
+
+def _nested_display_boundary_pairs(tokens, boundaries, safe_indexes, complete_indexes):
+    """Prove nesting via a closed predicate edge and its dependency ancestry.
+
+    Unknown or ambiguous edges retain the existing planner competition.
+    """
+    by_start = {t.start: t for t in tokens}
+    if len(by_start) != len(tokens):
+        return frozenset()
+    by_end = {t.end: t for t in tokens}
+
+    def predicate(index):
+        token = by_end.get(boundaries[index][0])
+        seen = set()
+        while token is not None and token.start not in seen:
+            seen.add(token.start)
+            if token.part_of_speech in {"VERB", "ADJ"} and token.relation not in {"aux", "cop"}:
+                return token
+            if token.relation not in {"punct", "mark", "case", "aux", "cop", "fixed"}:
+                break
+            token = by_start.get(token.head_start)
+        return None
+
+    pairs = set()
+    for outer in complete_indexes.intersection(safe_indexes):
+        host = predicate(outer)
+        if host is None:
+            continue
+        for inner in safe_indexes:
+            if not 0 < inner < outer or inner in complete_indexes:
+                continue
+            child = predicate(inner)
+            if child is None or child.end > boundaries[inner][0] or host.start < boundaries[inner][0]:
+                continue
+            seen = set()
+            while child.start not in seen and child.relation in {"advcl", "ccomp", "xcomp", "acl"}:
+                seen.add(child.start)
+                parent = by_start.get(child.head_start)
+                if parent is None or parent.start == child.start:
+                    break
+                if parent.start == host.start:
+                    pairs.add((inner, outer))
+                    break
+                child = parent
+    return frozenset(pairs)
 
 
 def _complete_leading_response_boundary_indexes(sentence, boundaries, safe_indexes):
@@ -504,70 +570,59 @@ def _select_display_plan(
     max_seconds: float,
     complete_clause_indexes: frozenset[int] = frozenset(),
     complete_response_indexes: frozenset[int] = frozenset(),
+    nested_boundary_pairs: frozenset[tuple[int, int]] = frozenset(),
 ) -> tuple[int, ...]:
-    """Compare complete paths, including the cost of every remaining cue.
+    """Keep the whole cue available, even when both display targets are exceeded.
 
-    Costs are nonnegative so another cut must earn its place through improved
-    syntax or readability. Duration stays constrained; a marked complete clause
-    can modestly exceed the preferred length with an explicit cost. If no path
-    fits, an indivisible lexical span can exceed either limit as a fallback.
+    Only structurally supported indexes reach this planner. Layout costs
+    can prefer a more readable plan, but never discard a meaningful span.
     """
-    def solve(indexes, allow_overflow=False):
-        best = {0: (0., (0,))}
-        for end in indexes[1:]:
-            choices = []
-            for start in indexes:
-                if start >= end:
-                    break
-                if start not in best:
-                    continue
-                chars = boundaries[end][0] - boundaries[start][0]
-                duration = boundaries[end][1] - boundaries[start][1]
-                if chars <= 0 or duration <= 0:
-                    continue
-                char_overflow = max(0, chars - max_chars)
-                duration_overflow = max(0., duration - max_seconds)
-                bounded_clause = ((end in complete_clause_indexes
-                                   or (start in complete_clause_indexes
-                                       and end == len(boundaries) - 1))
-                                  and not duration_overflow
-                                  and chars <= max_chars + max(1, max_chars // 4))
-                overflow = char_overflow + duration_overflow * 4
-                if overflow and not allow_overflow and not bounded_clause:
-                    continue
-                # Short pieces are expensive even when they are the final cue.
-                short_character_cost = (
-                    0 if start == 0 and end in complete_response_indexes
-                    else max(0, 10 - chars) * 2
-                )
-                short = max(0., .65 - duration) * 24 + short_character_cost
-                boundary_cost = (10 - min(24., priorities.get(end, 0.))
-                                 if end != len(boundaries) - 1 else 0.)
-                cost, path = best[start]
-                # Prefer balanced cues when dependency evidence is comparable;
-                # stronger syntax evidence may still justify an uneven split.
-                balance_cost = 12 * (chars / max_chars) ** 2
-                choices.append((
-                    cost + 10 + boundary_cost + short
-                    + (char_overflow * .25 if bounded_clause else overflow * 100) + balance_cost,
-                    path + (end,),
-                ))
-            if choices:
-                best[end] = min(choices)
-        return best.get(len(boundaries) - 1)
+    last = len(boundaries) - 1
+    indexes = sorted(set(safe_indexes) | {0, last})
+    strong_alternatives = {
+        i for i in indexes[1:-1]
+        if i not in complete_clause_indexes and priorities.get(i, 0.) >= 4.
+    }
+    best = {0: (0., (0,))}
+    for end in indexes[1:]:
+        choices = []
+        for start in indexes:
+            if start >= end:
+                break
+            if start not in best:
+                continue
+            chars = boundaries[end][0] - boundaries[start][0]
+            duration = boundaries[end][1] - boundaries[start][1]
+            if chars <= 0 or duration <= 0:
+                continue
+            complete = ((start == 0 and end in complete_response_indexes)
+                        or (end == last and start in complete_clause_indexes)
+                        or end in complete_clause_indexes
+                        or priorities.get(start, 0.) >= 24. or priorities.get(end, 0.) >= 24.)
+            short_chars = 0 if complete else max(0, 10 - chars) * 2
+            short = max(0., .65 - duration) * 24 + short_chars
+            # Charge further fragmentation at the original per-cut cost.
+            boundary_cost = 0.
+            if end != last:
+                boundary_cost = (10 if start else 0) - min(24., priorities.get(end, 0.))
+                # Prefer a complete, independently supported main-clause
+                # boundary over an inner clause that merely balances better.
+                if (end in complete_clause_indexes and not start
+                        and not any((i, end) not in nested_boundary_pairs
+                                    for i in strong_alternatives)):
+                    boundary_cost -= 10
+            load = max(chars / max_chars if max_chars > 0 else 1.,
+                       duration / max_seconds if max_seconds > 0 else 1.)
+            # Cap the balancing term: dividing an overlong span into
+            # smaller fragments must not yield an unbounded quadratic gain.
+            excess = max(0., chars - max_chars, 4 * (duration - max_seconds))
+            layout = 12 * min(load, 1.) ** 2 + excess
+            cost, path = best[start]
+            choices.append((cost + 10 + boundary_cost + short + layout, path + (end,)))
+        if choices:
+            best[end] = min(choices)
+    return best[last][1] if last in best else (0, last)
 
-    indexes = tuple(sorted(set(safe_indexes) | {0, len(boundaries) - 1}))
-    result = solve(indexes)
-    if result is None:
-        # Do not strand a functional morpheme merely to meet an impossible cap.
-        result = solve(indexes, allow_overflow=True)
-    if result is None:
-        # Every cue needs a positive character span and duration. When neither
-        # round finds a usable path (for example a zero-length sentence) there
-        # is nothing to compare, so keep the original sentence whole, as the
-        # short-sentence path already does.
-        return (0, len(boundaries) - 1)
-    return result[1]
 
 
 def _timed_boundaries(sentence: Sentence) -> tuple[tuple[int, float], ...]:
@@ -720,6 +775,8 @@ def _display_boundary_priorities(
     boundaries: tuple[tuple[int, float], ...],
     analyzer: object | None,
     short_sentence_limit: int = DEFAULT_SUBTITLE_DISPLAY_CONFIG.max_chars,
+    *,
+    supported: set[int] | None = None,
 ) -> dict[int, float]:
     from jp_learning_platform.infrastructure.japanese_display_syntax import (
         GinzaDisplaySyntaxAnalyzer, dependency_boundary_score,
@@ -728,8 +785,32 @@ def _display_boundary_priorities(
     tokens = syntax.analyze_dependencies(sentence.text)
     units = sentence.learning_words or _aligned_learning_units(sentence)
     priorities = {}
+    if supported is None:
+        supported = set()
+    by_end = {t.end: t for t in tokens}
+    by_start = {t.start: t for t in tokens}
     for index, (offset, _) in enumerate(boundaries):
-        score = dependency_boundary_score(tokens, len(sentence.text[:offset].rstrip()))
+        end = len(sentence.text[:offset].rstrip())
+        score = dependency_boundary_score(tokens, end)
+        # A pause alone cannot license a cut. Check the clause ending
+        # before adding pause bonuses or display costs.
+        last = by_end.get(end)
+        if score > 0 and last and last.relation not in {"compound", "case", "nmod", "dep", "acl"}:
+            supported.add(index)
+        # Separate roots across punctuation or a clause-final connective supply
+        # evidence when the full parse has a distant crossing dependency.
+        if (last and last.relation == "punct" and last.part_of_speech == "PUNCT"
+                and all(unicodedata.category(c).startswith("P") for c in sentence.text[last.start:end])):
+            root = by_start.get(last.head_start)
+            if (root and root.relation == "ROOT" and root.end <= last.start
+                    and any(t.relation == "ROOT" and t.start >= end for t in tokens)):
+                score = max(score, 24.)
+            mark = by_end.get(last.start)
+            host = by_start.get(mark.head_start) if mark else None
+            if (mark and mark.relation in {"mark", "cop"} and host
+                    and host.relation == "advcl" and host.head_start >= end):
+                supported.add(index)
+                score = max(score, 4.)
         if 0 < index < len(units):
             pause = max(0., units[index].time_range.start_seconds
                         - units[index - 1].time_range.end_seconds)
@@ -764,11 +845,28 @@ def _display_boundary_priorities(
     # A long parse may attach the subject of one clause to a later predicate.
     # Compare its prefix parse before rewarding a sequence of clause endings.
     repaired_clause_indexes = []
+    asr_offsets = _asr_boundary_offsets(sentence)
     for index, (offset, _) in enumerate(boundaries[1:-1], 1):
         prefix = sentence.text[:offset].rstrip()
         if len(prefix) < 10:
             continue
         full_end = next((t for t in tokens if t.end == len(prefix)), None)
+        # A full parse can absorb the end of a multiword postposition
+        # into the following compound. At an ASR edge, require a prefix
+        # parse linking that exact token via case/mark to a root predicate.
+        # Recover its local score without declaring a sentence boundary.
+        if full_end and full_end.relation == "compound" and offset in asr_offsets:
+            local = syntax.analyze_dependencies(prefix)
+            by_offset = {t.start: t for t in local}
+            last = by_offset.get(full_end.start)
+            particle = by_offset.get(last.head_start) if last else None
+            predicate = by_offset.get(particle.head_start) if particle else None
+            if (last and last.end == len(prefix) and last.relation == "fixed"
+                    and particle and particle.relation in {"case", "mark"}
+                    and predicate and predicate.relation == "ROOT"
+                    and predicate.part_of_speech in {"VERB", "ADJ"}):
+                supported.add(index)
+                priorities[index] = max(priorities[index], dependency_boundary_score(local, len(prefix)))
         if not full_end or full_end.relation != 'aux':
             continue
         local = syntax.analyze_dependencies(prefix)
@@ -798,9 +896,13 @@ def _display_boundary_priorities(
     for start, end in _independent_conjunction_spans(sentence.text):
         for index, (offset, _) in enumerate(boundaries):
             if offset == start or sentence.text[start:offset].isspace():
+                supported.add(index)
                 priorities[index] = max(0., priorities.get(index, 0.)) + 6.
             elif start < offset <= end:
                 priorities[index] = priorities.get(index, 0.) - 8.
+    # Existing structural bonuses mark enumerated examples, confirmed
+    # clauses and independent conjunctions, even after a weak full parse.
+    supported.update(i for i, value in priorities.items() if value >= 24.)
     return priorities
 
 
@@ -922,6 +1024,108 @@ def _past_adnominal_boundary_offsets(text, morphemes, syntax_tokens):
     }
 
 
+def _bound_phrase_offsets(
+    text: str,
+    morphemes: tuple[JapaneseMorpheme, ...],
+    tokens: tuple[DependencyToken, ...],
+) -> set[int]:
+    """Protect local grammatical links, without banning cuts across a whole clause."""
+    if not tokens or not morphemes:
+        return set()
+    # Map compact morphological ends back to the original ASR character axis.
+    positions = [i for i, char in enumerate(text) if not char.isspace()]
+    if "".join(m.surface for m in morphemes) != "".join(text.split()):
+        return set()
+    ends = {}
+    cursor = 0
+    for m in morphemes:
+        cursor += len(m.surface)
+        ends[positions[cursor - 1] + 1] = m
+
+    blocked = set()
+    by_start = {t.start: t for t in tokens}
+    nominal = {"NOUN", "PROPN"}
+    for i, (left, right) in enumerate(zip(tokens, tokens[1:])):
+        edge = right.start
+        m = ends.get(left.end)
+        if not m or text[left.end:edge].strip():
+            continue
+
+        # Keep a linked, non-independent verb with its predicate chain.
+        # Require a direct dependency across the edge, not POS alone.
+        following = ends.get(right.end)
+        governor = by_start.get(left.head_start)
+        if (left.relation == "mark" and left.part_of_speech == "SCONJ"
+                and governor and governor.relation == "advcl" and governor.head_start == edge
+                and following and following.part_of_speech[:2] == ("動詞", "非自立可能")):
+            blocked.add(edge)
+
+        # A fixed copula attached to a nominalizer belongs to the left
+        # predicate. A discourse connective governing the next clause does not.
+        if (left.relation == "mark" and left.part_of_speech == "SCONJ"
+                and right.part_of_speech == "AUX" and right.relation == "fixed"
+                and right.head_start == left.start):
+            blocked.add(edge)
+
+        # Nominal coordination requires both a particle attached to the
+        # first noun and a dependency between the two items.
+        if (m.part_of_speech[:2] == ("助詞", "副助詞")
+                and left.relation in {"case", "cc"} and right.part_of_speech in nominal):
+            host = by_start.get(left.head_start)
+            if (host and host.part_of_speech in nominal and host.end <= left.start
+                    and host.relation in {"nmod", "conj"} and host.head_start == edge):
+                blocked.add(edge)
+
+        if "連体形" not in m.conjugation_form:
+            continue
+        # Trace a final auxiliary or a fixed aspectual chain to its predicate.
+        pred = left
+        while pred.relation in {"aux", "mark", "fixed", "cop"} and pred.head_start < pred.start:
+            pred = by_start.get(pred.head_start)
+            if pred is None:
+                break
+        if pred is None:
+            continue
+        # Two attributive forms can share a noun even when the parser
+        # attaches the first predicate to the later main verb as advcl.
+        if (pred.relation in {"advcl", "acl"} and right.relation == "acl"
+                and right.part_of_speech == "ADJ" and right.end in ends
+                and "連体形" in ends[right.end].conjugation_form):
+            head = by_start.get(right.head_start)
+            if head and head.part_of_speech in nominal and head.start == right.end:
+                blocked.update((edge, head.start))
+        if pred.relation == "acl" and right.part_of_speech in nominal:
+            # The head can follow a contiguous compound prefix. Do not jump
+            # over an adverb, punctuation or an unrelated word to reach it.
+            head = by_start.get(pred.head_start)
+            if not head or head.start < edge or head.part_of_speech not in nominal:
+                continue
+            # An adverbial noun introducing the next clause can itself
+            # acquire an acl in a single-tree parse. Leave the soft cost.
+            noun = ends.get(head.end)
+            if (head.relation == "obl" and noun
+                    and noun.part_of_speech[:3] == ("名詞", "普通名詞", "副詞可能")):
+                continue
+            chain = []
+            for member in tokens[i + 1:]:
+                if member.start == head.start:
+                    blocked.update(chain)
+                    blocked.add(head.start)
+                    break
+                if (member.relation != "compound" or member.head_start not in by_start
+                        or not member.start < member.head_start <= head.start):
+                    break
+                chain.append(member.start)
+        elif (pred.relation in {"advcl", "acl"} and pred.head_start == edge
+              and right.part_of_speech == "ADJ"):
+            # A nominalized adjective may be tagged ADJ rather than NOUN.
+            suffix = by_start.get(right.end)
+            if (suffix and suffix.head_start == edge and suffix.end in ends
+                    and ends[suffix.end].part_of_speech[:2] == ("接尾辞", "名詞的")):
+                blocked.update((edge, right.end))
+    return blocked
+
+
 def _polar_question_modifier_spans(text, morphemes):
     """Keep a polar complement attached through intervening subject/adverbs."""
     words = [m for m in morphemes if m.surface.strip()]
@@ -1001,6 +1205,16 @@ def _safe_display_boundary_indexes(
         _display_unit_end(sentence.text, offset)
         for offset in paired_alternative_offsets(sentence.text, syntax_tokens)
     )
+    # ASR inserts spaces even inside noun phrases. Check inflection on the
+    # uninterrupted surface, but require links from the original, full parse.
+    compact = "".join(sentence.text.split())
+    phrase_morphs = morphemes
+    if morphemes and compact != sentence.text:
+        try:
+            phrase_morphs = analyzer.analyze(compact)
+        except (AttributeError, LookupError):
+            phrase_morphs = ()
+    attached_edges.update(_bound_phrase_offsets(sentence.text, phrase_morphs, syntax_tokens))
     safe = [0]
     for boundary_index in range(1, len(units)):
         left = units[boundary_index - 1]

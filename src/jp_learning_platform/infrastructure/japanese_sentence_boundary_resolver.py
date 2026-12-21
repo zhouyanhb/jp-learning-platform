@@ -5650,6 +5650,8 @@ def _split_discourse_restarts(segments, analyzer):
                 reason = _discourse_restart_reason(left_analysis, right_analysis)
                 if reason is None and _contextual_discourse_restart(left_text, right_text, left_analysis, right_analysis):
                     reason = "contextual_independent_discourse_clause"
+                if reason is None and _independent_clause_joint_root(left_text, right_text, left_analysis, right_analysis):
+                    reason = "independent_clause_joint_root"
                 if (reason is None and index in asr_boundaries
                         and _word_gap_seconds(words[index - 1], words[index])
                         >= DEFAULT_SENTENCE_BOUNDARY_CONFIG.min_pause_seconds
@@ -5947,6 +5949,52 @@ def _contextual_discourse_restart(left_text, right_text, left, right):
         return False
     return any(t.relation == "ROOT" and t.start >= len(right[0].surface) + len(right[1].surface)
                for t in tokens)
+
+
+def _independent_clause_joint_root(left_text, right_text, left, right):
+    """Detect independent clauses using joint dependency analysis.
+    
+    Unlike _contextual_discourse_restart, this function works when both sides
+    are complete clauses and the joint parse shows distinct root structures.
+    This handles cases where the right side doesn't start with a strong
+    independent marker but still forms an independent clause.
+    
+    Returns True when:
+    1. Both left and right are complete clauses
+    2. Right side does not start with punctuation
+    3. Left side does not start with a numeric morpheme (enumeration context)
+    4. Right side does not start with an adnominal determiner (anaphoric reference)
+    5. Joint parse shows distinct root structures (via _distinct_root_parse)
+    """
+    left_text, right_text = _compact_text(left_text), _compact_text(right_text)
+    if not left_text or not right_text:
+        return False
+    
+    # Both sides must be complete clauses
+    if not _is_complete_clause(left) or not _is_complete_clause(right):
+        return False
+    
+    # Check for balanced quotation marks (same as contextual_discourse_restart)
+    if any(left_text.count(a) > left_text.count(b) for a, b in (("「", "」"), ("『", "』"))):
+        return False
+    
+    # Right side must not start with punctuation (indicates split at wrong boundary)
+    if right_text[0] in ("、", "。", "「", "『", "（", "）", "」", "』"):
+        return False
+    
+    # Left side must not start with a numeric morpheme (enumeration context:
+    # splitting would separate enumeration label from its content)
+    if left and _is_numeric_morpheme(left[0]):
+        return False
+    
+    # Right side must not start with an adnominal determiner (連体詞 such as
+    # この/その/あれ: these require an antecedent, indicating the right side
+    # depends on the left rather than forming an independent clause)
+    if right and right[0].part_of_speech[:1] == ("連体詞",):
+        return False
+    
+    # Use joint dependency analysis to check for distinct roots
+    return _distinct_root_parse(left_text, right_text)
 
 
 def _independent_polite_question_restart(left_text, right_text, left, right):

@@ -62,7 +62,7 @@ def test_word_subtitle_builder_falls_back_to_segment_text() -> None:
     assert result.subtitles[0].time_range == TimeRange(0.0, 1.1)
 
 
-def test_word_subtitle_builder_splits_long_sentence_at_learning_words() -> None:
+def test_layout_targets_do_not_require_splitting_an_argument_from_its_predicate() -> None:
     text = "日本語の長い文章を字幕として読みやすく分けます"
     unit_texts = ("日本語", "の", "長い", "文章", "を", "字幕", "として", "読みやすく", "分けます")
     learning_words: list[LearningWord] = []
@@ -95,10 +95,8 @@ def test_word_subtitle_builder_splits_long_sentence_at_learning_words() -> None:
         )
     )
 
-    assert len(result.subtitles) > 1
-    assert "".join(item.text for item in result.subtitles) == text
-    assert all(len(item.text) <= 10 for item in result.subtitles)
-    assert all(item.time_range.duration_seconds <= 4 for item in result.subtitles)
+    assert [(cue.text, cue.time_range, cue.start_char, cue.end_char)
+            for cue in result.subtitles] == [(text, sentence.time_range, 0, len(text))]
     assert tuple(item.index for item in result.subtitles) == tuple(
         range(1, len(result.subtitles) + 1)
     )
@@ -186,7 +184,8 @@ def test_long_audio_is_preserved_through_validator_and_json_srt_writers(tmp_path
 
     # The first long cue is an indivisible word inside a split sentence;
     # the second is a short text with no defensible internal split.
-    units = ('資料確認事項', '次へ')
+    # Supply an actual sentence ending so the audit still exercises two cues.
+    units = ('確認したよ。', '次へ')
     words = (Word(units[0], TimeRange(0, 12.5)), Word(units[1], TimeRange(12.5, 13.5)))
     first_text = ''.join(units)
     first_learning = (LearningWord(units[0], 0, len(units[0]), (0,), words[0].time_range),
@@ -207,7 +206,7 @@ def test_long_audio_is_preserved_through_validator_and_json_srt_writers(tmp_path
         context = stage.run(context).context
     document = json.loads((tmp_path / 'audio.json').read_text())
     cues = document['subtitles']
-    assert [cue['text'] for cue in cues] == ['資料確認事項', '次へ', '休みましょう']
+    assert [cue['text'] for cue in cues] == ['確認したよ。', '次へ', '休みましょう']
     assert [(cue['start_seconds'], cue['end_seconds']) for cue in cues] == [(0, 12.5), (12.5, 13.5), (14, 26.5)]
     assert [(cue['start_char'], cue['end_char']) for cue in cues] == [(0, 6), (6, 8), (0, 6)]
     srt = (tmp_path / 'audio.srt').read_text()
@@ -229,7 +228,8 @@ def test_overlapping_word_alignment_remains_auditable_after_removing_cap(tmp_pat
     from jp_learning_platform.workflow.readability_optimizer_stage import ReadabilityOptimizerStage
     from jp_learning_platform.workflow.subtitle_validator_stage import SubtitleValidatorStage
     from jp_learning_platform.workflow.subtitle_writer_stage import SubtitleWriterStage
-    units = ('資料確認事項', '次へ')
+    # Supply an actual sentence ending so the audit still exercises two cues.
+    units = ('確認したよ。', '次へ')
     text = ''.join(units)
     words = (Word(units[0], TimeRange(0, 12.5)), Word(units[1], TimeRange(11.5, 13.5)))
     learning = (LearningWord(units[0], 0, 6, (0,), words[0].time_range),
@@ -430,7 +430,8 @@ def test_long_sentence_with_unaligned_terminal_punctuation_still_splits():
     parts=WordSubtitleBuilder(SubtitleDisplayConfig(max_chars=20,max_duration_seconds=10))._display_parts(sentence)
     assert len(parts)>1
     assert ''.join(t for t,_ in parts)==text
-    assert all(len(t)<=20 for t,_ in parts)
+    assert [part[0] for part in parts] == ['資料を確認しました。', '次の作業について皆さんに詳しく説明します。']
+    assert parts[0][1].end_seconds == parts[1][1].start_seconds
 
 
 def test_brief_cue_padding_uses_only_available_gap_and_preserves_source_identity():
@@ -482,14 +483,13 @@ def test_recorded_n2_question_stays_one_complete_cue_through_writer(tmp_path):
     assert cues[0]['text'] == segment.text
     assert cues[0]['start_char'] == 0 and cues[0]['end_char'] == len(segment.text)
     assert cues[0]['duration_seconds'] <= 10
-    # The exception remains bounded: it cannot ignore a much smaller display
-    # allowance or a duration limit shorter than the sentence.
+    # Changing display targets alone cannot break the quoted question.
     sentence = segment.sentences[0]
     for config in (SubtitleDisplayConfig(max_chars=30, max_duration_seconds=10),
                    SubtitleDisplayConfig(max_chars=42, max_duration_seconds=6)):
         parts = WordSubtitleBuilder(config=config)._display_cues(sentence)
-        assert len(parts) > 1
-        assert ''.join(part[0] for part in parts) == segment.text
+        assert [part[0] for part in parts] == [segment.text]
+        assert parts[0][2:] == (0, len(segment.text))
 
 
 def test_embedded_subject_detection_requires_a_marked_nominal_modifier():
@@ -577,12 +577,12 @@ def test_recorded_picturebook_topic_remains_one_bounded_cue():
     assert parts[0][0] == sentence.text
     assert parts[0][2:] == (0, len(sentence.text))
     assert parts[0][1].duration_seconds <= 10
-    # The exception is bounded by both the configured length and duration.
+    # A topic stays with its predicate under smaller display targets.
     for config in (SubtitleDisplayConfig(max_chars=30, max_duration_seconds=10),
                    SubtitleDisplayConfig(max_chars=42, max_duration_seconds=6)):
         other = WordSubtitleBuilder(config=config)._display_cues(sentence)
-        assert len(other) > 1
-        assert ''.join(part[0] for part in other) == sentence.text
+        assert [part[0] for part in other] == [sentence.text]
+        assert other[0][2:] == (0, len(sentence.text))
 
 
 def test_short_cue_semantic_split_and_tightly_connected_counterexamples():

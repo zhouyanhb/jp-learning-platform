@@ -288,6 +288,10 @@ def build_parser() -> ArgumentParser:
         help="Try earlier playback starts at separated boundaries using local MFA (off by default).",
     )
     transcribe_parser.add_argument(
+        "--enable-response-boundaries", action="store_true",
+        help="Split complete short responses before independent replies (experimental, off by default).",
+    )
+    transcribe_parser.add_argument(
         "--acoustic-merge-veto", action="store_true",
         help="Preserve cross-ASR boundaries when local speaker models agree on a handoff.",
     )
@@ -393,6 +397,14 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
             "stage artifact and the transcript is not changed. "
             "Add --apply-homophone-corrections for the experimental automatic mode.\n"
         )
+    resolver_type = JapaneseSentenceBoundaryResolver
+    if args.enable_response_boundaries:
+        if not _morphological_analysis_enabled(args):
+            error_output.write("--enable-response-boundaries requires morphological analysis.\n")
+            return 1
+        from jp_learning_platform.infrastructure.response_boundary_resolver import ResponseBoundaryResolver
+
+        resolver_type = ResponseBoundaryResolver
     acoustic_merge_veto = None
     if args.acoustic_merge_veto:
         from jp_learning_platform.infrastructure.acoustic_merge_veto import LocalAcousticMergeVeto
@@ -459,7 +471,7 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
         ),
         transcript_anomaly_detector=ConservativeTranscriptAnomalyDetector(),
         word_normalizer=_build_word_normalizer(args, morphological_analyzer),
-        sentence_boundary_resolver=JapaneseSentenceBoundaryResolver(
+        sentence_boundary_resolver=resolver_type(
             morphological_analyzer=morphological_analyzer,
             speaker_reference_text=speaker_reference_text,
             acoustic_merge_veto=acoustic_merge_veto,
