@@ -2076,14 +2076,14 @@ def test_independent_clause_joint_root_splits_distinct_predicates() -> None:
     analyzer = SudachiMorphologicalAnalyzer()
     left_text = "えそうなんだ"
     right_text = "知らなかったもう一度ホームページ見てみる"
-    
+
     left_analysis = analyzer.analyze(left_text)
     right_analysis = analyzer.analyze(right_text)
-    
+
     # Both sides must be complete clauses
     assert _is_complete_clause(left_analysis)
     assert _is_complete_clause(right_analysis)
-    
+
     # Joint root should detect distinct predicates
     from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
         _independent_clause_joint_root,
@@ -2096,10 +2096,10 @@ def test_independent_clause_joint_root_rejects_quoted_content() -> None:
     analyzer = SudachiMorphologicalAnalyzer()
     left_text = "先生说「好的"
     right_text = "然后离开了"
-    
+
     left_analysis = analyzer.analyze(left_text)
     right_analysis = analyzer.analyze(right_text)
-    
+
     from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
         _independent_clause_joint_root,
     )
@@ -2112,10 +2112,10 @@ def test_independent_clause_joint_root_rejects_auxiliary_chains() -> None:
     analyzer = SudachiMorphologicalAnalyzer()
     left_text = "食べて"
     right_text = "もらった"
-    
+
     left_analysis = analyzer.analyze(left_text)
     right_analysis = analyzer.analyze(right_text)
-    
+
     from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
         _independent_clause_joint_root,
     )
@@ -2128,10 +2128,10 @@ def test_independent_clause_joint_root_rejects_subordinate_clauses() -> None:
     analyzer = SudachiMorphologicalAnalyzer()
     left_text = "走る前に"
     right_text = "ストレッチをする"
-    
+
     left_analysis = analyzer.analyze(left_text)
     right_analysis = analyzer.analyze(right_text)
-    
+
     from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
         _independent_clause_joint_root,
     )
@@ -2144,10 +2144,10 @@ def test_independent_clause_joint_root_rejects_continuous_predicates() -> None:
     analyzer = SudachiMorphologicalAnalyzer()
     left_text = "책을"
     right_text = "읽고 있다"
-    
+
     left_analysis = analyzer.analyze(left_text)
     right_analysis = analyzer.analyze(right_text)
-    
+
     from jp_learning_platform.infrastructure.japanese_sentence_boundary_resolver import (
         _independent_clause_joint_root,
     )
