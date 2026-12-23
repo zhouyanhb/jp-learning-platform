@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Callable, Sequence
-from dataclasses import dataclass, field, replace
+from dataclasses import InitVar, dataclass, field, replace
 from hashlib import sha256
 from pathlib import Path
 from typing import Any
@@ -65,8 +65,15 @@ class WhisperXAlignerAdapter:
 
     device: str
     language_code: str = DEFAULT_WHISPERX_LANGUAGE
+    edge_retry: bool = field(default=False, kw_only=True)
+    boundary_safety: bool = field(default=False, kw_only=True)
+    diagnostics: InitVar[list | None] = field(default=None, kw_only=True)
+    _events: list | None = field(default=None, init=False, repr=False, compare=False)
     _align_model: Any | None = field(default=None, init=False, repr=False)
     _metadata: Any | None = field(default=None, init=False, repr=False)
+
+    def __post_init__(self, diagnostics: list | None) -> None:
+        self._events = diagnostics
 
     @property
     def requires_normalized_audio(self) -> bool:
@@ -75,6 +82,18 @@ class WhisperXAlignerAdapter:
 
     def cache_fingerprint_identity(self) -> str:
         implementation = sha256(Path(__file__).read_bytes()).hexdigest()
+        if self.edge_retry:
+            from .analysis_environment import ginza_environment_identity
+            for name in ("alignment_edge.py", "japanese_display_syntax.py"):
+                implementation += ":" + sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
+            implementation += ":" + ginza_environment_identity()
+            if self.boundary_safety:
+                import numpy
+                root = Path(__file__).parent
+                for source in (root / "alignment_safety.py",
+                               root.parent / "workflow/phonetic_subtitle_tail_stage.py"):
+                    implementation += ":" + sha256(source.read_bytes()).hexdigest()
+                implementation += ":" + numpy.__version__
         return f"{implementation}:{sudachi_environment_identity()}"
 
     def align(self, request: WhisperXAlignmentRequest) -> WhisperXAlignment:
@@ -92,7 +111,7 @@ class WhisperXAlignerAdapter:
 
         segments = align_spans([span for group in groups for span in group])
         if segments and self.language_code == "ja":
-            segments = self._retry_split_words(request.segments, groups, segments, align_spans)
+            segments = self._retry_split_words(request.segments, groups, segments, align_spans, audio=audio)
         return WhisperXAlignment(
             source_path=request.source_path,
             segments=segments or request.segments,
@@ -104,6 +123,7 @@ class WhisperXAlignerAdapter:
         groups: list[list[dict[str, object]]],
         aligned: tuple[Segment, ...],
         align_spans: Callable[[list[dict[str, object]]], tuple[Segment, ...]],
+        *, audio: Any = None,
     ) -> tuple[Segment, ...]:
         # Anchor returned chunks to source spans by exact character offsets.
         # A model that omits or rewrites text cannot establish this mapping.
@@ -120,6 +140,12 @@ class WhisperXAlignerAdapter:
 
         analyzer = None
         replacements = []
+        proposals = []
+
+        def record(index, reason):
+            if self._events is not None:
+                self._events.append((index, reason))
+
         offset = 0
         for original, spans in zip(source, groups, strict=True):
             edges = [offset]
@@ -131,6 +157,31 @@ class WhisperXAlignerAdapter:
                 if first is None or cut != first + 1 or stop != first + 2:
                     continue
                 left, right = aligned[first:stop]
+                if self.edge_retry and not _unsupported_alignment(left) and not _unsupported_alignment(right):
+                    try:
+                        from .alignment_edge import review, has_signal
+                        proposal, reason = review(
+                            original, spans[index - 1:index + 1], (left, right),
+                            aligned[first - 1].time_range.end_seconds if first else 0.,
+                            aligned[stop].time_range.start_seconds if stop < len(aligned) else float("inf"),
+                            align_spans, _MAX_LEXICAL_RETRY_GAP_SECONDS, _text_boundary_word_indexes,
+                            lambda r: has_signal(audio, r),
+                        )
+                        if proposal and self.boundary_safety:
+                            from .alignment_safety import assess
+                            veto = assess(audio, proposal)
+                            if veto:
+                                record(first, veto)
+                                continue
+                    except Exception as error:
+                        record(first, "exception: " + type(error).__name__)
+                        # Optional parser/model failures must not invalidate first-pass speech.
+                        continue
+                    if proposal:
+                        proposals.append((first, proposal))
+                    else:
+                        record(first, reason)
+                    continue
                 if not _unsupported_alignment(left) or _unsupported_alignment(right):
                     continue
                 left_text = str(spans[index - 1]["text"])
@@ -169,9 +220,19 @@ class WhisperXAlignerAdapter:
                     continue
                 replacements.append((first, stop, repaired))
 
-        if not replacements:
+        if not replacements and not proposals:
             return aligned
         result = list(aligned)
+        # Existing lexical repairs take precedence. Discard both alternatives
+        # if two proposals compete for the same window.
+        occupied = {i for start, end, _ in replacements for i in range(start, end)}
+        starts = {i for i, _ in proposals}
+        for i, pair in proposals:
+            if not ({i, i + 1} & occupied or {i - 1, i + 1} & starts):
+                result[i:i + 2] = pair
+                record(i, "accepted")
+            else:
+                record(i, "neighbor conflict")
         for first, stop, repaired in reversed(replacements):
             result[first:stop] = [repaired]
         return tuple(replace(segment, position=index) for index, segment in enumerate(result))

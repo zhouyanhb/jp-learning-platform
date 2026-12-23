@@ -129,6 +129,7 @@ class PhoneticSubtitleTailStage:
             return StageResult(self.name, context, {"pairs": 0, "decisions": decisions})
 
         executable = check_automatic_subtitle_onset_dependencies()
+        missing = set()
         observations = {i: [] for i in pairs}
         with TemporaryDirectory(prefix="jp-phonetic-tail-") as temporary:
             root = Path(temporary)
@@ -156,6 +157,8 @@ class PhoneticSubtitleTailStage:
                                         temporary=str(window / "mfa"))], f"tail-window-{number}")
                     for i, (_, tokens) in pairs.items():
                         path = aligned / f"{i}.json"
+                        if not path.is_file():
+                            missing.add(i)
                         edge = aligned_edges(json.loads(path.read_text(encoding="utf-8")),
                                              *tokens, origins[i]) if path.is_file() else None
                         observations[i].append(edge)
@@ -198,7 +201,8 @@ class PhoneticSubtitleTailStage:
             decisions.append(dict(subtitle_index=left.index, original_end_seconds=old_end,
                                   extended_end_seconds=end, observations=observations[i]))
         return StageResult(self.name, replace(context, document=replace(document, subtitles=tuple(updated))),
-                           {"pairs": len(pairs), "decisions": decisions})
+                           {"pairs": len(pairs), "decisions": decisions,
+                            **({"missing_windows": sorted(missing)} if missing else {})})
 
 
 @dataclass(frozen=True)

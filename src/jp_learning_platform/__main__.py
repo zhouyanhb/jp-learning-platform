@@ -276,6 +276,10 @@ def build_parser() -> ArgumentParser:
         help="Keep original subtitle endings unless changed by reviewed timing corrections.",
     )
     transcribe_parser.add_argument(
+        "--guarded-edge-retry", action="store_true",
+        help="Experimental Japanese WhisperX edge repair with baseline playback protection.",
+    )
+    transcribe_parser.add_argument(
         "--phonetic-shared-boundary", action="store_true",
         help="Move clearly late shared subtitle boundaries using local MFA (off by default).",
     )
@@ -344,6 +348,15 @@ def _write_status(output: TextIO) -> None:
 
 
 def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> int:
+    if args.guarded_edge_retry and (
+        not args.enable_whisperx or args.whisperx_language != "ja"
+        or not (args.phonetic_subtitle_tail and args.phonetic_shared_boundary)
+        or args.reviewed_subtitle_timing or args.automatic_subtitle_onset
+        or args.apply_homophone_corrections
+    ):
+        error_output.write("--guarded-edge-retry requires Japanese WhisperX and both phonetic stages, "
+                           "without reviewed timing, automatic onset or automatic homophone correction.\n")
+        return 1
     if args.automatic_subtitle_onset or args.phonetic_subtitle_tail or args.phonetic_shared_boundary:
         from jp_learning_platform.workflow.automatic_subtitle_onset_stage import (
             check_automatic_subtitle_onset_dependencies,
@@ -462,6 +475,7 @@ def _run_transcribe(args: Namespace, output: TextIO, error_output: TextIO) -> in
         automatic_subtitle_onset=args.automatic_subtitle_onset,
         phonetic_subtitle_tail=args.phonetic_subtitle_tail,
         phonetic_shared_boundary=args.phonetic_shared_boundary,
+        guarded_edge_retry=args.guarded_edge_retry,
         homophone_resolver=_build_homophone_resolver(args),
         overlap_text_cleaner=AuditableOverlapTextCleaner(
             morphological_analyzer=morphological_analyzer

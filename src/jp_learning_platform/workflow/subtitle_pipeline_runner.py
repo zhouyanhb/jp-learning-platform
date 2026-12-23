@@ -342,6 +342,7 @@ class SubtitlePipelineRunner:
     # Experimental acoustic boundary extension. Default off; off = zero behavior change.
     # Independent of acoustic_shadow_mode. Uses frozen R31B/R31C/R32A algorithms.
     experimental_acoustic_boundary_extension: bool = False
+    guarded_edge_retry: bool = False
 
     def __post_init__(self) -> None:
         object.__setattr__(
@@ -683,6 +684,10 @@ class SubtitlePipelineRunner:
                                                'automatic-subtitle-onset', 'phonetic-subtitle-tail',
                                                'phonetic-shared-boundary'}),
                             len(fingerprints))
+        if self.guarded_edge_retry:
+            # The two branches share one live first-pass model output.
+            review_index = next(i for i, s in enumerate(processing_stages)
+                                if isinstance(s, WhisperXAlignmentStage))
         cached_index, cached_context = self._longest_cached_context(
             cache_digest, fingerprints[:review_index],
         )
@@ -1119,6 +1124,9 @@ class SubtitlePipelineRunner:
         if self.validator is not None:
             stages.append(SubtitleValidatorStage(self.validator))
 
+        if self.guarded_edge_retry:
+            from .guarded_edge import install_guard
+            stages = install_guard(stages, self)
         stages.append(SubtitleWriterStage(self.writer))
         return tuple(stages)
 
